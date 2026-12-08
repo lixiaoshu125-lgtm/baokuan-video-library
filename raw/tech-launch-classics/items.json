@@ -1,1146 +1,1927 @@
 [
- {
-  "title": "iPhone 17 Pro: The most powerful iPhone ever",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "微距特写",
-   "极简"
-  ],
-  "why_cn": "苹果 iPhone 17 Pro 一分钟官方产品片，沿用特写镜头加极简口播的发布片模板，适合参考硬件展示。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=TNhX1uR2vO8"
- },
- {
-  "title": "AirPods Pro 3",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "微距特写",
-   "极简"
-  ],
-  "why_cn": "苹果官方 AirPods Pro 3 产品片，48 秒内把新品卖点压成几个清晰镜头，节奏紧凑。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=EMmKs8vMKhU"
- },
- {
-  "title": "Shot on iPhone: “Glad I Met You,” a Film for Chinese New Year",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "故事片"
-  ],
-  "why_cn": "苹果春节短片，用 iPhone 拍摄，约 12 分钟长片加幕后花絮，是 Shot on iPhone 长片的代表。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=XLzx58UrwGs"
- },
- {
-  "title": "Nothing Phone (1)",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "赛博"
-  ],
-  "why_cn": "Nothing 首款手机的官方发布片，围绕透明背板和灯效建立品牌的极简科技调性。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=YWV2XjoRKhk"
- },
- {
-  "title": "Phone (2): Lights, camera, less distraction",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "赛博"
-  ],
-  "why_cn": "Nothing Phone (2) 的官方片，副标题聚焦光线、拍摄与更少干扰的使用方式，延续品牌调性。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=w1h5ukOqOKs"
- },
- {
-  "title": "Why Phone (3) took so long?",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "赛博"
-  ],
-  "why_cn": "以“为什么花了这么久”的自问切入 Phone (3)，用制作过程讲新品理念，是品牌内容式的发布。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=O97JLUOogig"
- },
- {
-  "title": "Introducing Ear (note)",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "微距特写",
-   "极简"
-  ],
-  "why_cn": "Nothing 耳机 Ear (note) 的官方介绍片，延续透明设计与极简视觉。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=lpEWy4Ipy44"
- },
- {
-  "title": "Headphone (1): Control your sound",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "微距特写"
-  ],
-  "why_cn": "Nothing 头戴耳机 Headphone (1) 的官方片，副标题聚焦声音控制。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=7k1DxGDnT_I"
- },
- {
-  "title": "Phone (3a) Series: Power in Perspective",
-  "brand": "Nothing",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "赛博"
-  ],
-  "why_cn": "Nothing Phone (3a) 系列发布片，以 Power in Perspective 为题，围绕拍摄视角。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=YxlN6WI97z0"
- },
- {
-  "title": "CMF by Nothing",
-  "brand": "Nothing / CMF",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "MG动效"
-  ],
-  "why_cn": "Nothing 子品牌 CMF 的官方品牌片，主打更亲民的设计，视觉延续 Nothing 的极简语言。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=FA4N4hoJTZ4"
- },
- {
-  "title": "Tesla Cybertruck Unveil",
-  "brand": "Tesla",
-  "industry": "汽车出行",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "纪录感"
-  ],
-  "why_cn": "特斯拉 Cybertruck 发布会视频，以现场演示为核心，是产品发布会式传播的典型案例。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=NcROXiN_cdE"
- },
- {
-  "title": "Optimus - Gen 2 | Tesla",
-  "brand": "Tesla",
-  "industry": "汽车出行",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "电影感"
-  ],
-  "why_cn": "特斯拉人形机器人第二代的演示视频，用行走、抓取等动作直接展示进展，不加旁白式吹嘘。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=cpraXaw7dyc"
- },
- {
-  "title": "Designing The New Model Y | Tesla",
-  "brand": "Tesla",
-  "industry": "汽车出行",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "特斯拉讲新款 Model Y 设计过程的官方片，用设计思路而不是参数来铺陈产品。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=_OiEwIUQzDk"
- },
- {
-  "title": "We, Robot | Tesla Cybercab Unveil",
-  "brand": "Tesla",
-  "industry": "汽车出行",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "纪录感"
-  ],
-  "why_cn": "特斯拉 Cybercab 无人出租车发布会，现场以演示加宣布的形式把愿景讲给观众。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=6v6dbxPlsXs"
- },
- {
-  "title": "Roadster Event",
-  "brand": "Tesla",
-  "industry": "汽车出行",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "纪录感"
-  ],
-  "why_cn": "特斯拉 Roadster 的发布活动录像，官方上传，可看活动式发布的结构。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=qt5p-_tE8d0"
- },
- {
-  "title": "Meet Notion Calendar",
-  "brand": "Notion",
-  "industry": "AI与软件",
-  "kind": "功能演示",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Notion 日历的官方发布片，界面录屏加极简风格，重点演示与 Notion 数据的打通。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=C4Q2ezioTUM"
- },
- {
-  "title": "Welcome to the new era of email: Notion Mail",
-  "brand": "Notion",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Notion Mail 的发布片，以新时代邮件为主题，界面录屏讲清产品思路。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=cLojEjVHvVc"
- },
- {
-  "title": "Introducing Notion 3.0: Agents",
-  "brand": "Notion",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Notion 3.0 引入 AI 智能体的官方发布片，演示智能体如何接手重复工作。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=R1cF4T4lgI4"
- },
- {
-  "title": "All the launches at Config 2025 | Figma",
-  "brand": "Figma",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Figma 年度大会 Config 2025 的新品合集，把多个功能快速剪在一起，适合参考发布合集的节奏。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=NHodnYFUT_I"
- },
- {
-  "title": "Introducing Linear Agent",
-  "brand": "Linear",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简",
-   "MG动效"
-  ],
-  "why_cn": "Linear 的 Linear Agent 官方发布片，延续 Linear 一贯简洁克制的产品视频风格。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=mRql2VJ99gM"
- },
- {
-  "title": "Arc 1.0 | Everything or nothing",
-  "brand": "The Browser Company",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "字卡快剪",
-   "极简"
-  ],
-  "why_cn": "Arc 1.0 发布片，题为 Everything or nothing，浏览器品牌叙事的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=n5Vwrj1gEWs"
- },
- {
-  "title": "Dia Browser | Never Explain Yourself Again",
-  "brand": "The Browser Company",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简",
-   "MG动效"
-  ],
-  "why_cn": "Dia 浏览器发布片，用“不必再解释自己”的口号讲 AI 浏览器，定位清晰。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=YVOw0TAO9ok"
- },
- {
-  "title": "Arc Max | Bringing AI to Arc Browser",
-  "brand": "The Browser Company",
-  "industry": "AI与软件",
-  "kind": "功能演示",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "为 Arc 引入 AI 的 Arc Max 官方片，演示 AI 在浏览器内的具体用法。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=ttylMKwIe7c"
- },
- {
-  "title": "This is the Humane Ai Pin",
-  "brand": "Humane",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "微距特写"
-  ],
-  "why_cn": "Humane 的 Ai Pin 官方介绍片，主打无屏可穿戴设备，发布时引发大量讨论，可看概念型产品的讲法。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=9lNIwOOMVHk"
- },
- {
-  "title": "OP–1 field overview",
-  "brand": "Teenage Engineering",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "微距特写"
-  ],
-  "why_cn": "Teenage Engineering 的 OP-1 field 合成器概览片，用极简画面和实机演奏展示产品。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=BgUgYuE1oHY"
- },
- {
-  "title": "TX–6 overview",
-  "brand": "Teenage Engineering",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "微距特写"
-  ],
-  "why_cn": "Teenage Engineering 便携混音器 TX-6 的官方概览片，同样是极简视觉加实物展示。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=UJoBJtBTMKk"
- },
- {
-  "title": "That’s Framer: The pro site builder loved by designers",
-  "brand": "Framer",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效",
-   "极简"
-  ],
-  "why_cn": "Framer 的品牌片，以“设计师喜爱的专业建站工具”为主线，演示建站流程。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=8AHPXm9Y6mI"
- },
- {
-  "title": "Stripe Sessions 2024 | Opening keynote",
-  "brand": "Stripe",
-  "industry": "金融",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Stripe 年度大会 Sessions 2024 的开场主题演讲，可看支付基础设施公司的发布会结构。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=j_esVVI4KlI"
- },
- {
-  "title": "Vercel Ship 2026",
-  "brand": "Vercel",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Vercel 的 Ship 2026 年度发布大会官方视频，集中展示新功能。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=Fr5vzNknYJE"
- },
- {
-  "title": "Introducing v0: Generative UI",
-  "brand": "Vercel",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简",
-   "MG动效"
-  ],
-  "why_cn": "Vercel 的 v0 发布片，演示用提示词生成界面，开发者工具发布片的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=By9wCB9IZp0"
- },
- {
-  "title": "Next.js Conf 25: Opening Keynote",
-  "brand": "Vercel",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Next.js 年度大会 2025 的开场主题演讲，官方上传。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=myjrQS_7zNk"
- },
- {
-  "title": "Introducing ChatGPT Work, powered by Codex and GPT-5.6",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "OpenAI 2026 年 ChatGPT Work 发布，由 Codex 与 GPT-5.6 驱动，演示办公场景。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=Wq45rvPGNHs"
- },
- {
-  "title": "Introducing GPT-4o",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "界面录屏",
-   "纪录感"
-  ],
-  "why_cn": "OpenAI 的 GPT-4o 发布，以实时语音和视觉对话的现场演示为主，是多模态发布的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=DQacCB9tDaw"
- },
- {
-  "title": "Sound on for Sora 2",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "不确定",
-  "tags": [
-   "界面录屏",
-   "超现实"
-  ],
-  "why_cn": "OpenAI 的 Sora 2 片段，强调带声音的视频生成，用成片本身来展示能力。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=1PaoWKvcJP0"
- },
- {
-  "title": "Introducing GPT-5",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "纪录感"
-  ],
-  "why_cn": "OpenAI 的 GPT-5 发布直播，官方上传，可看大模型发布会的结构。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=0Uu_VJeVVfo"
- },
- {
-  "title": "OpenAI o1 and o1 pro mode in ChatGPT — 12 Days of OpenAI: Day 1",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "字卡快剪"
-  ],
-  "why_cn": "OpenAI 12 天发布活动第一天，发布 o1 与 o1 pro 模式，系列化的发布节奏值得参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=iBfQTnA2n2s"
- },
- {
-  "title": "Generations of farming | with ChatGPT | Super Bowl 2026",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "电视广告",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "字卡快剪",
-   "极简"
-  ],
-  "why_cn": "OpenAI 2026 年超级碗广告，以农耕世代传承为题讲 ChatGPT，用人物故事而不是功能说话。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=4rzeW4dbvlQ"
- },
- {
-  "title": "This is Sora 2",
-  "brand": "OpenAI",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "不确定",
-  "tags": [
-   "界面录屏",
-   "竖屏"
-  ],
-  "why_cn": "OpenAI 的 Sora 2 官方发布片，展示生成视频的效果与可玩性。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=lEcg6AJ6DVY"
- },
- {
-  "title": "Keep thinking with Claude",
-  "brand": "Anthropic",
-  "industry": "AI与软件",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简",
-   "情感"
-  ],
-  "why_cn": "Anthropic 的 Keep thinking 品牌 campaign 片，主打思考的品牌理念，而不是功能清单。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=FDNkDBNR7AM"
- },
- {
-  "title": "Introducing Claude Code",
-  "brand": "Anthropic",
-  "industry": "AI与软件",
-  "kind": "功能演示",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Claude Code 的官方发布片，演示在终端里用自然语言协作写代码。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4"
- },
- {
-  "title": "Introducing Claude Opus 4.5",
-  "brand": "Anthropic",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Anthropic 的 Claude Opus 4.5 官方发布片，延续其简洁的模型发布视频风格。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=56kq0VTkU4k"
- },
- {
-  "title": "Google – Welcome to the Gemini era",
-  "brand": "Google",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "Google 的 Gemini 时代发布片，用统一的品牌视觉介绍 Gemini 系列模型。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=_fuimO6ErKI"
- },
- {
-  "title": "Javier in Frame | Google Pixel SB Commercial 2024",
-  "brand": "Google",
-  "industry": "消费电子",
-  "kind": "电视广告",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "故事片"
-  ],
-  "why_cn": "Pixel 的 2024 年超级碗广告，讲述视障摄影爱好者使用拍照辅助功能的故事，以人物而非参数说话。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=wYPTZIFQoDQ"
- },
- {
-  "title": "Veo 3.1 - Designed to empower creatives",
-  "brand": "Google",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "不确定",
-  "tags": [
-   "界面录屏",
-   "超现实"
-  ],
-  "why_cn": "Google DeepMind 的 Veo 3.1 官方片，面向创作者展示视频生成能力。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=I06Ef8alr2Y"
- },
- {
-  "title": "Meet the World's Most Advanced AI Glasses | Meta Ray-Ban Display @ Connect 2025",
-  "brand": "Meta",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "Meta Connect 2025 上对带显示屏的 Ray-Ban 智能眼镜的发布片段，官方上传。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=gZ9IsB72nVk"
- },
- {
-  "title": "Gen-3 Alpha: Available Now | Runway",
-  "brand": "Runway",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "不确定",
-  "tags": [
-   "界面录屏",
-   "超现实"
-  ],
-  "why_cn": "Runway Gen-3 Alpha 开放发布片，用生成的视频本身做宣传，生成式视频发布的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=nByslCkykj8"
- },
- {
-  "title": "Introducing Midjourney V1 Video",
-  "brand": "Midjourney",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "不确定",
-  "tags": [
-   "界面录屏",
-   "超现实"
-  ],
-  "why_cn": "Midjourney 首个视频模型 V1 的官方发布片，用成品展示视频生成效果。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=E9PvSeIO5NY"
- },
- {
-  "title": "New Raycast. Coming 2026",
-  "brand": "Raycast",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Raycast 新版本的预告片，界面和动效统一，开发者工具预告的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=Mi173xGb0ZA"
- },
- {
-  "title": "Introducing Comet: Browse at the Speed of Thought",
-  "brand": "Perplexity",
-  "industry": "AI与软件",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "极简"
-  ],
-  "why_cn": "Perplexity 的 Comet AI 浏览器发布片，演示在浏览器里直接提问和执行任务。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=YeldJ4UezDQ"
- },
- {
-  "title": "Introducing DJI Osmo Pocket 3",
-  "brand": "DJI",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "微距特写",
-   "强音效"
-  ],
-  "why_cn": "大疆 Osmo Pocket 3 的官方发布片，主打口袋云台相机，用实拍样片说话。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=_Bpwo7JlmII"
- },
- {
-  "title": "Spanish or Vanish (full song) from Duolingo On Ice",
-  "brand": "Duolingo",
-  "industry": "教育",
-  "kind": "电视广告",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "幽默",
-   "字卡快剪"
-  ],
-  "why_cn": "Duolingo On Ice 完整歌曲，把语言学习做成冰上表演的品牌娱乐内容，播放量在品牌内容里很高。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=dWXuz95uBQo"
- },
- {
-  "title": "Your Favourite Artists reveal Spotify 2025 Wrapped",
-  "brand": "Spotify",
-  "industry": "游戏娱乐",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "MG动效",
-   "极简",
-   "字卡快剪"
-  ],
-  "why_cn": "艺人们揭晓 Spotify 2025 年度总结的官方片，年度回顾式内容的参考。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=YlxlsQVLw3E"
- },
- {
-  "title": "The new Dyson Airwrap™ multi-styler TV commercial",
-  "brand": "Dyson",
-  "industry": "家居家电",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "微距特写",
-   "强音效"
-  ],
-  "why_cn": "戴森 Airwrap 多功能造型器的官方电视广告，特写镜头加造型效果演示。",
-  "region": "海外",
-  "lang": "en",
-  "url": "https://www.youtube.com/watch?v=3uCWL0EoDm0"
- },
- {
-  "title": "Introducing the new iPhone Duo",
-  "url": "https://www.youtube.com/watch?v=FUfGcZ092b0",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 iPhone Duo 的官方发布片，近三分钟，展示折叠、可立放和耐用性等卖点。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Introducing the new iPhone 18 Pro",
-  "url": "https://www.youtube.com/watch?v=Q3zwkxqh1t0",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 iPhone 18 Pro 的官方发布长片，近三分钟，强调相机和续航升级。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Hello, MacBook Neo",
-  "url": "https://www.youtube.com/watch?v=u3SIKAmPXY4",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 MacBook Neo 的发布片，近四分钟，以 Hello 为题延续 Mac 发布调性。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "iPhone Air: Incredibly light and thin with pro-level performance",
-  "url": "https://www.youtube.com/watch?v=sKJ0_NNcJzI",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 iPhone Air 的一分钟产品片，强调轻薄但不牺牲 Pro 级性能。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
-  "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "故事片"
-  ],
-  "why_cn": "苹果节日短片《The Dreamer》，约四分钟，用故事带出 MacBook Neo，是苹果节日片的参考。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "I’m Not Remarkable: Apple Products Make School More Accessible",
-  "url": "https://www.youtube.com/watch?v=KmFPWxjmnqE",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "纪录感"
-  ],
-  "why_cn": "苹果无障碍系列短片，约三分钟，讲述苹果产品如何让校园生活更易参与。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Apple Watch — Dear Apple — Apple",
-  "url": "https://www.youtube.com/watch?v=N-x8Ik9G5Dg",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "纪录感"
-  ],
-  "why_cn": "苹果手表 Dear Apple 系列，约两分半，用用户来信形式讲健康救助故事，情感类产品片的参考。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Shot on iPhone 18 Pro: \"new trick” by ROSÉ",
-  "url": "https://www.youtube.com/watch?v=1WLqGs7c_yA",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "卡点音乐"
-  ],
-  "why_cn": "用 iPhone 18 Pro 拍摄的 ROSÉ 音乐内容，36 秒，用艺人内容展示手机拍摄能力。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "iOS 26: Introducing Liquid Glass",
-  "url": "https://www.youtube.com/watch?v=jGztGfRujSE",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "界面录屏",
-   "MG动效"
-  ],
-  "why_cn": "苹果介绍 iOS 26 液态玻璃设计语言的官方片，约四分半，系统设计发布片的参考。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Introducing the new Apple Watch Series 12: the most accurate heart rate sensing in a wearable",
-  "url": "https://www.youtube.com/watch?v=MO9HJsUxEEk",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 Apple Watch Series 12 的发布片，约一分四十秒，主打心率感应的准确度。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "New MacBook Pro with PROLED XDR Display: The first-ever Mac with Touch",
-  "url": "https://www.youtube.com/watch?v=hnZI5uUSdEo",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果首款带触控的 MacBook Pro 发布片，约两分钟，官方上传，是 Mac 发布片的代表。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Welcome Apple HomeView: Designed for life at home.",
-  "url": "https://www.youtube.com/watch?v=hkrYiZ_g9tw",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果 HomeView 的发布片，三分多钟，围绕家居中枢设备的使用场景展开。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Privacy on iPhone: Safari helps block data trackers",
-  "url": "https://www.youtube.com/watch?v=Spb-ka7xrR8",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "幽默"
-  ],
-  "why_cn": "苹果隐私系列广告的一分钟版，主打 Safari 屏蔽追踪，延续苹果拿隐私当卖点的广告路线。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Apple Accessibility: Features to make parenting more accessible.",
-  "url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "纪录感"
-  ],
-  "why_cn": "苹果无障碍系列短片，约两分钟，讲无障碍功能如何让育儿更方便，情感路线。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Apple Watch Fall Detection: Phil’s True Apple Watch SOS Story",
-  "url": "https://www.youtube.com/watch?v=l40eAWni8yw",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "纪录感"
-  ],
-  "why_cn": "苹果手表真实用户故事系列的 35 秒短版，用真实救助经历讲跌倒检测功能。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Hermitage: 5 hrs 19 min 28 sec in one continuous take - Official Trailer | Shot on iPhone 11 Pro",
-  "url": "https://www.youtube.com/watch?v=aLLsmJfvixM",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "一镜到底",
-   "纪录感"
-  ],
-  "why_cn": "苹果用 iPhone 拍摄的艾尔米塔什博物馆一镜到底长片预告，拍摄噱头本身就是看点。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Apple Vision Pro: Submerged Trailer",
-  "url": "https://www.youtube.com/watch?v=HjvzQeqoGRg",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "Apple Vision Pro 沉浸式影片《Submerged》的预告，约一分钟，展示空间视频内容。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Mac Students: The journey to great ideas in college",
-  "url": "https://www.youtube.com/watch?v=77uoRieSk8s",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "品牌片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "情感",
-   "纪录感"
-  ],
-  "why_cn": "苹果 Mac 学生系列，约一分半，讲大学里从想法到成果的过程。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Wherever you are, Apple Arcade is open | Parking Lot | Apple Arcade",
-  "url": "https://www.youtube.com/watch?v=L5wx0Takylc",
-  "brand": "Apple",
-  "industry": "游戏娱乐",
-  "kind": "电视广告",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "Apple Arcade 的短广告，39 秒，以停车场场景表现随处可玩的特点。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "Created live on Mac: “Surrender” by Labrinth",
-  "url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "卡点音乐"
-  ],
-  "why_cn": "用现场录制音乐创作的方式展示 Mac，31 秒，创作者内容式的产品片。",
-  "region": "海外",
-  "lang": "en"
- },
- {
-  "title": "The new Mac mini with M6",
-  "url": "https://www.youtube.com/watch?v=3WpzNmY35S4",
-  "brand": "Apple",
-  "industry": "消费电子",
-  "kind": "产品发布片",
-  "ai_made": "非AI",
-  "tags": [
-   "实拍",
-   "极简"
-  ],
-  "why_cn": "苹果新 Mac mini 的 43 秒产品片，沿用苹果特写加极简配乐的产品片结构。",
-  "region": "海外",
-  "lang": "en"
- }
+{
+"title": "iPhone 17 Pro: The most powerful iPhone ever",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"微距特写",
+"极简"
+],
+"why_cn": "苹果 iPhone 17 Pro 一分钟官方产品片，沿用特写镜头加极简口播的发布片模板，适合参考硬件展示。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=TNhX1uR2vO8",
+"cover": "https://i.ytimg.com/vi/TNhX1uR2vO8/hqdefault.jpg",
+"stats": {
+"views": 798372,
+"likes": 9513,
+"collected_at": "2026-12-08"
+},
+"duration_s": 60,
+"published": "2026-08-20",
+"platform_title": "iPhone 17 Pro: The most powerful iPhone ever",
+"channel": "Apple"
+},
+{
+"title": "AirPods Pro 3",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"微距特写",
+"极简"
+],
+"why_cn": "苹果官方 AirPods Pro 3 产品片，48 秒内把新品卖点压成几个清晰镜头，节奏紧凑。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=EMmKs8vMKhU",
+"cover": "https://i.ytimg.com/vi/EMmKs8vMKhU/hqdefault.jpg",
+"stats": {
+"views": 3470947,
+"likes": 41616,
+"collected_at": "2026-12-08"
+},
+"duration_s": 48,
+"published": "2025-09-09",
+"platform_title": "AirPods Pro 3",
+"channel": "Apple"
+},
+{
+"title": "Shot on iPhone: “Glad I Met You,” a Film for Chinese New Year",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why_cn": "苹果春节短片，用 iPhone 拍摄，约 12 分钟长片加幕后花絮，是 Shot on iPhone 长片的代表。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=XLzx58UrwGs",
+"cover": "https://i.ytimg.com/vi/XLzx58UrwGs/hqdefault.jpg",
+"stats": {
+"views": 812244,
+"likes": 20744,
+"collected_at": "2026-12-08"
+},
+"duration_s": 715,
+"published": "2026-01-30",
+"platform_title": "Shot on iPhone: “Glad I Met You,” a Film for Chinese New Year",
+"channel": "Apple"
+},
+{
+"title": "Nothing Phone (1)",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"赛博"
+],
+"why_cn": "Nothing 首款手机的官方发布片，围绕透明背板和灯效建立品牌的极简科技调性。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=YWV2XjoRKhk",
+"cover": "https://i.ytimg.com/vi/YWV2XjoRKhk/hqdefault.jpg",
+"stats": {
+"views": 1128015,
+"likes": 22517,
+"comments": 1600,
+"collected_at": "2026-12-08"
+},
+"duration_s": 23,
+"published": "2022-07-12",
+"platform_title": "Nothing Phone (1)",
+"channel": "Nothing"
+},
+{
+"title": "Phone (2): Lights, camera, less distraction",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"赛博"
+],
+"why_cn": "Nothing Phone (2) 的官方片，副标题聚焦光线、拍摄与更少干扰的使用方式，延续品牌调性。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=w1h5ukOqOKs",
+"cover": "https://i.ytimg.com/vi/w1h5ukOqOKs/hqdefault.jpg",
+"stats": {
+"views": 541682,
+"likes": 22940,
+"comments": 1600,
+"collected_at": "2026-12-08"
+},
+"duration_s": 239,
+"published": "2023-07-13",
+"platform_title": "Phone (2): Lights, camera, less distraction",
+"channel": "Nothing"
+},
+{
+"title": "Why Phone (3) took so long?",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"赛博"
+],
+"why_cn": "以“为什么花了这么久”的自问切入 Phone (3)，用制作过程讲新品理念，是品牌内容式的发布。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=O97JLUOogig",
+"cover": "https://i.ytimg.com/vi/O97JLUOogig/hqdefault.jpg",
+"stats": {
+"views": 317512,
+"likes": 10479,
+"comments": 11000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 651,
+"published": "2025-07-01",
+"platform_title": "Why Phone (3) took so long?",
+"channel": "Nothing"
+},
+{
+"title": "Introducing Ear (note)",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"微距特写",
+"极简"
+],
+"why_cn": "Nothing 耳机 Ear (note) 的官方介绍片，延续透明设计与极简视觉。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=lpEWy4Ipy44",
+"cover": "https://i.ytimg.com/vi/lpEWy4Ipy44/hqdefault.jpg",
+"stats": {
+"views": 1877219,
+"likes": 16186,
+"comments": 881,
+"collected_at": "2026-12-08"
+},
+"duration_s": 25,
+"published": "2026-11-25",
+"platform_title": "Introducing Ear (note)",
+"channel": "Nothing"
+},
+{
+"title": "Headphone (1): Control your sound",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"微距特写"
+],
+"why_cn": "Nothing 头戴耳机 Headphone (1) 的官方片，副标题聚焦声音控制。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=7k1DxGDnT_I",
+"cover": "https://i.ytimg.com/vi/7k1DxGDnT_I/hqdefault.jpg",
+"stats": {
+"views": 1569342,
+"likes": 7107,
+"comments": 450,
+"collected_at": "2026-12-08"
+},
+"duration_s": 54,
+"published": "2025-07-01",
+"platform_title": "Headphone (1): Control your sound",
+"channel": "Nothing"
+},
+{
+"title": "Phone (3a) Series: Power in Perspective",
+"brand": "Nothing",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"赛博"
+],
+"why_cn": "Nothing Phone (3a) 系列发布片，以 Power in Perspective 为题，围绕拍摄视角。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=YxlN6WI97z0",
+"cover": "https://i.ytimg.com/vi/YxlN6WI97z0/hqdefault.jpg",
+"stats": {
+"views": 2031122,
+"likes": 10981,
+"comments": 1000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 113,
+"published": "2025-03-04",
+"platform_title": "Phone (3a) Series: Power in Perspective",
+"channel": "Nothing"
+},
+{
+"title": "CMF by Nothing",
+"brand": "Nothing / CMF",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"MG动效"
+],
+"why_cn": "Nothing 子品牌 CMF 的官方品牌片，主打更亲民的设计，视觉延续 Nothing 的极简语言。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=FA4N4hoJTZ4",
+"cover": "https://i.ytimg.com/vi/FA4N4hoJTZ4/hqdefault.jpg",
+"stats": {
+"views": 192735,
+"likes": 8178,
+"comments": 275,
+"collected_at": "2026-12-08"
+},
+"duration_s": 117,
+"published": "2024-07-08",
+"platform_title": "CMF by Nothing",
+"channel": "CMF"
+},
+{
+"title": "Tesla Cybertruck Unveil",
+"brand": "Tesla",
+"industry": "汽车出行",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"纪录感"
+],
+"why_cn": "特斯拉 Cybertruck 发布会视频，以现场演示为核心，是产品发布会式传播的典型案例。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=NcROXiN_cdE",
+"cover": "https://i.ytimg.com/vi/NcROXiN_cdE/hqdefault.jpg",
+"stats": {
+"views": 437365,
+"likes": 4377,
+"comments": 306,
+"collected_at": "2026-12-08"
+},
+"duration_s": 1484,
+"published": "2026-11-06",
+"platform_title": "Tesla Cybertruck Unveil",
+"channel": "Tesla"
+},
+{
+"title": "Optimus - Gen 2 | Tesla",
+"brand": "Tesla",
+"industry": "汽车出行",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"电影感"
+],
+"why_cn": "特斯拉人形机器人第二代的演示视频，用行走、抓取等动作直接展示进展，不加旁白式吹嘘。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=cpraXaw7dyc",
+"cover": "https://i.ytimg.com/vi/cpraXaw7dyc/hqdefault.jpg",
+"stats": {
+"views": 10901285,
+"likes": 193016,
+"comments": 15000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 103,
+"published": "2023-12-13",
+"platform_title": "Optimus - Gen 2 | Tesla",
+"channel": "Tesla"
+},
+{
+"title": "Designing The New Model Y | Tesla",
+"brand": "Tesla",
+"industry": "汽车出行",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "特斯拉讲新款 Model Y 设计过程的官方片，用设计思路而不是参数来铺陈产品。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=_OiEwIUQzDk",
+"cover": "https://i.ytimg.com/vi/_OiEwIUQzDk/hqdefault.jpg",
+"stats": {
+"views": 1049529,
+"likes": 27626,
+"comments": 2700,
+"collected_at": "2026-12-08"
+},
+"duration_s": 280,
+"published": "2025-02-08",
+"platform_title": "Designing The New Model Y | Tesla",
+"channel": "Tesla"
+},
+{
+"title": "We, Robot | Tesla Cybercab Unveil",
+"brand": "Tesla",
+"industry": "汽车出行",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"纪录感"
+],
+"why_cn": "特斯拉 Cybercab 无人出租车发布会，现场以演示加宣布的形式把愿景讲给观众。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=6v6dbxPlsXs",
+"cover": "https://i.ytimg.com/vi/6v6dbxPlsXs/hqdefault.jpg",
+"stats": {
+"views": 2291339,
+"likes": 47700,
+"comments": 3800,
+"collected_at": "2026-12-08"
+},
+"duration_s": 4803,
+"published": "2024-10-11",
+"platform_title": "We, Robot | Tesla Cybercab Unveil",
+"channel": "Tesla"
+},
+{
+"title": "Roadster Event",
+"brand": "Tesla",
+"industry": "汽车出行",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"纪录感"
+],
+"why_cn": "特斯拉 Roadster 的发布活动录像，官方上传，可看活动式发布的结构。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
+"cover": "https://i.ytimg.com/vi/qt5p-_tE8d0/hqdefault.jpg",
+"stats": {
+"views": 7639220,
+"likes": 144357,
+"comments": 14000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 1401,
+"published": "2026-10-16",
+"platform_title": "Roadster Event",
+"channel": "Tesla"
+},
+{
+"title": "Meet Notion Calendar",
+"brand": "Notion",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Notion 日历的官方发布片，界面录屏加极简风格，重点演示与 Notion 数据的打通。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=C4Q2ezioTUM",
+"cover": "https://i.ytimg.com/vi/C4Q2ezioTUM/hqdefault.jpg",
+"stats": {
+"views": 140443,
+"likes": 1227,
+"comments": 123,
+"collected_at": "2026-12-08"
+},
+"duration_s": 80,
+"published": "2024-01-17",
+"platform_title": "Meet Notion Calendar",
+"channel": "Notion"
+},
+{
+"title": "Welcome to the new era of email: Notion Mail",
+"brand": "Notion",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Notion Mail 的发布片，以新时代邮件为主题，界面录屏讲清产品思路。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=cLojEjVHvVc",
+"cover": "https://i.ytimg.com/vi/cLojEjVHvVc/hqdefault.jpg",
+"stats": {
+"views": 90497,
+"likes": 1625,
+"comments": 178,
+"collected_at": "2026-12-08"
+},
+"duration_s": 146,
+"published": "2025-04-15",
+"platform_title": "Welcome to the new era of email: Notion Mail",
+"channel": "Notion"
+},
+{
+"title": "Introducing Notion 3.0: Agents",
+"brand": "Notion",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Notion 3.0 引入 AI 智能体的官方发布片，演示智能体如何接手重复工作。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=R1cF4T4lgI4",
+"cover": "https://i.ytimg.com/vi/R1cF4T4lgI4/hqdefault.jpg",
+"stats": {
+"views": 15762672,
+"likes": 6377,
+"comments": 183,
+"collected_at": "2026-12-08"
+},
+"duration_s": 90,
+"published": "2025-09-18",
+"platform_title": "Introducing Notion 3.0: Agents",
+"channel": "Notion"
+},
+{
+"title": "All the launches at Config 2025 | Figma",
+"brand": "Figma",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Figma 年度大会 Config 2025 的新品合集，把多个功能快速剪在一起，适合参考发布合集的节奏。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=NHodnYFUT_I",
+"cover": "https://i.ytimg.com/vi/NHodnYFUT_I/hqdefault.jpg",
+"stats": {
+"views": 78903,
+"likes": 2554,
+"comments": 105,
+"collected_at": "2026-12-08"
+},
+"duration_s": 81,
+"published": "2025-05-07",
+"platform_title": "All the launches at Config 2025 | Figma",
+"channel": "Figma"
+},
+{
+"title": "Introducing Linear Agent",
+"brand": "Linear",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简",
+"MG动效"
+],
+"why_cn": "Linear 的 Linear Agent 官方发布片，延续 Linear 一贯简洁克制的产品视频风格。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=mRql2VJ99gM",
+"cover": "https://i.ytimg.com/vi/mRql2VJ99gM/hqdefault.jpg",
+"stats": {
+"views": 32948,
+"likes": 396,
+"comments": 15,
+"collected_at": "2026-12-08"
+},
+"duration_s": 55,
+"published": "2026-03-24",
+"platform_title": "Introducing Linear Agent",
+"channel": "Linear"
+},
+{
+"title": "Arc 1.0 | Everything or nothing",
+"brand": "The Browser Company",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"字卡快剪",
+"极简"
+],
+"why_cn": "Arc 1.0 发布片，题为 Everything or nothing，浏览器品牌叙事的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=n5Vwrj1gEWs",
+"cover": "https://i.ytimg.com/vi/n5Vwrj1gEWs/hqdefault.jpg",
+"stats": {
+"views": 36060,
+"likes": 1746,
+"comments": 165,
+"collected_at": "2026-12-08"
+},
+"duration_s": 34,
+"published": "2023-07-25",
+"platform_title": "Arc 1.0 | Everything or nothing",
+"channel": "The Browser Company"
+},
+{
+"title": "Dia Browser | Never Explain Yourself Again",
+"brand": "The Browser Company",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简",
+"MG动效"
+],
+"why_cn": "Dia 浏览器发布片，用“不必再解释自己”的口号讲 AI 浏览器，定位清晰。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=YVOw0TAO9ok",
+"cover": "https://i.ytimg.com/vi/YVOw0TAO9ok/hqdefault.jpg",
+"stats": {
+"views": 292907,
+"likes": 1188,
+"comments": 308,
+"collected_at": "2026-12-08"
+},
+"duration_s": 78,
+"published": "2025-06-11",
+"platform_title": "Dia Browser | Never Explain Yourself Again",
+"channel": "The Browser Company"
+},
+{
+"title": "Arc Max | Bringing AI to Arc Browser",
+"brand": "The Browser Company",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "为 Arc 引入 AI 的 Arc Max 官方片，演示 AI 在浏览器内的具体用法。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=ttylMKwIe7c",
+"cover": "https://i.ytimg.com/vi/ttylMKwIe7c/hqdefault.jpg",
+"stats": {
+"views": 46106,
+"likes": 996,
+"comments": 89,
+"collected_at": "2026-12-08"
+},
+"duration_s": 18,
+"published": "2023-10-05",
+"platform_title": "Arc Max | Bringing AI to Arc Browser",
+"channel": "The Browser Company"
+},
+{
+"title": "This is the Humane Ai Pin",
+"brand": "Humane",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"微距特写"
+],
+"why_cn": "Humane 的 Ai Pin 官方介绍片，主打无屏可穿戴设备，发布时引发大量讨论，可看概念型产品的讲法。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=9lNIwOOMVHk",
+"cover": "https://i.ytimg.com/vi/9lNIwOOMVHk/hqdefault.jpg",
+"stats": {
+"views": 557915,
+"likes": 7913,
+"collected_at": "2026-12-08"
+},
+"duration_s": 635,
+"published": "2023-11-16",
+"platform_title": "This is the Humane Ai Pin",
+"channel": "humane"
+},
+{
+"title": "OP–1 field overview",
+"brand": "Teenage Engineering",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"微距特写"
+],
+"why_cn": "Teenage Engineering 的 OP-1 field 合成器概览片，用极简画面和实机演奏展示产品。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=BgUgYuE1oHY",
+"cover": "https://i.ytimg.com/vi/BgUgYuE1oHY/hqdefault.jpg",
+"stats": {
+"views": 223081,
+"likes": 2401,
+"comments": 718,
+"collected_at": "2026-12-08"
+},
+"duration_s": 147,
+"published": "2022-05-12",
+"platform_title": "OP–1 field overview",
+"channel": "teenage engineering"
+},
+{
+"title": "TX–6 overview",
+"brand": "Teenage Engineering",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"微距特写"
+],
+"why_cn": "Teenage Engineering 便携混音器 TX-6 的官方概览片，同样是极简视觉加实物展示。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=UJoBJtBTMKk",
+"cover": "https://i.ytimg.com/vi/UJoBJtBTMKk/hqdefault.jpg",
+"stats": {
+"views": 131108,
+"likes": 1300,
+"comments": 353,
+"collected_at": "2026-12-08"
+},
+"duration_s": 94,
+"published": "2022-04-21",
+"platform_title": "TX–6 overview",
+"channel": "teenage engineering"
+},
+{
+"title": "That’s Framer: The pro site builder loved by designers",
+"brand": "Framer",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效",
+"极简"
+],
+"why_cn": "Framer 的品牌片，以“设计师喜爱的专业建站工具”为主线，演示建站流程。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=8AHPXm9Y6mI",
+"cover": "https://i.ytimg.com/vi/8AHPXm9Y6mI/hqdefault.jpg",
+"stats": {
+"views": 32980139,
+"likes": 808,
+"collected_at": "2026-12-08"
+},
+"duration_s": 38,
+"published": "2025-04-14",
+"platform_title": "That’s Framer: The pro site builder loved by designers",
+"channel": "Framer"
+},
+{
+"title": "Stripe Sessions 2024 | Opening keynote",
+"brand": "Stripe",
+"industry": "金融",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Stripe 年度大会 Sessions 2024 的开场主题演讲，可看支付基础设施公司的发布会结构。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=j_esVVI4KlI",
+"cover": "https://i.ytimg.com/vi/j_esVVI4KlI/hqdefault.jpg",
+"stats": {
+"views": 43436,
+"likes": 591,
+"collected_at": "2026-12-08"
+},
+"duration_s": 4430,
+"published": "2024-04-24",
+"platform_title": "Stripe Sessions 2024 | Opening keynote",
+"channel": "Stripe"
+},
+{
+"title": "Vercel Ship 2026",
+"brand": "Vercel",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Vercel 的 Ship 2026 年度发布大会官方视频，集中展示新功能。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=Fr5vzNknYJE",
+"cover": "https://i.ytimg.com/vi/Fr5vzNknYJE/hqdefault.jpg",
+"stats": {
+"views": 23918,
+"likes": 261,
+"comments": 8,
+"collected_at": "2026-12-08"
+},
+"duration_s": 23482,
+"published": "2026-10-16",
+"platform_title": "Vercel Ship 2026",
+"channel": "Vercel"
+},
+{
+"title": "Introducing v0: Generative UI",
+"brand": "Vercel",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简",
+"MG动效"
+],
+"why_cn": "Vercel 的 v0 发布片，演示用提示词生成界面，开发者工具发布片的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=By9wCB9IZp0",
+"cover": "https://i.ytimg.com/vi/By9wCB9IZp0/hqdefault.jpg",
+"stats": {
+"views": 64299,
+"likes": 1263,
+"comments": 47,
+"collected_at": "2026-12-08"
+},
+"duration_s": 48,
+"published": "2023-10-11",
+"platform_title": "Introducing v0: Generative UI",
+"channel": "Vercel"
+},
+{
+"title": "Next.js Conf 25: Opening Keynote",
+"brand": "Vercel",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Next.js 年度大会 2025 的开场主题演讲，官方上传。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=myjrQS_7zNk",
+"cover": "https://i.ytimg.com/vi/myjrQS_7zNk/hqdefault.jpg",
+"stats": {
+"views": 14933,
+"collected_at": "2026-12-08"
+},
+"duration_s": 2672,
+"published": "2025-10-24",
+"platform_title": "Next.js Conf 25: Opening Keynote",
+"channel": "Vercel"
+},
+{
+"title": "Introducing ChatGPT Work, powered by Codex and GPT-5.6",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "OpenAI 2026 年 ChatGPT Work 发布，由 Codex 与 GPT-5.6 驱动，演示办公场景。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=Wq45rvPGNHs",
+"cover": "https://i.ytimg.com/vi/Wq45rvPGNHs/hqdefault.jpg",
+"stats": {
+"views": 432832,
+"comments": 617,
+"collected_at": "2026-12-08"
+},
+"duration_s": 2108,
+"published": "2026-07-09",
+"platform_title": "Introducing ChatGPT Work, powered by Codex and GPT-5.6",
+"channel": "OpenAI"
+},
+{
+"title": "Introducing GPT-4o",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"界面录屏",
+"纪录感"
+],
+"why_cn": "OpenAI 的 GPT-4o 发布，以实时语音和视觉对话的现场演示为主，是多模态发布的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=DQacCB9tDaw",
+"cover": "https://i.ytimg.com/vi/DQacCB9tDaw/hqdefault.jpg",
+"stats": {
+"views": 4927506,
+"likes": 121768,
+"collected_at": "2026-12-08"
+},
+"duration_s": 1573,
+"published": "2024-05-13",
+"platform_title": "Introducing GPT-4o",
+"channel": "OpenAI"
+},
+{
+"title": "Sound on for Sora 2",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"界面录屏",
+"超现实"
+],
+"why_cn": "OpenAI 的 Sora 2 片段，强调带声音的视频生成，用成片本身来展示能力。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=1PaoWKvcJP0",
+"cover": "https://i.ytimg.com/vi/1PaoWKvcJP0/hqdefault.jpg",
+"stats": {
+"views": 558023,
+"likes": 11085,
+"comments": 1300,
+"collected_at": "2026-12-07"
+},
+"duration_s": 134,
+"published": "2025-09-30",
+"platform_title": "Sound on for Sora 2",
+"channel": "OpenAI"
+},
+{
+"title": "Introducing GPT-5",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"纪录感"
+],
+"why_cn": "OpenAI 的 GPT-5 发布直播，官方上传，可看大模型发布会的结构。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=0Uu_VJeVVfo",
+"cover": "https://i.ytimg.com/vi/0Uu_VJeVVfo/hqdefault.jpg",
+"stats": {
+"views": 3009188,
+"likes": 70576,
+"comments": 5100,
+"collected_at": "2026-12-08"
+},
+"duration_s": 4650,
+"published": "2025-08-07",
+"platform_title": "Introducing GPT-5",
+"channel": "OpenAI"
+},
+{
+"title": "OpenAI o1 and o1 pro mode in ChatGPT — 12 Days of OpenAI: Day 1",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"字卡快剪"
+],
+"why_cn": "OpenAI 12 天发布活动第一天，发布 o1 与 o1 pro 模式，系列化的发布节奏值得参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=iBfQTnA2n2s",
+"cover": "https://i.ytimg.com/vi/iBfQTnA2n2s/hqdefault.jpg",
+"stats": {
+"views": 639687,
+"likes": 16687,
+"comments": 1700,
+"collected_at": "2026-12-08"
+},
+"duration_s": 895,
+"published": "2024-12-05",
+"platform_title": "OpenAI o1 and o1 pro mode in ChatGPT — 12 Days of OpenAI: Day 1",
+"channel": "OpenAI"
+},
+{
+"title": "Generations of farming | with ChatGPT | Super Bowl 2026",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"字卡快剪",
+"极简"
+],
+"why_cn": "OpenAI 2026 年超级碗广告，以农耕世代传承为题讲 ChatGPT，用人物故事而不是功能说话。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=4rzeW4dbvlQ",
+"cover": "https://i.ytimg.com/vi/4rzeW4dbvlQ/hqdefault.jpg",
+"stats": {
+"views": 94152,
+"likes": 1963,
+"collected_at": "2026-12-08"
+},
+"duration_s": 157,
+"published": "2026-02-05",
+"platform_title": "Generations of farming | with ChatGPT | Super Bowl 2026",
+"channel": "OpenAI"
+},
+{
+"title": "This is Sora 2",
+"brand": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"界面录屏",
+"竖屏"
+],
+"why_cn": "OpenAI 的 Sora 2 官方发布片，展示生成视频的效果与可玩性。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=lEcg6AJ6DVY",
+"cover": "https://i.ytimg.com/vi/lEcg6AJ6DVY/hqdefault.jpg",
+"stats": {
+"views": 855677,
+"likes": 14268,
+"comments": 3000,
+"collected_at": "2026-12-07"
+},
+"duration_s": 57,
+"published": "2025-09-30",
+"platform_title": "This is Sora 2",
+"channel": "OpenAI"
+},
+{
+"title": "Keep thinking with Claude",
+"brand": "Anthropic",
+"industry": "AI与软件",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简",
+"情感"
+],
+"why_cn": "Anthropic 的 Keep thinking 品牌 campaign 片，主打思考的品牌理念，而不是功能清单。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=FDNkDBNR7AM",
+"cover": "https://i.ytimg.com/vi/FDNkDBNR7AM/hqdefault.jpg",
+"stats": {
+"views": 547120,
+"likes": 12257,
+"comments": 983,
+"collected_at": "2026-12-08"
+},
+"duration_s": 90,
+"published": "2025-09-18",
+"platform_title": "Keep thinking with Claude",
+"channel": "Anthropic"
+},
+{
+"title": "Introducing Claude Code",
+"brand": "Anthropic",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Claude Code 的官方发布片，演示在终端里用自然语言协作写代码。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+"cover": "https://i.ytimg.com/vi/AJpK3YTTKZ4/hqdefault.jpg",
+"stats": {
+"views": 985288,
+"likes": 20889,
+"comments": 1600,
+"collected_at": "2026-12-08"
+},
+"duration_s": 234,
+"published": "2025-02-24",
+"platform_title": "Introducing Claude Code",
+"channel": "Anthropic"
+},
+{
+"title": "Introducing Claude Opus 4.5",
+"brand": "Anthropic",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Anthropic 的 Claude Opus 4.5 官方发布片，延续其简洁的模型发布视频风格。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=56kq0VTkU4k",
+"cover": "https://i.ytimg.com/vi/56kq0VTkU4k/hqdefault.jpg",
+"stats": {
+"views": 137892,
+"likes": 3345,
+"comments": 336,
+"collected_at": "2026-12-08"
+},
+"duration_s": 49,
+"published": "2025-11-24",
+"platform_title": "Introducing Claude Opus 4.5",
+"channel": "Anthropic"
+},
+{
+"title": "Google – Welcome to the Gemini era",
+"brand": "Google",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "Google 的 Gemini 时代发布片，用统一的品牌视觉介绍 Gemini 系列模型。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+"cover": "https://i.ytimg.com/vi/_fuimO6ErKI/hqdefault.jpg",
+"stats": {
+"views": 55696086,
+"likes": 40051,
+"comments": 1100,
+"collected_at": "2026-12-08"
+},
+"duration_s": 60,
+"published": "2024-05-14",
+"platform_title": "Google – Welcome to the Gemini era",
+"channel": "Google"
+},
+{
+"title": "Javier in Frame | Google Pixel SB Commercial 2024",
+"brand": "Google",
+"industry": "消费电子",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why_cn": "Pixel 的 2024 年超级碗广告，讲述视障摄影爱好者使用拍照辅助功能的故事，以人物而非参数说话。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=wYPTZIFQoDQ",
+"cover": "https://i.ytimg.com/vi/wYPTZIFQoDQ/hqdefault.jpg",
+"stats": {
+"views": 50370127,
+"likes": 4761,
+"comments": 342,
+"collected_at": "2026-12-08"
+},
+"duration_s": 60,
+"published": "2024-02-02",
+"platform_title": "Javier in Frame | Google Pixel SB Commercial 2024",
+"channel": "Made by Google"
+},
+{
+"title": "Veo 3.1 - Designed to empower creatives",
+"brand": "Google",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"界面录屏",
+"超现实"
+],
+"why_cn": "Google DeepMind 的 Veo 3.1 官方片，面向创作者展示视频生成能力。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=I06Ef8alr2Y",
+"cover": "https://i.ytimg.com/vi/I06Ef8alr2Y/hqdefault.jpg",
+"stats": {
+"views": 122194,
+"likes": 1734,
+"comments": 122,
+"collected_at": "2026-12-07"
+},
+"duration_s": 90,
+"published": "2025-10-15",
+"platform_title": "Veo 3.1 - Designed to empower creatives",
+"channel": "Google DeepMind"
+},
+{
+"title": "Meet the World's Most Advanced AI Glasses | Meta Ray-Ban Display @ Connect 2025",
+"brand": "Meta",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "Meta Connect 2025 上对带显示屏的 Ray-Ban 智能眼镜的发布片段，官方上传。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=gZ9IsB72nVk",
+"cover": "https://i.ytimg.com/vi/gZ9IsB72nVk/hqdefault.jpg",
+"stats": {
+"views": 1895945,
+"likes": 13361,
+"comments": 1300,
+"collected_at": "2026-12-08"
+},
+"duration_s": 257,
+"published": "2025-09-18",
+"platform_title": "Meet the World's Most Advanced AI Glasses | Meta Ray-Ban Display @ Connect 2025",
+"channel": "Ray-Ban | Meta"
+},
+{
+"title": "Gen-3 Alpha: Available Now | Runway",
+"brand": "Runway",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"界面录屏",
+"超现实"
+],
+"why_cn": "Runway Gen-3 Alpha 开放发布片，用生成的视频本身做宣传，生成式视频发布的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=nByslCkykj8",
+"cover": "https://i.ytimg.com/vi/nByslCkykj8/hqdefault.jpg",
+"stats": {
+"views": 1120601,
+"likes": 5573,
+"comments": 529,
+"collected_at": "2026-12-07"
+},
+"duration_s": 142,
+"published": "2024-07-01",
+"platform_title": "Gen-3 Alpha: Available Now | Runway",
+"channel": "Runway"
+},
+{
+"title": "Introducing Midjourney V1 Video",
+"brand": "Midjourney",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"界面录屏",
+"超现实"
+],
+"why_cn": "Midjourney 首个视频模型 V1 的官方发布片，用成品展示视频生成效果。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=E9PvSeIO5NY",
+"cover": "https://i.ytimg.com/vi/E9PvSeIO5NY/hqdefault.jpg",
+"stats": {
+"views": 99207467,
+"likes": 3483,
+"collected_at": "2026-12-07"
+},
+"duration_s": 144,
+"published": "2025-06-19",
+"platform_title": "Introducing Midjourney V1 Video",
+"channel": "Midjourney"
+},
+{
+"title": "New Raycast. Coming 2026",
+"brand": "Raycast",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Raycast 新版本的预告片，界面和动效统一，开发者工具预告的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=Mi173xGb0ZA",
+"cover": "https://i.ytimg.com/vi/Mi173xGb0ZA/hqdefault.jpg",
+"stats": {
+"views": 119680,
+"likes": 4439,
+"comments": 280,
+"collected_at": "2026-12-08"
+},
+"duration_s": 39,
+"published": "2025-12-18",
+"platform_title": "New Raycast. Coming 2026",
+"channel": "Raycast"
+},
+{
+"title": "Introducing Comet: Browse at the Speed of Thought",
+"brand": "Perplexity",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"极简"
+],
+"why_cn": "Perplexity 的 Comet AI 浏览器发布片，演示在浏览器里直接提问和执行任务。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+"cover": "https://i.ytimg.com/vi/YeldJ4UezDQ/hqdefault.jpg",
+"stats": {
+"views": 240509,
+"likes": 4340,
+"comments": 244,
+"collected_at": "2026-12-08"
+},
+"duration_s": 72,
+"published": "2025-07-09",
+"platform_title": "Introducing Comet: Browse at the Speed of Thought",
+"channel": "Perplexity"
+},
+{
+"title": "Introducing DJI Osmo Pocket 3",
+"brand": "DJI",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"微距特写",
+"强音效"
+],
+"why_cn": "大疆 Osmo Pocket 3 的官方发布片，主打口袋云台相机，用实拍样片说话。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=_Bpwo7JlmII",
+"cover": "https://i.ytimg.com/vi/_Bpwo7JlmII/hqdefault.jpg",
+"stats": {
+"views": 3666870,
+"likes": 26963,
+"comments": 1100,
+"collected_at": "2026-12-08"
+},
+"duration_s": 144,
+"published": "2023-10-25",
+"platform_title": "Introducing DJI Osmo Pocket 3",
+"channel": "DJI"
+},
+{
+"title": "Spanish or Vanish (full song) from Duolingo On Ice",
+"brand": "Duolingo",
+"industry": "教育",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"幽默",
+"字卡快剪"
+],
+"why_cn": "Duolingo On Ice 完整歌曲，把语言学习做成冰上表演的品牌娱乐内容，播放量在品牌内容里很高。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=dWXuz95uBQo",
+"cover": "https://i.ytimg.com/vi/dWXuz95uBQo/hqdefault.jpg",
+"stats": {
+"views": 16478081,
+"likes": 462653,
+"comments": 21000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 60,
+"published": "2024-04-01",
+"platform_title": "Spanish or Vanish (full song) from Duolingo On Ice",
+"channel": "Duolingo"
+},
+{
+"title": "Your Favourite Artists reveal Spotify 2025 Wrapped",
+"brand": "Spotify",
+"industry": "游戏娱乐",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"MG动效",
+"极简",
+"字卡快剪"
+],
+"why_cn": "艺人们揭晓 Spotify 2025 年度总结的官方片，年度回顾式内容的参考。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=YlxlsQVLw3E",
+"cover": "https://i.ytimg.com/vi/YlxlsQVLw3E/hqdefault.jpg",
+"stats": {
+"views": 9022729,
+"likes": 13254,
+"comments": 271,
+"collected_at": "2026-12-08"
+},
+"duration_s": 166,
+"published": "2025-12-03",
+"platform_title": "Your Favourite Artists reveal Spotify 2025 Wrapped",
+"channel": "Spotify"
+},
+{
+"title": "The new Dyson Airwrap™ multi-styler TV commercial",
+"brand": "Dyson",
+"industry": "家居家电",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"微距特写",
+"强音效"
+],
+"why_cn": "戴森 Airwrap 多功能造型器的官方电视广告，特写镜头加造型效果演示。",
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=3uCWL0EoDm0",
+"cover": "https://i.ytimg.com/vi/3uCWL0EoDm0/hqdefault.jpg",
+"stats": {
+"views": 659896,
+"likes": 869,
+"comments": 1,
+"collected_at": "2026-12-08"
+},
+"duration_s": 36,
+"published": "2022-03-30",
+"platform_title": "The new Dyson Airwrap™ multi-styler TV commercial",
+"channel": "Dyson"
+},
+{
+"title": "Introducing the new iPhone Duo",
+"url": "https://www.youtube.com/watch?v=FUfGcZ092b0",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 iPhone Duo 的官方发布片，近三分钟，展示折叠、可立放和耐用性等卖点。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/FUfGcZ092b0/hqdefault.jpg",
+"stats": {
+"views": 33124405,
+"likes": 150181,
+"collected_at": "2026-12-08"
+},
+"duration_s": 187,
+"published": "2026-09-09",
+"platform_title": "Introducing the new iPhone Duo",
+"channel": "Apple"
+},
+{
+"title": "Introducing the new iPhone 18 Pro",
+"url": "https://www.youtube.com/watch?v=Q3zwkxqh1t0",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 iPhone 18 Pro 的官方发布长片，近三分钟，强调相机和续航升级。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Q3zwkxqh1t0/hqdefault.jpg",
+"stats": {
+"views": 24614082,
+"likes": 116516,
+"collected_at": "2026-12-08"
+},
+"duration_s": 177,
+"published": "2026-09-09",
+"platform_title": "Introducing the new iPhone 18 Pro",
+"channel": "Apple"
+},
+{
+"title": "Hello, MacBook Neo",
+"url": "https://www.youtube.com/watch?v=u3SIKAmPXY4",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 MacBook Neo 的发布片，近四分钟，以 Hello 为题延续 Mac 发布调性。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/u3SIKAmPXY4/hqdefault.jpg",
+"stats": {
+"views": 36699453,
+"likes": 189226,
+"collected_at": "2026-12-08"
+},
+"duration_s": 230,
+"published": "2026-03-04",
+"platform_title": "Hello, MacBook Neo",
+"channel": "Apple"
+},
+{
+"title": "iPhone Air: Incredibly light and thin with pro-level performance",
+"url": "https://www.youtube.com/watch?v=sKJ0_NNcJzI",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 iPhone Air 的一分钟产品片，强调轻薄但不牺牲 Pro 级性能。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/sKJ0_NNcJzI/hqdefault.jpg",
+"stats": {
+"views": 397134,
+"likes": 4929,
+"collected_at": "2026-12-08"
+},
+"duration_s": 54,
+"published": "2026-08-20",
+"platform_title": "iPhone Air: Incredibly light and thin with pro-level performance",
+"channel": "Apple"
+},
+{
+"title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
+"url": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why_cn": "苹果节日短片《The Dreamer》，约四分钟，用故事带出 MacBook Neo，是苹果节日片的参考。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
+"stats": {
+"views": 5868880,
+"likes": 20680,
+"collected_at": "2026-12-08"
+},
+"duration_s": 233,
+"published": "2026-11-12",
+"platform_title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
+"channel": "Apple"
+},
+{
+"title": "I’m Not Remarkable: Apple Products Make School More Accessible",
+"url": "https://www.youtube.com/watch?v=KmFPWxjmnqE",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why_cn": "苹果无障碍系列短片，约三分钟，讲述苹果产品如何让校园生活更易参与。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/KmFPWxjmnqE/hqdefault.jpg",
+"stats": {
+"views": 23078163,
+"likes": 19341,
+"collected_at": "2026-12-08"
+},
+"duration_s": 171,
+"published": "2025-12-02",
+"platform_title": "I’m Not Remarkable: Apple Products Make School More Accessible",
+"channel": "Apple"
+},
+{
+"title": "Apple Watch — Dear Apple — Apple",
+"url": "https://www.youtube.com/watch?v=N-x8Ik9G5Dg",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why_cn": "苹果手表 Dear Apple 系列，约两分半，用用户来信形式讲健康救助故事，情感类产品片的参考。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/N-x8Ik9G5Dg/hqdefault.jpg",
+"stats": {
+"views": 9296540,
+"likes": 53150,
+"collected_at": "2026-12-08"
+},
+"duration_s": 158,
+"published": "2017-09-12",
+"platform_title": "Apple Watch — Dear Apple — Apple",
+"channel": "Apple"
+},
+{
+"title": "Shot on iPhone 18 Pro: \"new trick” by ROSÉ",
+"url": "https://www.youtube.com/watch?v=1WLqGs7c_yA",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"卡点音乐"
+],
+"why_cn": "用 iPhone 18 Pro 拍摄的 ROSÉ 音乐内容，36 秒，用艺人内容展示手机拍摄能力。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/1WLqGs7c_yA/hqdefault.jpg",
+"stats": {
+"views": 5614323,
+"likes": 32901,
+"collected_at": "2026-12-08"
+},
+"duration_s": 35,
+"published": "2026-09-18",
+"platform_title": "Shot on iPhone 18 Pro: \"new trick” by ROSÉ",
+"channel": "Apple"
+},
+{
+"title": "iOS 26: Introducing Liquid Glass",
+"url": "https://www.youtube.com/watch?v=jGztGfRujSE",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why_cn": "苹果介绍 iOS 26 液态玻璃设计语言的官方片，约四分半，系统设计发布片的参考。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/jGztGfRujSE/hqdefault.jpg",
+"stats": {
+"views": 4421113,
+"likes": 79086,
+"collected_at": "2026-12-08"
+},
+"duration_s": 274,
+"published": "2025-06-09",
+"platform_title": "iOS 26: Introducing Liquid Glass",
+"channel": "Apple"
+},
+{
+"title": "Introducing the new Apple Watch Series 12: the most accurate heart rate sensing in a wearable",
+"url": "https://www.youtube.com/watch?v=MO9HJsUxEEk",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 Apple Watch Series 12 的发布片，约一分四十秒，主打心率感应的准确度。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/MO9HJsUxEEk/hqdefault.jpg",
+"stats": {
+"views": 15444536,
+"likes": 12661,
+"collected_at": "2026-12-08"
+},
+"duration_s": 100,
+"published": "2026-09-09",
+"platform_title": "Introducing the new Apple Watch Series 12: the most accurate heart rate sensing in a wearable",
+"channel": "Apple"
+},
+{
+"title": "New MacBook Pro with PROLED XDR Display: The first-ever Mac with Touch",
+"url": "https://www.youtube.com/watch?v=hnZI5uUSdEo",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果首款带触控的 MacBook Pro 发布片，约两分钟，官方上传，是 Mac 发布片的代表。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg",
+"stats": {
+"views": 45961404,
+"likes": 64432,
+"collected_at": "2026-12-08"
+},
+"duration_s": 117,
+"published": "2026-10-28",
+"platform_title": "New MacBook Pro with PROLED XDR Display: The first-ever Mac with Touch",
+"channel": "Apple"
+},
+{
+"title": "Welcome Apple HomeView: Designed for life at home.",
+"url": "https://www.youtube.com/watch?v=hkrYiZ_g9tw",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果 HomeView 的发布片，三分多钟，围绕家居中枢设备的使用场景展开。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/hkrYiZ_g9tw/hqdefault.jpg",
+"stats": {
+"views": 7273328,
+"likes": 52599,
+"collected_at": "2026-12-08"
+},
+"duration_s": 193,
+"published": "2026-10-13",
+"platform_title": "Welcome Apple HomeView: Designed for life at home.",
+"channel": "Apple"
+},
+{
+"title": "Privacy on iPhone: Safari helps block data trackers",
+"url": "https://www.youtube.com/watch?v=Spb-ka7xrR8",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"幽默"
+],
+"why_cn": "苹果隐私系列广告的一分钟版，主打 Safari 屏蔽追踪，延续苹果拿隐私当卖点的广告路线。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Spb-ka7xrR8/hqdefault.jpg",
+"stats": {
+"views": 13197768,
+"likes": 8554,
+"collected_at": "2026-12-08"
+},
+"duration_s": 65,
+"published": "2026-06-04",
+"platform_title": "Privacy on iPhone: Safari helps block data trackers",
+"channel": "Apple"
+},
+{
+"title": "Apple Accessibility: Features to make parenting more accessible.",
+"url": "https://www.youtube.com/watch?v=B8vBySs1oqg",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why_cn": "苹果无障碍系列短片，约两分钟，讲无障碍功能如何让育儿更方便，情感路线。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
+"stats": {
+"views": 6949263,
+"likes": 6241,
+"collected_at": "2026-12-08"
+},
+"duration_s": 135,
+"published": "2026-12-02",
+"platform_title": "Apple Accessibility: Features to make parenting more accessible.",
+"channel": "Apple"
+},
+{
+"title": "Apple Watch Fall Detection: Phil’s True Apple Watch SOS Story",
+"url": "https://www.youtube.com/watch?v=l40eAWni8yw",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why_cn": "苹果手表真实用户故事系列的 35 秒短版，用真实救助经历讲跌倒检测功能。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/l40eAWni8yw/hqdefault.jpg",
+"stats": {
+"views": 2640017,
+"likes": 2292,
+"collected_at": "2026-12-08"
+},
+"duration_s": 35,
+"published": "2026-07-21",
+"platform_title": "Apple Watch Fall Detection: Phil’s True Apple Watch SOS Story",
+"channel": "Apple"
+},
+{
+"title": "Hermitage: 5 hrs 19 min 28 sec in one continuous take - Official Trailer | Shot on iPhone 11 Pro",
+"url": "https://www.youtube.com/watch?v=aLLsmJfvixM",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"一镜到底",
+"纪录感"
+],
+"why_cn": "苹果用 iPhone 拍摄的艾尔米塔什博物馆一镜到底长片预告，拍摄噱头本身就是看点。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/aLLsmJfvixM/hqdefault.jpg",
+"stats": {
+"views": 747115,
+"likes": 14033,
+"collected_at": "2026-12-08"
+},
+"duration_s": 94,
+"published": "2020-03-10",
+"platform_title": "Hermitage: 5 hrs 19 min 28 sec in one continuous take - Official Trailer | Shot on iPhone 11 Pro",
+"channel": "Apple"
+},
+{
+"title": "Apple Vision Pro: Submerged Trailer",
+"url": "https://www.youtube.com/watch?v=HjvzQeqoGRg",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "Apple Vision Pro 沉浸式影片《Submerged》的预告，约一分钟，展示空间视频内容。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/HjvzQeqoGRg/hqdefault.jpg",
+"stats": {
+"views": 414261,
+"likes": 7012,
+"collected_at": "2026-12-08"
+},
+"duration_s": 58,
+"published": "2024-10-07",
+"platform_title": "Apple Vision Pro: Submerged Trailer",
+"channel": "Apple"
+},
+{
+"title": "Mac Students: The journey to great ideas in college",
+"url": "https://www.youtube.com/watch?v=77uoRieSk8s",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why_cn": "苹果 Mac 学生系列，约一分半，讲大学里从想法到成果的过程。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/77uoRieSk8s/hqdefault.jpg",
+"stats": {
+"views": 3671169,
+"likes": 13566,
+"collected_at": "2026-12-08"
+},
+"duration_s": 93,
+"published": "2026-05-11",
+"platform_title": "Mac Students: The journey to great ideas in college",
+"channel": "Apple"
+},
+{
+"title": "Wherever you are, Apple Arcade is open | Parking Lot | Apple Arcade",
+"url": "https://www.youtube.com/watch?v=L5wx0Takylc",
+"brand": "Apple",
+"industry": "游戏娱乐",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "Apple Arcade 的短广告，39 秒，以停车场场景表现随处可玩的特点。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/L5wx0Takylc/hqdefault.jpg",
+"stats": {
+"views": 4550477,
+"likes": 11154,
+"collected_at": "2026-12-08"
+},
+"duration_s": 38,
+"published": "2023-05-04",
+"platform_title": "Wherever you are, Apple Arcade is open | Parking Lot | Apple Arcade",
+"channel": "Apple"
+},
+{
+"title": "Created live on Mac: “Surrender” by Labrinth",
+"url": "https://www.youtube.com/watch?v=YaPx9scLwfk",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"卡点音乐"
+],
+"why_cn": "用现场录制音乐创作的方式展示 Mac，31 秒，创作者内容式的产品片。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
+"stats": {
+"views": 3111701,
+"likes": 2512,
+"collected_at": "2026-12-08"
+},
+"duration_s": 30,
+"published": "2026-11-10",
+"platform_title": "Created live on Mac: “Surrender” by Labrinth",
+"channel": "Apple"
+},
+{
+"title": "The new Mac mini with M6",
+"url": "https://www.youtube.com/watch?v=3WpzNmY35S4",
+"brand": "Apple",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"极简"
+],
+"why_cn": "苹果新 Mac mini 的 43 秒产品片，沿用苹果特写加极简配乐的产品片结构。",
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/3WpzNmY35S4/hqdefault.jpg",
+"stats": {
+"views": 34867162,
+"likes": 38679,
+"collected_at": "2026-12-08"
+},
+"duration_s": 43,
+"published": "2026-08-25",
+"platform_title": "The new Mac mini with M6",
+"channel": "Apple"
+}
 ]

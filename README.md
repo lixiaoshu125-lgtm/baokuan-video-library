@@ -7,9 +7,33 @@
 - 做法照 `C:\Users\langh\repos\video-style-atlas`（视频风格图鉴）：数据文件 + 本地看板 + 给 AI 的检索工具。两个库字段对得上：这里每条的 `uses` 用的是风格图鉴的「用途」取值。
 
 <!-- 数字区：tools/build_catalog.py 之后照 统计.json 手改，或直接看 ai/速查.md（自动生成，永远是最新的） -->
-## 现在有多少（__DATE__）
+## 现在有多少（2026-12-08）
 
-__STATS__
+**12022 条，15 个来源**，其中人挑过的 1312 条。
+
+| 来源（短名） | 收进 | 网址 |
+|---|---|---|
+| AIwatch launch 视频库（`launchlab`） | 7288 | https://launchvideo-clone.vercel.app/ |
+| Vivago MCP 广告拆解站（`mcpads`） | 71 | https://vivago-mcp-scripts.vercel.app/ |
+| Opus 5.5 客户视频库（`opus55lab`） | 3242 | https://opus55-video-lab.vercel.app/ |
+| 品牌官方 YouTube 频道（`yt-official`） | 995 | https://www.youtube.com/ |
+| B站高播放广告 / 发布片（`bilibili`） | 26 | https://www.bilibili.com/ |
+| YouTube Ads Leaderboard（`yt-ads-leaderboard`） | 39 | https://www.thinkwithgoogle.com/ |
+| 戛纳国际创意节（`cannes-lions`） | 50 | https://www.canneslions.com/ |
+| 超级碗广告（USA Today Ad Meter）（`superbowl`） | 50 | https://admeter.usatoday.com/ |
+| 海外广告奖与年度榜（`ad-awards`） | 17 | 多个站，见 NOTE.md |
+| 科技发布片名作（`tech-launch-classics`） | 41 | 多个站，见 NOTE.md |
+| 品牌 AI 广告案例（`ai-brand-ads`） | 57 | 多个站，见 NOTE.md |
+| AI 视频平台官方案例（`ai-platform-showcase`） | 53 | 多个站，见 NOTE.md |
+| AI 影像比赛与工作室作品（`ai-films`） | 59 | 多个站，见 NOTE.md |
+| 新片场（间接收的）（`xinpianchang-indirect`） | 1 | https://www.xinpianchang.com/recommend/editor |
+| 关键词搜到的 AI 广告片（YouTube + B站）（`search-ai-ads`） | 33 | 多个站，见 NOTE.md |
+
+- 按片种：功能演示 3429、产品发布片 3394、动效片 1337、品牌片 992、其他 917、游戏交互 577、科普解说 448、AI制作短片 319、教程 194、MV与创意短片 155、电视广告 116、信息流广告 113、口播广告 31
+- 按 AI 制作：不确定 8239、全AI 2611、部分AI 921、非AI 251
+- 按热度：一万以上 4377、一万以下 3584、十万以上 2447、百万以上 941、无热度数据 327、千万以上 278、投放靠后 49、投放前 5% 10、投放前 1% 5、获奖 / 上榜（无播放数） 4
+- 按地区：海外 11421、国内 601
+- 采集日期：内部站数据截至 2026-11-14 / 11-19 / 12-05（各自 NOTE.md），其余 2026-12-07 至 12-08。
 
 最新数字以 `统计.json` 和 `ai/速查.md` 为准（每次重建自动更新）。每个来源怎么采的、卡在哪，看 `raw/<来源>/NOTE.md`。
 

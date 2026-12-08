@@ -2,7 +2,7 @@ import json, subprocess, time, os
 bvs = list(dict.fromkeys(open('bvs.txt').read().strip().split(',')))
 out = json.load(open('meta.json', encoding='utf8')) if os.path.exists('meta.json') else {}
 n = 0
-UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36'
+UA = 'baokuan-video-library/1.0'
 for b in bvs:
     if b in out:
         continue
@@ -22,6 +22,6 @@ for b in bvs:
     if n % 50 == 0:
         json.dump(out, open('meta.json', 'w', encoding='utf8'), ensure_ascii=False)
         print(n, flush=True)
-    time.sleep(0.8)
+    time.sleep(1)
 json.dump(out, open('meta.json', 'w', encoding='utf8'), ensure_ascii=False)
 print('done', len(out))

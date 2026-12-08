@@ -51,6 +51,9 @@ def run(cands, out_dir, workers=6):
             pk, url = pick
             item = {k: c[k] for k in c if k not in ("q", "must", "chan")}
             item["url"] = url
+            item["duration_s"]=int(pk["duration"]) if pk.get("duration") else None
+            item["_views"]=pk.get("view_count")
+            item["cover"]="https://i.ytimg.com/vi/"+pk["id"]+"/hqdefault.jpg"
             item["_yt_title"] = o["title"]; item["_yt_channel"] = o["author_name"]
             ok.append(item)
             log.append(f"OK   | {c['title']} -> {o['title']} [{o['author_name']}] {url}")

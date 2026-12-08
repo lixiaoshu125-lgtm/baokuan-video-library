@@ -1,9 +1,11 @@
-# MV与创意短片：先看这些（共 153 条，2026-12-07 生成）
+# MV与创意短片：先看这些（共 155 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜AI 制作｜标签｜看点｜原片链接。要更多或换条件筛，用 mcp/server.py search（见 给AI用.md）。播放量是采集时的数，可能含广告投放。
 
 ## 人挑过的（奖项榜单 / 策展人打分 / 团队标记 / 人工整理），按热度
 
+- `ad-awards-3991a4c115`｜Tailor Swif｜A$AP Rocky｜194秒｜2024-08-30｜5813万播放｜AI:非AI｜实拍、超现实、强音效｜D&AD 2025 三个黑铅笔之一，Iconoclast 洛杉矶执导的 A$AP Rocky 音乐录影带，视觉风格鲜明。｜https://www.youtube.com/watch?v=5URefVYaJrA
+- `ad-awards-1209660f22`｜Cash In Cash Out｜Pharrell Williams ft. 21 Savage & Tyler, The Creator｜236秒｜2022-06-10｜3569万播放｜AI:非AI｜实拍、三维渲染、超现实｜一支以视觉特效见长的音乐录影带，拿下 D&AD 2023 视效工艺黑铅笔，两位说唱歌手与特效团队的合作。｜https://www.youtube.com/watch?v=cKEwnhc8ItY
 - `opus55lab-2103534482930491441`｜Claude Pop 纸感 MV 通宵重制｜anabology｜306秒｜2026-09-25｜2019万播放｜AI:全AI｜AI 生成影像、生成模型+代码、长提示词、音乐同步｜用 donald 的长提示词加 Midjourney 和情绪板，Opus 自主跑 12 小时做出 5 分钟 MV，播放破千万。（作者公开了做法：公开提示词和素材输入）（Elon Musk、Marc Andreessen ｜https://x.com/anabology/status/2103534482930491441
 - `ai-films-4fbdc22150`｜The Drill｜The Dor Brothers｜145秒｜2024-11-19｜1766万播放｜AI:全AI｜幽默、超现实、强音效、混剪｜Dor Brothers的《The Drill》，AI风格化MV式短片，近1800万播放，靠荒诞造型和强节奏成为AI短视频病毒作品，也让工作室出名。｜https://www.youtube.com/watch?v=TbXZoMocpM8
 - `ai-brand-ads-4e4e8894e4`｜Harry Potter by Balenciaga｜巴黎世家 Balenciaga（二创）｜54秒｜2023-03-15｜1496万播放｜AI:全AI｜幽默、电影感、超现实｜demonflyingfox的《哈利·波特 × 巴黎世家》，把角色“穿上”高定广告腔调，2023年病毒传播，1500万播放，是AI二创风格化广告的经典。｜https://www.youtube.com/watch?v=iE39q-IKOzA
@@ -42,8 +44,6 @@
 - `opus55lab-2104216237794550018`｜《The Math of You》：开源插件一条龙 MV｜makevoid｜205秒｜2026-09-27｜6万播放｜AI:全AI｜AI 生成影像、生成模型+代码、公开源码、音乐同步｜作者只给 Opus 5.5 他开源的 Claude Code 插件、API key 和一首 Suno 歌，分镜、角色、动画、剪辑全自动，MiniMax H3 出角色动画。（作者公开了做法：开源skill仓库，讲端到端流程｜https://x.com/makevoid/status/2104216237794550018
 - `opus55lab-2103549676234637516`｜p(doom) 续作：希望版歌词动画 MV｜Nate Sharpe｜140秒｜2026-09-25｜6万播放｜AI:全AI｜扁平矢量、纯代码、公开源码、音乐同步｜基于 ClaudeAnimationBase 开源模板，用 Suno 写新歌、Opus 5.5 做动画，为 p(doom) MV 做一支更乐观的续集。（Marc Andreessen 转发过）｜https://x.com/nssharpe/status/2103549676234637516
 - `opus55lab-2105116325794488736`｜p(doom) 神曲的乐观翻唱 MV｜PuppyPriestess｜195秒｜2026-09-30｜6万播放｜AI:全AI｜扁平矢量、纯代码、音乐同步、Opus 5.5｜《Upping My p(Bloom)》加长版：把 p(doom) 神曲反写成乐观的 p(bloom)，Suno 6 演唱，Opus 5.5 出初稿再改一轮，成 3 分钟梗图 MV。（Marc Andreessen 转发｜https://x.com/PuppyPriestess/status/2105116325794488736
-- `opus55lab-2103235917544927291`｜借流体方程写情歌的纸面 MV｜Byrne Hobart｜222秒｜2026-09-24｜6万播放｜AI:全AI｜扁平矢量、纯代码、长提示词、音乐同步｜作者出概念、Astra 写大部分歌词、Suno 作曲、Sonnet 5.5 做画面，提示词借自 donald：米色纸扁平插画把 Navier–Stokes 方程唱成情歌。（作者公开了做法：给出仓库与借用提示词）（Marc｜https://x.com/ByrneHobart/status/2103235917544927291
-- `opus55lab-2105777073336041916`｜校园裁员主题写实 MV：116 段镜头｜javier fan｜227秒｜2026-10-01｜6万播放｜AI:全AI｜AI 生成影像、生成模型+代码、音乐同步、Opus 5.5｜不会写代码的作者和 Opus 5.5 聊了两天，用 116 段写实生成镜头和 3,106 行代码做出第二首歌：校园裁员主题。（作者公开了做法：链接过程页说明制作方法）（Marc Andreessen 转发过）｜https://x.com/javif4_/status/2105777073336041916
 
 ## 没人挑过、播放最高的
 

@@ -1,4 +1,4 @@
-# AI制作短片：先看这些（共 319 条，2026-12-07 生成）
+# AI制作短片：先看这些（共 319 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜AI 制作｜标签｜看点｜原片链接。要更多或换条件筛，用 mcp/server.py search（见 给AI用.md）。播放量是采集时的数，可能含广告投放。
 
@@ -48,21 +48,21 @@
 ## 没人挑过、播放最高的
 
 - `opus55lab-2105027077548429557`｜《戴珍珠耳环的少女》成画瞬间写实短片｜el.cine｜30秒｜2026-09-29｜764万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Opus 5.5｜Opus 5.5 经 MCP 操控 Filmera 画布，自己构思、写提示词、生成全部镜头，演出维米尔画下名画的那一刻。｜https://x.com/EHuanglu/status/2105027077548429557
-- `search-ai-ads-UzMXJct5WQ8`｜The Greatest AI Commercial Ever Made｜The Daily Wire｜116秒｜?｜302万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，3,022,335 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=UzMXJct5WQ8
+- `search-ai-ads-UzMXJct5WQ8`｜The Greatest AI Commercial Ever Made｜The Daily Wire｜116秒｜2025-02-06｜302万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，3,022,335 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=UzMXJct5WQ8
 - `opus55lab-2117169796290916732`｜纯代码 2D 手绘动画风巨型机器人苏醒短片｜Chetaslua｜81秒｜2026-11-02｜237万播放｜AI:全AI｜逐帧手绘、纯代码、长提示词、手绘风｜一条长提示词，纯 HTML 代码生成 80 秒的机甲苏醒短片，作者称画质胜过视频模型。｜https://x.com/chetaslua/status/2117169796290916732
-- `search-ai-ads-iCR1OmL-8Ys`｜Planet Mountain Dew - AI Made TV Ad｜Dankchungus｜53秒｜?｜151万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI watch commercial」搜到，1,509,234 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=iCR1OmL-8Ys
-- `search-ai-ads-Zrg4t3_PdLM`｜Pizza Nuggets Ad 1993 (Found Footage) - AI Made｜AI Lost Media｜114秒｜?｜150万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,497,664 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=Zrg4t3_PdLM
+- `search-ai-ads-iCR1OmL-8Ys`｜Planet Mountain Dew - AI Made TV Ad｜Dankchungus｜53秒｜2023-05-16｜151万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI watch commercial」搜到，1,509,234 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=iCR1OmL-8Ys
+- `search-ai-ads-Zrg4t3_PdLM`｜Pizza Nuggets Ad 1993 (Found Footage) - AI Made｜AI Lost Media｜114秒｜2023-04-28｜150万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,497,664 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=Zrg4t3_PdLM
 - `opus55lab-2106232859786928321`｜Opus 当导演的写实海怪灾难短片｜el.cine｜46秒｜2026-10-03｜144万播放｜AI:全AI｜AI 生成影像、生成模型+代码、长提示词、Opus 5.5｜46 秒海怪灾难短片：Opus 5.5 写全部提示词并在 filmera 上自己搭节点，GPT Image 2.5 锁参考图，Seedance 2.5 出镜头，Gemini 看片挑错。｜https://x.com/EHuanglu/status/2106232859786928321
 - `opus55lab-2102471866635919731`｜蚂蚁与西瓜：彩铅手绘生命循环短片｜Claude｜29秒｜2026-09-22｜140万播放｜AI:全AI｜逐帧手绘、纯代码、手绘风、Opus 5.5｜Claude 官方发布的 30 秒无对白短片：蚂蚁陪一粒瓜籽长成西瓜，首尾闭环，彩铅纸感统一。｜https://x.com/claudeai/status/2102471866635919731
-- `search-ai-ads-MI7Tq6sRxE4`｜2024 Chevy Goliath - AI TV ad｜Turbodong2000｜71秒｜?｜135万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,352,475 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=MI7Tq6sRxE4
-- `search-ai-ads-0bJ_kO12f-I`｜Burger Blast Ad 1995 - AI Generated Commercial｜AI Lost Media｜101秒｜?｜135万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,346,765 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=0bJ_kO12f-I
+- `search-ai-ads-MI7Tq6sRxE4`｜2024 Chevy Goliath - AI TV ad｜Turbodong2000｜71秒｜2023-09-26｜135万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,352,475 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=MI7Tq6sRxE4
+- `search-ai-ads-0bJ_kO12f-I`｜Burger Blast Ad 1995 - AI Generated Commercial｜AI Lost Media｜101秒｜2023-05-03｜135万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,346,765 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=0bJ_kO12f-I
 - `opus55lab-2113392757548941441`｜11 分钟 AI 末日长片：Claude 写脚本，Opus 5.5 全代码出片｜ʞɔɐ𝘡｜700秒｜2026-10-22｜129万播放｜AI:全AI｜扁平矢量、纯代码、配音、音乐同步｜Opus 4.6 写脚本，Opus 5.5 用代码画满 11 分钟，配乐与旁白也自制，主线是 AI 不战而等。｜https://x.com/Skoorbkaz/status/2113392757548941441
-- `search-ai-ads-ryNtckMT49M`｜Pooky Park (AI-generated 1950s TV commercial for a creepy pu｜Meme Dream Machine｜176秒｜?｜127万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,266,311 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=ryNtckMT49M
+- `search-ai-ads-ryNtckMT49M`｜Pooky Park (AI-generated 1950s TV commercial for a creepy pu｜Meme Dream Machine｜176秒｜2023-11-18｜127万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，1,266,311 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=ryNtckMT49M
 - `opus55lab-2122537506919047545`｜Kling 4.0 少女屋顶跑酷 20 秒一镜到底｜梔虚月｜20秒｜2026-11-17｜94万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Kling 4.0、Kling 可灵｜用四张参考图加 Kling 4.0 生成 20 秒长镜头，测试空间连续性，播放破 86 万。（作者公开了做法：Kling 4.0四张参考图，只参考空间纹理，负面提示排除）｜https://x.com/KYOGETSU_2026/status/2122537506919047545
-- `search-ai-ads-mewB6PS6gZE`｜I asked AI to make an Oreo commercial｜Niccyan｜49秒｜?｜90万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，902,447 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=mewB6PS6gZE
+- `search-ai-ads-mewB6PS6gZE`｜I asked AI to make an Oreo commercial｜Niccyan｜48秒｜2023-06-10｜90万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI generated commercial」搜到，902,447 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=mewB6PS6gZE
 - `opus55lab-2118641518257045811`｜Opus 配 Seedance 2.5 电影感怪兽灾难片｜Vini｜46秒｜2026-11-06｜59万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Opus 5.5、Seedance / 即梦｜作者称用 Opus 5.5 加 Seedance 2.5 做出 46 秒怪兽灾难片：巨型机械臂登陆、巨浪掀船。｜https://x.com/Viniai_/status/2118641518257045811
 - `opus55lab-2109290983896818132`｜纸上的男孩和狗走出纸面｜Chetaslua｜22秒｜2026-10-11｜52万播放｜AI:全AI｜逐帧手绘、纯代码、手绘风、未注明型号｜作者称 Claude 测试模型纯代码做的 22 秒短片：纸上马克笔画的男孩和狗走出纸面。｜https://x.com/chetaslua/status/2109290983896818132
-- `search-ai-ads-v-4T-ACzKBE`｜Ford Mundo Car Commercial - AI TV Ad｜Turbodong2000｜88秒｜?｜50万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI car commercial」搜到，497,434 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=v-4T-ACzKBE
+- `search-ai-ads-v-4T-ACzKBE`｜Ford Mundo Car Commercial - AI TV Ad｜Turbodong2000｜88秒｜2023-07-30｜50万播放｜AI:部分AI｜标题自称AI制作、概念广告｜（机器写的）YouTube 搜「AI car commercial」搜到，497,434 次播放；标题自称 AI 制作，多为创作者自己做的概念广告，没人核过。｜https://www.youtube.com/watch?v=v-4T-ACzKBE
 - `opus55lab-2117224839010459987`｜Fable 5.5 纯 Python 手绘风 66 秒动画短片｜Chetaslua｜58秒｜2026-11-02｜41万播放｜AI:全AI｜逐帧手绘、纯代码、长提示词、手绘风｜无任何图像模型，Python 画出狐狸与纸鸟、配乐音效，2 小时 40 分钟自主完成。（作者公开了做法：Python逐帧绘制与自主工作细节）｜https://x.com/chetaslua/status/2117224839010459987
 - `opus55lab-2102512879258009818`｜火星车的最后一天：4 分钟皮克斯风短片｜AndrewOnXYZ｜239秒｜2026-09-22｜39万播放｜AI:全AI｜3D 渲染、纯代码、多代理、3D｜Opus 5.5 ultra 开 4 个代理、1.5 小时从零做出的 4 分钟 3D 短片：火星车与地球工程师的告别。｜https://x.com/AndrewOnXYZ/status/2102512879258009818
 - `opus55lab-2125331978891461023`｜Opus 5.6 纯代码动漫短片含原创歌曲｜Chetaslua｜114秒｜2026-11-24｜39万播放｜AI:全AI｜逐帧手绘、纯代码、公开源码、音乐同步｜作者称由灰度路由到的 Opus 5.6 全程用代码做出 114 秒动漫短片，画面、歌曲、音乐都是代码。｜https://x.com/chetaslua/status/2125331978891461023
