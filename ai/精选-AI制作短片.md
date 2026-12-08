@@ -1,4 +1,4 @@
-# AI制作短片：先看这些（共 286 条，2026-12-08 生成）
+# AI制作短片：先看这些（共 293 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜AI 制作｜标签｜看点｜原片链接。要更多或换条件筛，用 mcp/server.py search（见 给AI用.md）。播放量是采集时的数，可能含广告投放。
 
@@ -48,10 +48,12 @@
 ## 没人挑过、播放最高的
 
 - `opus55lab-2105027077548429557`｜《戴珍珠耳环的少女》成画瞬间写实短片｜el.cine｜30秒｜2026-09-29｜764万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Opus 5.5｜Opus 5.5 经 MCP 操控 Filmera 画布，自己构思、写提示词、生成全部镜头，演出维米尔画下名画的那一刻。｜https://x.com/EHuanglu/status/2105027077548429557
+- `yt-official-JCikaK9YVEI`｜🎬 Introducing "Loading", the world's first AI-generated anth｜可灵 Kling｜97秒｜2025-12-08｜240万播放｜AI:不确定｜官方频道｜（机器写的）可灵 Kling 官方 YouTube 频道近 600 条里播放第 1 高的短片（2,400,000 次）。播放高可能含广告投放，不等于自然爆款。｜https://www.youtube.com/watch?v=JCikaK9YVEI
 - `opus55lab-2117169796290916732`｜纯代码 2D 手绘动画风巨型机器人苏醒短片｜Chetaslua｜81秒｜2026-11-02｜237万播放｜AI:全AI｜逐帧手绘、纯代码、长提示词、手绘风｜一条长提示词，纯 HTML 代码生成 80 秒的机甲苏醒短片，作者称画质胜过视频模型。｜https://x.com/chetaslua/status/2117169796290916732
 - `opus55lab-2106232859786928321`｜Opus 当导演的写实海怪灾难短片｜el.cine｜46秒｜2026-10-03｜144万播放｜AI:全AI｜AI 生成影像、生成模型+代码、长提示词、Opus 5.5｜46 秒海怪灾难短片：Opus 5.5 写全部提示词并在 filmera 上自己搭节点，GPT Image 2.5 锁参考图，Seedance 2.5 出镜头，Gemini 看片挑错。｜https://x.com/EHuanglu/status/2106232859786928321
 - `opus55lab-2102471866635919731`｜蚂蚁与西瓜：彩铅手绘生命循环短片｜Claude｜29秒｜2026-09-22｜140万播放｜AI:全AI｜逐帧手绘、纯代码、手绘风、Opus 5.5｜Claude 官方发布的 30 秒无对白短片：蚂蚁陪一粒瓜籽长成西瓜，首尾闭环，彩铅纸感统一。｜https://x.com/claudeai/status/2102471866635919731
 - `opus55lab-2113392757548941441`｜11 分钟 AI 末日长片：Claude 写脚本，Opus 5.5 全代码出片｜ʞɔɐ𝘡｜700秒｜2026-10-22｜129万播放｜AI:全AI｜扁平矢量、纯代码、配音、音乐同步｜Opus 4.6 写脚本，Opus 5.5 用代码画满 11 分钟，配乐与旁白也自制，主线是 AI 不战而等。｜https://x.com/Skoorbkaz/status/2113392757548941441
+- `yt-official-9ZnJms7ius0`｜The Galactic Gut  | Trailer｜可灵 Kling｜101秒｜2025-12-08｜100万播放｜AI:不确定｜官方频道｜（机器写的）可灵 Kling 官方 YouTube 频道近 600 条里播放第 2 高的短片（1,000,000 次）。播放高可能含广告投放，不等于自然爆款。｜https://www.youtube.com/watch?v=9ZnJms7ius0
 - `opus55lab-2122537506919047545`｜Kling 4.0 少女屋顶跑酷 20 秒一镜到底｜梔虚月｜20秒｜2026-11-17｜94万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Kling 4.0、Kling 可灵｜用四张参考图加 Kling 4.0 生成 20 秒长镜头，测试空间连续性，播放破 86 万。（作者公开了做法：Kling 4.0四张参考图，只参考空间纹理，负面提示排除）｜https://x.com/KYOGETSU_2026/status/2122537506919047545
 - `opus55lab-2118641518257045811`｜Opus 配 Seedance 2.5 电影感怪兽灾难片｜Vini｜46秒｜2026-11-06｜59万播放｜AI:全AI｜AI 生成影像、生成模型+代码、Opus 5.5、Seedance / 即梦｜作者称用 Opus 5.5 加 Seedance 2.5 做出 46 秒怪兽灾难片：巨型机械臂登陆、巨浪掀船。｜https://x.com/Viniai_/status/2118641518257045811
 - `opus55lab-2109290983896818132`｜纸上的男孩和狗走出纸面｜Chetaslua｜22秒｜2026-10-11｜52万播放｜AI:全AI｜逐帧手绘、纯代码、手绘风、未注明型号｜作者称 Claude 测试模型纯代码做的 22 秒短片：纸上马克笔画的男孩和狗走出纸面。｜https://x.com/chetaslua/status/2109290983896818132
@@ -61,9 +63,7 @@
 - `opus55lab-2120274843203682366`｜Fable 5.2 加 Seedance 2.5 奇幻动画长预告｜Verse 👾｜184秒｜2026-11-10｜39万播放｜AI:全AI｜AI 生成影像、生成模型+代码、长提示词、Fable 5.2｜3 分钟奇幻短片，红色九尾、结印忍者、龙形怪物，镜头剪得像电影预告；作者说提示词长到分 15 段。｜https://x.com/AmbroseAbaasa/status/2120274843203682366
 - `opus55lab-2126281185588555807`｜Opus 5.5 加 Seedance 2.5 的圣经史诗电影｜Vini｜48秒｜2026-11-27｜38万播放｜AI:全AI｜AI 生成影像、生成模型+代码、长提示词、Opus 5.5｜Viniai_ 称 Opus 5.5 配 Seedance 2.5 做出这条 AI 视频，提示词在帖子链接里；具体分工原文没讲。｜https://x.com/Viniai_/status/2126281185588555807
 - `opus55lab-2125226204764733481`｜Opus 5.6 纯代码狐狸图书馆短片｜Chetaslua｜62秒｜2026-11-24｜35万播放｜AI:全AI｜逐帧手绘、纯代码、公开源码、Opus 5.6｜作者称灰度路由到的 Opus 5.6 纯代码做出狐狸在图书馆、云海、书写 Opus 字样的 62 秒动画短片。｜https://x.com/chetaslua/status/2125226204764733481
+- `yt-official-FxgXkGmsZ-E`｜Martin Syndrome  | Trailer｜可灵 Kling｜74秒｜2025-12-08｜35万播放｜AI:不确定｜官方频道｜（机器写的）可灵 Kling 官方 YouTube 频道近 600 条里播放第 11 高的短片（348,000 次）。播放高可能含广告投放，不等于自然爆款。｜https://www.youtube.com/watch?v=FxgXkGmsZ-E
 - `opus55lab-2117947953897762899`｜分析参考视频，复刻 3D 卡通风办公室故事｜Kriks｜60秒｜2026-11-04｜34万播放｜AI:全AI｜3D 渲染、生成模型+代码、3D、Opus 5.5｜kristerssulckis 喂给 Claude 一批参考视频，让它分析风格、动作、灯光、色彩和场景结构，做成可套用的系统。（作者公开了做法：讲了喂视频分析并建系统的流程）｜https://x.com/kristerssulckis/status/2117947953897762899
 - `opus55lab-2125254550416175477`｜Opus 5.6 对比 5.5 的 SVG 动画短片｜Marcel｜58秒｜2026-11-24｜31万播放｜AI:全AI｜逐帧手绘、纯代码、模型对比、Opus 5.6｜同一提示词下对比灰度路由的 Opus 5.6 与 Opus 5.5 做的纯代码动画，作者称 5.6 动画与循环更顺。｜https://x.com/marcthecreatorr/status/2125254550416175477
-- `opus55lab-2126350107927007542`｜Opus 5.6 纯代码写出的 114 秒动漫短片｜BPT｜114秒｜2026-11-27｜31万播放｜AI:全AI｜逐帧手绘、纯代码、音乐同步、Opus 5.6｜bpthaber 称灰度 Opus 5.6 只写代码，不用任何外部图片或音频，做出含音乐与歌曲的动漫。｜https://x.com/bpthaber/status/2126350107927007542
-- `opus55lab-2109244702235275680`｜JS 逐帧画出的人的一生 30 秒短片｜Chetaslua｜30秒｜2026-10-11｜30万播放｜AI:全AI｜扁平矢量、纯代码、一句话提示词、手绘风｜两条共 4 行的提示词、Max 推理、跑 2 小时：插画风和蓝色线框科学画面交替，从胚胎到白发老人讲完一生。｜https://x.com/chetaslua/status/2109244702235275680
-- `opus55lab-2111878898552102934`｜Opus 5.5 剪辑扁平矢量情景短片 61 秒｜Ernesto Lopez｜61秒｜2026-10-18｜30万播放｜AI:全AI｜扁平矢量、生成模型+代码、配音、Opus 5.5｜作者称 Opus 5.5 能剪出这类爆款短片，接 ElevenLabs 配音与 Higgsfield 生成，附文章。｜https://x.com/ErnestoSOFTWARE/status/2111878898552102934
-- `opus55lab-2106599643014414696`｜ASCII 字符渲染的 Claude 内心一镜到底｜Wise｜152秒｜2026-10-04｜28万播放｜AI:全AI｜3D 渲染、纯代码、长提示词、3D｜作者让 Claude 展示自己的内心：Opus 5.5 用单个 three.js 页面加 ASCII 着色器，做出 2 分半一镜到底的第一人称独白短片，提示词已公开。（作者公开了做法：给出技术栈与完整提示词）｜https://x.com/trikcode/status/2106599643014414696
+- `yt-official-NCMIk3j_kfQ`｜Sweet Dreams | Trailer｜可灵 Kling｜127秒｜2025-12-08｜31万播放｜AI:不确定｜官方频道｜（机器写的）可灵 Kling 官方 YouTube 频道近 600 条里播放第 14 高的短片（309,000 次）。播放高可能含广告投放，不等于自然爆款。｜https://www.youtube.com/watch?v=NCMIk3j_kfQ

@@ -1,0 +1,2790 @@
+[
+{
+"id": "launchlab-2120661610972979422",
+"title": "Anvisha：Before you burn money generating AI video - it's usually a good idea to do a 3D \"previz\" w",
+"brand": "Anvisha",
+"sec": 12,
+"now": "功能演示",
+"text": "Before you burn money generating AI video - it's usually a good idea to do a 3D \"previz\" which is basically when an agent blocks out a scene for you.",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120630182876741718",
+"title": "Databricks：Introducing Databricks Genie plugins for ChatGPT, Claude, Microsoft Copilot Cowork and Gro",
+"brand": "Databricks",
+"sec": 15,
+"now": "产品发布片",
+"text": "Introducing Databricks Genie plugins for ChatGPT, Claude, Microsoft Copilot Cowork and Grok Bot!\n\nMore data doesn't automatically mean better answers.",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120617173286883692",
+"title": "NVIDIA AI：Meet Déjà View, a model that turns photos taken from different angles into 3D geometry and",
+"brand": "NVIDIA AI",
+"sec": 30,
+"now": "产品发布片",
+"text": "Meet Déjà View, a model that turns photos taken from different angles into 3D geometry and camera positions.\n\nBy looping a single transformer block, t",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120611975780602296",
+"title": "ElevenLabs：Today at ElevenLabs Summit NYC, we shared what we’re building next for agents.",
+"brand": "ElevenLabs",
+"sec": 161,
+"now": "产品发布片",
+"text": "Today at ElevenLabs Summit NYC, we shared what we’re building next for agents. Here’s what we announced:\n\nFine-tuning: In the coming months, enterpris",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120611091658973259",
+"title": "News from Google：Now available on Pixel 9 and newer: Google Fi's new super network.",
+"brand": "News from Google",
+"sec": 14,
+"now": "功能演示",
+"text": "Now available on Pixel 9 and newer: Google Fi's new super network.\n\n• Real-time automatic switching between two of America's fastest 5G networks, so y",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120596045960790486",
+"title": "Google：The Gemini app is now available directly on Apple CarPlay.",
+"brand": "Google",
+"sec": 21,
+"now": "功能演示",
+"text": "The Gemini app is now available directly on Apple CarPlay. iOS users can have free-flowing conversations with Gemini Live right from their car’s displ",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2120592641809420433",
+"title": "Invideo：Seedream 5.5 is live on invideo.",
+"brand": "Invideo",
+"sec": 36,
+"now": "功能演示",
+"text": "Seedream 5.5 is live on invideo. ByteDance’s newest image model, built for brand and agency work. \n\nEdit round after round and everything you didn’t t",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120590774442348624",
+"title": "BitRobot 🦾：Introducing RoboCap-10k:",
+"brand": "BitRobot 🦾",
+"sec": 78,
+"now": "产品发布片",
+"text": "Introducing RoboCap-10k:\n10,000 hours of real work, open-sourced with metric 3D head / hand-tracking on every frame.\n\nCaptured on BitRobot's RoboCap a",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120587892737409491",
+"title": "justin：introducing custom chat panes in capy!",
+"brand": "justin",
+"sec": 7,
+"now": "产品发布片",
+"text": "introducing custom chat panes in capy!\n\nPRs, issues, diffs, artifacts, browsers, terminals, and the agent, all on one screen\n\njust drag it where you w",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120579502351008192",
+"title": "Ishan Mukherjee：Announcing @rox_ai just hit a $1.3B valuation, only 12 months after launch.",
+"brand": "Ishan Mukherjee",
+"sec": 133,
+"now": "其他",
+"text": "Announcing @rox_ai just hit a $1.3B valuation, only 12 months after launch. \n\n@generalcatalyst and @MarchCPs co-led our Series B, joined by @sequoia,",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120579460571296070",
+"title": "Elie Steinbock：Introducing Rakazo, the best open-source Grok Bot alternative",
+"brand": "Elie Steinbock",
+"sec": 31,
+"now": "产品发布片",
+"text": "Introducing Rakazo, the best open-source Grok Bot alternative\n\n→ Bring any model or sandbox\n→ Works with your ChatGPT or Claude subscription\n→ Multipl",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120578138111656227",
+"title": "Runway：Seedance 2.5 in 4K is here.",
+"brand": "Runway",
+"sec": 59,
+"now": "功能演示",
+"text": "Seedance 2.5 in 4K is here.\n\nNow available in Runway. https://t.co/brtulNhZAd",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120577371493343432",
+"title": "Vapi：We’re announcing Agent Loop.",
+"brand": "Vapi",
+"sec": 79,
+"now": "产品发布片",
+"text": "We’re announcing Agent Loop. Self-improving voice agents, now in early access.\n\nDescribe the job, set a goal. Agent Loop builds the agent, simulates h",
+"tags": [
+"真人出镜",
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2120577227528265755",
+"title": "Cartesia：Meet the Voice Assistant (to the) Regional Manager.",
+"brand": "Cartesia",
+"sec": 84,
+"now": "产品发布片",
+"text": "Meet the Voice Assistant (to the) Regional Manager. Built on Cartesia Managed Agents. https://t.co/n3YEk0amEF",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120571965048230156",
+"title": "segmenta：Introducing https://t.co/llpyn3CJN8: a space for your agents to work together.",
+"brand": "segmenta",
+"sec": 46,
+"now": "产品发布片",
+"text": "Introducing https://t.co/llpyn3CJN8: a space for your agents to work together.  \n\n10 years ago, I built Twitter's first deep learning-powered bots to",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120571551313506317",
+"title": "Higgsfield AI 🧩：Up to 60% OFF SALE is LIVE.",
+"brand": "Higgsfield AI 🧩",
+"sec": 31,
+"now": "功能演示",
+"text": "Up to 60% OFF SALE is LIVE.\n\nThe biggest discount of the year is here.\n\n> Up to 60% OFF premium plans\n> Best deal for Seedance 2.5\n> All top image mod",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2120562256446435755",
+"title": "KIRO (AWS)：Tired of your agent asking for permission for everything?",
+"brand": "KIRO (AWS)",
+"sec": 58,
+"now": "功能演示",
+"text": "Tired of your agent asking for permission for everything? \n\nApprove for me is now live in Kiro IDE, CLI, and Web. When an action isn't covered by your",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120562023792869574",
+"title": "ElevenLabs：A great voice agent has to understand you, sound human, and respond fast.",
+"brand": "ElevenLabs",
+"sec": 57,
+"now": "功能演示",
+"text": "A great voice agent has to understand you, sound human, and respond fast.\n\nIn the last month, we launched three models: Scribe v3 for transcription ac",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120561628882125069",
+"title": "Google：Introducing Tabletop, a collaborative space from @GoogleLabs where you can create custom t",
+"brand": "Google",
+"sec": 67,
+"now": "产品发布片",
+"text": "Introducing Tabletop, a collaborative space from @GoogleLabs where you can create custom tools to build, plan, and do more with your friends, family,",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120559038719311947",
+"title": "Decagon：Introducing Alto, our new voice model from Decagon Labs.",
+"brand": "Decagon",
+"sec": 20,
+"now": "产品发布片",
+"text": "Introducing Alto, our new voice model from Decagon Labs.\n\nAlto powers our duplex architecture which lets agents listen, speak, and act at once. It del",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120551877486215348",
+"title": "Pika：Seedance 2.5 is now available in native 4K on Pika and the Pika API Club.",
+"brand": "Pika",
+"sec": 34,
+"now": "功能演示",
+"text": "Seedance 2.5 is now available in native 4K on Pika and the Pika API Club.\nDraft the perfect take, then finalize it in 4K. https://t.co/KVV7WTLXFs",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120549258692882702",
+"title": "Google Labs：🚨 NEW LABS EXPERIMENT 🚨",
+"brand": "Google Labs",
+"sec": 67,
+"now": "产品发布片",
+"text": "🚨 NEW LABS EXPERIMENT 🚨\n\nIntroducing Tabletop 🎲— our newest experiment built to get your crew from \"we should totally do that\" to \"we’re actually doin",
+"tags": [
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2120546950496043111",
+"title": "Jan Senderek：In 2014, I sold my first company Loom to Dropbox.",
+"brand": "Jan Senderek",
+"sec": 109,
+"now": "产品发布片",
+"text": "In 2014, I sold my first company Loom to Dropbox.\n\nToday, I’m proud to announce Roma 2.0 (YC F26): the first to-do list for AI agents.\n\nEveryone uses",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120542766191276199",
+"title": "OpenRouter：The Extractions API is now live in alpha on OpenRouter.",
+"brand": "OpenRouter",
+"sec": 12,
+"now": "功能演示",
+"text": "The Extractions API is now live in alpha on OpenRouter.\n\nUse it to pull specific details out of text, images, and PDFs by describing the fields you ne",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120534566679031974",
+"title": "Gojiberry AI：The @gojiberryai Chrome extension is live 🚀",
+"brand": "Gojiberry AI",
+"sec": 18,
+"now": "功能演示",
+"text": "The @gojiberryai Chrome extension is live 🚀\n\nVisit any SaaS or e-commerce website:\n→ Discover its tech stack\n→ Find employees\n→ Filter by keyword\n→ Ge",
+"tags": []
+},
+{
+"id": "launchlab-2120533169459917023",
+"title": "reactor：Introducing Praxis-1, a new 27B MoE world action model from @runwayml, and Praxis-1 Fast (",
+"brand": "reactor",
+"sec": 29,
+"now": "产品发布片",
+"text": "Introducing Praxis-1, a new 27B MoE world action model from @runwayml, and Praxis-1 Fast (73ms median) - an optimized checkpoint from our research tea",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120516897598844944",
+"title": "Oracle：Today we honor those who have served and the families who have stood beside them.",
+"brand": "Oracle",
+"sec": 23,
+"now": "功能演示",
+"text": "Today we honor those who have served and the families who have stood beside them. https://t.co/ERCZmbQHp0",
+"tags": []
+},
+{
+"id": "launchlab-2120431328458076315",
+"title": "n8n.io：Meet Nod, your own open-source personal agent from n8n Labs",
+"brand": "n8n.io",
+"sec": 86,
+"now": "产品发布片",
+"text": "Meet Nod, your own open-source personal agent from n8n Labs\n\nAsk it to prep your calls, collect invoices or cancel a subscription\n\nIt runs on your com",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120385367618486370",
+"title": "Riley Brown：Fable 5.2 is the best model ever released..",
+"brand": "Riley Brown",
+"sec": 1132,
+"now": "功能演示",
+"text": "Fable 5.2 is the best model ever released..\nand it's not close. \n\nEspecially at any visual task.\n\nHere are the 6 reasons why: \n\n(This entire video was",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120366714374475968",
+"title": "Rocket Lab：Our spacecraft just made interplanetary history - twice.",
+"brand": "Rocket Lab",
+"sec": 87,
+"now": "产品发布片",
+"text": "Our spacecraft just made interplanetary history - twice.\n\nBlue & Gold flawlessly executed powered Earth gravity assists, two days apart, to slingshot",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120350216679493836",
+"title": "Lightwheel：Today, Lightwheel is introducing RoboFinals RL-Env.",
+"brand": "Lightwheel",
+"sec": 51,
+"now": "产品发布片",
+"text": "Today, Lightwheel is introducing RoboFinals RL-Env.\n\nRL environments in simulation, built from real-world tasks and calibrated physics.\n\nMost RL envir",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120318522937249858",
+"title": "Astranis Space Technologies：Introducing the Astranis Podcast.",
+"brand": "Astranis Space Technologies",
+"sec": 44,
+"now": "产品发布片",
+"text": "Introducing the Astranis Podcast. 🛰️\n\nThis series features conversations with the leaders, builders, engineers, and innovators shaping the future of t",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120316330792595730",
+"title": "ComfyUI：Seedream 5.5 is now available in ComfyUI via Partner Nodes.",
+"brand": "ComfyUI",
+"sec": 30,
+"now": "功能演示",
+"text": "Seedream 5.5 is now available in ComfyUI via Partner Nodes.\n\n→ Multi-turn editing that keeps the rest of the frame intact\n→ Native RGBA output, includ",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120286474633412656",
+"title": "News from Google：Clinicians spend nearly 28 hours a week on paperwork and admin tasks – while administrativ",
+"brand": "News from Google",
+"sec": 41,
+"now": "产品发布片",
+"text": "Clinicians spend nearly 28 hours a week on paperwork and admin tasks – while administrative back-office complexity accounts for up to 35% of all U.S.",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120281373105967139",
+"title": "Replicas：We're launching a new multiplayer experience in Replicas.",
+"brand": "Replicas",
+"sec": 30,
+"now": "产品发布片",
+"text": "We're launching a new multiplayer experience in Replicas. \n\nMention a teammate in any session and it's shared with them instantly, with a ping on thei",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120277954101936494",
+"title": "News from Google：We’re bringing Gemini Intelligence to even more Android devices.",
+"brand": "News from Google",
+"sec": 19,
+"now": "产品发布片",
+"text": "We’re bringing Gemini Intelligence to even more Android devices. Motorola is introducing its first Gemini Intelligence device, motorola signature 27,",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120264279245156454",
+"title": "CoreWeave：Today we announced our Q3 earnings:",
+"brand": "CoreWeave",
+"sec": 50,
+"now": "产品发布片",
+"text": "Today we announced our Q3 earnings:\n\n🔹$3.7B revenue, up 168% YoY\n🔹$379M adjusted operating income, well above guidance\n🔹Double-digit adj. operating ma",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120246008160637138",
+"title": "Carlo：Interface is live now!",
+"brand": "Carlo",
+"sec": 155,
+"now": "功能演示",
+"text": "Interface is live now!\n\nPreorder it today, at the lowest price it will ever be. https://t.co/pneO7qN5uL",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2120245422299992137",
+"title": "reactor：Introducing DreamZero-Fast, our inference optimizations on DreamZero from @nvidia https://",
+"brand": "reactor",
+"sec": 10,
+"now": "产品发布片",
+"text": "Introducing DreamZero-Fast, our inference optimizations on DreamZero from @nvidia https://t.co/pFWLlWbvAS",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120244738880401697",
+"title": "Adam Fry：This week's ChatGPT feature drop - Nov 10:",
+"brand": "Adam Fry",
+"sec": 24,
+"now": "功能演示",
+"text": "This week's ChatGPT feature drop - Nov 10:\n\nChatGPT's been growing a ton – we went from 1B to 1.2B weekly active users in just a few months. The team'",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2120239255989502220",
+"title": "LTX.io：It’s here: LTX VFX capabilities are live on the API.",
+"brand": "LTX.io",
+"sec": 151,
+"now": "产品发布片",
+"text": "It’s here: LTX VFX capabilities are live on the API.\n\nThe open-weight VFX workflows you’ve been running in ComfyUI are now production-ready endpoints,",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120236987882061981",
+"title": "Marco Pavone：A major milestone for the @nvidia #Alpamayo Open Platform: Introducing Alpamayo 2 Edge!",
+"brand": "Marco Pavone",
+"sec": 51,
+"now": "产品发布片",
+"text": "A major milestone for the @nvidia #Alpamayo Open Platform: Introducing Alpamayo 2 Edge!\n\nAlpamayo 2 Edge is the first real-time, #Thor-ready reasoning",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120230091385106569",
+"title": "Box：Opening a bank account still depends on someone finding the right document, chasing an app",
+"brand": "Box",
+"sec": 119,
+"now": "产品发布片",
+"text": "Opening a bank account still depends on someone finding the right document, chasing an approval, or tracking down a missing form.\n\nBox for Banking hel",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120227201769758969",
+"title": "HyperFrames：the HeyGen Video 1 contest is live with over $20K in prizes",
+"brand": "HyperFrames",
+"sec": 7,
+"now": "功能演示",
+"text": "the HeyGen Video 1 contest is live with over $20K in prizes\n\ncompeting for Best Edit and want to use HyperFrames Studio for your entry?\n\nthe first 30",
+"tags": []
+},
+{
+"id": "launchlab-2120217467100541396",
+"title": "ElevenLabs：Introducing Scribe v3 and Scribe v3 Live: our most accurate Speech to Text models yet.",
+"brand": "ElevenLabs",
+"sec": 122,
+"now": "产品发布片",
+"text": "Introducing Scribe v3 and Scribe v3 Live: our most accurate Speech to Text models yet.\n\nBuilt for real-world audio, Scribe excels in situations with e",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120217092553413028",
+"title": "Ray Liao：We raised $5.3M to give AI agents a computer to run on, with their own email, phone, iMess",
+"brand": "Ray Liao",
+"sec": 116,
+"now": "其他",
+"text": "We raised $5.3M to give AI agents a computer to run on, with their own email, phone, iMessage, and WhatsApp\n\nLed by @peakxvpartners, with @rauchg, @st",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120217008184988115",
+"title": "Thomas Kurian：Today, we are announcing Gemini for healthcare.",
+"brand": "Thomas Kurian",
+"sec": 109,
+"now": "产品发布片",
+"text": "Today, we are announcing Gemini for healthcare. This purpose-built industry solution extends the universal Gemini agent that we introduced last month",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120215722593038377",
+"title": "cocktail peanut：Potion UI is a highly polished, easy-to-use app for image + video + audio + 3D generation ",
+"brand": "cocktail peanut",
+"sec": 330,
+"now": "产品发布片",
+"text": "Potion UI is a highly polished, easy-to-use app for image + video + audio + 3D generation + upscaling.\n\nRequirement: 8 GB NVIDIA GPU VRAM + 16GB RAM",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120213587620921545",
+"title": "Luma：One character.",
+"brand": "Luma",
+"sec": 37,
+"now": "功能演示",
+"text": "One character. Full campaign. Without leaving the chat. Luma MCP is now live in ChatGPT and Claude. https://t.co/QywEzw439q",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2120207555263905973",
+"title": "Hedra：Introducing Hedra Model Factory: an autonomous inference and training platform for buildin",
+"brand": "Hedra",
+"sec": 118,
+"now": "产品发布片",
+"text": "Introducing Hedra Model Factory: an autonomous inference and training platform for building models for the real world.\n\nThe recursive self-improvement",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120206827581591989",
+"title": "Modal：Compute shouldn’t be the bottleneck for your next big idea.",
+"brand": "Modal",
+"sec": 6,
+"now": "产品发布片",
+"text": "Compute shouldn’t be the bottleneck for your next big idea.\n\nWe're launching Modal for Builders, a program that provides compute credits to builders w",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2120202353907486826",
+"title": "OpenAI：We're turning our lessons from defending OpenAI into practical tools for our customers.",
+"brand": "OpenAI",
+"sec": 58,
+"now": "产品发布片",
+"text": "We're turning our lessons from defending OpenAI into practical tools for our customers. On Thursday, join us at Cyber at the Frontier, a live keynote,",
+"tags": [
+"真人出镜",
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2120197091410493731",
+"title": "Firecrawl：Introducing job search tools for ChatGPT & Claude.",
+"brand": "Firecrawl",
+"sec": 27,
+"now": "产品发布片",
+"text": "Introducing job search tools for ChatGPT & Claude.\n\n→ Match your resume to 7M+ open roles\n→ Find hiring managers to email from 250M+ people\n→ See what",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120192261665284274",
+"title": "Perceptron AI：Introducing EgoHome: a new open benchmark for dense, sub-second egocentric understanding.",
+"brand": "Perceptron AI",
+"sec": 60,
+"now": "产品发布片",
+"text": "Introducing EgoHome: a new open benchmark for dense, sub-second egocentric understanding.\n\nHuman-annotated household-chore video with 4 annotation typ",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120187753329791341",
+"title": "Google AI：Our strongest frontier model, Gemini 4 Carbon, is now available.",
+"brand": "Google AI",
+"sec": 47,
+"now": "功能演示",
+"text": "Our strongest frontier model, Gemini 4 Carbon, is now available.\n\nBuilt for deeply complex, long-horizon workflows that push a frontier model’s intell",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120187208263176683",
+"title": "genevieveh@：Carbon is here!",
+"brand": "genevieveh@",
+"sec": 43,
+"now": "功能演示",
+"text": "Carbon is here! 🚀 It does even better than Argon at your very hardest tasks, and it goes a lot deeper. It’s also better at frontend design, so I had i",
+"tags": []
+},
+{
+"id": "launchlab-2120186778384499073",
+"title": "NVIDIA：NVIDIA Alpamayo 2 Edge is here, bringing adaptive AI reasoning in real-time to the vehicle",
+"brand": "NVIDIA",
+"sec": 51,
+"now": "功能演示",
+"text": "NVIDIA Alpamayo 2 Edge is here, bringing adaptive AI reasoning in real-time to the vehicle. 🚘\n\nFrom yielding to pedestrians to making room for an onco",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120186185423159331",
+"title": "Google：Gemini 4 Carbon is now available.",
+"brand": "Google",
+"sec": 5,
+"now": "功能演示",
+"text": "Gemini 4 Carbon is now available.\n\nIt’s our strongest model, built to dig deeper, handle long-horizon tasks, and multi-step reasoning.\n\nIf Argon is gr",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120184895423062521",
+"title": "fal：MiniMax H3 Image is now available on fal.",
+"brand": "fal",
+"sec": 28,
+"now": "功能演示",
+"text": "MiniMax H3 Image is now available on fal.\n\nThe latest open-weights image model from @MiniMax_AI delivers exceptional visual quality at lightning-fast",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120184770781204497",
+"title": "Krea：Seedream 5.5 is now available in Krea.",
+"brand": "Krea",
+"sec": 21,
+"now": "功能演示",
+"text": "Seedream 5.5 is now available in Krea.\n\nedit the same image 100 times without breaking it, native transparent PNGs, and improved text.\n\ntry it now 👇 h",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120181145027641605",
+"title": "CopilotKit🪁：🚀 @0penBot 1.0 is here",
+"brand": "CopilotKit🪁",
+"sec": 22,
+"now": "功能演示",
+"text": "🚀 @0penBot 1.0 is here\n\nThe modular, self-hostable, enterprise-ready agent workspace with a clean architecture and built-in governance.\n\n→ Use it as-i",
+"tags": []
+},
+{
+"id": "launchlab-2120180458713678044",
+"title": "vLLM：🎉 Day-0 support for @MiniMax_AI’s MiniMax-H3-Image in vLLM-Omni!",
+"brand": "vLLM",
+"sec": 44,
+"now": "功能演示",
+"text": "🎉 Day-0 support for @MiniMax_AI’s MiniMax-H3-Image in vLLM-Omni!\n\nAvailable on both NVIDIA and AMD GPUs from Day 0.\n\nOne open-weight model for generat",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120175755799732346",
+"title": "Runware：@MiniMax_AI H3 Image & H3 Image Highspeed are live on Runware on D0",
+"brand": "Runware",
+"sec": 39,
+"now": "功能演示",
+"text": "@MiniMax_AI H3 Image & H3 Image Highspeed are live on Runware on D0\n\nMiniMax built its new image model on H3, its popular open-weight video model, cal",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120169787896525104",
+"title": "Google DeepMind：Gemini Robotics 2.5 is here.",
+"brand": "Google DeepMind",
+"sec": 29,
+"now": "功能演示",
+"text": "Gemini Robotics 2.5 is here. 🤖\n\nOur latest physical AI is able to learn hundreds of everyday skills - from folding laundry and serving pastries to aut",
+"tags": []
+},
+{
+"id": "launchlab-2120158554242142621",
+"title": "Genspark：Seedream 5.5 by @BytePlusGlobal is live on Genspark.",
+"brand": "Genspark",
+"sec": 49,
+"now": "功能演示",
+"text": "Seedream 5.5 by @BytePlusGlobal is live on Genspark.\nSOTA-tier quality at the best price in AI image generation.\n\n-100+ rounds of edits with zero degr",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2120156552510185877",
+"title": "News from Google：The @beardfoundation has been capturing the evolution of American cuisine for over four de",
+"brand": "News from Google",
+"sec": 60,
+"now": "功能演示",
+"text": "The @beardfoundation has been capturing the evolution of American cuisine for over four decades, and launched many of today’s top chefs. Now, a new pa",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2120156065316606383",
+"title": "Red Hat：Major platform upgrades usually mean broken APIs, migration headaches, and operational dra",
+"brand": "Red Hat",
+"sec": 27,
+"now": "功能演示",
+"text": "Major platform upgrades usually mean broken APIs, migration headaches, and operational drag. We took a different path with Red Hat OpenShift 5.   \n\nUp",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119997749466665324",
+"title": "DigitalOcean：Claude Fable 5.2 from @AnthropicAI is live on DigitalOcean Serverless Inference.",
+"brand": "DigitalOcean",
+"sec": 16,
+"now": "功能演示",
+"text": "Claude Fable 5.2 from @AnthropicAI is live on DigitalOcean Serverless Inference.\n\nAnthropic calls it its most capable GA model for technical work and",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119973965594562966",
+"title": "Snowflake：Claude Fable 5.2 from @AnthropicAI is on Snowflake Cortex AI the same day it launched.",
+"brand": "Snowflake",
+"sec": 5,
+"now": "功能演示",
+"text": "Claude Fable 5.2 from @AnthropicAI is on Snowflake Cortex AI the same day it launched. 🛠️\n\nPoint it at a loosely defined engineering project, like mov",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119973501889356011",
+"title": "atlas：i'm sorry but i'm desensitized to these releases now.",
+"brand": "atlas",
+"sec": 42,
+"now": "功能演示",
+"text": "i'm sorry but i'm desensitized to these releases now.\ni've tried tightening the belt around my neck, i've swapped out the tangerine in my mouth and i'",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2119958339148792241",
+"title": "Dylan Babbs：Zero Click Singapore is now Unlocked!",
+"brand": "Dylan Babbs",
+"sec": 90,
+"now": "功能演示",
+"text": "Zero Click Singapore is now Unlocked! 400+ marketers joined us for Zero Click by @profound Singapore, and sessions are now available to watch on deman",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2119956569597358414",
+"title": "Motion：Introducing Fable 5.2 for animation.",
+"brand": "Motion",
+"sec": 30,
+"now": "产品发布片",
+"text": "Introducing Fable 5.2 for animation.\ngive one prompt and Motion animates the ENTIRE film.\n-> the world\n-> the camera\n-> every title, every cut\ncoming",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119914895861076151",
+"title": "Zyphra：Meet ZONOS3-Mini: open-source text-to-speech with voice cloning and word-level control.",
+"brand": "Zyphra",
+"sec": 108,
+"now": "产品发布片",
+"text": "Meet ZONOS3-Mini: open-source text-to-speech with voice cloning and word-level control. All on-device and super fast.\n\nEvery voice in this video is fr",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119905432101880003",
+"title": "jackson：Elysium is live on Azura.",
+"brand": "jackson",
+"sec": 10,
+"now": "功能演示",
+"text": "Elysium is live on Azura.\n\nWe’re excited to see @Kinetiq_xyz bring more onchain markets to the Hyperliquid ecosystem. You can now trade tokens from As",
+"tags": []
+},
+{
+"id": "launchlab-2119904567831986546",
+"title": "Lentils：Here is a comparison between Gemini 3.8 Flash and Gemini 4 Hydrogen (the new Flash model).",
+"brand": "Lentils",
+"sec": 47,
+"now": "产品发布片",
+"text": "Here is a comparison between Gemini 3.8 Flash and Gemini 4 Hydrogen (the new Flash model). The results are not even close.\n\nAdditionally, Hydrogen wil",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119899459761131615",
+"title": "Claude：During pre-release testing, Claude Fable 5.2 and Claude Mythos 5.2 worked on ambitious pro",
+"brand": "Claude",
+"sec": 48,
+"now": "功能演示",
+"text": "During pre-release testing, Claude Fable 5.2 and Claude Mythos 5.2 worked on ambitious projects in many different fields. Here are a few.\n\nFrom a one-",
+"tags": [
+"3D 渲染",
+"纯代码",
+"3D",
+"Fable 5.2"
+]
+},
+{
+"id": "launchlab-2119897909336445151",
+"title": "CoreWeave：Introducing CoreWeave Skills in public preview.",
+"brand": "CoreWeave",
+"sec": 58,
+"now": "产品发布片",
+"text": "Introducing CoreWeave Skills in public preview.\n\nClaude Code can build a CoreWeave Kubernetes Service (CKS) cluster, add a GPU Node Pool, serve a mode",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119880913798734132",
+"title": "Harsha from Slashy：Introducing Slashy Voice, the first voice-to-voice agent for your inbox.",
+"brand": "Harsha from Slashy",
+"sec": 47,
+"now": "产品发布片",
+"text": "Introducing Slashy Voice, the first voice-to-voice agent for your inbox.\n\nClear your whole inbox on the drive home.\n\nJust talk to Slashy. It reads you",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119879207081972124",
+"title": "Framer：🇬🇧 Frontier by @Planhat brings together 400+ commercial leaders in London to explore the f",
+"brand": "Framer",
+"sec": 34,
+"now": "功能演示",
+"text": "🇬🇧 Frontier by @Planhat brings together 400+ commercial leaders in London to explore the future of post-sales in the agentic era. The site was designe",
+"tags": []
+},
+{
+"id": "launchlab-2119874555581694370",
+"title": "Runway：New in Runway, Sightline.",
+"brand": "Runway",
+"sec": 43,
+"now": "功能演示",
+"text": "New in Runway, Sightline. Create a 360 panorama of any location, then frame your shots from any angle, with the environment staying consistent in ever",
+"tags": [
+"真人出镜",
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2119872821039890841",
+"title": "KIRO (AWS)：How many Kiro Crew sessions do you have open?",
+"brand": "KIRO (AWS)",
+"sec": 140,
+"now": "产品发布片",
+"text": "How many Kiro Crew sessions do you have open? \n\nLast week we launched Kiro bots: one place to hand off a whole new kind of work, with a dashboard of w",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119872081919914012",
+"title": "Dyna Robotics：Yesterday, we unboxed Taku at @corl_conf put it to work.",
+"brand": "Dyna Robotics",
+"sec": 41,
+"now": "产品发布片",
+"text": "Yesterday, we unboxed Taku at @corl_conf put it to work.\n\nPowered by Dyna-2.1, it performed long-horizon, whole-body mobile manipulation zero-shot, wi",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119870554056651004",
+"title": "Robbyant：What changes when robots can feel—not just see?",
+"brand": "Robbyant",
+"sec": 97,
+"now": "产品发布片",
+"text": "What changes when robots can feel—not just see? 🤖✋\nMeet LingBot-Touch, our open-source tactile foundation model towards dexterous manipulation, pretra",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119867552482419041",
+"title": "CoreWeave：Every great record credits its studio.",
+"brand": "CoreWeave",
+"sec": 59,
+"now": "功能演示",
+"text": "Every great record credits its studio. \n\n@lilyjclifford and two co-founders built the @rimelabs studio by hand to record how people really talk 🎙️\n\nRi",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119867114450268322",
+"title": "Claude：Introducing Claude Fable 5.2 and Claude Mythos 5.2, designed to tackle the most daunting t",
+"brand": "Claude",
+"sec": 19,
+"now": "产品发布片",
+"text": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, designed to tackle the most daunting technical challenges.\n\nThey’re capable collaborators on ambit",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119860072188920248",
+"title": "Cerebras：Fearless Engineering: The CS-4 is our first engineering documentary.",
+"brand": "Cerebras",
+"sec": 1319,
+"now": "产品发布片",
+"text": "Fearless Engineering: The CS-4 is our first engineering documentary.\n\nThrough lab footage and conversations with the engineers behind each breakthroug",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119858715994329151",
+"title": "Blendi：Introducing the patch toolbox.",
+"brand": "Blendi",
+"sec": 19,
+"now": "产品发布片",
+"text": "Introducing the patch toolbox.\n\n- Systems, effects, assets and tools to build games\n- All open source, made by patch and the community\n- Growing every",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2119851439904510217",
+"title": "Nous Research：Hermes Cloud agents now open in a browser tab with the exact same interface as Hermes Desk",
+"brand": "Nous Research",
+"sec": 28,
+"now": "产品发布片",
+"text": "Hermes Cloud agents now open in a browser tab with the exact same interface as Hermes Desktop.\n\nhttps://t.co/4Vw3XJgFwn\n\nTo launch a personal agent, p",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119847336939823532",
+"title": "Mintlify：Introducing mint migrate.",
+"brand": "Mintlify",
+"sec": 6,
+"now": "产品发布片",
+"text": "Introducing mint migrate.\n\nMove your docs to Mintlify with your own coding agent. Start from an existing repo, export, or live site. https://t.co/0wva",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119844954893946999",
+"title": "Skild AI：Today we’re open-sourcing Steel, our internal physics solver built with @NVIDIA.",
+"brand": "Skild AI",
+"sec": 12,
+"now": "功能演示",
+"text": "Today we’re open-sourcing Steel, our internal physics solver built with @NVIDIA.\n\nIt runs simulations up to 13× faster than PhysX while using ~3× less",
+"tags": []
+},
+{
+"id": "launchlab-2119837788937896234",
+"title": "Google AI Studio：you can now build with google maps platform in AI Studio 🗺️📍",
+"brand": "Google AI Studio",
+"sec": 30,
+"now": "功能演示",
+"text": "you can now build with google maps platform in AI Studio 🗺️📍\n\ngo from idea to app powered by @googlemaps in minutes!\n\nwhat’s new:\n\n- 1-click setup\n- c",
+"tags": []
+},
+{
+"id": "launchlab-2119837547555618872",
+"title": "langfuse：Today, we are launching Langfuse AI Gateway, in public beta.",
+"brand": "langfuse",
+"sec": 46,
+"now": "产品发布片",
+"text": "Today, we are launching Langfuse AI Gateway, in public beta.\n\nWe believe every company needs a unified way to use models, track costs and govern acces",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119835195712897400",
+"title": "neo4j：Neo4j + @IBM  bring graph intelligence to enterprise AI customers!",
+"brand": "neo4j",
+"sec": 5,
+"now": "产品发布片",
+"text": "Neo4j + @IBM  bring graph intelligence to enterprise AI customers!\n\n🤝 We are thrilled to announce our new partnership with IBM, extending Neo4j’s ente",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2119833576082465189",
+"title": "Glass Health：Today we’re introducing Glass 6.0, now free for NPI-verified U.S.",
+"brand": "Glass Health",
+"sec": 64,
+"now": "产品发布片",
+"text": "Today we’re introducing Glass 6.0, now free for NPI-verified U.S. clinicians, with unlimited queries and ambient scribing.\n\nGlass is the only clinical",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119829366758604963",
+"title": "Sam Pasupalak：Introducing Steve: the World’s first AI CEO for fully Autonomous companies.",
+"brand": "Sam Pasupalak",
+"sec": 142,
+"now": "产品发布片",
+"text": "Introducing Steve: the World’s first AI CEO for fully Autonomous companies.\n\nPowered by World Models, Recursive Self Learning, a Policy Engine and a t",
+"tags": [
+"真人出镜",
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2119828773356867766",
+"title": "Greptile：Introducing a new way to review code, faster than ever.",
+"brand": "Greptile",
+"sec": 74,
+"now": "产品发布片",
+"text": "Introducing a new way to review code, faster than ever.\n\nEngineers today might kick off dozens of agents that produce hundreds of PRs within hours.\n\nG",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119810055646122364",
+"title": "ElevenLabs：Introducing ElevenAgents Campaign Manager, built to help the teams who run outbound campai",
+"brand": "ElevenLabs",
+"sec": 83,
+"now": "产品发布片",
+"text": "Introducing ElevenAgents Campaign Manager, built to help the teams who run outbound campaigns achieve their outcomes.\n\nGive it your contacts and a goa",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119805280527769821",
+"title": "Marco Pavone：@nvidia Alpamayo has pioneered #reasoning-based autonomy.",
+"brand": "Marco Pavone",
+"sec": 34,
+"now": "产品发布片",
+"text": "@nvidia Alpamayo has pioneered #reasoning-based autonomy. Now, we’re expanding the capabilities of the Alpamayo open platform to enable long-horizon a",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119788086490001906",
+"title": "Google：Today, we're expanding our eighth-generation TPU portfolio with two new systems built spec",
+"brand": "Google",
+"sec": 114,
+"now": "功能演示",
+"text": "Today, we're expanding our eighth-generation TPU portfolio with two new systems built specifically for the agentic era — bringing our total to four di",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2119778801617965486",
+"title": "CoreWeave：Today we announced a multi-year agreement with @wayve_ai to train its AI Driver's foundati",
+"brand": "CoreWeave",
+"sec": 7,
+"now": "产品发布片",
+"text": "Today we announced a multi-year agreement with @wayve_ai to train its AI Driver's foundation models on CoreWeave Cloud.\n\nWayve will track, evaluate, a",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119774071588352453",
+"title": "UBTECH Robotics：🤖📰 Meet the world's first bionic humanoid robot news anchors!",
+"brand": "UBTECH Robotics",
+"sec": 50,
+"now": "产品发布片",
+"text": "🤖📰 Meet the world's first bionic humanoid robot news anchors!\n\nJointly developed by UBTECH Robotics and #XinhuaNewsAgency, the news anchors were offic",
+"tags": [
+"真人出镜",
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2119769863187259586",
+"title": "Lentils：Gemini is improving fast lately, seems like they're now aiming for a major model release e",
+"brand": "Lentils",
+"sec": 46,
+"now": "功能演示",
+"text": "Gemini is improving fast lately, seems like they're now aiming for a major model release every month or so\n\n1st video: Gemini Krypton (very early chec",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2119762015178604706",
+"title": "Leonardo.Ai：GPT Image 2.6 is here.",
+"brand": "Leonardo.Ai",
+"sec": 15,
+"now": "功能演示",
+"text": "GPT Image 2.6 is here.\n\nBring your moodboard, product or character to life with up to 16 reference images, and see where your next concepts lead.\n\nAva",
+"tags": []
+},
+{
+"id": "launchlab-2119760929948921939",
+"title": "Morphic：Gemini Omni Flash 1.2 is now live on @morphic.",
+"brand": "Morphic",
+"sec": 38,
+"now": "功能演示",
+"text": "Gemini Omni Flash 1.2 is now live on @morphic.\n\nMake videos up to 15 seconds with steadier camera moves, cleaner lip-sync and characters that stay con",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2119746849917878279",
+"title": "CapCut：Introducing Seedream 5.5.",
+"brand": "CapCut",
+"sec": 10,
+"now": "产品发布片",
+"text": "Introducing Seedream 5.5.\n\nBuilt for the image you have in mind, edit after edit with UNLIMITED generation.\n• Keep refining the same image across mult",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119744686604653018",
+"title": "Synthesia 🎥：We turned our CEO’s interview into a social asset with Syren, our AI video agent.",
+"brand": "Synthesia 🎥",
+"sec": 21,
+"now": "产品发布片",
+"text": "We turned our CEO’s interview into a social asset with Syren, our AI video agent.\n\nWith Syren, you can create launch videos, edit talking head videos,",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119738638917410829",
+"title": "LeRobot：Talk to your robot while it works 🗣️🤖",
+"brand": "LeRobot",
+"sec": 56,
+"now": "功能演示",
+"text": "Talk to your robot while it works 🗣️🤖\n\nNew in LeRobot 0.7: interactive rollouts. Start a policy, then steer it mid-run, without a reset:\n\n- /subtask:",
+"tags": [
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2119717471779504501",
+"title": "Motion：Introducing Claude for Final Cut Pro.",
+"brand": "Motion",
+"sec": 26,
+"now": "产品发布片",
+"text": "Introducing Claude for Final Cut Pro.\n\ngive one prompt and Motion edits the entire video.  \n\n-> drop in raw footage + prompt\n-> Motion edits everythin",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119651130963537996",
+"title": "Riley Brown：One shot with Opus 5.5 with my new blender video editing workflow done in less than 10min.",
+"brand": "Riley Brown",
+"sec": 37,
+"now": "产品发布片",
+"text": "One shot with Opus 5.5 with my new blender video editing workflow done in less than 10min. \n\n\"Create a launch video for an app just like screen studio",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119542682322104803",
+"title": "Framer：What’s new in Framer",
+"brand": "Framer",
+"sec": 68,
+"now": "功能演示",
+"text": "What’s new in Framer\n\n- Framer MCP\n- Harness 2\n- Agent Templates\n- Convert Update\n- Multiplayer Cursors\n- Localization Content Panel\n- Asset Panel Ref",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2119098300146368983",
+"title": "dale：Your agents can’t see each other’s work.",
+"brand": "dale",
+"sec": 32,
+"now": "产品发布片",
+"text": "Your agents can’t see each other’s work. Now they share a drive.\n\nIntroducing WonderDrive by @wondersearchai (YC F26)\n\nA drive in the cloud that Claud",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2119074897230233831",
+"title": "Kling AI：Behind the scenes of a fashion campaign made with Kling 4.0.",
+"brand": "Kling AI",
+"sec": 150,
+"now": "产品发布片",
+"text": "Behind the scenes of a fashion campaign made with Kling 4.0.\n\nFrom creative vision to final frame, take a closer look at how UNVEIL brought HELIOT EMI",
+"tags": []
+},
+{
+"id": "launchlab-2118855912861680060",
+"title": "reactor：Introducing Matrix-Game 4.0, the latest world model running on Reactor from @Skywork_ai.",
+"brand": "reactor",
+"sec": 19,
+"now": "产品发布片",
+"text": "Introducing Matrix-Game 4.0, the latest world model running on Reactor from @Skywork_ai.\n\nStorm a castle, explore ancient Egypt or race through a city",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118839848069140485",
+"title": "together.ai：Introducing Together Compiler: agents that continually optimize kernels for your model, yo",
+"brand": "together.ai",
+"sec": 10,
+"now": "产品发布片",
+"text": "Introducing Together Compiler: agents that continually optimize kernels for your model, your hardware, and your traffic.\n\nWe built this to scale front",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118822925445050435",
+"title": "Nous Research：Introducing Arete-27B: Qwen3.8-27B, post-trained to reinforce Western values.",
+"brand": "Nous Research",
+"sec": 27,
+"now": "产品发布片",
+"text": "Introducing Arete-27B: Qwen3.8-27B, post-trained to reinforce Western values.\n\nChinese open models are currently the strongest available, but they shi",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118792604930498667",
+"title": "Box：Box Agent understands content.",
+"brand": "Box",
+"sec": 48,
+"now": "产品发布片",
+"text": "Box Agent understands content. \nBox Extract structures it. \nBox Automate puts it to work. \nBox Apps brings it into view.\n \nNirmal Ganesh shares how Bo",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118780831238066554",
+"title": "Maket：Describe it.",
+"brand": "Maket",
+"sec": 26,
+"now": "功能演示",
+"text": "Describe it. Create it. See it in your space.\n\nTurn a text prompt into 3D furniture you can add to your floor plan.\n\nText-to-Furniture is now live in",
+"tags": []
+},
+{
+"id": "launchlab-2118774354334904700",
+"title": "ElevenMusic：From ElevenMusic to @SoundCloud, instantly.",
+"brand": "ElevenMusic",
+"sec": 10,
+"now": "功能演示",
+"text": "From ElevenMusic to @SoundCloud, instantly.\nConnect your account and release your original track straight to your profile.\nReady to try? SoundCloud Ar",
+"tags": []
+},
+{
+"id": "launchlab-2118769264375255068",
+"title": "Motion：Introducing Claude Code for DaVinci Resolve.",
+"brand": "Motion",
+"sec": 26,
+"now": "产品发布片",
+"text": "Introducing Claude Code for DaVinci Resolve.\n\none prompt. Motion edits the entire video. then it opens in Resolve, every layer a real Fusion node.\n\nRe",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118765399890416064",
+"title": "Zyphra：Our mission at Zyphra is to make open superintelligence accessible to everyone.",
+"brand": "Zyphra",
+"sec": 59,
+"now": "产品发布片",
+"text": "Our mission at Zyphra is to make open superintelligence accessible to everyone.\n\nToday, we're excited to beta release MAIA, the application layer of o",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118756295981629787",
+"title": "Runware：The Model Router is live on Runware ↗️",
+"brand": "Runware",
+"sec": 38,
+"now": "功能演示",
+"text": "The Model Router is live on Runware ↗️\n\nNew models land every few days. Stop hardcoding, and swap your model ID for \"auto\":\n\n- Add plain-language requ",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118752888021504013",
+"title": "Box：Introducing Box for Industries: banking, public sector, and media & entertainment.",
+"brand": "Box",
+"sec": 114,
+"now": "产品发布片",
+"text": "Introducing Box for Industries: banking, public sector, and media & entertainment.\n\nOur COO Olivia Nottebohm explains how industry-specific workflows",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118751599312937096",
+"title": "Figma：Meet your one click wonder",
+"brand": "Figma",
+"sec": 24,
+"now": "产品发布片",
+"text": "Meet your one click wonder\n\nSelect an object to isolate or erase it with Figma’s AI image editing tools.\n\nAvailable now on the macOS desktop app. http",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118750347967758716",
+"title": "Imaan Sultan 🇵🇰🇸🇦：the two best times to drink chai ☕️:",
+"brand": "Imaan Sultan 🇵🇰🇸🇦",
+"sec": 57,
+"now": "产品发布片",
+"text": "the two best times to drink chai ☕️:\n\n1/ diwali weekend\n2/ when the sleeve has $500 in LlamaParse credits on it\n\nthis weekend you get both\n\nunindexed",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118750333086155255",
+"title": "reactor：Introducing Remote Policy API on Reactor.",
+"brand": "reactor",
+"sec": 27,
+"now": "产品发布片",
+"text": "Introducing Remote Policy API on Reactor.\n\nYou can now:\n• Run policies on Reactor’s infrastructure with ultra-low latency\n• Use Cosmos Nano, FLUX Acti",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118747525750411415",
+"title": "Firecrawl：Introducing SEC data for ChatGPT, Claude & beyond",
+"brand": "Firecrawl",
+"sec": 23,
+"now": "产品发布片",
+"text": "Introducing SEC data for ChatGPT, Claude & beyond\n\nAsk your agent things like:\n- Which biotechs had a failed drug trial?\n- What did BlackRock buy last",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118738270536470962",
+"title": "Hume AI：The Hume Audio Decision API in 30 seconds, for anyone who missed the launch.",
+"brand": "Hume AI",
+"sec": 31,
+"now": "产品发布片",
+"text": "The Hume Audio Decision API in 30 seconds, for anyone who missed the launch.\n\nAsk it anything about a recording and it answers from the sound itself,",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118735600241270879",
+"title": "Runway：GPT Image 2.6 is now available in Runway.",
+"brand": "Runway",
+"sec": 30,
+"now": "功能演示",
+"text": "GPT Image 2.6 is now available in Runway.\n\nGenerate images 50% faster, bring your ideas to life with GIFs, export SVG vectors and make precise edits w",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118732716346933423",
+"title": "Higgsfield AI 🧩：Introducing Higgsfield Miracle.",
+"brand": "Higgsfield AI 🧩",
+"sec": 54,
+"now": "产品发布片",
+"text": "Introducing Higgsfield Miracle.\n\nOur latest proprietary post-production technology vectorizes any video into layers for localized, pixel-level editing",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118696050076917763",
+"title": "Composio：We teamed up with Parallel (@p0) to make web search free for your AI agents.",
+"brand": "Composio",
+"sec": 58,
+"now": "功能演示",
+"text": "We teamed up with Parallel (@p0) to make web search free for your AI agents. 🚀 \n\nParallel Fast Search is now available at no cost through Composio Ins",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2118677201646149942",
+"title": "Gojiberry AI：Introducing headless Apollo for @SlackHQ.",
+"brand": "Gojiberry AI",
+"sec": 46,
+"now": "产品发布片",
+"text": "Introducing headless Apollo for @SlackHQ.\n\n→ Find your next customer among 800M+ people\n\n→ Spot buying intent: website visits, competitor engagement +",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118656271113208303",
+"title": "SendShort 💛：Introducing Claude for Clipping",
+"brand": "SendShort 💛",
+"sec": 20,
+"now": "产品发布片",
+"text": "Introducing Claude for Clipping\n\nJust paste a URL and SendShort clips the entire video.\n\n-> drop in raw footage\n-> SendShort edits everything\n-> sched",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118622053628551431",
+"title": "LeRobot：𝗟𝗲𝗥𝗼𝗯𝗼𝘁 𝘃𝟬.𝟳.𝟬 𝗶𝘀 𝗟𝗜𝗩𝗘 🚀🤖",
+"brand": "LeRobot",
+"sec": 120,
+"now": "功能演示",
+"text": "𝗟𝗲𝗥𝗼𝗯𝗼𝘁 𝘃𝟬.𝟳.𝟬 𝗶𝘀 𝗟𝗜𝗩𝗘 🚀🤖\n\nFrom terabytes of data to prompting robots! Check out all what's new in the video below and join the 50,000+ developers & 3",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118544706066055248",
+"title": "Rocket Lab：See you soon, Mars.",
+"brand": "Rocket Lab",
+"sec": 145,
+"now": "产品发布片",
+"text": "See you soon, Mars.\n\nOur twin spacecraft – Blue & Gold – are about to execute a trans-Mars Injection maneuver to propel themselves to Mars.\n\nSince lau",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118523806348198157",
+"title": "Snowflake：Trusted AI agents need three things:",
+"brand": "Snowflake",
+"sec": 18,
+"now": "产品发布片",
+"text": "Trusted AI agents need three things:\n\n🔄 Shared business meaning\n🛡️ Governed actions\n💰 Controlled spend\n\nHere's what we announced at #SnowflakeExpediti",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118489472929333461",
+"title": "Box：Your company’s knowledge.",
+"brand": "Box",
+"sec": 196,
+"now": "产品发布片",
+"text": "Your company’s knowledge. AI-powered workflows. A secure, open platform.\n\nWatch the BoxWorks keynote recap, featuring Box Context Retrieval and a prev",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118479744979079669",
+"title": "Nous Research：Hermes Agent v0.23.0: The Hearth Release",
+"brand": "Nous Research",
+"sec": 107,
+"now": "功能演示",
+"text": "Hermes Agent v0.23.0: The Hearth Release\n\nHighlights:\n- Desktop in a browser tab\n- One gateway for every conversation\n- /Rewind\n- Group Chats with aut",
+"tags": [
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2118454268365857266",
+"title": "Krea：introducing the all new Krea Video.",
+"brand": "Krea",
+"sec": 28,
+"now": "产品发布片",
+"text": "introducing the all new Krea Video.\n\nproduce Hollywood-grade footage with the world's most powerful videos right in your browser.\n\ncinematic camera co",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118440566350369149",
+"title": "KIRO (AWS)：New in kiro crew: Kiro bots 👻",
+"brand": "KIRO (AWS)",
+"sec": 14,
+"now": "功能演示",
+"text": "New in kiro crew: Kiro bots 👻\n\nSelf-improving agents for distinct roles. channel watch, issue triage, deploy guard. each builds expertise with every r",
+"tags": [
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2118440383353172022",
+"title": "Rhys：Today we're launching Executor v2",
+"brand": "Rhys",
+"sec": 93,
+"now": "产品发布片",
+"text": "Today we're launching Executor v2\n\nIt's a massive overhaul to the product, finally unlocking every use case people have wanted from the beginning\n\nYou",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118428355058102650",
+"title": "HeyGen：ChatGPT Images 2.6 is live in HeyGen.",
+"brand": "HeyGen",
+"sec": 30,
+"now": "功能演示",
+"text": "ChatGPT Images 2.6 is live in HeyGen.\n\nHeyGen has your back for consistent avatars.\n\nBut for additional characters in your scene, an upgrade to ChatGP",
+"tags": []
+},
+{
+"id": "launchlab-2118424455873741028",
+"title": "World Labs：Two months ago, we introduced Atlas, an autoregressive world model with pixel-perfect came",
+"brand": "World Labs",
+"sec": 46,
+"now": "功能演示",
+"text": "Two months ago, we introduced Atlas, an autoregressive world model with pixel-perfect camera control.\n\nToday, we're releasing Frameboy, a demo allowin",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118423126895898930",
+"title": "Lightwheel：Lightwheel brings physical accuracy to shared simulation assets.",
+"brand": "Lightwheel",
+"sec": 71,
+"now": "功能演示",
+"text": "Lightwheel brings physical accuracy to shared simulation assets. Now live on @NVIDIA SimReady Central.\n\nMost simulation assets look right. Fewer behav",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118422052113993739",
+"title": "HyperFrames：you don't need a 1,000-word prompt for a great explainer video",
+"brand": "HyperFrames",
+"sec": 44,
+"now": "产品发布片",
+"text": "you don't need a 1,000-word prompt for a great explainer video\n\nintroducing /style-sampling: five proven styles for any topic\n\nyour agent suggests the",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118415194632450222",
+"title": "Motion：Introducing AI editing for Premiere Pro.",
+"brand": "Motion",
+"sec": 27,
+"now": "产品发布片",
+"text": "Introducing AI editing for Premiere Pro.\n\nGive one prompt and Motion edits the ENTIRE video. Then open it in Premiere as a real project.\n\nEvery cut, e",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118414060316487938",
+"title": "Sneha Sivakumar：Today we're sharing how a public company like @Docusign runs validation on @spurtest",
+"brand": "Sneha Sivakumar",
+"sec": 236,
+"now": "功能演示",
+"text": "Today we're sharing how a public company like @Docusign runs validation on @spurtest \n\nThey had four automation stacks and a three-day release cycle.",
+"tags": []
+},
+{
+"id": "launchlab-2118412135340572850",
+"title": "AI at Meta：During Connect, we previewed Muse Realtime Avatar, our real-time embodiment technology tha",
+"brand": "AI at Meta",
+"sec": 58,
+"now": "功能演示",
+"text": "During Connect, we previewed Muse Realtime Avatar, our real-time embodiment technology that turns Muse Realtime Voice into expressive, interactive ava",
+"tags": [
+"真人出镜",
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2118410675873595602",
+"title": "WorkOS：We're excited to announce that WorkOS is powering The Pragmatic Summit, hosted by @Gergely",
+"brand": "WorkOS",
+"sec": 61,
+"now": "产品发布片",
+"text": "We're excited to announce that WorkOS is powering The Pragmatic Summit, hosted by @GergelyOrosz.\n\n@mitchellh. @bcherny. @mipsytipsy. @fnthawar. And mo",
+"tags": [
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2118407963723567512",
+"title": "Notion：Meet the new @NotionCalendar for iOS, rebuilt from the ground up.",
+"brand": "Notion",
+"sec": 15,
+"now": "产品发布片",
+"text": "Meet the new @NotionCalendar for iOS, rebuilt from the ground up.\n\nIt’s faster, native, and full of your most-requested features.\n\n→ Month, week, and",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118407746076950882",
+"title": "ben hylak：introducing https://t.co/X4XdHcGRvd by @raindrop_ai",
+"brand": "ben hylak",
+"sec": 127,
+"now": "产品发布片",
+"text": "introducing https://t.co/X4XdHcGRvd by @raindrop_ai \n\ntest your agent on every PR, against real scenarios, with one-click. \n\nwe handle all the set up:",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118407541411762409",
+"title": "Shivani Poddar：Is it a crime to forget my husband’s birthday?",
+"brand": "Shivani Poddar",
+"sec": 29,
+"now": "产品发布片",
+"text": "Is it a crime to forget my husband’s birthday?\n\nStarting today we are launching -- Fo Friends. A secure way to have your Fo's talk to each other. Do a",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118403814403580173",
+"title": "BosonAI：Introducing Higgs Realtime Duplex, a research preview of the next generation of Higgs Real",
+"brand": "BosonAI",
+"sec": 60,
+"now": "产品发布片",
+"text": "Introducing Higgs Realtime Duplex, a research preview of the next generation of Higgs Realtime and Boson AI's first full-duplex interactive omni model",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118403114890137895",
+"title": "Claude：Introducing Personal Finance in Claude, in beta in the US.",
+"brand": "Claude",
+"sec": 91,
+"now": "产品发布片",
+"text": "Introducing Personal Finance in Claude, in beta in the US.\n\nConnect the accounts you choose, and Claude answers your money questions in everyday langu",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2118402231586451488",
+"title": "Matic Robots：Introducing Shop in the Matic app!",
+"brand": "Matic Robots",
+"sec": 26,
+"now": "产品发布片",
+"text": "Introducing Shop in the Matic app! 🛍️\n\nOrder bags and accessories in just a few taps https://t.co/aHWGZxlPbZ",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118401505069809835",
+"title": "Runway：Google’s Gemini Omni 1.2 Flash is now available in Runway.",
+"brand": "Runway",
+"sec": 43,
+"now": "功能演示",
+"text": "Google’s Gemini Omni 1.2 Flash is now available in Runway.\n\nCreate and edit videos up to 15 seconds, with more natural dialogue and stronger consisten",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118401327130890643",
+"title": "Pika：Now that Pika H3 Flex is live on Pika, here’s a look at what you can do with your 15 free ",
+"brand": "Pika",
+"sec": 15,
+"now": "功能演示",
+"text": "Now that Pika H3 Flex is live on Pika, here’s a look at what you can do with your 15 free generations per day.🧵\n\nTry it here: https://t.co/XKylhWc9N8",
+"tags": []
+},
+{
+"id": "launchlab-2118397449978913075",
+"title": "Decart：Introducing Lucy 2.6.",
+"brand": "Decart",
+"sec": 55,
+"now": "产品发布片",
+"text": "Introducing Lucy 2.6.\n\nThe world's leading live video model, now with a major quality upgrade.\n\nHere’s what’s new 🧵",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118392950363226524",
+"title": "Dylan Babbs：Excited to announce the @profound Ads beta.",
+"brand": "Dylan Babbs",
+"sec": 97,
+"now": "产品发布片",
+"text": "Excited to announce the @profound Ads beta. Your AI Marketer that runs your organic marketing can now run your paid ads too.\n\nWe asked performance mar",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118391127917146516",
+"title": "Gecko Robotics：We're delighted to announce a new contract with ADNOC Onshore, and the release of initial ",
+"brand": "Gecko Robotics",
+"sec": 44,
+"now": "产品发布片",
+"text": "We're delighted to announce a new contract with ADNOC Onshore, and the release of initial realized value for @ADNOCGas .\n\nIn a signing ceremony at ADI",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118390707228745948",
+"title": "Cognition (Devin)：Introducing Devin Review 2.0: the best way to review PRs with Devin.",
+"brand": "Cognition (Devin)",
+"sec": 40,
+"now": "产品发布片",
+"text": "Introducing Devin Review 2.0: the best way to review PRs with Devin.\n\nNow up to 5× cheaper, 1.5× faster, and with new features and integrations. https",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118390406316728555",
+"title": "Google：Meet Gemini Omni 1.2 Flash, our updated video generation model from @GoogleDeepMind 🎬",
+"brand": "Google",
+"sec": 25,
+"now": "产品发布片",
+"text": "Meet Gemini Omni 1.2 Flash, our updated video generation model from @GoogleDeepMind 🎬\n\nGet stronger consistency, more creative control, and faster, mo",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118390190246879554",
+"title": "OpenAI：Introducing GPT‑6 Cyber: a major advance in security research that pairs stronger capabili",
+"brand": "OpenAI",
+"sec": 7,
+"now": "产品发布片",
+"text": "Introducing GPT‑6 Cyber: a major advance in security research that pairs stronger capabilities with better model alignment.\n\nThe model powered the Lin",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118390015382454491",
+"title": "Google AI Studio：introducing gemini omni 1.2 flash, now available in ai studio and the gemini api",
+"brand": "Google AI Studio",
+"sec": 25,
+"now": "产品发布片",
+"text": "introducing gemini omni 1.2 flash, now available in ai studio and the gemini api\n\nwhat's new:\n\n- fast & 30% lower cost\n- longer clips\n- edit in conver",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118389961426874879",
+"title": "Google AI：Meet Gemini Omni 1.2 Flash ⚡️",
+"brand": "Google AI",
+"sec": 21,
+"now": "产品发布片",
+"text": "Meet Gemini Omni 1.2 Flash ⚡️\n\nWe’ve made the model more cost-effective, bumped the video generation and editing limit up to 15 seconds, and made upda",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118389326459670825",
+"title": "Perplexity：Introducing teammates.",
+"brand": "Perplexity",
+"sec": 71,
+"now": "产品发布片",
+"text": "Introducing teammates.\n\nTeammates work for you. They take on jobs, and work proactively using your Computer tasks, skills, memory, and tools. Teammate",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118389269190336615",
+"title": "Usman Gul：Metal expands into Data Rooms.",
+"brand": "Usman Gul",
+"sec": 47,
+"now": "产品发布片",
+"text": "Metal expands into Data Rooms.\n\nToday, as part of our consolidation strategy,@Metalraise is launching a new platform for Data Rooms and Round Material",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118387913943580882",
+"title": "Pruna AI：Introducing P-Video-2-Pro-Replace, based on @MiniMax_AI H3!",
+"brand": "Pruna AI",
+"sec": 51,
+"now": "产品发布片",
+"text": "Introducing P-Video-2-Pro-Replace, based on @MiniMax_AI H3! 🎬\n\nReplace the people. Keep the scene.\n\nSwap one or two people in an existing video using",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118387912945611186",
+"title": "TinyFish：The research behind every big decision usually takes a week.",
+"brand": "TinyFish",
+"sec": 110,
+"now": "产品发布片",
+"text": "The research behind every big decision usually takes a week. Claim that week back.\n\nToday, we are introducing TinyResearch and TinySet.\n\nAvailable now",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118385145564536964",
+"title": "Firecrawl：Introducing our free life science research index.",
+"brand": "Firecrawl",
+"sec": 22,
+"now": "产品发布片",
+"text": "Introducing our free life science research index.\n\nGive your ChatGPT, Claude & Grok agents access to 41M+ papers, from drug discovery & clinical trial",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118379869784494582",
+"title": "Remi Fabre：Two tiny robots try to understand humans.",
+"brand": "Remi Fabre",
+"sec": 219,
+"now": "功能演示",
+"text": "Two tiny robots try to understand humans.\n\nThe episode is here. Live action with real robots instead of animation (episode 5): \"Humans\"\n\nEnjoy!\n\nPS: I",
+"tags": []
+},
+{
+"id": "launchlab-2118376353750045066",
+"title": "Rabi Shanker Guha：Today, we're shipping OpenUI Dashboards.",
+"brand": "Rabi Shanker Guha",
+"sec": 67,
+"now": "功能演示",
+"text": "Today, we're shipping OpenUI Dashboards.\n\nYour users are taking their data to Claude to build dashboards. Now your agent can build them - right within",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118373090531197352",
+"title": "Box：Introducing Box Architect.",
+"brand": "Box",
+"sec": 136,
+"now": "产品发布片",
+"text": "Introducing Box Architect.\n\nDescribe a process or goal. Architect will use content and procedures in Box to design the workflow, build its agents and",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118372985274868078",
+"title": "CodeRabbit：\"Just because you can, doesn't mean you should.\"",
+"brand": "CodeRabbit",
+"sec": 1741,
+"now": "功能演示",
+"text": "\"Just because you can, doesn't mean you should.\"\n\nAI makes it easier to ship more, but Hassan El Mghari makes the case for shipping less: focus on one",
+"tags": []
+},
+{
+"id": "launchlab-2118370229466153299",
+"title": "Mistral AI：🆕 Le Chonk brings the brains.",
+"brand": "Mistral AI",
+"sec": 30,
+"now": "产品发布片",
+"text": "🆕 Le Chonk brings the brains. Mistral Studio gets it working.\n\nIntroducing managed agents and apps, plus new capabilities for workflows, enterprise co",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118357800648659127",
+"title": "Ofir Ehrlich：What I'm seeing across the industry right now is that the biggest bottleneck to AI adoptio",
+"brand": "Ofir Ehrlich",
+"sec": 55,
+"now": "产品发布片",
+"text": "What I'm seeing across the industry right now is that the biggest bottleneck to AI adoption isn't model capabilities. It's data infrastructure.\n\nToday",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118357742931059193",
+"title": "Box：New from Box: threat protection, agent security controls and automated content governance.",
+"brand": "Box",
+"sec": 115,
+"now": "产品发布片",
+"text": "New from Box: threat protection, agent security controls and automated content governance.\n\nWe’re building stronger detection and severity-based respo",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118349113129414913",
+"title": "Zipline：Zipline just raised $1.5 billion in new funding.",
+"brand": "Zipline",
+"sec": 36,
+"now": "其他",
+"text": "Zipline just raised $1.5 billion in new funding. This money will go towards building a nationwide drone delivery network.\n\nThere’s a better, greener f",
+"tags": []
+},
+{
+"id": "launchlab-2118347490919645296",
+"title": "Lovable：What’s new in Lovable, featuring the people who built it!",
+"brand": "Lovable",
+"sec": 251,
+"now": "功能演示",
+"text": "What’s new in Lovable, featuring the people who built it!\n\n0:08 Grow your business\n0:54 Chat with Lovable\n1:34 WhatsApp connector\n2:48 More AI in your",
+"tags": [
+"真人出镜",
+"功能/版本更新"
+]
+},
+{
+"id": "launchlab-2118311445519815135",
+"title": "OpenArt：GPT Image 2.6 by @OpenAI is LIVE on OpenArt!",
+"brand": "OpenArt",
+"sec": 39,
+"now": "功能演示",
+"text": "GPT Image 2.6 by @OpenAI is LIVE on OpenArt!\n\nHere’s what’s new:\n→ GIF Generation: Turn prompts or images into animated GIFs.\n→ SVG Export: Create sca",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2118289869428380138",
+"title": "Tibo：this is the most successful launch video in Silicon Valley history",
+"brand": "Tibo",
+"sec": 258,
+"now": "产品发布片",
+"text": "this is the most successful launch video in Silicon Valley history\n\n18 years ago, the founder of Dropbox recorded his screen to make this demo\n\nit too",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118240263378465009",
+"title": "Motion：Introducing ChatGPT for Video Editing",
+"brand": "Motion",
+"sec": 27,
+"now": "产品发布片",
+"text": "Introducing ChatGPT for Video Editing\n\ngive one prompt and Motion edits the entire video.  \n\n-> drop in raw footage + prompt\n-> Motion edits everythin",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118198521677615552",
+"title": "Marco Pavone：Humanoid retargeting and inverse kinematics in microseconds, running entirely on CPU!",
+"brand": "Marco Pavone",
+"sec": 35,
+"now": "产品发布片",
+"text": "Humanoid retargeting and inverse kinematics in microseconds, running entirely on CPU!\n\nIntroducing frax.ik, a high-performance library for humanoid re",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118134446947971336",
+"title": "Yohei：GPU, CPU, file system...",
+"brand": "Yohei",
+"sec": 32,
+"now": "产品发布片",
+"text": "GPU, CPU, file system... I put BabyAGI in Qwen 👶\n\nmeet babyagi-inside: a bounded agent loop, compiled into the weights of Qwen3.5-2B. nothing runs out",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118134123533623424",
+"title": "Higgsfield AI 🧩：GPT Image 2.6 is LIVE on Higgsfield.",
+"brand": "Higgsfield AI 🧩",
+"sec": 70,
+"now": "功能演示",
+"text": "GPT Image 2.6 is LIVE on Higgsfield.\n\nUnlimited for 7 days for new users.\n\n> Turn any prompt or image into a GIF\n> Save references once and reuse them",
+"tags": []
+},
+{
+"id": "launchlab-2118127874926407952",
+"title": "fal：GPT Image 2.6 is now available on fal",
+"brand": "fal",
+"sec": 27,
+"now": "功能演示",
+"text": "GPT Image 2.6 is now available on fal\n\nMarkup editing: draw circles, arrows and notes on an image to guide the edit\nAnimated GIF output on both text-t",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118124944928432327",
+"title": "OpenAI：Images, upgraded—introducing ChatGPT Images 2.6.",
+"brand": "OpenAI",
+"sec": 35,
+"now": "产品发布片",
+"text": "Images, upgraded—introducing ChatGPT Images 2.6.\n\nNow with GIFs and reference images.\n\nPlus, two new models are coming to the API with 50% faster imag",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118124753340756055",
+"title": "OpenAI Developers：Today, we’re bringing GPT-Image-2.6 to Codex and the API.",
+"brand": "OpenAI Developers",
+"sec": 87,
+"now": "功能演示",
+"text": "Today, we’re bringing GPT-Image-2.6 to Codex and the API.\n\nImage-2.6 Flare and Sunburst, our two new API image models, generate images 50% faster than",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118112548205793551",
+"title": "Gaoyue Zhou：Introducing ID-WM: a hierarchical world model that decouples \"where to go\" from \"how to ge",
+"brand": "Gaoyue Zhou",
+"sec": 7,
+"now": "产品发布片",
+"text": "Introducing ID-WM: a hierarchical world model that decouples \"where to go\" from \"how to get there.\" Finally, we can plan over hundreds to thousands of",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118106060536103179",
+"title": "together.ai：Inference is entering a new era.",
+"brand": "together.ai",
+"sec": 14,
+"now": "产品发布片",
+"text": "Inference is entering a new era. Models ship weekly, traffic shapes shift daily, and hardware turns over every year. The era of Static Inference, tune",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118094857260658989",
+"title": "Jerry Liu：OCRia-1 is one of the only VLM OCR models that can uniformly parse any element (tables, ch",
+"brand": "Jerry Liu",
+"sec": 51,
+"now": "功能演示",
+"text": "OCRia-1 is one of the only VLM OCR models that can uniformly parse any element (tables, charts, images, equations, scans, forms) with a consistently h",
+"tags": []
+},
+{
+"id": "launchlab-2118094809982259397",
+"title": "Sameer Samat：Happy Movember to those who celebrate!",
+"brand": "Sameer Samat",
+"sec": 90,
+"now": "功能演示",
+"text": "Happy Movember to those who celebrate!\n\nHenry Cavill just built his first video game, Mustache Protocol, on a Googlebook. Episode 1 of the behind-the-",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2118087675605639496",
+"title": "Financial Datasets：Introducing as-reported financials data.",
+"brand": "Financial Datasets",
+"sec": 8,
+"now": "产品发布片",
+"text": "Introducing as-reported financials data.\n\nYour agent now gets every line item exactly as the company filed it.\n\nMarkets covered:\n• US\n• UK\n• France\n\nA",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118079242340814896",
+"title": "Jon Saad-Falcon：AI is using more and more of the world’s energy.",
+"brand": "Jon Saad-Falcon",
+"sec": 24,
+"now": "产品发布片",
+"text": "AI is using more and more of the world’s energy. But how much economic value are we getting from AI?\n\nWe’re introducing Joules-to-GDP (J2G), a framewo",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118068540704260170",
+"title": "Baseten：Introducing Baseten Grid: gateway, intelligent routing, and guardrails in one layer, so en",
+"brand": "Baseten",
+"sec": 68,
+"now": "产品发布片",
+"text": "Introducing Baseten Grid: gateway, intelligent routing, and guardrails in one layer, so enterprises get more done with their AI spend.\n\nGrid is a sing",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118062293124890974",
+"title": "Tavus：Introducing Connectors.",
+"brand": "Tavus",
+"sec": 60,
+"now": "产品发布片",
+"text": "Introducing Connectors. PALs now work in the tools you already use.\n\nConnect Slack, Gmail, Notion, Linear and twenty more in one click, or add your ow",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118059335930744999",
+"title": "Notion：New: Give all your agents one shared brain in Notion.",
+"brand": "Notion",
+"sec": 36,
+"now": "功能演示",
+"text": "New: Give all your agents one shared brain in Notion.\n\nNow, ChatGPT, Claude, Muse, and Bot can save what they learn to the same memory and use the sam",
+"tags": []
+},
+{
+"id": "launchlab-2118049924831187172",
+"title": "Applied Compute：Post-training a model usually takes a team of researchers running experiments for weeks.",
+"brand": "Applied Compute",
+"sec": 10,
+"now": "功能演示",
+"text": "Post-training a model usually takes a team of researchers running experiments for weeks. With Ari Autoresearch, now live on AC2, an agent can run that",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118041830390645042",
+"title": "Modal：Kimi K3.1 Pro from @Kimi_Moonshot is now available on Modal.",
+"brand": "Modal",
+"sec": 10,
+"now": "功能演示",
+"text": "Kimi K3.1 Pro from @Kimi_Moonshot is now available on Modal.\n\nA major post-training update to Kimi K3, with expanded reinforcement learning for strong",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118038974996373719",
+"title": "atomic.chat：Introducing Atomic Local AI Server ⚡",
+"brand": "atomic.chat",
+"sec": 40,
+"now": "产品发布片",
+"text": "Introducing Atomic Local AI Server ⚡\n\nChoose inference engine. Run local models. Connect your agents.\n\n• Multiple engines: llama.cpp, vLLM, SGLang, Te",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118031075419316255",
+"title": "Nebius：Day 0 Launch: Kimi K3.1 Pro is right now available on @nebiustf served from 🇺🇸",
+"brand": "Nebius",
+"sec": 18,
+"now": "产品发布片",
+"text": "Day 0 Launch: Kimi K3.1 Pro is right now available on @nebiustf served from 🇺🇸 \n\nK3.1 Pro delivers substantial improvements across coding, 3D creation",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2118030958519521674",
+"title": "Deepgram：Last week, we launched two LLMs at #DeepgramSpeak:",
+"brand": "Deepgram",
+"sec": 279,
+"now": "功能演示",
+"text": "Last week, we launched two LLMs at #DeepgramSpeak:\n\n→ Think-Live LLM, which manages the conversation in real time and decides when to listen, wait, or",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2118027058794148099",
+"title": "Google：Voice Remixing for Gemini 3.8 Flash TTS is now live in @GoogleAIStudio and the Gemini API.",
+"brand": "Google",
+"sec": 57,
+"now": "功能演示",
+"text": "Voice Remixing for Gemini 3.8 Flash TTS is now live in @GoogleAIStudio and the Gemini API.\n\nStart with a preset from our library of 2,000+ voices or a",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118025530314256844",
+"title": "KIRO (AWS)：Kiro CLI 3.0 is out.",
+"brand": "KIRO (AWS)",
+"sec": 62,
+"now": "功能演示",
+"text": "Kiro CLI 3.0 is out.\n\nClose your laptop while a cloud session keeps working. Review the spec before Kiro writes code. Hand bigger tasks to workflows.",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118025491131101581",
+"title": "Manos Koukoumidis：We're using AI agents to automate everything.",
+"brand": "Manos Koukoumidis",
+"sec": 210,
+"now": "产品发布片",
+"text": "We're using AI agents to automate everything. Except the engineering of AI agents themselves.\n\nThat seemed backwards to us.\n\nWhat if you could train y",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118024537812217962",
+"title": "Xenova：Real-time, local conversational AI is how we will democratize intelligence.",
+"brand": "Xenova",
+"sec": 102,
+"now": "功能演示",
+"text": "Real-time, local conversational AI is how we will democratize intelligence.\n\nWe just ported LFM3-Omni-2B by @LiquidAI to run fully offline on my iPhon",
+"tags": []
+},
+{
+"id": "launchlab-2118018937548059072",
+"title": "Perceptron AI：Today we’re releasing Perceptron Egocentric 1.0: The frontier for egocentric annotations, ",
+"brand": "Perceptron AI",
+"sec": 79,
+"now": "功能演示",
+"text": "Today we’re releasing Perceptron Egocentric 1.0: The frontier for egocentric annotations, now through a self-service API.\n• Fine-grained subtasks matc",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118012913793290414",
+"title": "ViggleAI：Introducing Viggle Remake.",
+"brand": "ViggleAI",
+"sec": 54,
+"now": "产品发布片",
+"text": "Introducing Viggle Remake.\n\nThe most powerful video transformation agent. And we’re releasing the weights today.\n\n→ recast every character in a scene,",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2118010388621000770",
+"title": "shawn：Agents can now control phones.",
+"brand": "shawn",
+"sec": 61,
+"now": "产品发布片",
+"text": "Agents can now control phones.\n\nIntroducing Phone Harness (YC F26)\n\nLet your agent use your personal phone, or its own iPhone/Android in the cloud\n\n>",
+"tags": [
+"真人出镜",
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2118003404903706723",
+"title": "Arushi Gandhi：Would you like to hang with our agent as it runs a trades biz?",
+"brand": "Arushi Gandhi",
+"sec": 25,
+"now": "功能演示",
+"text": "Would you like to hang with our agent as it runs a trades biz?\n\nToday we're releasing TradesBench! Answering after-hours calls is a starting point, bu",
+"tags": []
+},
+{
+"id": "launchlab-2117995294252011805",
+"title": "Runware：@Kling_ai  Kling VIDEO 4.0 Flash is live on Runware 🎬",
+"brand": "Runware",
+"sec": 35,
+"now": "功能演示",
+"text": "@Kling_ai  Kling VIDEO 4.0 Flash is live on Runware 🎬\n\nKling Video 4.0’s variant for rapid 720p video generation and prompt-based editing, with output",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117994395614249437",
+"title": "Morphic：The Morphic plugin is now available on ChatGPT.",
+"brand": "Morphic",
+"sec": 23,
+"now": "功能演示",
+"text": "The Morphic plugin is now available on ChatGPT.\n\nType @Morphic in any chat, or just ask, and create right inside ChatGPT, with everything saved to you",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117972769803755836",
+"title": "Mirelo：Audio-to-MIDI can now run inside your DAW.",
+"brand": "Mirelo",
+"sec": 76,
+"now": "功能演示",
+"text": "Audio-to-MIDI can now run inside your DAW.\n\nDrop in a track and get a MIDI file for every instrument.\n\nWhat you get:\n>Full mix to MIDI, no stems neede",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117942100365054178",
+"title": "Gecko Robotics：Speaking with @dan_murphy on CNBC, Gecko Robotics CEO @jakeloosy discusses the impact our ",
+"brand": "Gecko Robotics",
+"sec": 32,
+"now": "产品发布片",
+"text": "Speaking with @dan_murphy on CNBC, Gecko Robotics CEO @jakeloosy discusses the impact our newest robot, Raptor, will have on industry.\n\nUnveiled yeste",
+"tags": [
+"真人出镜"
+]
+},
+{
+"id": "launchlab-2117922643135627462",
+"title": "Paul Copplestone - e/postgres：we shipped Explorer + Notebooks in @supabase",
+"brand": "Paul Copplestone - e/postgres",
+"sec": 58,
+"now": "功能演示",
+"text": "we shipped Explorer + Notebooks in @supabase \n\nyou can ask the agent to build the notebook because nobody is handwriting SQL anymore https://t.co/f9av",
+"tags": []
+},
+{
+"id": "launchlab-2117919662662975900",
+"title": "CrowdStrike：CrowdStrike’s 2026 European Customer Impact Award winners are here!",
+"brand": "CrowdStrike",
+"sec": 10,
+"now": "产品发布片",
+"text": "CrowdStrike’s 2026 European Customer Impact Award winners are here!\n\nAnnounced today at Fal.Con Europe 2026, these awards recognize the customers and",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117913858815750165",
+"title": "CrowdStrike：Today we are launching the newest Falcon Cloud Security innovations to protect the infrast",
+"brand": "CrowdStrike",
+"sec": 15,
+"now": "产品发布片",
+"text": "Today we are launching the newest Falcon Cloud Security innovations to protect the infrastructure your AI runs on. ☁️ \n\nUnify software supply chain pr",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117912194977235354",
+"title": "CrowdStrike：Threat intelligence and agentic AI, now in your pocket.",
+"brand": "CrowdStrike",
+"sec": 15,
+"now": "产品发布片",
+"text": "Threat intelligence and agentic AI, now in your pocket. 📱\n\nIntroducing the new CrowdStrike mobile app for iOS and Android.\nGet expert-validated intel",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117911204811129145",
+"title": "CrowdStrike：The best defense is a good offense.",
+"brand": "CrowdStrike",
+"sec": 13,
+"now": "产品发布片",
+"text": "The best defense is a good offense. 🛡️\n\nIntroducing Agentic Adversary Emulation, an autonomous offensive security capability in early access.\n\nPowered",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117828617606439157",
+"title": "superwhisper：When you launch on every platform and someone immediately asks for Nintendo 3DS support...",
+"brand": "superwhisper",
+"sec": 10,
+"now": "产品发布片",
+"text": "When you launch on every platform and someone immediately asks for Nintendo 3DS support... https://t.co/8Bhw2akKgo",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117791439279079426",
+"title": "Mike Futia：We just shipped a Reddit research scraper inside ScaleBot.",
+"brand": "Mike Futia",
+"sec": 416,
+"now": "功能演示",
+"text": "We just shipped a Reddit research scraper inside ScaleBot. 🤯\n\nTell it to find new ad angles for your product using Reddit ...\n\nAnd it scrapes customer",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117780811370111255",
+"title": "Almond Robotics：Say Hello to Axol.",
+"brand": "Almond Robotics",
+"sec": 18,
+"now": "功能演示",
+"text": "Say Hello to Axol.\n\nNew improvements. Shipping Today. https://t.co/Io4PVQTS69",
+"tags": []
+},
+{
+"id": "launchlab-2117770020671410193",
+"title": "Aaron：Here is your first look at Selfie Sing, new in iOS 27.3, inside of Apple Music",
+"brand": "Aaron",
+"sec": 18,
+"now": "功能演示",
+"text": "Here is your first look at Selfie Sing, new in iOS 27.3, inside of Apple Music\n\nRecord a video selfie, adjusting vocals to make it yours, and share yo",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117738796091687245",
+"title": "Krea：the Krea 3 technical report is out.",
+"brand": "Krea",
+"sec": 12,
+"now": "功能演示",
+"text": "the Krea 3 technical report is out.\n\na deep dive on the data, architecture, and training techniques used to create Krea 3.\n\nlearn more 👇 https://t.co/",
+"tags": []
+},
+{
+"id": "launchlab-2117736935171227812",
+"title": "ComfyUI：Pruna P-H3-Image in now available in ComfyUI",
+"brand": "ComfyUI",
+"sec": 30,
+"now": "功能演示",
+"text": "Pruna P-H3-Image in now available in ComfyUI\n\nA distilled image model built using Minimax H3 with a 4B text encoder\n\nRun it local or on cloud ⬇️ https",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117720389946138837",
+"title": "AI/ML API：We killed $349/mo Semrush+Ahrefs💥",
+"brand": "AI/ML API",
+"sec": 53,
+"now": "产品发布片",
+"text": "We killed $349/mo Semrush+Ahrefs💥\n\nRun a SEO-optimized campaign in one prompt for just $0.61!\n\nWith https://t.co/ZeDlxufXNz your agent can:\n1. Analyze",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117715202296648145",
+"title": "Figma：Build out complex flows in Code Layers with the help of prototype noodles.",
+"brand": "Figma",
+"sec": 30,
+"now": "功能演示",
+"text": "Build out complex flows in Code Layers with the help of prototype noodles. Now available to everyone. https://t.co/j1L58VRjoL",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2117714010221297894",
+"title": "dale：Smarter models won’t save your agents.",
+"brand": "dale",
+"sec": 57,
+"now": "产品发布片",
+"text": "Smarter models won’t save your agents. \n\nThe world’s most ambitious minds all agree on one thing: the future runs on context.\n\nToday we’re announcing",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117711680679588171",
+"title": "donald：Introducing CandyBench: a new frontier eval in applied robotics",
+"brand": "donald",
+"sec": 116,
+"now": "产品发布片",
+"text": "Introducing CandyBench: a new frontier eval in applied robotics\n\nwe got 7 robots to give out 3057 halloween candies and graded them on performance\n\nhe",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117699180198342775",
+"title": "Figma：Code Layers is now available for everyone to try https://t.co/YwoEYJXRos",
+"brand": "Figma",
+"sec": 35,
+"now": "功能演示",
+"text": "Code Layers is now available for everyone to try https://t.co/YwoEYJXRos",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2117696344756252822",
+"title": "Nous Research：Thank you to everyone who traveled from across the world to NousCon 2026.",
+"brand": "Nous Research",
+"sec": 47,
+"now": "功能演示",
+"text": "Thank you to everyone who traveled from across the world to NousCon 2026. We loved spending time with the people who make the Hermes community great.",
+"tags": [
+"活动/预热/预约"
+]
+},
+{
+"id": "launchlab-2117693481082581481",
+"title": "Tavily：Tavily is now available on @Composio Instant.",
+"brand": "Tavily",
+"sec": 7,
+"now": "功能演示",
+"text": "Tavily is now available on @Composio Instant.\n\nGive your agents optimized and secure web access without another subscription, signup, or API key to ma",
+"tags": [
+"API/开发者/开源"
+]
+},
+{
+"id": "launchlab-2117692175689683235",
+"title": "Baseten：Inference, training, routing, governance, and sandboxes are the building blocks of every A",
+"brand": "Baseten",
+"sec": 188,
+"now": "产品发布片",
+"text": "Inference, training, routing, governance, and sandboxes are the building blocks of every AI product today.\n\nWe’ve learned a lot from our customers abo",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117691360878993914",
+"title": "wabi：Wabi is now available for Windows.",
+"brand": "wabi",
+"sec": 22,
+"now": "功能演示",
+"text": "Wabi is now available for Windows. \n\nWatch to the end for a cameo from an old friend 📎 https://t.co/TCxhyoEVBY",
+"tags": [
+"开放访问/平台上线"
+]
+},
+{
+"id": "launchlab-2117687724555788393",
+"title": "HyperFrames：HyperFrames just passed 700k monthly users",
+"brand": "HyperFrames",
+"sec": 31,
+"now": "产品发布片",
+"text": "HyperFrames just passed 700k monthly users\n\nso we're launching a standalone Discord for everyone making videos with our tools\n\ngive feedback on what w",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117687629651321285",
+"title": "OpenArt：Introducing Launch Videos in OpenArt!",
+"brand": "OpenArt",
+"sec": 46,
+"now": "产品发布片",
+"text": "Introducing Launch Videos in OpenArt!\n\nTurn your website, screenshots, pitch decks, and brand assets into a stunning product launch video, complete wi",
+"tags": [
+"真人出镜",
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117685789374947702",
+"title": "Fireworks AI：The future of AI is specialized intelligence with models tuned to your data, your domain a",
+"brand": "Fireworks AI",
+"sec": 16,
+"now": "产品发布片",
+"text": "The future of AI is specialized intelligence with models tuned to your data, your domain and your customers.\n\nToday, we're proud to launch live from F",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117680543928303985",
+"title": "Superhuman：New: Email Assistant by Superhuman Mail.",
+"brand": "Superhuman",
+"sec": 44,
+"now": "功能演示",
+"text": "New: Email Assistant by Superhuman Mail.\n\nThe magic of Superhuman, right in Gmail and Outlook.\n\nIt flags what needs a reply, drafts responses, resurfa",
+"tags": []
+},
+{
+"id": "launchlab-2117678788289114526",
+"title": "Motion：Today we’re launching After Effects export in Motion.",
+"brand": "Motion",
+"sec": 34,
+"now": "产品发布片",
+"text": "Today we’re launching After Effects export in Motion.\n\nJust click Export → After Effects. Every layer opens named and editable.\n\nNo more flat MP4s.\n\nC",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117677979639931095",
+"title": "BitRobot 🦾：At @ieeeiros last month, our Grand Challenges put 30+ academic teams to the test on open l",
+"brand": "BitRobot 🦾",
+"sec": 19,
+"now": "产品发布片",
+"text": "At @ieeeiros last month, our Grand Challenges put 30+ academic teams to the test on open locomanipulation, dexterity, and navigation benchmarks.\n\nTmrw",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117672190040555897",
+"title": "CrowdStrike：Day one of Fal.Con Europe is a wrap.",
+"brand": "CrowdStrike",
+"sec": 72,
+"now": "产品发布片",
+"text": "Day one of Fal.Con Europe is a wrap.\n\nMajor AI security announcements, new partnerships and a busy day across the Falcon Hub.\n\nHere's what you missed",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117671197337080069",
+"title": "Deepgram：Same Deepgram.",
+"brand": "Deepgram",
+"sec": 63,
+"now": "产品发布片",
+"text": "Same Deepgram. Only louder.\n\nSpeaking is the most natural way to communicate. But for years, technology has asked us to meet it halfway. \nType this. P",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117670658113155075",
+"title": "ClaudeDevs：October was a big month for Claude Code 🍁",
+"brand": "ClaudeDevs",
+"sec": 6,
+"now": "功能演示",
+"text": "October was a big month for Claude Code 🍁\n\nWe shipped mods, made the desktop app better at running lots of sessions side by side, gave you more insigh",
+"tags": []
+},
+{
+"id": "launchlab-2117665706355433963",
+"title": "Traversal：We raised $120M in Series B funding with a $1B valuation.",
+"brand": "Traversal",
+"sec": 6,
+"now": "其他",
+"text": "We raised $120M in Series B funding with a $1B valuation.\n\nTraversal's AI SRE is helping engineers at enterprises like Nubank, Harvey, PepsiCo, and Di",
+"tags": []
+},
+{
+"id": "launchlab-2117665089264455906",
+"title": "Recursion：Recursion Q3 Update: New REC-4881 Data from CGA-IGC, Partner Milestones, and Runway into 2",
+"brand": "Recursion",
+"sec": 71,
+"now": "产品发布片",
+"text": "Recursion Q3 Update: New REC-4881 Data from CGA-IGC, Partner Milestones, and Runway into 2029\n\nYesterday we reported our third quarter results, and th",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117663564487926043",
+"title": "Pruna AI：Today, we open-source P-H3-Image, an image generation and editing model built from MiniMax",
+"brand": "Pruna AI",
+"sec": 29,
+"now": "功能演示",
+"text": "Today, we open-source P-H3-Image, an image generation and editing model built from MiniMax-H3 by @MiniMax_AI. A SOTA video model, turned into an effic",
+"tags": [
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117663161390125558",
+"title": "Runware：@topazlabs Wonder 4 is live on Runware 📷​",
+"brand": "Runware",
+"sec": 23,
+"now": "功能演示",
+"text": "@topazlabs Wonder 4 is live on Runware 📷​\n\nTopaz Labs delivers denoising, deblurring, compression artifact removal, face recovery and upscaling in the",
+"tags": [
+"真人出镜",
+"模型/核心能力"
+]
+},
+{
+"id": "launchlab-2117663101340266829",
+"title": "Cerebras：On Big Chip Club, @MilksandMatcha talks with @cdngdev, the former @OpenAI robotics intern ",
+"brand": "Cerebras",
+"sec": 1573,
+"now": "产品发布片",
+"text": "On Big Chip Club, @MilksandMatcha talks with @cdngdev, the former @OpenAI robotics intern behind this summer’s viral Astra robot-painting demo.\n\nThey",
+"tags": [
+"真人出镜",
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117660361511870965",
+"title": "Firecrawl：Introducing free Election Records in Alexandria 🇺🇸",
+"brand": "Firecrawl",
+"sec": 18,
+"now": "产品发布片",
+"text": "Introducing free Election Records in Alexandria 🇺🇸\n\nAsk your agent about 470 House & Senate races:\n\n- Results as each state reports\n- Who funds each c",
+"tags": [
+"集成/生态连接"
+]
+},
+{
+"id": "launchlab-2117660128883487064",
+"title": "Ali Haghani：companies are defaulting to recording everything",
+"brand": "Ali Haghani",
+"sec": 69,
+"now": "功能演示",
+"text": "companies are defaulting to recording everything\n\nmost of what’s recorded isn’t shared\n\nwe shipped folders in Circleback to fix that https://t.co/wCp5",
+"tags": []
+},
+{
+"id": "launchlab-2117659365813698704",
+"title": "SambaNova：SambaNova SN50 chips are coming to @Supermicro  racks!",
+"brand": "SambaNova",
+"sec": 7,
+"now": "功能演示",
+"text": "SambaNova SN50 chips are coming to @Supermicro  racks!   \n\nSupermicro will build, sell and support disaggregated inference systems that pair NVIDIA GP",
+"tags": []
+},
+{
+"id": "launchlab-2117650509955838348",
+"title": "brryant：nobody is using web UIs anymore",
+"brand": "brryant",
+"sec": 19,
+"now": "产品发布片",
+"text": "nobody is using web UIs anymore\n\nintroducing the Ployee slack bot\n\n- cook up new pages for customer marketing, case studies, videos\n- AB test pages, c",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117649727835525382",
+"title": "Merge：Your agents are running around blind.",
+"brand": "Merge",
+"sec": 78,
+"now": "产品发布片",
+"text": "Your agents are running around blind.\n\nThey can't see your Slack, your Notion, or what your team decided this morning.\n\nAnd you're paying for every wr",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117644619588546817",
+"title": "Gecko Robotics：Introducing Raptor!",
+"brand": "Gecko Robotics",
+"sec": 37,
+"now": "产品发布片",
+"text": "Introducing Raptor! Our newest, next-gen robot unveiled for the first time at ADIPEC 2026.\n\nRaptor’s first deployment will be with @ADNOCGroup and is",
+"tags": [
+"新产品首发"
+]
+},
+{
+"id": "launchlab-2117641904175169763",
+"title": "LeRobot：G0.5 from Galaxea is now available in LeRobot!",
+"brand": "LeRobot",
+"sec": 26,
+"now": "功能演示",
+"text": "G0.5 from Galaxea is now available in LeRobot! 🤖\n\nG0.5 is a 2B vision-language-action model built on Qwen3.5.\nBefore each action chunkmit predicts:\n-",
+"tags": [
+"模型/核心能力"
+]
+}
+]

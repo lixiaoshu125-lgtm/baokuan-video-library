@@ -1,4 +1,4 @@
-# MV与创意短片：先看这些（共 155 条，2026-12-08 生成）
+# MV与创意短片：先看这些（共 156 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜AI 制作｜标签｜看点｜原片链接。要更多或换条件筛，用 mcp/server.py search（见 给AI用.md）。播放量是采集时的数，可能含广告投放。
 
@@ -47,6 +47,7 @@
 
 ## 没人挑过、播放最高的
 
+- `yt-official-bGQX8KGdNSo`｜Kelvyn Colt “BENZ | I Know” – Official Video｜Mercedes-Benz｜144秒｜2020-12-08｜300万播放｜AI:不确定｜官方频道｜（机器写的）Mercedes-Benz 官方 YouTube 频道近 600 条里播放第 5 高的短片（3,000,000 次）。播放高可能含广告投放，不等于自然爆款。｜https://www.youtube.com/watch?v=bGQX8KGdNSo
 - `opus55lab-2111212331267166257`｜Claudia x 跑车：Midjourney+Seedance 的 MV｜Antonio Sabatella｜159秒｜2026-10-16｜196万播放｜AI:全AI｜AI 生成影像、生成模型+代码、音乐同步、Opus 5.5｜作者半天与 Claude 合作，用 Midjourney 出图、BytePlus 视频模型出镜头，剪成 2 分半跑车 MV，196 万播放。（作者公开了做法：回复讲了先生成初版、手改镜头再修剪辑，用MCP加Midjour｜https://x.com/Anto_Sabatella/status/2111212331267166257
 - `opus55lab-2117711914318877146`｜本地 MiniMax H3 加 Suno 制作的完整同人 MV｜あずさ つぁん｜264秒｜2026-11-03｜154万播放｜AI:全AI｜AI 生成影像、生成模型+代码、音乐同步、Opus 5.5｜Claude Opus 5.5 做总调度，MiniMax H3 在本地 RTX 5090 出画面，Suno v6 做音乐的四分多钟 MV。｜https://x.com/AzusaTsang/status/2117711914318877146
 - `opus55lab-2107021822155985254`｜做欧洲人是什么感觉 自嘲歌曲 MV｜Moritz Kremb｜206秒｜2026-10-05｜116万播放｜AI:全AI｜AI 生成影像、生成模型+代码、多代理、音乐同步｜Opus 5.5 当总导演：自己调研、写词、用 Suno 作曲、调 Seedance 出画面，HyperFrames 合成 3 分半讽刺 MV，近 90 万播放。｜https://x.com/moritzkremb/status/2107021822155985254
@@ -66,4 +67,3 @@
 - `opus55lab-2104016022982590743`｜只给插画、全自动剪成的歌词 MV｜MiraMusic｜143秒｜2026-09-27｜22万播放｜AI:全AI｜AI 生成影像、生成模型+代码、音乐同步、Opus 5.5｜只给一组蓝色系插画，Opus 经 MCP 调 Seedance 2.5 和 H3 出镜头并自己剪成 143 秒 MV。｜https://x.com/MiraMusic_AI/status/2104016022982590743
 - `opus55lab-2102803889183736141`｜纯代码原创说唱单曲 MV｜A.J.｜191秒｜2026-09-23｜20万播放｜AI:全AI｜像素风、纯代码、音乐同步、Opus 5.5｜说唱单曲《No Samples》的画面和声音全由 Opus 写的 JavaScript 生成，歌词讲的就是它怎么做出来的。｜https://x.com/aj_dev_smith/status/2102803889183736141
 - `opus55lab-2103108967194833310`｜《Stroke of a Pen》货币史竖屏 MV｜Brad Mills 🔑⚡️｜203秒｜2026-09-24｜20万播放｜AI:全AI｜3D 渲染、纯代码、音乐同步、多代理｜Opus 5.5 读作者的比特币与货币史 wiki，用 ElevenLabs 出歌，多代理用代码做出 3 分 23 秒、约 75 镜头卡点竖屏 MV。（作者公开了做法：wiki输入，智能体分镜，卡点剪辑）｜https://x.com/bradmillscan/status/2103108967194833310
-- `opus55lab-2119638059738345936`｜AI 乐队歌词 MV《四天》253 秒 3 小时做成｜ロキ@低めの猫【Mistoria】｜253秒｜2026-11-09｜19万播放｜AI:全AI｜AI 生成影像、生成模型+代码、音乐同步、长提示词｜Loki 用 Claude Code 写提示词、Codex 批量出图，约 3 小时做出日语歌词 MV，只用周额度 1%。｜https://x.com/Loki__x/status/2119638059738345936

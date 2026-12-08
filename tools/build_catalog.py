@@ -110,6 +110,8 @@ def main():
             n_ok += 1
         report.append({"key": key, "name": src["name"], "url": src.get("url", ""), "读到": len(items), "收进": n_ok,
                        "和别的来源重复": n_dup, "链接失效": n_dead, "缺标题或链接": n_bad})
+    ovp = ROOT / "tools" / "kind_overrides.json"   # 模型按片名 / 文案重新分过的片种，见 reclass/说明.md
+    ov = json.loads(ovp.read_text(encoding="utf-8")) if ovp.exists() else {}
     used = set()
     for it in order:
         base = it.get("ext_id") or hashlib.md5(canon(it["url"]).encode()).hexdigest()[:10]
@@ -118,6 +120,11 @@ def main():
             i += "x"
         used.add(i)
         it["id"] = i
+        o = ov.get(i)
+        if o and o.get("kind") in KIND:
+            it["kind"], it["uses"] = o["kind"], USES[o["kind"]]
+            it["kind_conf"] = "中" if o.get("sure") else "低"
+            it["kind_by"] = "模型按片名和文案重新分的（没看片）"
         it["heat"], it["hot_score"] = heat_of(it)
         if not it.get("awards"):
             it.pop("awards", None)
