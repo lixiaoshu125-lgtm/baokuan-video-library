@@ -1,0 +1,1 @@
+{"version": "0.0.1", "configurations": [{"name": "baokuan-board", "runtimeExecutable": "python", "runtimeArgs": ["-I", "-X", "utf8", "tools/serve.py", "--no-open"], "port": 8772}]}

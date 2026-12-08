@@ -1,0 +1,2758 @@
+[
+{
+"title": "Runway：Most people have no idea Astra can now create complete AI videos without ever le",
+"url": "https://www.facebook.com/ads/library/?id=2547591879060004",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 49.5,
+"published": "2026-09-16",
+"stats": {
+"ad_rank": 1,
+"ad_total": 1215,
+"days_running": 57,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2547591879060004-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 1（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人对镜头讲新闻式开头 → 一个接一个成片闪现（主角是他本人的脸）→ 上下分屏演示插件搜索安装 → 输入框打提示词 → 导演椅比喻讲「继续改」→ 草图变成片收尾 → 评论 Runway 领链接",
+"region": "海外",
+"text": "Most people have no idea Astra can now create complete AI videos without ever leaving ChatGPT.\n\nIt works through a plugin called @runwayapp. Once you add it to ChatGPT, you can give Astra an entire video brief, including multiple shots, characters, locations, and specific creative direction.\n\nAstra plans everything out, Runway generates the video, and the finished result appears directly inside th",
+"ext_id": "2547591879060004",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"ChatGPT's newest model, Astra, can now create incredibly cinematic videos\"（ChatGPT 最新模型 Astra 现在能做出极具电影感的视频）。0–2 秒真人对镜头，屏幕下方字卡 \"GPT-6 Astra / ChatGPT's newest model\"；2–3 秒切到成片：男人挂在飞行中的军用运输机外壁上。",
+"卖点": "在 ChatGPT 里装一个 Runway 插件，就能在聊天里直接做出电影感视频、动画和广告，还能像导演一样接着改。",
+"录屏出现": "13–17 秒：ChatGPT 插件页，搜索框输入 run→runway，列表里出现 Runway 并有鼠标点击；18–23 秒：ChatGPT 输入框逐字打出 \"Use Runway to create a cinematic video using these 2 attached character references. Show the man racing through the desert of a vintage motorcycle...\"（提示词）；33–36 秒：对话里 Runway 生成进度条 4%→9%（标题 Create Dog Motorcycle Video）。另外 2–12 秒成片上叠着标着 \"ChatGPT Prompt\" 的提示词卡，一边出片一边逐字打字（卡片样式，不是真录屏，推断）。",
+"成片出现": "2–12 秒：三段成片（飞机外壁攀爬写实片、骑蓝龙的 3D 动画片、\"It's Better with AI\" 洗衣桶电视购物广告），主角都是讲者本人的脸；18–23 秒：沙漠里骑三轮边车摩托、边车里坐戴草帽的狗；29–32 秒：同一条摩托成片被改成插画风格；37–44 秒：铅笔草图逐笔画出，再变成写实夜景（UFO 光束、牛仔、汽车旅馆）。",
+"结尾": "口播 \"If you wanna try it yourself, comment Runway and I'll send you the link to get 50% off your first month\"（想自己试就评论 Runway，我把链接发你，首月半价）；45–49 秒屏幕字幕逐字跟读 \"TRY IT YOURSELF / COMMENT RUNWAY / YOU THE LINK / OFF YOUR FIRST\"；拼图里没看到结尾卡或按钮。",
+"出镜": "真人对镜头。讲者坐在桌前，近景到中景，背后是绿植墙和摆件，桌上有键盘；整屏出镜（0–2、13–17、45–49 秒），讲解中间 13–36 秒改成上下分屏：上面录屏或成片，下面是他的半身；成片里的主角用的是他本人的脸（提示词里写 @Image 1 作为人物参考）。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1119478787153999",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 6,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1119478787153999-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 6（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传产品图、输入 30 秒广告提示词 → 规划步骤（含自检重拍）→ 成片轮播（中间叠「Claude 规划，Runway 拍」字幕）→ 「把 Runway 加到 Claude」字幕收尾",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Uma foto do produto, uma descrição do comercial: o Claude planeja os planos, a Runway filma. Um comercial multiplano pronto, direto na conversa.",
+"ext_id": "1119478787153999",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–2 秒（无口播）：整屏面粉飞散、发面划刀的特写，中间大字「Runway no Claude Opus 5.5」（Runway 在 Claude Opus 5.5 里），顶部小字「A gente perguntou ao Claude... ...quão bom ele é dirigindo comerciais.」（我们问了 Claude……它导广告有多厉害）；第 2 秒就切到 Claude 输入框。",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用面包店（CRUMB 面粉袋）做例子，Claude 还自己检查成片并重拍了第 6 个镜头。",
+"录屏出现": "2–14 秒：Claude 对话界面（Good morning 首页，输入框里有 Runway 标签）。3–5 秒传入面粉袋产品图并打字；6–10 秒发出，Claude 显示「Pensando」步骤；10 秒出现 generate_video 结果预览小图。",
+"成片出现": "11–26 秒：8 个镜头的面包店广告（发面划刀、面包师在拱形烤炉前、出炉的面包、手按在面包上、切片、窗边面包片和 CRUMB 面粉袋）；27–28 秒黑底标志。",
+"结尾": "没有口播；25–26 秒屏幕字幕「Adicione a Runway ao Claude.」（把 Runway 加到 Claude 里），27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=1097842506138101",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-14",
+"stats": {
+"ad_rank": 7,
+"ad_total": 1215,
+"days_running": 60,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1097842506138101-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 7（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 里传产品图、输入印地语提示词 → 规划步骤 → 成片（叠「Astra 规划，Runway 拍」字幕）→ 「在 ChatGPT 里添加 Runway」字幕收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "1097842506138101",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无人声）：整屏摩卡壶底座、蓝色火焰、咖啡冒泡特写，中间大字「Runway in GPT-6 Astra」；第 2 秒切到 ChatGPT 输入框。",
+"卖点": "Runway 现在能在 GPT-6 Astra（ChatGPT）里用：给一张产品图加一句广告描述，Astra 规划分镜、Runway 拍，对话里直接出多镜头或一镜到底的成片。这条用摩卡壶（MOKA UNO）做例子，一整套煮咖啡广告。",
+"录屏出现": "2–10 秒：ChatGPT 界面（「What should we work on?」，模型「GPT-6 Astra Light」）。3–5 秒传摩卡壶图并打印地语提示词；6–10 秒发出，显示「Working」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：煮咖啡全过程（壶放上蓝火、倒水、加咖啡粉、咖啡在玻璃顶盖里涌出、倒进杯子、台面上的壶和杯）；27–28 秒黑底标志。",
+"结尾": "结尾 24–26 秒有一句英文口播「Mocha Uno. Every morning is a launch.」（Mocha Uno，每个早晨都是一次发射）；25–26 秒屏幕字幕「ChatGPT में Runway जोड़ें।」，27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。11–20 秒的「T-60 is nominal…」是语音识别结果，长度和画面对不上，是否真有这句不确定。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：O Claude agora gera vídeo sem você sair da conversa.",
+"url": "https://www.facebook.com/ads/library/?id=1113313897845731",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 52.8,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 9,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1113313897845731-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 9（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人拿小麦克风对镜头讲结论 → 自己的脸做成片开场（海盗、峡谷、水下）→ 上下分屏录 Claude 连接器添加过程 → 对话框提示词 → 一条成片连续改风格机位 → 画中画演示产品视频 → 评论 Runway 领指南",
+"region": "海外",
+"text": "O Claude agora gera vídeo sem você sair da conversa. Tudo graças à Runway.🔥\n\nConectei a Runway no Claude e fiz esse vídeo inteiro só pedindo no chat.\n\nLink na bio. Cupom MKTG50: 50% off no primeiro mês de qualquer plano pago.\n\nComenta RUNWAY que eu te mando um guia completo com o link e o cupom.\n\n#MadeWithRunway #ad @runwayapp",
+"ext_id": "1113313897845731",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"O Claude agora consegue gerar vídeos insanos usando IA\"（Claude 现在能用 AI 生成疯狂的视频）。0–1 秒真人手持小麦克风对镜头，头顶 Claude 标志；1–3 秒切成片：讲者在青绿色峡谷河面上自拍，字幕 \"vídeos insanos / usando IA,\"。",
+"卖点": "在 Claude 里把 Runway 连成连接器，直接对话就能生成视频，还能改风格、机位、台词和视频模型，Claude 和 ChatGPT 都能用，不用 API 密钥或代码。",
+"录屏出现": "11–15 秒：Claude 桌面端「个性化 → 连接器」页，点「添加」，弹窗里输入 Runway、粘贴链接，进入已连接的 Runway 页面列出工具清单（Generate Image、Edit Video 等）；20–21 秒：Claude 对话框输入提示词 \"Use o Runway e crie um vídeo meu coando de helicóptero jogando ovo no vulcão...\"；35–37 秒：Claude 对话里 \"Comercial UGC de 10 segundos no Runway\"，上传人物图和手环商品图，进度条 13%→68%；42–47 秒：Runway MCP 官方安装页（ChatGPT、Claude、Grok Bot、Cursor 四个标签切换）。",
+"成片出现": "1–10 秒：开头三段成片（峡谷河面自拍、海盗开炮、水下自拍），主角是讲者的脸；22–31 秒：同一条「直升机上往火山扔鸡蛋」成片，被改成冰川橙色冲锋衣（26 秒）、换机位拍直升机外观（27 秒）、鸡蛋爆炸成荷包蛋雨（29–31 秒）；38–41 秒：手腕上薄荷绿表带的产品特写视频；48–52 秒：结尾回放水下自拍和海盗开炮。",
+"结尾": "口播 \"Comenta o Runway que eu te mando o guia completo com o cupom de 50% off no seu primeiro mês\"（评论 Runway，我把完整指南和优惠码发你，首月半价）；字幕逐词跟读，每句下方叠白底 \"runway\" 标志；另在 23–25 秒口播 \"o link já tá na minha bio\"（链接在我的简介里）配字幕 \"Link na Bio\"。",
+"出镜": "真人对镜头。讲者近景，手持带防风毛套的小麦克风，背后浅绿色墙面；开头整屏，11–21、32–47 秒里「录屏时」用上下分屏（上录屏，下半身讲者）或画中画抠像（35–37 秒讲者抠出来叠在录屏右下）；其余多数时间整屏讲话。成片里的主角是他本人的脸。"
+}
+},
+{
+"title": "Runway：Runway is now in Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1809255610228800",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-25",
+"stats": {
+"ad_rank": 12,
+"ad_total": 1215,
+"days_running": 49,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1809255610228800-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 12（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传产品图、输入 30 秒广告提示词 → 规划步骤 → 成片轮播（叠「Claude plans it. Runway shoots it.」）→ 「Add Runway to Claude.」收尾",
+"region": "海外",
+"text": "Runway is now in Claude Opus 5.5. Drop in a product shot, describe the spot, and Claude plans the shots while Runway shoots them. A finished multi-shot commercial, right in the thread.",
+"ext_id": "1809255610228800",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无口播）：整屏烤好的吐司、男孩站在烤面包机前，中间大字「Runway in Claude Opus 5.5」；第 2 秒切到 Claude 输入框。",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用烤面包机（RISE）做例子，一个家庭七个早晨。",
+"录屏出现": "2–10 秒：Claude 对话界面（Good morning 首页，Runway 标签）。3–5 秒传烤面包机图并打字；6–10 秒发出，显示「Thinking」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：一家人的烤面包机广告（母子、雨天早晨男孩趴在台面、父亲调旋钮和弹出吐司、周日早餐桌、烤面包机特写）；27–28 秒黑底标志。",
+"结尾": "没有口播；25–26 秒屏幕字幕「Add Runway to Claude.」，27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1114081881328898",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 50.4,
+"published": "2026-10-22",
+"stats": {
+"ad_rank": 15,
+"ad_total": 1215,
+"days_running": 22,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1114081881328898-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 15（创作者口播：现在能在 AI 助手里直接出片）。拍法：上下分屏：真人对镜头 + 成片快闪开场 → 提示词卡配成片 → 分屏演示插件搜索安装与输入 → 同一条成片连续改镜头改风格 → 手绘草图变成片 → 字卡 + 优惠码引导点链接",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Describe the video you want in ChatGPT — a product ad, a cinematic shot, an animated cut — and Runway makes it, right in the thread. 50% off your first month with code ASTRARUNWAY50.",
+"ext_id": "1114081881328898",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"In ChatGPT's newest model, GPT-6 Astra can now create incredibly cinematic videos\"（在 ChatGPT 最新模型 GPT-6 Astra 里，现在能做出极具电影感的视频）。0–4 秒上下分屏：下半真人对镜头，上半快闪成片（机甲驾驶舱、冲浪大浪），黄白大字幕 \"CHATGPT'S NEWEST MODEL / GPT-6 ASTRA / CAN NOW\"。",
+"卖点": "在 ChatGPT 里装好 Runway 插件，用一句话描述就能出视频，并且接着聊天就能改镜头和风格，不需要剪辑技能。",
+"录屏出现": "15–19 秒：ChatGPT 侧栏点 Plugins → 插件页搜索 → Runway 插件页点击「Install plugin」；20–23 秒：ChatGPT 输入框逐字打 \"Runway make me...\"（带手机键盘）；32–35 秒：ChatGPT 对话里 Runway 进度条 4%→6%→15%（用户消息 \"Get in closer on that shot, now make it animated\"，状态 Animating→Rendering）。另有 4–11 秒成片下的 \"ChatGPT Prompt\" 提示词卡（卡片样式，推断）。",
+"成片出现": "4–7 秒：冲浪成片；7–12 秒：2D 动漫风驾驶巨型机甲；12–15 秒：厨师在厨房切千层面的广告片；23–31 秒：冲浪成片（先近景，再「make it animated」变成漫画脸，31 秒）；37–44 秒：餐巾纸上的汽车仓鼠手绘 → 红色小车仓鼠夜晚街景的 3D 成片。主角（冲浪、机甲、厨师）看起来都是讲者的脸。",
+"结尾": "口播 \"Tap the link below, 50% off your first month with code ASTRARUNWAY50\"（点下方链接，首月半价，优惠码 ASTRARUNWAY50）；44–49 秒整屏字卡 \"ADD RUNWAY TO CHATGPT / CODE ASTRARUNWAY50 / 50% off your first month\"，末帧黑底白字 runway 标志。",
+"出镜": "真人对镜头。讲者近景到中景，背后是书架、植物和黄色灯管；0–4、15–37 秒用上下分屏（上屏幕或成片，下真人半身），35–37 秒整屏近景，44–49 秒缩成居中的小竖框，周围是自身放大虚化的背景。成片里的主角是他本人的脸。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1030917556644974",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 52.2,
+"published": "2026-09-26",
+"stats": {
+"ad_rank": 18,
+"ad_total": 1215,
+"days_running": 47,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1030917556644974-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 18（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人整屏口播开场（带字幕）→ 提示词卡配三种风格成片 → 一条广告成片 → 分屏演示插件安装与输入 → 同一条成片推近、改动画 → 草图变成片 → 字卡 + 优惠码",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Describe the video you want in ChatGPT — a product ad, a cinematic shot, an animated cut — and Runway makes it, right in the thread. 50% off your first month with code ASTRARUNWAY50.",
+"ext_id": "1030917556644974",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Okay, ChatGPT just got a serious video upgrade. With Astra, it can now shoot full-on movie scenes\"（好，ChatGPT 刚获得一次严肃的视频升级，有了 Astra 它能拍整段电影场景）。画面：真人整屏对镜头，屏幕下方黄白大字幕 \"CHATGPT JUST GOT A SERIOUS VIDEO UPGRADE WITH / IT CAN NOW\"。",
+"卖点": "ChatGPT 里装个 Runway 插件，用一句话就能出电影场景、动画和广告，还能像导演一样接着改。",
+"录屏出现": "17–22 秒：ChatGPT 侧栏点 Plugins → 插件页 → Runway 插件页（含示例卡片）点 Install plugin；23–24 秒：ChatGPT 输入框 \"Runway|\"→\"Runway mak\"（带手机键盘）；35–37 秒：对话里 Runway 进度 4%→10%→21%（用户消息 \"Get in closer on that shot, now make it animated\"）。另外 5–10 秒成片下的 \"ChatGPT Prompt\" 提示词卡（卡片样式，推断）。",
+"成片出现": "5–9 秒：写实成片，男人站在飞驰货运火车车顶，镜头从沙漠峡谷航拍推近；9–11 秒：粘土定格动画宇航员；11–17 秒：黑色运动水壶（蓝青盖）广告片，男人站在水壶后讲话；25–34 秒：同一条火车顶成片先推近到脸（32 秒），再变成漫画风（33–34 秒）；39–41 秒手绘纸上的宇航猫火箭，42–46 秒变成 3D 宇航猫骑火箭飞过星空。成片主角看起来是讲者的脸。",
+"结尾": "口播 \"Links below. 50% off your first month with code ASTRARUNWAY50\"（链接在下方，首月半价，优惠码 ASTRARUNWAY50）；46–51 秒画面上方白胶囊 \"CODE ASTRARUNWAY50\" + 小字 \"Tap the link below\"，下方黄色大字逐词跟读；末帧黑底白字 runway 标志。",
+"出镜": "真人对镜头。讲者近景到中景，坐在桌前，桌边立着一支播客麦克风，背后书架和暖色灯；开头和结尾整屏，17–37 秒讲「怎么用」时用上下分屏（上录屏或成片，下真人），38 秒整屏近景。成片里是他本人的脸。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1397644889213834",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 51.1,
+"published": "2026-09-26",
+"stats": {
+"ad_rank": 22,
+"ad_total": 1215,
+"days_running": 47,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1397644889213834-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 22（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人整屏口播开场 → 提示词卡配三种风格成片 → 分屏演示插件安装与输入 → 直升机成片推近、改动画 → 手绘草图变成片 → 字卡 + 优惠码引导点链接",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Describe the video you want in ChatGPT — a product ad, a cinematic shot, an animated cut — and Runway makes it, right in the thread. 50% off your first month with code ASTRARUNWAY50.",
+"ext_id": "1397644889213834",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"ChatGPT's newest model, Astra, can now create incredibly cinematic videos\"（ChatGPT 最新模型 Astra 现在能做出极具电影感的视频）。画面：真人整屏对镜头，下方黄白字幕 \"CHATGPT'S NEWEST MODEL / ASTRA CAN NOW\"；3 秒切成片。",
+"卖点": "装一个 Runway 插件，在 ChatGPT 里用一句话描述就出视频，之后接着聊天改镜头、改风格，不用剪辑技能。",
+"录屏出现": "14–19 秒：ChatGPT 侧栏点 Projects→Plugins，插件页搜索，Runway 插件页点 Install plugin；20–22 秒：ChatGPT 输入框 \"Runway|\"→\"Runway make\"→\"Runway make me\"（带手机键盘）；32–35 秒：对话里 Runway 进度 4%→6%→11%→22%（用户消息 \"Get in closer on that shot, now make it animated\"，Animating→Rendering）。另有 3–10 秒成片下的 \"ChatGPT Prompt\" 提示词卡（卡片样式，推断）。",
+"成片出现": "3–7 秒：写实成片，霓虹夜城航拍推近到直升机敞开的门，男人抓着门对镜头说话；7–10 秒：3D 动画电影风，男人骑冰晶巨龙飞过雪山；10–14 秒：餐厅吧台上三罐橙色汽水的广告片；23–32 秒：直升机成片先推近到脸，31 秒变成漫画风；38–45 秒：手绘宇航猫 → 3D 宇航猫骑火箭。成片主角是讲者的脸（提示词写明 @image1 为人物参考，穿棕榈树 T 恤）。",
+"结尾": "口播 \"Tap the link below, 50% off your first month with code ASTRARUNWAY50\"（点下方链接，首月半价，优惠码 ASTRARUNWAY50）；45–50 秒顶部白胶囊 \"CODE ASTRARUNWAY50\" + 小字 \"Tap the link below\"，下方黄色字跟读 \"WITH CODE ASTRARUNWAY50\"；末帧黑底白字 runway 标志。",
+"出镜": "真人对镜头。讲者近景，淡蓝色棕榈树图案 T 恤，别着领夹麦，背景是浅粉灰色墙；开头和结尾整屏；14–36 秒讲「怎么用」时上下分屏（上录屏或成片，下真人半身）。成片主角是他本人的脸。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=2259409138249962",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 51.6,
+"published": "2026-10-22",
+"stats": {
+"ad_rank": 26,
+"ad_total": 1215,
+"days_running": 22,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2259409138249962-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 26（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人分屏口播 + 成片快闪开场 → 提示词卡配三种风格成片 → 分屏演示插件安装与输入 → 同一条成片推近、改动画 → 手绘涂鸦变成片 → 字卡 + 优惠码",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Describe the video you want in ChatGPT — a product ad, a cinematic shot, an animated cut — and Runway makes it, right in the thread. 50% off your first month with code ASTRARUNWAY50.",
+"ext_id": "2259409138249962",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"ChatGPT's newest model, GPT-6 Astra, can now create incredibly cinematic videos\"（ChatGPT 最新模型 GPT-6 Astra 现在能做出极具电影感的视频）。画面：下半真人对镜头，上半快闪成片（3D 动画火山、绿丝绒外套的男人、跳伞），黄白字幕 \"CHATGPT'S NEWEST MODEL / GPT-6 ASTRA CAN NOW\"。",
+"卖点": "ChatGPT 装上 Runway 插件后，用一句话就出视频，还能边聊边改镜头和风格，不用剪辑技能。",
+"录屏出现": "15–19 秒：ChatGPT 侧栏点 Scheduled/Plugins，插件页搜索，Runway 插件页点 Install plugin；20–22 秒：ChatGPT 输入框 \"Runway|\"→\"Runway make m\"（带手机键盘）；33–35 秒：对话里 Runway 进度 5%→11%→22%（用户消息 \"Get in closer on that shot, now make it animated\"）。另有 4–10 秒成片下的 \"ChatGPT Prompt\" 提示词卡（卡片样式，推断）。",
+"成片出现": "3–7 秒：写实成片，男人戴护目镜、张开双臂自由落体，日出云海，镜头从上方俯冲推近；7–10 秒：皮克斯式 3D 动画，男人踩发光滑板冲下喷发火山；10–15 秒：绿丝绒外套男人在沙发上拿香水瓶的广告片（旁边有白猫）；23–32 秒：跳伞成片先近景再改成漫画风（31–32 秒）；38–45 秒：手绘戴王冠的猫 → 红色宝座上戴金冠的毛猫 3D 成片。成片主角是讲者的脸。",
+"结尾": "口播 \"Tap the link below, 50% off your first month, with code ASTRARUNWAY50\"（点下方链接，首月半价，优惠码 ASTRARUNWAY50）；45–50 秒字卡 \"ADD RUNWAY TO CHATGPT / CODE ASTRARUNWAY50 / 50% off your first month\"；末帧黑底白字 runway 标志。",
+"出镜": "真人对镜头。讲者近景到中景，橙棕色毛衣，浅灰粉色背景；开头和结尾用上下分屏或居中小竖框，15–37 秒讲「怎么用」时上下分屏（上录屏或成片，下真人半身），36–38 秒整屏近景。成片里是他本人的脸。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1474383231223795",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 37,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1474383231223795-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 37（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传辣酱图、输入「冷面喜剧」提示词 → 规划步骤 → 成片（男人面不改色、厨房出事、消防员灭火、一句台词）→ 「把 Runway 加到 Claude」字幕收尾",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Descreva a piada, diga o produto: o Claude escreve as cenas, a Runway filma, tudo com a maior seriedade. Um comercial de humor pronto, direto na conversa.",
+"ext_id": "1474383231223795",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒：整屏俯拍一个男人往鸡蛋上滴辣酱、读报纸，下一秒消防员站在门口；中间大字「Runway no Claude Opus 5.5」。第 2 秒切到 Claude 输入框。（无字幕以外的口播）",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用辣酱（FURNACE）做例子，做成冷面幽默的喜剧广告。",
+"录屏出现": "2–10 秒：Claude 对话界面。3–5 秒传辣酱瓶图并打字；6–10 秒发出，显示「Pensando」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：男人吃饭、厨房异常、消防员进门灭火、男人对镜头说话、辣酱瓶特写；27–28 秒黑底标志。",
+"结尾": "没有口播引导；25–26 秒屏幕字幕「Adicione a Runway ao Claude.」，27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=3078198799299818",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 39,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/3078198799299818-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 39（官方宣告 / 品牌自制：其他用例成片）。拍法：成片开场钩子 → ChatGPT 输入框打提示词并上传角色图 → Astra 规划与 Runway 出片过程 → 角色故事成片 → 字幕「把 Runway 加到 ChatGPT」+ 标志",
+"region": "海外",
+"text": "A Runway chegou ao GPT-6 Astra. Uma ficha de personagem e uma história bastam. O mesmo elenco em cada plano, uma história animada inteira, gerada direto no chat.",
+"ext_id": "3078198799299818",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：定格玩偶风格的番茄医护兵在海滩防御桩旁，字幕「Runway in GPT-6 Astra」（Runway 接入 GPT-6 Astra），2–3 秒切到 ChatGPT 输入框。",
+"卖点": "在 ChatGPT 里加上 Runway，给一张角色设定图加一段故事，就能直接在聊天里生成角色一致的整段动画（字幕「A Astra planeja. A Runway filma.」：Astra 负责规划，Runway 负责拍）。",
+"录屏出现": "2–10 秒：GPT-6 Astra 对话框，输入葡萄牙语提示词（把我的医生番茄变成战争片一幕：困在海滩、冲向碉堡、铁栅栏、旁边是大蒜小兵吃午饭；其余排成同风格，每个角色保持一致），上传角色图；Astra 依次显示读取角色设定、画出排成一列的角色、规划 8 个镜头、调用 Runway generate_video（8 个镜头一镜到底）、渲染，最后给出预览。",
+"成片出现": "0–2 秒：开场成片（番茄兵在海滩）；11–26 秒：成片多个镜头（士兵跳上水泥面、俯拍铁栅栏、番茄兵惊恐特写、大蒜兵给香肠罐头淋番茄酱）。",
+"结尾": "没有口播；字幕「Adicione a Runway ao ChatGPT.」（把 Runway 加到 ChatGPT），25–26 秒；27–28 秒黑底 runway 标志。",
+"出镜": "无人出镜（只有定格动画风格的玩偶角色，加少量角色配音）。录屏部分是浮在虚化成片画面上的 ChatGPT 窗口，竖屏整屏。"
+}
+},
+{
+"title": "OpenArt：One prompt = one full Short.",
+"url": "https://www.facebook.com/ads/library/?id=1891767985317278",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "OpenArt",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 67.4,
+"published": "2026-10-26",
+"stats": {
+"ad_rank": 30,
+"ad_total": 805,
+"days_running": 18,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1891767985317278-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "OpenArt 805 条在投广告里排第 30（创作者口播：某一类视频的具体做法）。拍法：先放一条完整的 AI 动画成片当钩子（前 30 秒不讲话）→ 真人对镜头点出 1.11 亿播放和收入 → 手持拍屏幕演示 ChatGPT 写脚本、OpenArt Explainer 模板粘贴生成 → 成片展示 → 评论 AI 领指南",
+"region": "海外",
+"text": "One prompt = one full Short. I make these faceless animations in OpenArt — here's how.",
+"ext_id": "1891767985317278",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕，没有口播也没有字幕。0–3 秒是 3D 动画风短剧：橘猫面前的肉泥碗上被放了一片白色药片，女主用勺子往碗里添肉泥，猫转头看她；3 秒起猫脸怼近镜头、女主在后面偷看。",
+"卖点": "一个 AI 动画猫咪短剧被 1.11 亿人看过、产生了可观收入（画面显示 111M 观看和预估收入）；用 ChatGPT 写儿歌脚本再丢进 OpenArt Director 的 Explainer 模板，就能做出同类无脸动画 Shorts。",
+"录屏出现": "37–47 秒：对着笔记本屏幕手持拍摄（不是纯录屏，屏幕前有紫色笔），ChatGPT 左侧栏 Plugins、对话 \"Viral Nursery Rhyme Ideas\"，输入 \"give me ideas for a viral nursery rhyme for youtube shorts\"，表格列出三个儿歌点子，再输入 \"give me a scene by scene breakdown for a one minute long video\"，回复场景表；47–50 秒：Chrome 地址栏输入 openart.ai/direct；51–53 秒：OpenArt 的 Quick Starts 页，点 Explainer；55–57 秒：Explainer 页 \"What do you want to explain?\" 文本框里粘贴 ChatGPT 的回答；58–59 秒：OpenArt Director 会话页提示 \"We'll let you know when it's done\"（生成中）。",
+"成片出现": "0–29 秒：完整的 AI 动画猫咪短剧（女主想让橘猫吃药，药藏肉泥、捣碎进饮水机都失败，最后藏进寿司里，26 秒弹出 \"GOTCHA!\" 字样，猫露出吃惊表情），是这条广告的展示成品；60–61 秒：OpenArt 里生成好的儿歌视频（黄色巴士载着小动物、气球），字幕 \"we have a video ready to be monetized\"。",
+"结尾": "口播 \"You want a full step-by-step guide on exactly how to do that? Comment AI and I'll send it over for free\"（想要完整步骤指南就评论 AI，我免费发你）；64–66 秒黑底黄字卡 \"Comment “AI” For a FREE guide\"。",
+"出镜": "真人对镜头。女讲者在卧室，30–36 秒整屏近景，戴黑 T 恤，手拿带毛套的小话筒，吊扇和绿色墙面在背景，叠 \"111M\" 观看数和 预估收入截图；62–66 秒整屏近景，换了浅蓝 T 恤、墨镜架在头上（疑为同一人换装，推断）；中间 37–61 秒无人出镜，镜头对着屏幕。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=2036840844385119",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-21",
+"stats": {
+"ad_rank": 48,
+"ad_total": 1215,
+"days_running": 53,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2036840844385119-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 48（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 里传产品图、输入印地语荒诞提示词 → 规划步骤 → 成片 → 「在 ChatGPT 里添加 Runway」字幕收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "2036840844385119",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无人声）：整屏割草机轮胎碾过花椰菜、飞溅的花椰菜碎，中间大字「Runway in GPT-6 Astra」；第 2 秒切到 ChatGPT 输入框。",
+"卖点": "Runway 现在能在 GPT-6 Astra（ChatGPT）里用：给一张产品图加一句广告描述，Astra 规划分镜、Runway 拍，对话里直接出多镜头或一镜到底的成片。这条用割草机做例子，一个男人在漂浮在天空里的巨型花椰菜上割草的荒诞广告。",
+"录屏出现": "2–10 秒：ChatGPT 界面。3–5 秒传割草机图并打印地语提示词；6–10 秒发出，显示「Working」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：巨型花椰菜上割草（山壁般的花椰菜、俯拍割草机、轮胎、飞溅的碎屑、割草机正面、男人背影、拉远看到整颗漂浮的花椰菜）；27–28 秒黑底标志。",
+"结尾": "没有口播引导；25–26 秒屏幕字幕「ChatGPT में Runway जोड़ें।」（在 ChatGPT 里添加 Runway），27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：Peça ao seu dot à noite, acorde com o anúncio.",
+"url": "https://www.facebook.com/ads/library/?id=3588855004597133",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 5.0,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 50,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/3588855004597133-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 50（官方宣告：一张产品图出整条广告片）。拍法：一张 3D 卡通静帧加一句标题和合作标志，没有录屏，没有口播（素材目录里没有 asr.json，画面里也没有字幕以外的话）",
+"region": "海外",
+"text": "Peça ao seu dot à noite, acorde com o anúncio. A Runway chegou ao OpenAI Dots: adicione a Runway ao ChatGPT e seu dot já pode usar.",
+"ext_id": "3588855004597133",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–3 秒（无人声）：整屏静态 3D 夜景，紫色圆团角色裹着毯子、白色小圆团坐在笔记本前，笔记本屏幕上是一格格视频缩略图；顶部大字「Peça ao seu dot à noite. Acorde com o anúncio.」（晚上交给你的 dot，醒来就有广告）。",
+"卖点": "Runway 现在能接进 OpenAI dots（ChatGPT）：晚上把广告任务交给 dot，早上起来广告已经做好。",
+"录屏出现": "无（笔记本屏幕里只是一格格缩略图，看不清具体内容）",
+"成片出现": "0–4 秒：笔记本屏幕里一排排视频缩略图（看不清内容，推断是 dot 做好的广告成片）。",
+"结尾": "没有口播；画面下方一直有「OpenAI dots × Runway」标志和小字「Adicione a Runway ao ChatGPT.」（把 Runway 加到 ChatGPT），没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：整条是 3D 卡通场景，角色是紫色和白色的圆团（dots），没有真人，也没有数字人讲话。"
+}
+},
+{
+"title": "Runway：Com o Runway MCP você conecta o Runway direto no ChatGPT e gera vídeos profissio",
+"url": "https://www.facebook.com/ads/library/?id=1816583496148639",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 43.7,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 55,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1816583496148639-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 55（创作者口播：某一类视频的具体做法）。拍法：拿一张房子照片喂给 ChatGPT → 读出提示词当开场 → 上下分屏边出「女主播带看房」成片边讲 → 再要三个变体 → 动效图加插件搜索录屏讲怎么连 → 评论 IA 领链接",
+"region": "海外",
+"text": "Com o Runway MCP você conecta o Runway direto no ChatGPT e gera vídeos profissionais sem precisar acessar várias plataformas.\n\nQuer testar o Runway MCP? Comenta “IA” que eu te envio.\n\n#MadeWithRunway",
+"ext_id": "1816583496148639",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Chat, crie um vídeo realista de uma mulher apresentando essa casa.\"（ChatGPT，做一条真实感的视频：一个女人介绍这栋房子）。0–2 秒上下分屏：上半是 ChatGPT 输入框，附着一张别墅图，逐字打出这句提示词（模型 GPT-6 Astra），下半真人低头看笔记本电脑；3 秒上半切成片：女人在别墅门前。",
+"卖点": "把房子照片丢进 ChatGPT，一句话就能出「女主播带看房」的真人感视频，还能再要三个不同版本做房产广告；连接方法是在 ChatGPT 里装 Runway 插件（MCP）。",
+"录屏出现": "0–3 秒：ChatGPT 输入框附别墅图，逐字打 \"Runway Chat, crie um vídeo realista de uma mulher apresentando essa casa\"；17–19 秒：同一对话里出现成片缩略图，输入框打 \"Consegue criar 3 variações diferentes para esse anúncio\"；27–28 秒：动效图 ChatGPT —MCP— Runway，「Conectando…」变「Conectado」（动效卡片，推断）；29–35 秒：ChatGPT 侧栏点 Plugins，搜索框输入 runw，列表里 Runway（AI image and video generation）被点击。",
+"成片出现": "3–16 秒：女人带看别墅的成片（门前、推开木门、客厅、厨房岛台、楼梯扶手和吊灯细节、客厅里站定对镜头）；20–23 秒：三条竖版变体（三个不同的女人，在同一栋房子门前）。",
+"结尾": "口播 \"Então, se você quiser receber o link para acessar o Runway, é só comentar aí que eu vou te enviar\"（想要 Runway 的链接，评论一下我发给你）；42–43 秒屏幕大字 \"Comenta “IA”\"（评论 IA）。",
+"出镜": "真人对镜头。讲者近景，黑 T 恤，面前摆开着的笔记本电脑，背景蓝色窗影；0–23 秒上下分屏（上屏幕或成片，下半真人低头看电脑），24–26 秒整屏近景，27–28 秒上下分屏，29–35 秒整屏录屏（无人），36–43 秒整屏近景，眼睛看镜头。"
+}
+},
+{
+"title": "Runway：Comment “Runway” and I’ll send you the link for 50% off any plan for 1 month wit",
+"url": "https://www.facebook.com/ads/library/?id=2887753214941229",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 42.9,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 63,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2887753214941229-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 63（创作者口播：某一类视频的具体做法）。拍法：实拍车 + 手机拍两张照 → 第一人称手势操作悬浮 ChatGPT 窗口（接 Runway、要求换雾林、出 9 角度、再做推镜）→ AE 后期 → 成片混剪 → 圆形头像框口播收尾，评论 Runway 领优惠码和指南",
+"region": "海外",
+"text": "Comment “Runway” and I’ll send you the link for 50% off any plan for 1 month with code ASTRA50 + full guide 👇\n\nThis time I challenge myself create full clips of the car in another location using ChatGPT Astra connected to @runwayapp , just by simple chatting with it\n\n#360media #MadeWithRunway #ai",
+"ext_id": "2887753214941229",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕（0–3 秒没有人声）。0–1 秒实拍停车场里一辆深灰宝马 M3，橙色大字 \"RANDOM CAR EDIT with 2 photos\"（只用两张照片做随机改车）；2–3 秒第一人称手持手机拍这辆车，3 秒两张照片从屏幕里飞出。",
+"卖点": "拿手机拍两张车照，在 ChatGPT 里接上 Runway，就能把这辆车换到雾林场景、出九个角度的图，再各自生成推镜视频，最后做成一条车改大片。",
+"录屏出现": "6–8 秒：悬浮在桌面上的 ChatGPT 窗口，Plugins 里 Runway（AI image, video & audio tools）被手指点中；7–8 秒：输入框附两张照片，虚拟键盘打字；8 秒：提示词 \"Place this car with all its details in a foggy forest. Cinematic anamorphic look, realistic, 9:16. Then give me 9 different angles of it — the car never moves\"（把这辆车放进雾林，电影宽银幕质感，再给 9 个不同角度，车不动）；10–12 秒：追加 \"Make it more foggy and delete the road and match the front lights as on reference image...\"（更雾、去掉路、前灯对齐参考图）；14–15 秒：再打 \"Now generate a push-in movement for ea[ch]\"（给每张生成推进镜头，字尾被截）。这些窗口是悬浮在桌面上的空中界面，像合成效果，不是真录屏（推断）。",
+"成片出现": "9–13 秒：雾林里宝马车头静态图；14–16 秒：九个角度的小图叠起、展开成宫格（16 秒能看清六格）；21–31 秒：雾林里车的成片——正面推进、车尾灯拖影、侧视镜特写、尾部、大灯特写、俯拍、高速虚化冲向镜头。",
+"结尾": "口播 \"comment Runway and I will send you the link for 50% off any paid plan on your first month with ASTRA50 and the full guide from this video\"（评论 Runway，我把链接发你，首月任意付费套餐半价，优惠码 ASTRA50，再加这条视频的完整指南）；35–42 秒屏幕大字 \"comment “RUNWAY”\"，后面依次叠 \"-50% off any paid plan\"、\"for first month ASTRA50\"、\"+ full guilde\"（原字幕拼写如此）。",
+"出镜": "前 31 秒无人出镜、没有人声，全程是第一人称的手部操作（拍车、点悬浮窗、打字、挥手）；32–42 秒才有人对镜头讲话：真人上半身放在圆形头像框里，橙色背景，圆框居中叠在虚化变暗的成片上，下面是字幕卡。"
+}
+},
+{
+"title": "Runway：Turn Claude into a Full AI Video Studio",
+"url": "https://www.facebook.com/ads/library/?id=1104362815340148",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 42.7,
+"published": "2026-09-29",
+"stats": {
+"ad_rank": 67,
+"ad_total": 1215,
+"days_running": 45,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1104362815340148-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 67（创作者口播：某一类视频的具体做法）。拍法：真人对镜头开场 → 整屏成片快闪（风景、动效、3D 动画）→ 录屏打提示词出一条走路成片 → 再要求改成骑马 → 录屏演示加连接器（设置→连接器→自定义→贴地址→授权）→ 真人收尾，评论 Runway 领半价链接",
+"region": "海外",
+"text": "Turn Claude into a Full AI Video Studio\n\nComment “RUNWAY” for 50% off 📩\n\n#madewithrunway #ad",
+"ext_id": "1104362815340148",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"You can now turn Claude into a full AI video studio\"（你现在能把 Claude 变成完整的 AI 视频工作室）。0–1 秒真人对镜头挥手，1–3 秒切成片：雾里草地上一个背影，白底黑字幕逐词跟读 \"You can now / into a full / AI video studio\"。",
+"卖点": "在 Claude 里加一个 Runway 连接器（只贴一行地址、登录 Runway 账号，不需要 API 密钥），就能在对话里出视频、改风格、换模型，不用再在各个工具之间切换。",
+"录屏出现": "9–10 秒：Claude 首页输入框，提示词 \"use runway and create a video of man walking through meadows , include multiple shots , 9:16 ratio\"（用 Runway 做一条男人走过草地的视频，多镜头，9:16）；10–11 秒：生成中 47%；16–17 秒：对话里出现成片，输入框打 \"Create a video of the same man riding a white horse in the same meadows location , single shot\"（同一个男人在同一片草地骑白马，单镜头）；26–27 秒：Claude 设置页，框出 Customize 下的 Skills / Connectors / Plugins；28 秒：Connectors 页点 Add → Add custom connector；29 秒：弹窗填名称 Runway，MCP server URL 栏；30 秒：Runway 页面显示 mcp.runwayml.com/mcp、\"You're not connected to Runway yet.\" 和 Connect 按钮；31–32 秒：Runway MCP 授权页，点 Allow access。",
+"成片出现": "1–7 秒：四段成片（雾里草地背影、瀑布与鹿、大头针地图动效、3D 小老虎招手）；11–15 秒：傍晚草地男人走路（背影、脚步、侧面）；18–23 秒：同一个男人骑白马的成片。",
+"结尾": "口播 \"If you comment Runway, I'll send you a link to get you 50% off for an entire month\"（评论 Runway，我把链接发你，整整一个月半价）；37–42 秒屏幕顶部大字 \"“Runway”\"，底部字幕跟读；没有结尾卡或按钮。",
+"出镜": "真人对镜头。讲者近景到中景，黑色连帽衫，别领夹麦，背后是挂满海报的紫色墙和绿植，暖色灯光；开头、7–8、15 秒、23、25、33–42 秒整屏，其余时间是整屏成片或整屏录屏（没有分屏）。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=2182799865979144",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-21",
+"stats": {
+"ad_rank": 69,
+"ad_total": 1215,
+"days_running": 53,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2182799865979144-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 69（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 里传产品图、输入印地语「一镜到底无人机」提示词 → 规划步骤 → 成片 → 「在 ChatGPT 里添加 Runway」字幕收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "2182799865979144",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无人声）：整屏航拍白色敞篷跑车沿海岸公路行驶，中间大字「Runway in GPT-6 Astra」；第 2 秒切到 ChatGPT 输入框。",
+"卖点": "Runway 现在能在 GPT-6 Astra（ChatGPT）里用：给一张产品图加一句广告描述，Astra 规划分镜、Runway 拍，对话里直接出多镜头或一镜到底的成片。这条用白色敞篷跑车做例子，要求一镜到底的无人机跟拍。",
+"录屏出现": "2–10 秒：ChatGPT 界面。3–5 秒传跑车图并打印地语提示词；6–10 秒发出，显示「Working」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：一镜到底风格的跑车广告（航拍、前脸、车轮、侧面、尾部、驾驶座上的男人、海边村庄道路）；27–28 秒黑底标志。",
+"结尾": "没有口播引导；25–26 秒屏幕字幕「ChatGPT में Runway जोड़ें।」（在 ChatGPT 里添加 Runway），27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "InVideo：Launching: Claude Motion + Invideo.",
+"url": "https://www.facebook.com/ads/library/?id=2170625820220408",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "InVideo",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 55.6,
+"published": "2026-10-12",
+"stats": {
+"ad_rank": 2,
+"ad_total": 34,
+"days_running": 31,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2170625820220408-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "InVideo 34 条在投广告里排第 2（官方宣告 / 品牌自制：其他用例成片）。拍法：Claude Motion 输入框打需求 → 动态图形宣传片（词语气泡 → 专家智能体 → 250+ 模型 → 编辑器 → MCP → 企业版 → 客户标志）→ 「别再来回切工具」+ 网址",
+"region": "海外",
+"text": "Launching: Claude Motion + Invideo. Comment ‘INVIDEO’ for access.\n\nWe created this entire promo for invideo’s creative suite using Claude Motion + Invideo MCP.\nClaude Motion helped generate the motion graphics (even UI related overlay work) and with the Invideo MCP we generated images and the underlying clips, and laid out the flow on the invideo editor.\n\nThis obviously wasn’t a “one prompt” outpu",
+"ext_id": "2170625820220408",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕、口播：Claude Motion + invideo MCP 标志；口播从 0.8 秒起「Great video takes a whole crew」（好视频需要整个剧组），画面 2–3 秒切到 Claude Motion 输入框。",
+"卖点": "用 Claude Motion 加 invideo MCP 做出了 invideo 创意套件的整条宣传片，可以直接在 invideo 编辑器里排版；宣传 invideo 创意套件（一群专家智能体协作、250+ AI 模型、企业版）。",
+"录屏出现": "2–7 秒：Claude Motion 对话框输入「Create a brand film for invideo using invideo MCP for AI generations.」，回复「Here's your brand film, made with invideo MCP.」附视频预览；25–33 秒：invideo editor 编辑器界面，智能体（Agent Two）在时间轴上排基础剪辑、配乐 150 BPM、转场「WHIP」、特效「GOLDEN GRADE」。",
+"成片出现": "7–10 秒：成片开头动画（词语气泡「Great video takes a whole…」）；11–55 秒：整段宣传片（Meet invideo creative suite、Expert Agents、250+ models、MCP、for Enterprise、Don't juggle tools）。",
+"结尾": "口播「Don't juggle tools. Use invideo creative suite.」（别再来回切工具，用 invideo 创意套件）；画面字幕「Use invideo creative suite.」和 invideo.io，54–55 秒；广告文案里写「Comment 'INVIDEO' for access」。",
+"出镜": "无人出镜（只有画外音，动态图形片）。"
+}
+},
+{
+"title": "Artlist：No need to break your creative flow; stay in your editor and generate with Artli",
+"url": "https://www.facebook.com/ads/library/?id=1447122307527962",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Artlist",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.3,
+"published": "2026-10-06",
+"stats": {
+"ad_rank": 32,
+"ad_total": 516,
+"days_running": 37,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-0a8eeda9dfba31039af259a7-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Artlist 516 条在投广告里排第 32（官方宣告 / 品牌自制：其他用例成片）。拍法：AI 角色剧情对话钩子 → Premiere 插件界面 → 时间轴功能字幕 → 龙喷火成片 → 笑点 → 「Go to Artlist」+ 按钮",
+"region": "海外",
+"text": "No need to break your creative flow; stay in your editor and generate with Artlist AI- everything your cut needs.",
+"ext_id": "1447122307527962",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 “Hey, don't leave the timeline.”（嘿，别离开时间轴）；画面是戴帽衫的男人牵着小孩走过霍比特风山坡村庄，字幕同句。",
+"卖点": "Artlist 插件装进 Premiere Pro，不用离开时间轴就能生成图像、视频、配音和音乐，还能放大、编辑、改比例。",
+"录屏出现": "7–9 秒：Artlist AI Toolkit 插件面板（My Library 一排生成图）；8–9 秒：Pr 和 Artlist 图标，字幕「in Premiere Pro」；10–15 秒：Premiere 时间轴动画，字幕「Generate images」「and music」「all without leaving your timeline」。",
+"成片出现": "0–6 秒：AI 生成的角色成片（男人和小孩穿过村庄，男人说话）；16–19 秒：龙喷火的镜头；21–23 秒：村庄起火，男人惊讶，小孩笑「Splendid isn't it?」。",
+"结尾": "口播 “Go to Artlist and start creating without limits.”（去 Artlist，无限制地开始创作）；画面字幕「Go to Artlist.io」「start creating without limits」，27 秒起「Artlist.io」和黄色「Start Now」按钮。",
+"出镜": "数字人对镜头（AI 生成的角色在剧情里对话，不是真人直播）：男人和小孩在山坡村庄里，中近景，剧情式对话。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=4586195211710387",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 15.1,
+"published": "2026-09-17",
+"stats": {
+"ad_rank": 78,
+"ad_total": 1215,
+"days_running": 57,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/4586195211710387-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 78（官方宣告：一张产品图出整条广告片）。拍法：标题卡（先白模再上色）→ ChatGPT 里传产品图、输入白模 3D + Blender 动画提示词 → 白模渲染 → 彩色成片和配色分屏 → 「Scale your productivity. Add Runway to ChatGPT.」收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "4586195211710387",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–2 秒（无人声）：整屏产品动画（白模/彩色的泡腾片掉进水杯），中间大字「runway + ChatGPT Astra」。",
+"卖点": "Runway 接进 ChatGPT（GPT-6 Astra）：传一张产品图，让它先做白模 3D 渲染再在 Blender 里做成动画，几秒就变成不同配色的成品广告。",
+"录屏出现": "3–6 秒：ChatGPT 桌面端深色界面（输入框「Do anything」，下方「Full access」「GPT-6 Astra Extra High」），传入产品图，逐字打出英文提示词；9 秒一闪而过 Blender 界面（画面下半是软件面板，看不清细节）。",
+"成片出现": "7–8 秒白模渲染；10 秒蓝色背景彩色成片；11 秒左右分屏两种配色（推断）",
+"结尾": "没有口播；12–13 秒深色底字幕「Scale your productivity.」（提升你的效率），13 秒补上「Add Runway to ChatGPT.」，14 秒 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1100675509622495",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 81,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1100675509622495-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 81（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传产品图 + 一句 briefing（要主片、三种画幅、三个标题）→ 规划步骤、裁切、写标题 → 成片 → 口播标语 + 「把 Runway 加到 Claude」字幕收尾",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Dê ao Claude uma foto do produto e um briefing de uma linha. Ele planeja o filme principal, a Runway filma, e o Claude adapta para cada posicionamento e escreve os títulos. Uma campanha inteira, em uma só conversa.",
+"ext_id": "1100675509622495",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无口播）：整屏黄油在铸铁锅里融化、打蛋进锅，中间大字「Runway no Claude Opus 5.5」；第 2 秒切到 Claude 输入框。",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用铸铁锅（HEARTH）做例子，展示 Claude 一次给出整套投放物料：主片、三种画幅裁切、三个标题。",
+"录屏出现": "2–10 秒：Claude 对话界面。3–5 秒传铸铁锅图并打字；6–10 秒发出，显示「Pensando」步骤；10 秒出现三种画幅裁切图、三条标题卡和成片预览小图。",
+"成片出现": "11–26 秒：三代人的厨房主片（煎蛋倒盘、锅在火上翻炒迷迭香、擦锅、小手摸挂着的锅、锅里煎蛋和吐司）；27–28 秒黑底标志。",
+"结尾": "口播「Same pan, different mornings.」（同一口锅，不同的早晨）；25–26 秒屏幕字幕「Adicione a Runway ao Claude.」，27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। एक कैरेक्टर शीट और एक कहानी काफ़ी है। हर शॉट में व",
+"url": "https://www.facebook.com/ads/library/?id=28693616633661900",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-14",
+"stats": {
+"ad_rank": 82,
+"ad_total": 1215,
+"days_running": 60,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/28693616633661900-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 82（官方宣告 / 品牌自制：其他用例成片）。拍法：成片钩子 → ChatGPT 输入框打提示词并上传角色图 → Astra 规划与 Runway 出片过程 → 角色故事成片 → 字幕「把 Runway 加到 ChatGPT」+ 标志",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। एक कैरेक्टर शीट और एक कहानी काफ़ी है। हर शॉट में वही कास्ट, पूरी एनिमेटेड कहानी, सीधे चैट में जनरेट।",
+"ext_id": "28693616633661900",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：玩具风玉米兵举枪、爆米花喷出，字幕「Runway in GPT-6 Astra」，2–3 秒切到 ChatGPT 输入框。",
+"卖点": "在 ChatGPT 里加上 Runway，一张角色设定图加一段文字，就能生成角色一致的动画短片（字幕「Astra प्लान करता है। Runway शूट करता है।」：Astra 规划，Runway 拍摄）。",
+"录屏出现": "2–10 秒：GPT-6 Astra 对话框，附角色图，输入印地语提示词（把这张设定图里的玉米兵变成战争片一幕：他在沙袋后面向碉堡射击，喷出爆米花，旁边的土豆兵把爆米花扒进嘴里……每个镜头里角色保持一致）；Astra 显示读取设定图、给角色配角色、规划 3 个镜头、调用 Runway generate_video（3 个镜头一镜到底）、渲染，出预览。",
+"成片出现": "0–1 秒：开场成片（玉米兵开枪变爆米花）；11–26 秒：成片（沙滩工事、玉米兵扫射喷出爆米花、爆米花堆成山、土豆兵伸手拿爆米花吃）。",
+"结尾": "没有口播；字幕「ChatGPT में Runway जोड़ें।」（把 Runway 加到 ChatGPT），25–26 秒；27–28 秒黑底 runway 标志。",
+"出镜": "无人出镜（只有定格玩具风格的玉米、土豆角色），录屏为浮在虚化成片上的 ChatGPT 窗口，竖屏整屏。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=1411211397182049",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 15.1,
+"published": "2026-09-17",
+"stats": {
+"ad_rank": 92,
+"ad_total": 1215,
+"days_running": 57,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1411211397182049-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 92（官方宣告：一张产品图出整条广告片）。拍法：标题卡（先白模再上色）→ ChatGPT 里传产品图、输入白模 3D + Blender 动画提示词 → 白模渲染 → 彩色成片和配色分屏 → 「Scale your productivity. Add Runway to ChatGPT.」收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "1411211397182049",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–2 秒（无人声）：整屏产品动画（白模/彩色的爆米花片袋子倒出爆米花），中间大字「runway + ChatGPT Astra」。",
+"卖点": "Runway 接进 ChatGPT（GPT-6 Astra）：传一张产品图，让它先做白模 3D 渲染再在 Blender 里做成动画，几秒就变成不同配色的成品广告。",
+"录屏出现": "3–6 秒：ChatGPT 桌面端深色界面（输入框「Do anything」，下方「Full access」「GPT-6 Astra Extra High」），传入产品图，逐字打出英文提示词；9 秒一闪而过 Blender 界面（画面下半是软件面板，看不清细节）。",
+"成片出现": "7–9 秒白模渲染；10 秒红橙背景彩色成片；11 秒左右分屏两种配色（推断）",
+"结尾": "没有口播；12–13 秒深色底字幕「Scale your productivity.」（提升你的效率），13 秒补上「Add Runway to ChatGPT.」，14 秒 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1836453747701494",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 94,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1836453747701494-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 94（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传产品图、输入「一天一家人」提示词 → 规划步骤 → 成片轮播 → 「把 Runway 加到 Claude」字幕收尾",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Uma foto do produto, uma descrição do comercial: o Claude planeja os planos, a Runway filma. Um comercial multiplano pronto, direto na conversa.",
+"ext_id": "1836453747701494",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无口播）：整屏俯拍水壶口、女人在窗边倒水、脚边趴着一条狗，中间大字「Runway no Claude Opus 5.5」；第 2 秒切到 Claude 输入框。",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用电热水壶做例子，同一把水壶从凌晨拍到深夜，一家人的一天。",
+"录屏出现": "2–10 秒：Claude 对话界面。3–5 秒传水壶图并打字；6–10 秒发出，显示「Pensando」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：一天里的水壶（父亲倒水、女儿雨天倒水泡面、奶奶泡薄荷茶、深夜男人续水、清晨台面上的水壶）；27–28 秒黑底标志。",
+"结尾": "没有口播；25–26 秒屏幕字幕「Adicione a Runway ao Claude.」（把 Runway 加到 Claude 里），27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1118147007475720",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 3.0,
+"published": "2026-10-23",
+"stats": {
+"ad_rank": 95,
+"ad_total": 1215,
+"days_running": 21,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1118147007475720-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 95（官方宣告 / 品牌自制：其他用例成片）。拍法：约 3 秒的静帧式短广告：上方三格角色成片 + 下方黑底标题、副标题和标志，提示「添加到 ChatGPT」",
+"region": "海外",
+"text": "A Runway chegou ao GPT-6 Astra. Peça um vídeo ao ChatGPT, a Runway faz. Multiplano, mesmo elenco, direto no chat.",
+"ext_id": "1118147007475720",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：上面三格成片截图（番茄兵、士兵爬坡、大蒜兵），下面黑底大字「A Runway chegou ao GPT-6 Astra.」（Runway 来到了 GPT-6 Astra）。",
+"卖点": "Runway 接入 GPT-6 Astra：一张角色设定图、一个提示词，一整个班底、一整个故事直接在聊天里生成。",
+"录屏出现": "无",
+"成片出现": "0–2 秒：上方三格成片截图（番茄医护兵、士兵背影爬坡、大蒜兵拿叉子吃罐头），均为小幅动画。",
+"结尾": "没有口播；小字「Adicione ao ChatGPT.」（添加到 ChatGPT），右下 ChatGPT × runway 标志。",
+"出镜": "无人出镜（只有玩偶角色画面）。"
+}
+},
+{
+"title": "Runway：Dê ao seu dot um set de filmagem.",
+"url": "https://www.facebook.com/ads/library/?id=1488175276693821",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 5.0,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 106,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1488175276693821-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 106（官方宣告 / 品牌自制：其他用例成片）。拍法：单个 3D 角色场景短动画 + 顶部一句标题 + 底部双标志和添加提示",
+"region": "海外",
+"text": "Dê ao seu dot um set de filmagem. A Runway chegou ao OpenAI Dots: adicione a Runway ao ChatGPT e seu dot faz o vídeo.",
+"ext_id": "1488175276693821",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：电影院里一排圆润的 OpenAI dots 角色戴 3D 眼镜，中间 Runway 爆米花桶；顶部字幕「Dê ao seu dot um set de filmagem.」（给你的 dot 一个拍摄现场）。",
+"卖点": "Runway 接入 OpenAI Dots：在 ChatGPT 里添加 Runway，你的 dot 就能做视频。",
+"录屏出现": "无",
+"成片出现": "0–4 秒：整段就是 3D 动画广告画面（影院里一排 dot 角色看电影，3 秒起爆米花桶弹出爆米花）。",
+"结尾": "没有口播；底部「OpenAI dots × Runway」标志，小字「Adicione a Runway ao ChatGPT」（把 Runway 加到 ChatGPT）。",
+"出镜": "无人出镜（3D 卡通 dot 角色）。"
+}
+},
+{
+"title": "Runway：Comment “Runway” & I’ll send it over 👇",
+"url": "https://www.facebook.com/ads/library/?id=1463184865643044",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 34.0,
+"published": "2026-09-21",
+"stats": {
+"ad_rank": 107,
+"ad_total": 1215,
+"days_running": 52,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1463184865643044-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 107（创作者口播：某一类视频的具体做法）。拍法：手持麦克风对镜头讲结论 → 成片快闪（写实、动漫、3D 动画）→ 录屏选 Astra、附人物图、贴长提示词 → 讲 Astra 先规划后出片 → 同一批人物四宫格放大做成「系列剧」→ 同对话里追加修改 → 评论 Runway 领取",
+"region": "海外",
+"text": "Comment “Runway” & I’ll send it over 👇\nNow your GPT-6 Astra makes video.\n\nI handed Astra the whole brief in one message.\n\nAstra plans it. Runway shoots it. A finished video lands in the thread, and I never left ChatGPT.\n\nShort films, anime, motion, any style. Ask for episode two and the characters are still the same people.\n\nUse ASTRA50 to get 50% off your first month.\n\n#MadeWithRunway #chatgpt #c",
+"ext_id": "1463184865643044",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Astra just got insane at video, even anime videos or any other type of video, all inside ChatGPT\"（Astra 做视频一下子强得离谱，动漫视频或其他任何类型都行，全在 ChatGPT 里）。0 秒上下分屏：上半 ChatGPT 模型选择器（GPT-6 Astra Medium），下半女讲者手握麦克风，字幕 \"ASTRA JUST\"；1–3 秒整屏切成片（男人特写、动漫小女孩手心托光球），字幕 \"INSANE AT VIDEO / EVEN ANIME VIDEOS\"。",
+"卖点": "让 Astra 先给整个故事规划好每个镜头，再调用 Runway 插件拍出成片，并且同一批人物能接着拍第二集、第三集，整个系列都不用离开 ChatGPT 对话。",
+"录屏出现": "0 秒、6 秒：ChatGPT 模型选择器和对话界面；8–10 秒：整屏录屏，ChatGPT 输入框弹出模型列表（GPT-5.6 Terra/Sol/Luna 等）、选 Astra、拖动推理强度滑块；11–15 秒：文件选择窗，输入框附三张人物图和一张海滩酒店图，粘贴长提示词（内容是用 Runway 做一条 15 秒竖版短片，人物按附图）；17–18 秒：对话里出现成片带下载按钮；27–30 秒：追加要求后新的特写成片出现在同一对话里（对话文字不是英语，看不清内容）。",
+"成片出现": "1–5 秒：开场快闪成片（男人特写、动漫小女孩、3D 动画女人在走廊奔跑、背影走过玻璃门）；16 秒：橙色汽水广告片；17–18 秒：对话里的海边咖啡街成片；21–26 秒：四宫格浪漫剧情画面（女人橙汁、男人抱书、咖啡馆对坐、酒店门口），再放大到女人、男人特写；28–30 秒：对话里男人特写的新版本。",
+"结尾": "口播 \"if you comment Runway on this video I'll send it over\"（在这条视频下评论 Runway，我发给你）；32–33 秒屏幕字 \"Add Runway to ChatGPT / COMMENT “RUNWAY”\"；没有结尾卡。",
+"出镜": "真人对镜头。女讲者，黑外套，手握一支手持麦克风，背后黑暗房间里有青色灯和搁架；0–6、11–16 秒用上下分屏（上屏幕或成片，下真人），7 秒、19–20 秒、31–33 秒整屏近景，其余是整屏录屏或整屏成片。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=1493780082570271",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 123,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1493780082570271-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 123（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话里传产品图、输入「安静、不修图、不许承诺」提示词 → 规划步骤 → 成片 → 「把 Runway 加到 Claude」字幕收尾",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Uma foto do produto, uma descrição do comercial: o Claude planeja os planos, a Runway filma. Um comercial multiplano pronto, direto na conversa.",
+"ext_id": "1493780082570271",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–1 秒（无口播）：整屏滴管滴出精华、液体落在手背，中间大字「Runway no Claude Opus 5.5」；第 2 秒切到 Claude 输入框。",
+"卖点": "Runway 现在能在 Claude Opus 5.5 里用：给一张产品图加一段广告描述，Claude 规划分镜、Runway 拍，对话里直接出多镜头成片。这条用精华液（ARBOR）做例子，要求「无字幕无承诺」的安静广告。",
+"录屏出现": "2–10 秒：Claude 对话界面。3–5 秒传精华瓶图并打字；6–10 秒发出，显示「Pensando」步骤；10 秒出现成片预览小图。",
+"成片出现": "11–26 秒：浴室里的女人涂精华（脸部特写、窗边微笑、穿浴袍走出门），最后 ARBOR 精华瓶特写；27–28 秒黑底标志。",
+"结尾": "没有口播；25–26 秒屏幕字幕「Adicione a Runway ao Claude.」（把 Runway 加到 Claude 里），27–28 秒黑底 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता ",
+"url": "https://www.facebook.com/ads/library/?id=1048627694606187",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 15.1,
+"published": "2026-09-17",
+"stats": {
+"ad_rank": 125,
+"ad_total": 1215,
+"days_running": 57,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1048627694606187-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 125（官方宣告：一张产品图出整条广告片）。拍法：标题卡（先白模再上色）→ ChatGPT 里传产品图、输入白模 3D + Blender 动画提示词 → 白模渲染 → 彩色成片和材质分屏 → 「Scale your productivity. Add Runway to ChatGPT.」收尾",
+"region": "海外",
+"text": "Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड बताओ — Astra शॉट प्लान करता है, Runway शूट करता है। पूरा मल्टी-शॉट ऐड, सीधे चैट में।",
+"ext_id": "1048627694606187",
+"picked": true,
+"breakdown": {
+"开头3秒": "0–2 秒（无人声）：整屏产品动画（白模/彩色的零食袋、草莓飞散），中间大字「runway + ChatGPT Astra」。",
+"卖点": "Runway 接进 ChatGPT（GPT-6 Astra）：传一张产品图，让它先做白模 3D 渲染再在 Blender 里做成动画，几秒就变成不同配色的成品广告。",
+"录屏出现": "3–6 秒：ChatGPT 桌面端深色界面（输入框「Do anything」，下方「Full access」「GPT-6 Astra Extra High」），传入产品图，逐字打出英文提示词；9 秒一闪而过 Blender 界面（画面下半是软件面板，看不清细节）。",
+"成片出现": "7–9 秒白模渲染；10 秒深粉背景彩色成片；11 秒左右分屏两种材质（推断）",
+"结尾": "没有口播；12–13 秒深色底字幕「Scale your productivity.」（提升你的效率），13 秒补上「Add Runway to ChatGPT.」，14 秒 runway 标志。没有按钮、链接或评论关键词。",
+"出镜": "无人出镜：全程没有讲解的人，只有产品成片和软件界面录屏，成片里的人物是 AI 生成的角色，不是出镜讲述者。"
+}
+},
+{
+"title": "Dreamina：Told myself I'd stop making AI videos when it stopped being fun☮️ ",
+"url": "https://www.facebook.com/ads/library/?id=1464495075779316",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Dreamina",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 55.3,
+"published": "2026-11-01",
+"stats": {
+"ad_rank": 26,
+"ad_total": 235,
+"days_running": 12,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1464495075779316-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Dreamina 235 条在投广告里排第 26（创作者口播：现在能在 AI 助手里直接出片）。拍法：AI 短片开场（硬币 → 店员开箱亮出四个功能 → 递出合作链接）→ 成片轮播 + 功能逐项录屏/示意 → 字幕卡「评论关键词，只有我的链接有优惠」",
+"region": "海外",
+"text": "Told myself I'd stop making AI videos when it stopped being fun☮️ \n\nfirst month's $0.29 so I'm not stopping anytime soon 😭 comment \"Dreamina\" for the link 👇\n\nFollow @light.of_lyf for more ⚡️\n\n.\n\n.\n\n.\n\n.\n\n#Dreamina #DreaminaPartner #DreaminaCrazy29Cents #Dreamina29CentsChallenge\n#aiart",
+"ext_id": "1464495075779316",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：金币（刻着 $0.29）立在反光台面上转动，没有字幕。0.7–7.4 秒的听写（\"Ever since I was a kid, I've been a G\" 等）与画面对不上，疑似背景音乐或听写错误，听不清。",
+"卖点": "用博主的官方链接开通 Dreamina，首月是超低价；这包订阅里有 Seedance 2.5、Creative Upscale（提到 4K）、Motion Capture、Agent、Canvas CLI。",
+"录屏出现": "23–25 秒：Dreamina 画布里选中视频，浮动工具条 Creative upscale / 2K / 4K / Generate，光标点 Generate；34–35 秒：Agent 输入框，输入 \"Story Video create me an kids video, interactive and interesting visuals\"，下方列出 Use a skill: Long-form video creation / Story ideation；36–41 秒：浮窗 Connect Dreamina to Your Agent（CLI 页面）叠在画布素材网格上，网格是人物设定图和场景图。",
+"成片出现": "0–16 秒：整段 AI 短片（金币 → 店员搬出纸箱 → 箱里四块牌子 Seedance 2.5 / Creative Upscale / Motion Capture / Canvas CLI → 递出 OFFICIAL PARTNER LINK 卡片 → 掌心悬浮 Seedance 2.5 卡片）；17–20 秒：四段竖版成片（红色走廊宇航服、跳伞、窗边看漂浮岛、制服胸牌，18–19 秒角落有创作者水印）；26–28 秒：太空飞船和宇航员；29–33 秒：左边深度图/动作剪影、右边街拍结果，对应 Motion Capture。",
+"结尾": "口播 \"Comment Dreamina below, and I'll send you my official partner link. The offer works only with my special link. Don't forget that. Go try it!\"（评论 Dreamina，我把官方合作链接发你，只有我的链接才有这个优惠，别忘了，去试试）；屏幕大字 \"Comment Dreamina below and I'll send you my official partner link\" → \"THE OFFER WORKS ONLY WITH MY\" → \"GO TRY IT\"，52 秒起底部出现创作者署名。",
+"出镜": "无人对镜头为主；9–16 秒是 AI 生成的店员（深灰衬衫、胸口 Dreamina 标志）整屏对镜头说话，21–22 秒一名坐姿男子整屏对镜头，嘴在动，疑似 AI 生成（推断）。其余是字幕卡和成片。"
+}
+},
+{
+"title": "Runway：Comment “RUNWAY” and I’ll send you the link for 50% off any plan for 1 month wit",
+"url": "https://www.facebook.com/ads/library/?id=1833209417852953",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 33.9,
+"published": "2026-09-25",
+"stats": {
+"ad_rank": 137,
+"ad_total": 1215,
+"days_running": 49,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1833209417852953-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 137（创作者口播：某一类视频的具体做法）。拍法：整屏拼贴式开场口播提问 → 上下分屏：上半动效面板演示「连接→描述→渲染→交付」四步，下半真人坐桌前讲 → 对比「一个摄制组做一个月」→ 放大特写收尾，评论 Runway 领链接",
+"region": "海外",
+"text": "Comment “RUNWAY” and I’ll send you the link for 50% off any plan for 1 month with ASTRA50.\n\nI gave Astra one brief - the world, the camera, the beat. It wrote the story, built the 3D world, and made the whole music video in one take. All from one chat with Runway.",
+"ext_id": "1833209417852953",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Wait, Astra makes music videos now?\"（等等，Astra 现在能做音乐视频了？）。0–2 秒真人整屏，从红色地面里探出上半身对镜头摊手，背景里 3D 玩偶厨房（有一个戴帽子的玩偶人物和老奶奶），红色 3D 字 \"Wait, As...\" 飞入；2 秒切入下一段。",
+"卖点": "在 ChatGPT 里装 Runway 插件，描述世界、镜头和节奏，Astra 规划、Runway 出片，一条连续长镜头的音乐视频就直接落在对话里，原本要一个摄制组做一个月。",
+"录屏出现": "3–8 秒：动效风格的 ChatGPT 插件面板（HERE'S HOW / 01 CONNECT），搜索框打 runway，列表里 Runway 出现，状态 Installiert、Runway verbunden（德语界面字样，推断为动效重制，不是真录屏）；8–13 秒：THEN / 02 DESCRIBE，输入框逐字出现一大段提示词 \"Create an 18-second music video in stylized 3D vinyl-toy animation. One single unbroken camera shot: a Latin superstar walks through a sun-drenched coastal street at golden hour...\"（做一条 18 秒的 3D 玩偶风音乐视频，一条不间断长镜头，拉丁巨星走过金色夕阳下的海边街道……）；13–19 秒：03 RENDER，Astra planning，Runway FRAME 19→418 / 432 进度；21–23 秒：04 DELIVER，对话里出现视频文件 one_take_v1.mp4 和 Download 按钮。",
+"成片出现": "0–2 秒：开场顶部 3D 玩偶厨房片段；17–18 秒：灰白色草模预览（街景白模）；22 秒：对话里的视频卡片；23–31 秒：3D 玩偶风音乐视频成片（红砖海边小镇，穿绿色飞行员夹克的玩偶拿红苹果，镜头仰拍、小玩偶人群、电线上有鸟），31–33 秒成片后景变成黄昏海边。",
+"结尾": "口播 \"Comment Runway and I'll send you the link. 50% off with Astra 50.\"（评论 Runway，我把链接发你，用 Astra 50 半价）；29–33 秒屏幕字 \"Comment Runway and I'll\"，随后全屏字卡 \"Add Runway to ChatGPT\" + 链接 + \"50 % off with ASTRA50\"。",
+"出镜": "真人对镜头。讲者近景，黑 T 恤，坐在桌前，桌上红色台灯、绿色切割垫和一堆笔，背景深绿色，暖光；2–23 秒上下分屏（上是动效面板，下是讲者），23–31 秒上下分屏但讲者放大成近景特写；0–2 秒整屏拼贴，31–33 秒上下分屏收尾。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=2871036439963321",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 150,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2871036439963321-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 150（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → Claude 对话框输入产品页链接 + 一句需求 → 步骤清单 → 全屏多镜头鞋类成片 → 字幕「把 Runway 加到 Claude」+ 标志（全片无人声、无人出镜）",
+"region": "海外",
+"text": "A Runway chegou ao Claude Opus 5.5. Cole a página do produto. O Claude lê, puxa a galeria, planeja os planos, e a Runway filma o comercial. Sem upload, sem deck de briefing, direto na conversa.",
+"ext_id": "2871036439963321",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒跑步者的脚、鞋面特写，叠标题卡「Runway no Claude Opus 5.5」（Claude Opus 5.5 里的 Runway）；2–3 秒弹出 Claude 对话框，开始输入「Faça um comercia…」（做一条广告）。无口播。",
+"卖点": "把 Runway 装进 Claude 后，只给一个产品页链接和一句话，Claude 读页面、规划 7 个场景，Runway 直接出一条 30 秒鞋类广告片。",
+"录屏出现": "2–10 秒：Claude 对话界面（Good morning），输入葡语提示词「Faça um comercial de 30 segundos para o tênis desta página: https://stride.run/products/stride-one — uma corredora, sete lugares, corte nas passadas. Use exatamente as cores da galeria: azul ardósia, espuma branca, sola laranja.」（给这页的鞋做 30 秒广告：一名女跑者、七个地点、快切跑步；严格用图库里的颜色：石板蓝、白色泡棉、橙色鞋底）；随后步骤「Lendo a página do produto」（读产品页）、「Puxando a galeria · 6 ângulos」（拉图库 6 个角度）、「Planejando 7 lugares, uma corredora」（规划 7 个地点、一名女跑者）、「generate_video · 7 planos, uma tomada」、「Renderizando」（渲染中）、「Trabalhou por 5m 14s」。",
+"成片出现": "10 秒：对话里出现成片缩略图（沙漠跑步者）；11–26 秒：全屏成片，沙漠跑步、鞋底特写扬起红色颗粒、雪地跑步、门口系鞋带。",
+"结尾": "没有口播。字幕「O Claude planeja. A Runway filma.」（Claude 规划，Runway 拍）（14–15 秒），「Adicione a Runway ao Claude.」（把 Runway 加到 Claude）（25–26 秒），27–28 秒黑底 runway 标志。",
+"出镜": "无人出镜（只有成片里的 AI 女跑者和手部，没人对镜头讲）。全屏竖版，对话界面浮在虚化的成片画面上。"
+}
+},
+{
+"title": "Dreamina：이거 알려드리려고 쌩얼로..주말에..",
+"url": "https://www.facebook.com/ads/library/?id=28300057476334964",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Dreamina",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 64.8,
+"published": "2026-11-12",
+"stats": {
+"ad_rank": 30,
+"ad_total": 235,
+"days_running": 1,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/28300057476334964-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Dreamina 235 条在投广告里排第 30（创作者口播：现在能在 AI 助手里直接出片）。拍法：素颜自拍口播，画面边说边被 AI 改（脸 → 衣服 → 办公室背景 → 再多一个自己）→ CLI 连 GPT 的示意图卡说明怎么做 → 结果四宫格 → 评论关键词拿优惠链接",
+"region": "海外",
+"text": "이거 알려드리려고 쌩얼로..주말에..\n머리도 안다듬고 달려왔습니다 ㅋㅋㅋ \n이제 화장할 필요도..차려입을 필요도.. \n심지어 사무실도 필요가 없네요👍🏻\n\n드리미나 ai는 CLI 연결 기능이 있어요\n이걸로 Gpt와 연결해서  원하는 작업을 말로 지시해봤습니다! \n원하는 프롬포트 넣고 \nCanvas에서 작업이 진행되는 과정과 결과를 확인하는 것까지!\n원하는 방향을 gpt랑 연동해서\n쉽게 결과를 보면서 수정해갈 수 있으니까\n콘텐츠 만들 때 활용하면 너무 좋을 거 같더라구요\n이미지 작업은 Canvas에서\n영상 생성은 Dreamina의 Seedance 2.5로\n가장 강력한 영상 ai모델로 사용가능해요! \n직접 써보고 싶은 분들은 댓글에 Dreamina 남겨주세요.\n첫 달 $0.29, 한국돈으로 400원정도로\n사용할 ",
+"ext_id": "28300057476334964",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"지금 7시 아니 8시 17분 주말이고 지금 일어났어요\"（现在 7 点不，8 点 17 分，周末刚起床）；画面：素颜女子在家中客厅自拍，顶部固定字幕 \"쩌는 소식 가져와서 이러고 일어나자마자 영상 찍음\"（带来超棒的消息所以一起床就拍了），中间逐句韩英双语字幕，右上角 드리미나 AI 角标。",
+"卖点": "Dreamina 有 CLI 连接功能，接上 GPT 后，用说话就能把自己拍的视频改成整洁的脸、新衣服、办公室背景、再多出一个自己，视频再用 Seedance 2.5 生成。",
+"录屏出现": "45–47 秒：Dreamina AI | CLI「把 Dreamina 连接给你的代理」页面图卡，47 秒点复制；48–49 秒：ChatGPT 与 Dreamina 连接示意动画（✓ 연결됨）；50–52 秒：Dreamina 캔버스示意界面（原片 + 四条指令：脸整洁、换衣服、背景办公室、再加一个人）和 ChatGPT 与 Dreamina 提示词并排；56–57 秒：评论框动画。这些像是做好的示意图而不是真实录屏（推断）。",
+"成片出现": "12–14 秒：脸和发型变整洁；18–20 秒：换成黑色开衫；26 秒：背景换成高楼办公室、落地窗外是城市天际线；40–44 秒：并排两个她（一个开衫办公室、一个原来的黑 T 恤）互相对看；53–55 秒：四张结果缩略图（얼굴 정돈 / 옷 변경 / 사무실 배경 / 한 명 더）。整条口播画面本身就是效果演示。",
+"结尾": "口播 \"댓글에 드리미나라고 남겨 주시면 첫 달에 0.29달러 한국 돈으로 약 400원 정도로 사용할 수 있는 링크 DM으로 보내 드릴게요. 이 링크 아니면 사용 못하십니다\"（评论里留 Dreamina，我 DM 发首月优惠链接；不是这个链接用不了）；屏幕字幕 \"댓글에 Dreamina 남겨주시면\"+ 评论框动画，最后蓝色按钮 \"Dreamina 첫 할인 링크\" + \"이 링크로만 첫 달 약 400원\" + \"400원으로 사용 못하십니다!\"。",
+"出镜": "真人对镜头（韩语女性，手机自拍竖屏，半身，家里客厅）：整屏，0–44 秒一直出镜；45 秒后无人出镜，全是图卡和示意动画。画面中的脸、衣服、背景是逐步被 AI 改过的（同一个人）。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1400089282073361",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 21.6,
+"published": "2026-09-21",
+"stats": {
+"ad_rank": 159,
+"ad_total": 1215,
+"days_running": 52,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-02b9764fb3978dc887e99ba0-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 159（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 输入框上传产品照 + 一段电影感描述 → 步骤清单 → 全屏微距成片 → 字幕「Add Runway to ChatGPT」+ 标志（无人声）",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Drop in a product shot, describe the spot, and Astra plans the shots while Runway shoots them. A finished multi-shot commercial, right in the thread.",
+"ext_id": "1400089282073361",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒白色皮鞋后跟特写，叠标题卡「Runway in GPT-6 Astra」；2–3 秒弹出 ChatGPT 输入框（What should we work on?），已上传一张鞋照，开始输入「Make a premium cinem…」。无口播。",
+"卖点": "在 ChatGPT（GPT-6 Astra）里挂上 Runway 插件，丢一张产品照加一段描述，Astra 规划镜头、Runway 拍出多镜头的广告片。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面。3–5 秒输入 \"Make a premium cinematic spot for this white leather sneaker from the photos: macro on the stitched globe at the heel, the green laces, the gum sole, the shoe turning on black while the camera pulls back, then the designer who drew it at her desk. Film grain, no music, just sound.\"（给这双白皮鞋做一条高级电影感广告：后跟缝线地球标志微距、绿鞋带、生胶底、黑底转鞋并拉远，最后是设计师在桌前；胶片颗粒、无音乐只有环境声）；6–10 秒步骤：Reading the product photos、Planning 5 macro angles on black and one reveal、Locking the leather, the laces and the sole、Runway · generate_video · 6 shots, one take、Rendering、Worked for 3m 18s。",
+"成片出现": "10 秒：对话里出现成片缩略图；11–19 秒：全屏成片，鞋后跟标志微距、绿鞋带、生胶底、转鞋、眼睛特写、戴透明镜框的设计师。",
+"结尾": "没有口播。字幕「Astra plans it. Runway shoots it.」（14–15 秒）、「Add Runway to ChatGPT.」（把 Runway 加到 ChatGPT）（18–19 秒），20–21 秒黑底 runway 标志。",
+"出镜": "无人对镜头讲话。成片末尾有一位 AI 生成的设计师（戴透明眼镜、红色拉链毛衣）在桌前看图纸，是广告片内容，不是讲解者。整屏竖版。"
+}
+},
+{
+"title": "OpenArt：Comment « ADS » to receive the link 👇",
+"url": "https://www.facebook.com/ads/library/?id=935309239459183",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "OpenArt",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 37.7,
+"published": "2026-10-27",
+"stats": {
+"ad_rank": 106,
+"ad_total": 805,
+"days_running": 16,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-6bbafb17e9e179dddaff97fc-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "OpenArt 805 条在投广告里排第 106（创作者口播：某一类视频的具体做法）。拍法：真人小框 + 成片快闪开头 → 手机拍产品照 → 录屏演示 Director Mode 上传、输入提示词、看分镜 → 成片展示 → 对话改一句再出新版 → 评论 ADS 领链接",
+"region": "海外",
+"text": "Comment « ADS » to receive the link 👇\n\nThis is how you can create UGC ads for your product with @openart_ai Director Mode 🔥\n\n#ai #aivideo #aitools #claude #chatgpt",
+"ext_id": "935309239459183",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"This is how brands are producing UGC ads right now\"（品牌现在就是这样做 UGC 广告的）。0–3 秒整屏快闪三位拿 Leo Real 汽水罐的人（戴金色假发的怪人、女生、戴眼镜的讲者），字幕逐词 \"this / producing / right\"。",
+"卖点": "拍一张产品照，在 OpenArt 的 Director Mode 里上传，用一句话描述，它会先出脚本和分镜让你确认，再生成 UGC 广告，还能对话里改某一镜（比如把头发改成金色）。",
+"录屏出现": "9–13 秒：OpenArt 标志，侧栏点 Director Mode，进 Vibe Director 页，上传菜单（Upload from local / Upload from my assets），把产品图作为 @image1 放进输入框；15–19 秒：输入框逐字打 \"Create a UGC ad with a woman holding my can an...\" 并点发送；20–26 秒：生成的分镜板（Creator reference 三张人像 + 产品图、Shots 表格：iPhone front-cam 手持等）；25–26 秒：选画质档位（720P/1080P 等选项）；34–35 秒：对话框里输入 \"Make her hair blonde\" 改动。",
+"成片出现": "0–3 秒：三条 UGC 成片快闪；3–6 秒：女生拿汽水罐对镜头的成片预览（配提示词卡）；27–34 秒：生成的 UGC 广告，女生手拿罐子对镜头说话、全身展示、开罐特写、喝一口；35–36 秒：头发改成金色后的同一条广告。",
+"结尾": "口播 \"Comment ads and I'll send you the link\"（评论 ads 我把链接发你）；36–37 秒屏幕卡片 \"1 Follow @leoreal.ai / 2 Comment ADS / I'll DM you the link\"，评论框里字从 AD 打成 ADS。",
+"出镜": "真人对镜头。戴红框眼镜的男讲者，黑 T 恤带领夹麦，背景是橙色电脑壁纸；整条以画中画摆放：他在画面下方的圆角方框里，上方是录屏、成片或字卡；0–3 秒的三位出镜者是 AI 成片里的 UGC 角色。"
+}
+},
+{
+"title": "Runway：Comment RUNWAY and I’ll send you the link and code MCP50 for 50% off one month o",
+"url": "https://www.facebook.com/ads/library/?id=2074907336718770",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 57.6,
+"published": "2026-09-29",
+"stats": {
+"ad_rank": 161,
+"ad_total": 1215,
+"days_running": 44,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2074907336718770-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 161（创作者口播：现在能在 AI 助手里直接出片）。拍法：成片闪现开场（品牌标志 + 逐词字幕）→ 上下分屏：讲者在下，上面按步骤录 ChatGPT 装插件、登录、@runway 提示词、选模型比例时长 → 示意动画讲不用 API 密钥、多个智能体通用 → 成片回放 → 评论 RUNWAY 领链接",
+"region": "海外",
+"text": "Comment RUNWAY and I’ll send you the link and code MCP50 for 50% off one month of any paid Runway plan.\n\nRunway MCP lets you generate images and videos directly inside ChatGPT, Claude, Grok Bot, Cursor, Replit and other compatible agents.\n\nConnect your Runway account, upload your references, and choose from models like Seedance 2.5, Kling, Runway’s Gen-4.5 and more. You can specify the aspect rati",
+"ext_id": "2074907336718770",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：整屏成片，黑底上方 \"runway MCP\" 标志，中间是留胡子的男人在屋顶被一只巨型蜜蜂追着跑，成片放进 ChatGPT 窗口（2–3 秒）再放进笔记本电脑屏幕（3–4 秒），5 秒男人一脚踹碎屏幕；橙色逐词字幕 \"now / videos / this / ChatGPT\"。口播 \"You can now create videos like this right inside ChatGPT\"（现在能在 ChatGPT 里直接做出这样的视频）。",
+"卖点": "Runway MCP 连接器让你在 ChatGPT（以及 Claude、Grok Bot、Replit、Codex 等智能体）里直接生成图片和视频，选模型、比例、分辨率、时长，成片就在同一个对话里。",
+"录屏出现": "6–16 秒：ChatGPT 首页 → 侧栏点 Plugins → 插件页搜索 \"ru\" → Runway 插件页点 Install plugin → 弹窗 \"Add Runway to ChatGPT\" 点 \"Sign in with Runway\" → 提示 \"Runway is connected\"；16–25 秒：示意动画（插头图标连到 Runway 账户积分数字，标 \"No API key\"；再画出 Runway 中央连到 Codex、Claude、Replit、Grok Bot）；25–35 秒：ChatGPT 对话框输入 @runway，粘贴长提示词（上传人物参考，要求边说话边走路），上方叠三张示例缩略图（橙色汽水罐、运动鞋、拿气球的女人）；35–46 秒：提示词末尾 \"Model: Seedance 2.5 / Aspect ratio: 9:16 / Resolution: 720p / Duration: 8 seconds\"，红箭头逐行指过；44–46 秒：附上参考图；46–50 秒：Runway 进度 23%→27%→33%。",
+"成片出现": "0–5 秒：开头成片（男人被巨型蜜蜂追着跑，穿出屏幕）；50–57 秒：ChatGPT 对话里播放生成好的 7 秒竖版视频（蓝墙橙沙发的房间，男人从粉色圆桌后走向镜头，对镜头讲话，有 Download 按钮），看起来是讲者形象（推断）。",
+"结尾": "口播 \"So comment RUNWAY and I'll send you the setup link and a code for 50% off one month of any paid Runway plan\"（评论 RUNWAY，我把设置链接和半价码发你）；字幕橙色逐词跟读，上半屏同时是成片播放界面；没有结尾卡或按钮。",
+"出镜": "真人对镜头。讲者近景到中景，留胡子，灰色 T 恤，坐在黑色椅子上，面前桌上立着一支带绿色指示灯的播客麦克风，背后是黄色六边形灯板；6 秒起固定上下分屏：上半是录屏或示意动画，下半是讲者半身，橙色逐词字幕压在两半之间；0–6 秒整屏成片。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1293527296190541",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 22.6,
+"published": "2026-10-12",
+"stats": {
+"ad_rank": 162,
+"ad_total": 1215,
+"days_running": 32,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1293527296190541-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 162（官方宣告 / 品牌自制：其他用例成片）。拍法：有故事线的真人情景广告：空房子 → 手机拍照 → ChatGPT 里输入提示词和任务规划 → 房源上线通知 → 买家看房 → 黑底标语「连接 Runway」",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Upload twelve phone photos. Astra sorts the rooms and Runway builds the listing walkthrough. Photos in, walkthrough out.",
+"ext_id": "1293527296190541",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：暖光空房子客厅，字幕「Photos in. Walkthrough out.」（照片进，漫游视频出）；3 秒切出「runway with ChatGPT Astra」。",
+"卖点": "房产经纪人上传 12 张手机照片，Astra 按房间归类，Runway 生成房源漫游视频并发布到各房源网站：照片进，漫游出。",
+"录屏出现": "9–12 秒：ChatGPT（Astra）对话框，已选 12 张图，输入「Make a walkthrough video from these photos, then post the listing to MLS, Zillow, Redfin and Realtor.com」；Astra 规划卡片列出：按房间整理照片、Runway 生成漫游、发布到 MLS、Zillow/Redfin/Realtor.com、把链接发你，Runway Walkthrough 进度条 3/7 到 7/7；16 秒：三条「Listing live · walkthrough attached」通知（MLS、Zillow、Redfin），「3/4 listing sites live」。",
+"成片出现": "13–14 秒：由后院照片生成的空镜漫游画面（照片置于画面里，标注「From photo 9 · backyard」）；0–2 秒、15 秒也是漫游镜头，较难分辨是否 AI 生成（推断）。",
+"结尾": "没有口播；黑底字幕「Connect Runway to ChatGPT Astra today」（今天把 Runway 接入 ChatGPT Astra），底部 runway 标志，20–22 秒。",
+"出镜": "真人出镜但不对镜头（女经纪人在房子里拍照、坐在门廊用笔记本，一对情侣看房），无口播，影视广告式叙事。"
+}
+},
+{
+"title": "Runway：Runway is now in Claude Opus 5.5.",
+"url": "https://www.facebook.com/ads/library/?id=2173102446942493",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 30.1,
+"published": "2026-10-12",
+"stats": {
+"ad_rank": 163,
+"ad_total": 1215,
+"days_running": 32,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2173102446942493-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 163（官方宣告 / 品牌自制：其他用例成片）。拍法：情景叙事：加班收到紧急简报 → Claude 对话框输入需求 → 图层和时间轴界面展示可编辑 → 成片 → 下班离开 → 黑底标语「连接 Runway」",
+"region": "海外",
+"text": "Runway is now in Claude Opus 5.5. Send the brief and Claude builds the beats and layers while Runway makes the plates. Still editable. Home by six.",
+"ext_id": "2173102446942493",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：电脑屏幕上弹出邮件通知「URGENT: Vero Brief DUE 8AM」，字幕「Friday. 5:47pm. One brief.」（周五 5:47 下午，一份简报）；2–3 秒男人托腮看屏幕，淡入「runway with Claude Opus 5.5」。",
+"卖点": "周五下班前收到紧急需求：把简报交给 Claude，Claude 拆分节拍和图层，Runway 生成素材，成片还能继续编辑，6 点下班。",
+"录屏出现": "5–7 秒：Claude 对话框「How can I help you today?」，输入「Build a 15s motion graphics ad from our brand guide. Give me the After Effects project」，随后显示任务卡「Building five beats and six layers with keyframes. Runway is making the plates.」；11–15 秒：图层爆炸图（01 BG scene 到 06 GRADIENT）、时间轴关键帧、图层列表，选中 CAN base 后弹出「Add a spotlight on the can. Keep everything else the same.」「Regenerate layer」按钮。",
+"成片出现": "8–10 秒：血橙与饮料罐成片镜头；16–20 秒：「VERO BLOOD ORANGE SPARKLING SODA」饮料罐广告成片多个镜头。",
+"结尾": "没有口播；字幕「Brief at 5:47. Home by six.」（5:47 收简报，6 点到家），26–29 秒黑底「Connect Runway to Claude Opus 5.5 today」和 runway 标志。",
+"出镜": "真人出镜但不对镜头（办公室男设计师看屏幕、起身离开），无口播，影视广告式叙事。"
+}
+},
+{
+"title": "Runway：RunwayがGPT-6 Astraに登場。製品写真を渡してCMを説明するだけ。Astraがショットを構成し、Runwayが撮る。完成したマルチショットCMが、",
+"url": "https://www.facebook.com/ads/library/?id=1650199773559552",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 166,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1650199773559552-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 166（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 输入框上传产品照 + 一段喜剧设定 → 步骤清单 → 全屏喜剧短片（演员 + 产品镜头）→ 字幕「把 Runway 加到 ChatGPT」+ 标志",
+"region": "海外",
+"text": "RunwayがGPT-6 Astraに登場。製品写真を渡してCMを説明するだけ。Astraがショットを構成し、Runwayが撮る。完成したマルチショットCMが、チャットの中で。",
+"ext_id": "1650199773559552",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒穿睡袍的男人在厨房、二层走廊上穿白大褂的男人，叠标题卡「Runway in GPT-6 Astra」；2–3 秒弹出 ChatGPT 输入框（What should we work on?），已附黄油照片，开始输入日文「このバターの30…」。无口播（文案是日语，视频标题是英文）。",
+"卖点": "在 ChatGPT（GPT-6 Astra）里用 Runway：给一张黄油产品照和一句喜剧创意，直接出一条 30 秒正经脸喜剧广告。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面。3–5 秒输入日文提示词「このバターの30秒真顔コメディCMを作って：トーストがなぜ必ずバター面を下に落ちるのか、何十年も研究してきた真剣そのものの研究所。落下装置、階段のテスト、下げ振り。答えはバター。真面目に演じて、セリフは一言だけ。」（做这款黄油的 30 秒正经脸喜剧广告：研究所几十年认真研究吐司为什么总是涂黄油面朝下落地，有落下装置、楼梯测试、铅垂摆，答案是黄油，认真演，台词只有一句）；6–10 秒步骤：製品写真を読み込み中（读产品照）、1つの研究所を軸に6ビートを執筆中（以一个研究所为主线写 6 个节拍）、研究者たちとキッチンの男をキャスティング中（给研究员和厨房男人选角）、Runway · generate_video · 6ショット、1テイク、レンダリング中、Worked for 4m 33s。",
+"成片出现": "10 秒：对话里出现成片缩略图（厨房里的男人）；11–26 秒：全屏成片，睡袍男人烤吐司、落下装置、二楼栏杆扔吐司、楼梯、铅垂摆撞吐司、白发研究员、TrueCreamery 黄油包装和切块黄油。",
+"结尾": "没有口播。字幕「Astraが構成し、Runwayが撮る。」（Astra 构成，Runway 拍）（14–15 秒）、「RunwayをChatGPTに追加する。」（把 Runway 加到 ChatGPT）（25–26 秒），成片字幕「BERTA It's the butter」（25–26 秒），27–28 秒黑底 runway 标志。",
+"出镜": "无人对镜头讲话。成片里有 AI 演员（睡袍男、白大褂研究员），是广告片内容。整屏竖版。"
+}
+},
+{
+"title": "Runway：夜、dotに頼んで、朝には広告が完成。RunwayがOpenAI Dotsに登場。ChatGPTにRunwayを追加すれば、あなたのdotも使えます。",
+"url": "https://www.facebook.com/ads/library/?id=1143175621486990",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 5.0,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 170,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1143175621486990-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 170（官方宣告 / 品牌自制：其他用例成片）。拍法：单个 3D 角色夜景短动画 + 顶部一句日语标题 + 底部双标志和添加提示",
+"region": "海外",
+"text": "夜、dotに頼んで、朝には広告が完成。RunwayがOpenAI Dotsに登場。ChatGPTにRunwayを追加すれば、あなたのdotも使えます。",
+"ext_id": "1143175621486990",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：夜晚的书桌，紫色 dot 盖着毯子睡觉，白色 dot 在笔记本电脑前工作；顶部日语字幕「夜、dotに頼んで。朝には広告が完成。」（夜里拜托 dot，早上广告就完成了）。",
+"卖点": "Runway 接入 OpenAI Dots：晚上拜托 dot，早上广告就做好；在 ChatGPT 里添加 Runway，你的 dot 也能用。",
+"录屏出现": "无（电脑屏上只是一格格缩略视频，看不清内容）",
+"成片出现": "无（电脑屏幕上有一排视频缩略图，看不清具体画面）",
+"结尾": "没有口播；底部「OpenAI dots × Runway」标志，小字「RunwayをChatGPTに追加。」（把 Runway 加到 ChatGPT）。",
+"出镜": "无人出镜（3D 卡通 dot 角色）。"
+}
+},
+{
+"title": "Runway：RunwayがGPT-6 Astraに登場。製品写真を渡してCMを説明するだけ。Astraがショットを構成し、Runwayが撮る。完成したマルチショットCMが、",
+"url": "https://www.facebook.com/ads/library/?id=2339896173493426",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 15.1,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 182,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2339896173493426-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 182（官方宣告：一张产品图出整条广告片）。拍法：标题卡（直接用成片当背景）→ ChatGPT 输入框上传产品照 + 一句白模 3D 动画需求 → 成片镜像阵列（白模变成品）→ 字幕「Add Runway to ChatGPT」+ 标志（无人声）。文案是日语，视频里的字幕和提示词是英文",
+"region": "海外",
+"text": "RunwayがGPT-6 Astraに登場。製品写真を渡してCMを説明するだけ。Astraがショットを構成し、Runwayが撮る。完成したマルチショットCMが、チャットの中で。",
+"ext_id": "2339896173493426",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–2 秒白色瓶子阵列变成黄绿色瓶装汽水阵列，叠「runway + ChatGPT Astra」；3 秒切到 ChatGPT 深色输入框，已附一张汽水瓶照，写着「Do anything」。无口播。",
+"卖点": "在 ChatGPT 里用 Runway，给一张产品照，做出白模 3D 渲染图并用 Blender 做成动画，不用自己会 3D。",
+"录屏出现": "3–6 秒：ChatGPT 深色界面，附汽水瓶照，输入 \"Use Runway to build and design a professional white clay 3D render image of my product for a commercial, then animate the whole thing in blender.\"（用 Runway 为我的产品建模并设计专业白模 3D 渲染图用于广告，然后在 Blender 里把整个东西做成动画）。",
+"成片出现": "0–2 秒：标题卡背景就是成片（白模瓶子到彩色瓶子的镜像阵列）；7–11 秒：全屏成片，白模瓶子的镜像隧道，10–11 秒变成带包装的彩色瓶子。",
+"结尾": "没有口播。字幕「Scale your productivity.」（12 秒），「Scale your productivity. Add Runway to ChatGPT.」（13 秒），14 秒黑底 runway 标志。",
+"出镜": "无人出镜。整屏竖版，没有人物。"
+}
+},
+{
+"title": "Runway：Fotografe seu tênis e arraste para o GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1403557591501734",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 190,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1403557591501734-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 190（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → 手机拍产品照 → ChatGPT 输入框上传照片 + 建站需求 → 步骤清单 → 网站预览滚动 + 订单曲线 → 打包发货镜头 → 字幕「把 Runway 加到 ChatGPT」+ 标志（无人声）",
+"region": "海外",
+"text": "Fotografe seu tênis e arraste para o GPT-6 Astra. O Astra monta a loja, a Runway cria cada vídeo de produto. Da foto do produto ao site no ar.",
+"ext_id": "1403557591501734",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒滑板、绿色麂皮运动鞋特写，叠标题卡「runway × ChatGPT Runway para Web design no GPT-6 Astra」（GPT-6 Astra 里的 Runway 做网页设计）；2–3 秒手机拍这双鞋的照片。无口播。",
+"卖点": "一张鞋照，在 ChatGPT 里让 Astra 搭网站、Runway 出主图视频和 6 张产品图，从产品照直接做到上线的店铺网站。",
+"录屏出现": "4–10 秒：ChatGPT 对话界面（No que vamos trabalhar?），附鞋照，输入葡语提示词「Crie um site para minha marca de tênis HALFTONE a partir desta foto. Faça um vídeo de destaque e fotos de produto com a Runway, adicione uma vitrine e o checkout.」（用这张照片给我的 HALFTONE 鞋品牌建网站，用 Runway 做主视觉视频和产品图，加上橱窗和结账）；步骤：Lendo a foto do produto、Planejando o site · início, loja, checkout、Runway · generate_video · loop de destaque、Runway · generate_image · 6 fotos de produto、Criando as páginas e o checkout、Gerando a prévia、Trabalhou por 7m 12s。11–18 秒：网站预览界面（Prévia、No ar），含主页、商品列表、加入购物车、订单分析图表。",
+"成片出现": "10 秒：对话里出现鞋的产品图；11–15 秒：做好的 HALFTONE 网站（主图「Feito para longas caminhadas.」、三款鞋、主图视频循环为街头行人脚步）；16–18 秒：订单数据折线上升；19–26 秒：打包、纸箱堆叠、送货车离开的画面。",
+"结尾": "没有口播。字幕「A Astra cria a loja. A Runway faz as mídias.」（Astra 建店，Runway 做媒体素材）（19–24 秒），「Adicione a Runway ao ChatGPT.」（把 Runway 加到 ChatGPT）（25–26 秒），27–28 秒黑底 runway 标志。",
+"出镜": "无人对镜头讲话。开头有手持手机拍鞋的手（成片镜头），结尾是打包发货的手部，都是画面素材。"
+}
+},
+{
+"title": "Runway：Runway MCP is now in Grok Bot.",
+"url": "https://www.facebook.com/ads/library/?id=4109974445963973",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 15.0,
+"published": "2026-10-26",
+"stats": {
+"ad_rank": 218,
+"ad_total": 1215,
+"days_running": 17,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-30061c37270b327d6c3aad0f-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 218（官方宣告 / 品牌自制：其他用例成片）。拍法：成片钩子 + 输入框打字 → Grok Bot 手机聊天界面输入提示词 → 成片 → 字幕「Add Runway to Grok」+ 标志",
+"region": "海外",
+"text": "Runway MCP is now in Grok Bot. Bring state-of-the-art generation into your chat and create anything you can imagine, without leaving Grok.",
+"ext_id": "4109974445963973",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：真人站在一只巨型乌龟背上穿过纽约街头，字幕「Runway, now in Grok Bot.」（Runway 现在在 Grok Bot 里），底部输入框打字「my commute, but I ride a gi…」。",
+"卖点": "Runway 接入 Grok Bot：不用离开 Grok，在聊天里直接生成视频（字幕「Video generation, inside Grok.」）。",
+"录屏出现": "0–1 秒：Grok 输入框打字「my commute, but I ride a giant tortoise」；2–5 秒：手机 Grok Bot 聊天界面，提示词「Make a video of me commuting to work on a giant tortoise down a Manhattan avenue at rush hour. Cabs swerving, it takes a lettuce from a food cart, I take a call like it's normal. Make it look like real phone footage.」，Grok 回复「Love it. Sending this to Runway.」，显示「Runway · generate_video · 6 shots」「Generating 9:16 · 1080p」，最后回复「Your commute, sorted.」附预览。",
+"成片出现": "6–12 秒：成片（人站在巨龟背上穿过街头，龟接过小贩递的生菜，龟爪踩水，男人接电话）。",
+"结尾": "口播「Yeah, I'm on my way.」（我在路上了，对应画面里男人接电话，不是引导语）；字幕「Add Runway to Grok」（把 Runway 加到 Grok），12 秒；13–14 秒黑底 runway 标志。",
+"出镜": "无人对镜头（AI 生成的真人角色在成片里，未讲话对镜头），无讲解。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1399408302357881",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 232,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1399408302357881-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 232（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 输入框上传产品照 + 一个“同一个人穿过多个世界”的创意 → 步骤清单 → 全屏多场景成片 → 字幕「把 Runway 加到 ChatGPT」+ 标志（无人声）",
+"region": "海外",
+"text": "A Runway chegou ao GPT-6 Astra. Uma foto do produto, uma descrição do comercial: a Astra planeja os planos, a Runway filma. Um comercial multiplano pronto, direto no chat.",
+"ext_id": "1399408302357881",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒森林里闭眼戴耳机的男人、雪地里戴耳机的同一个男人，叠标题卡「Runway in GPT-6 Astra」；2–3 秒弹出 ChatGPT 输入框（What should we work on?），附耳机照，开始输入「Faça um comercial de te…」。无口播。",
+"卖点": "一张耳机产品照加一段创意，Astra 规划、Runway 出一条同一个人穿越地铁、森林、雪地、海底的耳机广告片。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面，附耳机照，输入葡语提示词「Faça um comercial de tecnologia fotorrealista de 30 segundos para estes fones, construído sobre o som: um passageiro os coloca em um metrô barulhento e a estação vira floresta, depois campo de neve, depois fundo do mar, e volta a ser a plataforma quando ele os tira. Mesmo homem, mesmo banco, mesmo casaco, em cada mundo.」（为这副耳机做 30 秒写实科技广告，以声音为核心：乘客在嘈杂地铁里戴上耳机，车站变成森林、雪地、海底，摘下后回到站台；每个世界都是同一个人、同一张长椅、同一件外套）；步骤：Lendo a foto do produto、Planejando 5 mundos em volta de um banco、Fixando o passageiro e os fones、Runway · generate_video · 5 planos, uma tomada、Renderizando、Worked for 4m 48s。",
+"成片出现": "10 秒：对话里出现地铁里男人的缩略图；11–26 秒：全屏成片，地铁里戴耳机、森林、雪地、海底有鱼、回到地铁、耳机头带近景「HUSH」。",
+"结尾": "没有口播。字幕「A Astra planeja. A Runway filma.」（Astra 规划，Runway 拍）（14–15 秒），「Adicione a Runway ao ChatGPT.」（把 Runway 加到 ChatGPT）（25–26 秒），成片上有品牌字「HUSH」，27–28 秒黑底 runway 标志。",
+"出镜": "无人对镜头讲话。成片里有一位 AI 男演员（穿羊毛领外套戴耳机），是广告片内容。整屏竖版。"
+}
+},
+{
+"title": "Runway：Runway is now in ChatGPT.",
+"url": "https://www.facebook.com/ads/library/?id=2177873876131300",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-11-09",
+"stats": {
+"ad_rank": 234,
+"ad_total": 1215,
+"days_running": 3,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2177873876131300-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 234（官方宣告：一张产品图出整条广告片）。拍法：标题卡 → ChatGPT 输入框上传产品照 + 一句喜剧设定 → 步骤清单 → 全屏喜剧成片 → 字幕「Add Runway to ChatGPT」+ 标志「Try it in ChatGPT」（无人声）",
+"region": "海外",
+"text": "Runway is now in ChatGPT. Drop in a photo, get a commercial.",
+"ext_id": "2177873876131300",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒咖啡机特写，叠大字「Make your own commercial in ChatGPT」（在 ChatGPT 里做你自己的广告）和 runway 标志；2–3 秒切到白色 ChatGPT 对话框，输入「Make a 30-second deadpan…」。无口播。",
+"卖点": "在 ChatGPT 里用 Runway，丢一张产品照加一句描述，就能出一条 30 秒的正经脸喜剧广告片。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面（白色窗口）。3–5 秒输入 \"Make a 30-second deadpan comedy commercial for this espresso machine: a sleepy man's 6 a.m. kitchen, one button, and the first pour is so good the whole apartment building wakes up.\"（给这台意式咖啡机做 30 秒正经脸喜剧广告：困倦男人早上 6 点的厨房、一个按钮，第一杯好喝到整栋楼都醒了）；步骤：Reading the product photo、Planning one kitchen and one building、Locking the man and the machine、Rendering、Runway · generate_video · 5 shots。",
+"成片出现": "10 秒：对话里出现视频缩略图（带播放键）；11–25 秒：全屏成片，睡袍男人揉头发、按按钮、咖啡流出、喝咖啡，对面楼一扇扇窗亮灯，日出时男人举杯，咖啡机镜头。",
+"结尾": "没有口播。字幕「ChatGPT plans it. Runway shoots it.」（14–16 秒），「Add Runway to ChatGPT.」（24–25 秒），26–28 秒黑底 runway 标志加「Try it in ChatGPT.」（在 ChatGPT 里试试）。",
+"出镜": "无人对镜头讲话。成片里有 AI 男演员（睡袍男人），是广告片内容。整屏竖版。"
+}
+},
+{
+"title": "Runway：Commente RUNWAY pour recevoir le lien et le code 👇",
+"url": "https://www.facebook.com/ads/library/?id=1411746177254678",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 36.2,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 243,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1411746177254678-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 243（创作者口播：现在能在 AI 助手里直接出片）。拍法：成片开场 + 真人分屏口播 → 拼图墙展示成片 → Claude 桌面端界面 → 两步图卡 + 一行 MCP 链接 → 编辑演示拼片 → 评论关键词图卡 + 优惠券动画 → 机器人 FOLLOW 收尾",
+"region": "海外",
+"text": "Commente RUNWAY pour recevoir le lien et le code 👇\n\nClaude génère maintenant des vidéos cinéma, des animations et du motion design sans que tu quittes la conversation 🎬\n\nC'est Runway, branché directement dans Claude.\n\nJ'ai balancé une idée mal écrite dans Claude desktop et il a sorti tout ce que tu vois à l'écran.\n\nLe vrai truc, c'est pas la génération. C'est que tu édites tout dans la même conver",
+"ext_id": "1411746177254678",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Claude peut maintenant faire du cinéma, des animations et du motion design\"（Claude 现在能做电影、动画和动态设计）。画面：0–2 秒整屏成片（戴圆框眼镜的男人暗调近景，再是他和小机器人在桌前），2–3 秒转上下分屏：上方米色底拼贴海报 \"MOTION DESIGN\"，下方真人；黄白字幕逐句跟读。",
+"卖点": "Claude 加上 Runway 连接器就变成完整的视频工作室，而且是在同一个对话里改场景、风格、视频模型，不用再切换标签页。",
+"录屏出现": "11–13 秒：Claude 桌面端对话界面（Runway generate_video 卡片，竖版视频，输入框 \"Répondre\"，模型 Opus 5.5）；13–16 秒：示意图卡 \"Deux clics, c'est tout: Ajoute le connecteur / Colle la ligne / Décris ta vidéo\"，15–16 秒整屏文字 \"https://mcp.runwayml.com/mcp\"；18–24 秒：几张 Runway 风格界面（输入 \"Make a trendy social ad of an influencer drinking my beve...\"；\"Original video\" 加提示词 \"Now the dog is a ti...\" 的编辑演示；\"Original video\" 咖啡杯变面碗；Image/Video/Audio 面板里 \"Make a sleek studio product video...\"），这些看起来不是 Claude 的界面（推断）。",
+"成片出现": "0–2 秒：开头成片；4–7 秒：弓箭手草原、70 年代复古歌舞团、蓝帽女子指镜头（带 runway 水印）；7–11 秒：拼图墙（手表、弓箭手、拿香水瓶的女生、龙飞雪山等）；11–13 秒：竖版成片在 Claude 里播放；20–24 秒：喝饮料的女孩、狗变形、咖啡杯变面碗、防晒霜特写等编辑演示成片；33–36 秒：白色小机器人按 FOLLOW 按钮、红发女子在时代广场（带 runway 水印）。",
+"结尾": "口播 \"Tu commentes RUNWAY juste en dessous et je t'envoie le lien avec un code de -50% pour n'importe quel abonnement sur la plateforme le premier mois\"（在下面评论 RUNWAY，我把链接和 -50% 的码发你）；26–32 秒图卡：Runway 标志 → 评论框里打 RUNWAY 点「Publié」→ 优惠券卡 \"CODE PROMO -50% / n'importe quel abonnement / le 1er mois\"；最后 33–36 秒口播 \"Si t'as aimé ce contenu, pense à t'abonner pour le prochain tutoriel\"（喜欢就关注下一期教程），画面是机器人按 FOLLOW 键。",
+"出镜": "真人对镜头（2–7、13–17、25 秒）。讲者近景，卷发、戴圆框眼镜，白色卫衣，领口别着领夹麦，背后是木架和霓虹灯；用上下分屏（上成片或示意图，下真人），其余时间整屏是成片、拼图或图卡；0–1 秒的暗调男人和桌前男人看起来是讲者形象的 AI 成片（推断）。"
+}
+},
+{
+"title": "InVideo：Comment ‘INVIDEO’ to get access to the invideo MCP and the invideo editor.",
+"url": "https://www.facebook.com/ads/library/?id=957347136998526",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "InVideo",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 34.0,
+"published": "2026-10-23",
+"stats": {
+"ad_rank": 7,
+"ad_total": 34,
+"days_running": 20,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-95b44ded8448a15671a5a5ea-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "InVideo 34 条在投广告里排第 7（官方宣告 / 品牌自制：其他用例成片）。拍法：上下分屏：上方整条福特概念广告成片，下方持续放 invideo 编辑器小窗（展示在时间轴上做出来）；品牌口播收尾",
+"region": "海外",
+"text": "Comment ‘INVIDEO’ to get access to the invideo MCP and the invideo editor.\n\nWe made a broadcast-quality Ford spec ad using Claude Opus 5.5 and the invideo MCP. 3D motion-tracked typography, technical blueprint transitions, cinematic automotive cuts, voiceover, foley, color grade, all orchestrated through text prompts on a real editing timeline.",
+"ext_id": "957347136998526",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕、口播：上方白字「FORD SPEC AD」，福特皮卡在农场谷仓前的成片，下方「invideo MCP + Opus 5.5」和编辑器界面；口播 2.1 秒起「Some days ask more of you」。",
+"卖点": "用 Claude Opus 5.5 加 invideo MCP，通过文字指令在真实剪辑时间轴上做出广播级的福特皮卡概念广告（3D 追踪字体、蓝图转场、汽车镜头、配音、拟音、调色）。",
+"录屏出现": "0–33 秒：屏幕下半部分一直是 invideo 编辑器和对话窗口的小画面（聊天栏加时间轴、调色面板、音频混音），文字小，看不清具体指令。",
+"成片出现": "0–33 秒：屏幕上半部分是福特 F-150 概念广告成片：0–5 秒谷仓皮卡与「10,030」「13,500 LBS」牵引字；6–8 秒蓝图转场「MAX TOWING 13,500 LBS」；9 秒仪表盘；10–12 秒「ALL-TERRAIN TIRES」；13 秒「DRIVE MODES」；15–16 秒地图「Lubbock」；17–20 秒航拍公路里程字；21–22 秒「30.6 GALLON」；23–26 秒白、黑、蓝三种车色；27–30 秒三车山景「49 YEARS AMERICA'S BEST-SELLING TRUCK」；32–33 秒福特标志「F-150 KING RANCH BUILT FOR TOUGH」。",
+"结尾": "口播 “Ford F-series, built Ford tough.”（福特 F 系列，造得就是结实）；画面福特标志「F-150 KING RANCH BUILT FOR TOUGH」；广告文案写「Comment 'INVIDEO' to get access」，画面里没有看到。",
+"出镜": "无人出镜（只有画外音，成片的上下分屏）。"
+}
+},
+{
+"title": "Runway：Comment «Runway» and I’ll send you a 50% discount link for your first month (cod",
+"url": "https://www.facebook.com/ads/library/?id=2145618113056230",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 38.4,
+"published": "2026-09-18",
+"stats": {
+"ad_rank": 306,
+"ad_total": 1215,
+"days_running": 56,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2145618113056230-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 306（创作者口播：某一类视频的具体做法）。拍法：桌前对镜头开场 → 上下分屏：上录屏贴长提示词和参考图 → 渲染进度 → 整屏放变身成片（11 秒无口播）→ 回到分屏口头点评 → 整屏评论 Runway 领优惠码",
+"region": "海外",
+"text": "Comment «Runway» and I’ll send you a 50% discount link for your first month (code: ASTRA50).\nYou’ll also get my full 11-page guide showing step-by-step how I created this sequence - complete with prompts, reference images, timings, and breakdown explanations👌🏻!\n\nIt’s honestly mind-blowing that you can generate full sequences directly inside your Astra chat using the Runway plugin.\nIt’s definitely ",
+"ext_id": "2145618113056230",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Okay, so now your Astra can make videos, everything in one chat\"（好，现在你的 Astra 能做视频了，全在一个对话里）。0–3 秒上下分屏：上半 ChatGPT 首页（模型 GPT-6 Astra Medium，1–3 秒把强度滑块拉到 Extra High），下半真人在室内桌前对镜头，白字幕跟读。",
+"卖点": "一次把整份复杂 brief（参考图、多镜头、人物变身）交给 ChatGPT 里的 Astra，Astra 规划、Runway 出片，做出一条「手表全息投影变成赛车手」的变身大片，全程不离开一个对话。",
+"录屏出现": "0–3 秒：ChatGPT 首页，模型 GPT-6 Astra，强度从 Medium 拖到 Extra High；4–9 秒：输入框贴入长提示词 \"Create a photorealistic 14-second cinematic racing transformation video. SETTINGS Seedance 2.5 · 9:16 vertical · 1080p...\"（做一条 14 秒写实赛车变身视频，设置见文）；7–9 秒：附五张参考（黄色赛车服、头盔、赛车、两张人像）和一段 ref_camera 视频；9–11 秒：用户消息气泡、Runway 工具调用列表（Used Runway integration）；11–14 秒：渲染进度 2%→17%→34%→46%；15 秒：对话里 9:16、14 秒、带音频的视频预览，手腕戴表的画面；27–29 秒：对话里生成完的竖版赛车视频和 Download 按钮。",
+"成片出现": "15–26 秒：成片——手表上浮出黄色全息小人 → 蓝白光一闪 → 黄色粒子从袖口爬满全身变成赛车服 → 戴上头盔对镜头（21 秒）→ 赛车手第一人称头盔镜头（22 秒）→ 黄色方程式赛车赛道追拍、座舱第一人称（24–25 秒）、侧拍（26 秒）；27–29 秒：对话里的成片缩略图。",
+"结尾": "口播 \"Comment Runway and I'll send you your 50% off on first months on any paid plan with Astra 50. Add Runway to your chat, GPT.\"（评论 Runway，我把首月半价的链接发你，任意付费套餐，用 Astra 50；把 Runway 加进你的 ChatGPT）；30–37 秒屏幕字幕逐词跟读，没有结尾卡或按钮。",
+"出镜": "真人对镜头。讲者近景，黑色宽松圆领衫，坐在木桌前，背后阁楼窗户透进自然光，手势多；0–15、27–30 秒上下分屏（上录屏，下半身讲者，30–37 秒整屏近景）；15–26 秒是整屏成片，无人出镜。"
+}
+},
+{
+"title": "OpenArt：Comment “MCP” to try it out.",
+"url": "https://www.facebook.com/ads/library/?id=2310878459763756",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "OpenArt",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 37.0,
+"published": "2026-11-05",
+"stats": {
+"ad_rank": 205,
+"ad_total": 805,
+"days_running": 7,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2310878459763756-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "OpenArt 805 条在投广告里排第 205（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人感口播点出「连接后工作流变了」→ 画中画头像 + 复制链接与加连接器录屏 → 数字人视频墙/产品广告拼图 → Claude 对话给参考视频出 10 条 → 日历填满 → 回整屏揭晓「我也是 AI」→ 按钮收尾",
+"region": "海外",
+"text": "Comment “MCP” to try it out. 10% off still",
+"ext_id": "2310878459763756",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"I just connected OpenArt to Claude, and it changed my entire workflow.\"（我刚把 OpenArt 连到 Claude，我整个工作流都变了）；画面：女主播坐在 RODE 麦克风前，紫色灯光，顶部 OpenArt 标志，1 秒起出现 OpenArt × Claude 胶囊，粉色高亮逐词字幕。",
+"卖点": "把 OpenArt MCP 链接加成 Claude 的自定义连接器后，给一段参考视频，Claude 自己选模型、写 10 条提示词，一次做出一周的数字人和产品广告，并自动剪辑。",
+"录屏出现": "4–6 秒：OpenArt MCP & CLI 网页，点 Copy URL 变 Copied；7–10 秒：Claude 设置 → Connectors → Add custom connector → 填 OpenArt 与 URL → 列表里点 Connect；16–19 秒：Claude 对话框，附 girl_reference.mp4，输入 \"Here's a reference video of me. Make 10 avatar videos, each with a different hook, 9:16.\"，Claude 回 \"On it. I'll use Seedance 2.5 with your reference video…\"，标签 Seedance 2.5 · best model；20 秒：OpenArt 调用列表（Load reference video ✓ / Pick model: Seedance 2.5 ✓ / Generate video ×10），10 个格子加载，0/10 ready。",
+"成片出现": "11–12 秒：数字人视频墙（六格）；13–15 秒：产品广告（香水、运动鞋、冰咖啡、护肤品）、标签 Avatar videos / Product ads / Anything / Auto-edited，15 秒下方出现时间线；21–23 秒：日历 Mon–Sat 逐列填满，写着 Content for the whole week ✓；24–32 秒：口播画面本身自称 100% AI（Generated + edited with MCP）。",
+"结尾": "口播 \"Try OpenArt and change your content game now.\"（来试试 OpenArt，现在就改变你的内容玩法）；屏幕粉色按钮 \"Try OpenArt →\" + 链接 openart.ai/mcp（31–32 秒光标点按钮），33–36 秒黑底 OpenArt 标志动画。",
+"出镜": "数字人对镜头（她在 24–29 秒自己说「这条视频也不是真的，完全是生成和剪辑出来的」，出镜的人是 AI 生成）：女，长发，坐在 RODE 麦克风前，紫色灯光的工作室，中近景。0–3 秒、24–32 秒整屏；4–23 秒缩成右上角圆形画中画，主画面是录屏和成片。"
+}
+},
+{
+"title": "InVideo：Comment “invideo” and I’ll send you the full guide in DM!👀",
+"url": "https://www.facebook.com/ads/library/?id=1056883320661405",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "InVideo",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 54.9,
+"published": "2026-10-12",
+"stats": {
+"ad_rank": 9,
+"ad_total": 34,
+"days_running": 31,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1056883320661405-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "InVideo 34 条在投广告里排第 9（创作者口播：现在能在 AI 助手里直接出片）。拍法：手持自拍口播（多品牌 + 批量）→ 手机翻拍屏幕演示：做 PDF brief → 上传给 Agent One → 锁定品牌 → 出第一张镜头图和多种格式 → 回自拍口播 + 评论关键词领指南",
+"region": "海外",
+"text": "Comment “invideo” and I’ll send you the full guide in DM!👀\n\nIf you own multiple brands and you’re serious about creating a ton of high end AI contents while preserving the brand identity through all of them, please get ahead of everyone now and use this agent.\n\n@invideo.creators @invideo.io \n\n#ai #aicontent #branding #claude",
+"ext_id": "1056883320661405",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Guys, seriously, what the hell is happening with AI in 2026?\"（兄弟们，说真的，2026 年 AI 到底在搞什么）；画面：年轻男子手持自拍近景，顶部图标 黑色标志 + Claude 图标 = hundreds of contents（0–2 秒），逐句白字字幕。",
+"卖点": "在 InVideo 的 Agent One 里喂一份品牌 PDF brief，智能体读完就锁定品牌，自己提议多种镜头和格式（UGC、BTS 棚拍），适合多品牌批量出内容。",
+"录屏出现": "18–20 秒：翻拍电脑屏幕，生成 PDF brief（终端/聊天窗，字小看不清）；21–25 秒：InVideo 的 Contents Director 对话框，上传品牌 brief PDF，提示词 \"Analyze this PDF brief to create multiple contents for this brand…\"；26–31 秒：智能体逐项 Added …（品牌身份、色调、各款服装编号）带 ✓；32–35 秒：智能体长段回复，概括品牌并问从哪个镜头开始；39–42 秒：智能体问 \"keep going with this style\"。均为手机翻拍屏幕，手指指点，不是干净录屏。",
+"成片出现": "36–38 秒：智能体给出的第一张镜头图（白色大衣女模特，地中海风格房间）；43–47 秒：镜前自拍裙装模特图，下方三个版本缩略图（3.3、3.2、3.1），手指划过。成片只有静帧，没有视频成品。",
+"结尾": "口播 \"So if you wanna know how I created a PDF brief using Claude Code and how to use Agent One, comment invideo and I will send you the guide.\"（想知道我怎么用 Claude Code 做 PDF brief 和怎么用 Agent One，评论 invideo，我把指南发你）；屏幕字幕 Comment \"invideo\" to receive the full guide in DM。",
+"出镜": "真人对镜头：男，浅色卫衣，手持自拍，很近的特写，房间背景（0–17 秒、48–54 秒整屏）；18–47 秒人不出镜，整屏换成手机翻拍的电脑屏幕，手指入镜。"
+}
+},
+{
+"title": "Runway：gave Astra a proper brief and just let it cook",
+"url": "https://www.facebook.com/ads/library/?id=1856254238720466",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 63.2,
+"published": "2026-10-23",
+"stats": {
+"ad_rank": 328,
+"ad_total": 1215,
+"days_running": 21,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1856254238720466-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 328（创作者口播：现在能在 AI 助手里直接出片）。拍法：无口播的电影感片头 → 数字人角色在场景里对镜头讲 → ChatGPT 对话框浮层演示传人物场景简报、输入提示词 → 同一个角色多镜头 → 对话里改一句话调整转场 → 成片回放 + 进度条 → 评论 Runway 领链接",
+"region": "海外",
+"text": "gave Astra a proper brief and just let it cook\n\nsame character same world multiple shots and even a change halfway through\n\nRunway handled the video right inside the chat\n\nComment “Runway” and i’ll send the link for 50% off your first month with ASTRA50\n\n@runwayapp \n\n#astra #gptastra #runway",
+"ext_id": "1856254238720466",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：开头 3 秒没有口播也没有字幕，整屏电影级成片：0 秒火把举在着火的苏联式楼房前，1 秒黑影掠过，2–3 秒戴防毒面具的人在燃烧的汽车和浓烟中冲出；5–6 秒才出现白字标志 \"runway x astra\"。",
+"卖点": "用 ChatGPT 的 Astra 写分镜、Runway 出片，一个包含人物、场景、多镜头和中途改动的完整短片，全在同一个对话里完成。",
+"录屏出现": "21–27 秒：ChatGPT「Work」界面叠在画面上：Runway 插件卡（\"Generate with every AI model\"）、上传人物图和场景图加 PDF \"Runway Astra Brief(2).pdf\"、输入 \"analyze the brief and the images i uploaded, and create...\"、发送后 Astra 回复 \"I'll review the brief and both images, then write a tightly timed 30-second action script and treatment note\"；28–32 秒：输入 \"Runway I want a burning courtyard, a moth-to-eyes transition, and a punch that folds a car. Same characters. Same location.\"；38–42 秒：再输入 \"Runway Seems i w... i want something more intense, darken the transition and make him lose control\"；55–58 秒：对话里 Runway 进度 23%→35%→47%（Visualizing）。以上界面都是浮在人物场景上的叠层，不是整屏录屏。",
+"成片出现": "0–14 秒：整条短片预告（火把、防毒面具人跳过着火汽车、蛾子睁眼、女主站在面包车顶）；34–35 秒：三张竖版分镜缩略图叠在画面下方；44–52 秒：改后的序列：蛾子翅膀的眼纹 → 绿发小丑脸 → 绿西装男打向防毒面具人、一拳砸向汽车；53–57 秒：女主骑摩托在燃烧院子里漂移。",
+"结尾": "口播 \"Astra plans it, Runway shoots it, with a flexible range of creative tools. Comment Runway, and I'll send you the link\"（Astra 做计划，Runway 拍摄，还有灵活的创作工具。评论 Runway，我把链接发你）；字幕 55–57 秒 \"Add Runway to ChatGPT\" 逐词出现，58–59 秒白字 \"runway\" 压在女主画面上；末尾 60–62 秒黑底白字 \"DSTUDIO PROJECT\"（创作者工作室标志）。",
+"出镜": "数字人对镜头（推断：整条片子是 AI 做的，女主出现在 AI 生成的燃烧院子里，嘴型跟着口播对上）。金色长发、红色外套的女性，中景到近景，场景是废墟楼房、燃烧汽车、人群举火把；整屏出镜，走过来、坐在窗台、倚着管道；ChatGPT 界面、提示词、分镜缩略图用半透明叠层浮在她前面，不分屏。"
+}
+},
+{
+"title": "Runway：Comment “MCP50” and I’ll send you the link plus 50% off one month of Runway.",
+"url": "https://www.facebook.com/ads/library/?id=1127265553336443",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 41.1,
+"published": "2026-11-05",
+"stats": {
+"ad_rank": 341,
+"ad_total": 1215,
+"days_running": 8,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1127265553336443-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 341（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人口播开场点明「视频是在 ChatGPT 里做的」→ 上半屏录屏逐字打提示词、下半屏真人念 → 生成进度 → 模型树 → 加连接器录屏 → 评论关键词拿优惠",
+"region": "海外",
+"text": "Comment “MCP50” and I’ll send you the link plus 50% off one month of Runway.\n\nYou can now make AI videos right inside ChatGPT.\n\nJust add @runwayapp as a connector and sign in with your normal Runway account. Type what you want to see, and the finished video comes back in the same chat.\n\nYou can use models like Kling, Seedance and Veo from one conversation. There’s no separate API key, and it uses ",
+"ext_id": "1127265553336443",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"This video was made with Runway entirely inside of a ChatGPT conversation.\"（这条视频完全是在 ChatGPT 对话里用 Runway 做的）；画面上方是一段树洞面包店的 AI 视频，逐词大字幕 \"VIDEO IS RUNWAY INSIDE OF A CHATGPT CONVERSATION\"，2–4 秒整屏切到 ChatGPT 空白对话框，输入框里已有 \"Runway\"。",
+"卖点": "在 ChatGPT 对话里接上 Runway 当连接器，打一句话就在同一个对话里拿到成片，还能在同一处换 Gen 5、Kling、Seedance 2.5、Veo 等模型。",
+"录屏出现": "2–4 秒：ChatGPT 全屏对话框，输入框出现 Runway 并开始打字；5–12 秒：上半屏小框里录 ChatGPT 输入框逐字打出提示词（Runway create a cinematic video of a tiny bakery inside of a tree…，用 Seedance 2.5）；13–18 秒：下半屏 ChatGPT 对话，提示词发出后出现 Runway 调用，生成进度 3%；25–28 秒：下半屏再放 ChatGPT 输入框特写（Runway 标签在输入框里）；30–31 秒：全屏 Runway 站内界面（关键帧、Seedance 2.5、Generate 按钮）；32–36 秒：下半屏一组场景图缩成一张，界面细节看不清。",
+"成片出现": "0–1 秒：上半屏橙框里是树洞面包店成片（暖光、小门）；32–36 秒：下半屏一组屋顶场景图选定一张（是否为 Runway 产出看不清，推断）。对话里的成片 13–18 秒只看到生成中（3%），没有直接放出完整成片。",
+"结尾": "口播 \"Comment MCP50 and I'll send you 50% off one month of Runway.\"（评论 MCP50，我把 Runway 首月五折发给你）；37–40 秒整屏浅色卡：runway 标志 + 大字 COMMENT \"MCP50\"，下方真人半身。",
+"出镜": "真人对镜头：男，浅色 T 恤，卧室背景（两侧台灯），半身。主体是上下分屏：上半屏放录屏/图标/成片，下半屏圆角框里是真人；24 秒、29 秒整屏真人特写；13–18 秒、32–36 秒真人在上、录屏在下；19–23 秒上半屏放 Runway 图标和模型树。"
+}
+},
+{
+"title": "Runway：Runway is now in GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=2022209871632274",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-09-21",
+"stats": {
+"ad_rank": 354,
+"ad_total": 1215,
+"days_running": 53,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2022209871632274-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 354（官方宣告：一张产品图出整条广告片）。拍法：成片片段开场叠标题 → ChatGPT 对话框传产品图、输入整段提示词 → 工作步骤和渲染 → 成片（同一女人穿越海边、花园等多个场景）→ 产品镜头加「把 Runway 加到 ChatGPT」字幕 → 黑底标志",
+"region": "海外",
+"text": "Runway is now in GPT-6 Astra. Drop in a product shot, describe the spot, and Astra plans the shots while Runway shoots them. A finished multi-shot commercial, right in the thread.",
+"ext_id": "2022209871632274",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒成片特写（金色瓶盖的香水瓶被手握住、手指拿起瓶子，瓶身字样 VELA），叠大字标题「Runway in GPT-6 Astra」（Runway 在 GPT-6 Astra 里）；2–3 秒切到 ChatGPT 对话框「What should we work on?」（我们做点什么？），上传香水图，开始打英文提示词。",
+"卖点": "在 ChatGPT 里加上 Runway，传一张香水产品图、写一句广告描述，GPT-6 Astra 规划 5 个镜头，Runway 一次拍出整条多镜头香水广告片。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面（GPT-6 Astra Light），输入框前带 Runway 标签，上传 VELA 香水图，输入提示词「Make a 30-second fragrance commercial for this VELA bottle from the photo: one woman, three sprays, and each spray builds a new world around her out of the mist: a white cliff over the sea, a desert court at night, a garden after rain. Hard cuts on the sprays, the bottle to close.」（给这瓶 VELA 香水做 30 秒广告：一个女人、三次喷雾，每次喷雾在她周围生成一个新世界：海边白色悬崖、夜晚沙漠庭院、雨后花园；喷雾处硬切，最后回到瓶子收尾）；6–10 秒：发送后显示「Working」（工作中）步骤：Reading the product photo（读产品图）、Writing 5 beats, three worlds, one woman（写 5 个镜头、三个世界、一个女人）、Locking the bottle, her dress and the light（固定瓶子、裙子和光线）、Runway · generate_video · 5 shots, one take（5 个镜头、一次拍摄），Rendering（渲染），「Worked for 4m 11s」（工作了 4 分 11 秒），下方出现成片缩略图。",
+"成片出现": "0–1 秒：开头先放成片片段（香水瓶特写）；11–13 秒：香水瓶与手的特写；14–17 秒：女人在海边白色露台、白裙飘动（叠字「Astra plans it. Runway shoots it.」，Astra 做计划，Runway 来拍）；18 秒：手按压喷雾、雾气；19–21 秒：雨后绿色花园台阶，人影在草丛里张开手臂；22–26 秒：VELA 香水瓶正面产品镜头，瓶内一滴液体滑落。夜晚沙漠庭院一幕在拼图里没有看到。",
+"结尾": "屏幕字幕「Add Runway to ChatGPT.」（把 Runway 加到 ChatGPT 里。）叠在 VELA 香水瓶镜头上（25–26 秒），随后 27–28 秒黑底 runway 标志。没有口播，没有评论关键词。",
+"出镜": "无人出镜、无口播：画面里的女人是 AI 成片里的模特，不说话、不介绍产品。录屏部分无人出镜。"
+}
+},
+{
+"title": "Artlist：We challenged Claude Opus 5.5 to build motion design in After Effects.",
+"url": "https://www.facebook.com/ads/library/?id=1792806264949166",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Artlist",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 95.4,
+"published": "2026-10-14",
+"stats": {
+"ad_rank": 154,
+"ad_total": 516,
+"days_running": 30,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-d54894593eb30d1cbfddf9d8-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告 / 品牌自制",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Artlist 516 条在投广告里排第 154（官方宣告 / 品牌自制：其他用例成片）。拍法：AI 水獭角色换场景第一人称口播，按步骤：一次对话 → 建 AE 技能 → Artlist MCP 草稿出素材 → 剪辑 → 指挥动效 → 打开可编辑工程 → 总结",
+"region": "海外",
+"text": "We challenged Claude Opus 5.5 to build motion design in After Effects. Here’s what happened .🦦\n\nWe built a custom motion design skill, generated the footage with Artlist, and brought it all together in After Effects, all from one conversation.\n\nNo templates. No pre-built motion graphics. Just references, prompting, AI-generated footage, and Claude.\n\nTry it yourself, generate your next idea with Ar",
+"ext_id": "1792806264949166",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 “I made this entire motion design project using one conversation in Claude.”（我用 Claude 里的一次对话做完了整个动态设计项目）；画面是 AI 生成的拟真水獭在咖啡馆笔记本前说话，字幕同句。",
+"卖点": "用 Claude Opus 5.5 加 Artlist MCP，一次对话做出整个动态设计项目：先建 After Effects 技能，用 Artlist 草稿模式出素材，再让 Claude 做动效，最后得到可继续编辑的 After Effects 工程。",
+"录屏出现": "16–19 秒：Claude 里关于参考的长文本；48–55 秒：Claude 界面里写给 Claude 的指令（UI 元素出现位置、运动方式、转场感觉）；60–67 秒：After Effects 界面，Claude 做的 UI、3D 摄像机和关键帧；71–76 秒：打开 After Effects 工程移动图层、改时间；其余多是小窗，较难看清。",
+"成片出现": "26–35 秒：Artlist 草稿模式下一排缩略图（480p 先出，再选 1080p 渲染）；60–68 秒：After Effects 里的动态设计成片小窗；整条广告画面本身（水獭咖啡馆、地铁、树上、鱼市、家里吃刺身）是 AI 生成的短片。",
+"结尾": "口播 “…and you still have control over the final result.”（你仍然掌控最终结果）；字幕「In control」，没有明确引导，只有 Artlist 标志（24–27 秒、68–70 秒出现 Artlist 标志）。广告文案里引导去试 Artlist。",
+"出镜": "数字人对镜头（AI 生成的拟真水獭配第一人称口播）：咖啡馆、地铁、树上、鱼市、家里等不同场景，中近景，带英文字幕。"
+}
+},
+{
+"title": "Runway：A Runway chegou ao GPT-6 Astra.",
+"url": "https://www.facebook.com/ads/library/?id=1694566182259537",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 28.6,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 426,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1694566182259537-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 426（官方宣告：一张产品图出整条广告片）。拍法：成片片段开场叠标题 → ChatGPT 对话框传产品图、输入整段提示词 → 工作步骤和渲染 → 成片（同一厨房、火箭发射式画外音的咖啡广告）→ 灶台镜头加「把 Runway 加到 ChatGPT」字幕 → 黑底标志",
+"region": "海外",
+"text": "A Runway chegou ao GPT-6 Astra. Uma foto do produto, uma descrição do comercial: a Astra planeja os planos, a Runway filma. Um comercial multiplano pronto, direto no chat.",
+"ext_id": "1694566182259537",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒成片特写（燃气灶蓝色火焰、摩卡壶咖啡从出口涌出），叠大字标题「Runway in GPT-6 Astra」（Runway 在 GPT-6 Astra 里）；2–3 秒切到 ChatGPT 对话框「What should we work on?」（我们做点什么？），上传摩卡壶图，开始打葡萄牙语提示词。前 3 秒没有人声。",
+"卖点": "在 ChatGPT 里加上 Runway，传一张咖啡壶产品图、写一句广告描述，GPT-6 Astra 规划 8 个镜头，Runway 一次拍出整条厨房场景的多镜头咖啡广告片。",
+"录屏出现": "2–10 秒：ChatGPT 对话界面（GPT-6 Astra Light），输入框前带 Runway 标签，上传摩卡壶图，输入葡萄牙语提示词「Faça um comercial completo de café para esta cafeteira italiana: no fogo azul, entra a água, entra o pó, o gato assiste à extração, o café sobe na cúpula de vidro, depois o café sendo servido e a xícara na luz da manhã. Um comercial pronto, uma cozinha, cada plano na mesma luz.」（给这把意大利咖啡壶做一条完整的咖啡广告：蓝色火焰上加水、加咖啡粉，猫看着萃取，咖啡升到玻璃圆顶里，然后倒咖啡、杯子在晨光里；一条成品广告，一间厨房，每个镜头同一种光）；6–10 秒：发送后显示「Working」步骤：Lendo a foto do produto（读产品图）、Planejando 8 planos em uma cozinha（规划厨房里的 8 个镜头）、Fixando a cafeteira e a luz da manhã（固定咖啡壶和晨光）、Runway · generate_video · 8 planos, uma tomada（8 个镜头、一次拍摄），Renderizando（渲染），「Worked for 3m 56s」（工作了 3 分 56 秒），下方出现成片缩略图。",
+"成片出现": "0–1 秒：开头先放成片片段（蓝色火焰、咖啡涌出）；11–15 秒：厨房灶台上的摩卡壶，从俯拍推近（14–15 秒叠字「A Astra planeja. A Runway filma.」，Astra 做计划，Runway 来拍）；16–17 秒：摩卡壶特写，蓝色火焰；18–21 秒：玻璃圆顶里咖啡涌出的特写；22–23 秒：咖啡倒入白杯、奶泡旋转；24–26 秒：摩卡壶和白杯在灶台上，镜头拉远。拼图里没有看到猫的镜头。",
+"结尾": "屏幕字幕「Adicione a Runway ao ChatGPT.」（把 Runway 加到 ChatGPT 里。）叠在厨房灶台镜头上（25–26 秒），随后 27–28 秒黑底 runway 标志。口播没有引导、没有评论关键词。",
+"出镜": "无人出镜：画面里没有人，全程是产品和厨房镜头。有画外音（见逐字稿，在成片段里），没有人对镜头讲话。录屏部分无人出镜。"
+}
+},
+{
+"title": "Runway：Add Runway to ChatGPT and make videos without leaving the chat.",
+"url": "https://www.facebook.com/ads/library/?id=1450009376463718",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 40.5,
+"published": "2026-11-09",
+"stats": {
+"ad_rank": 558,
+"ad_total": 1215,
+"days_running": 3,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1450009376463718-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 558（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人感口播点出「ChatGPT 里有隐藏技巧」→ 三段成片快切证明能力 → 一句话教装插件 → 导演式反复改（摩托车换风格）→ 涂鸦变成片 → 黑底标志收尾",
+"region": "海外",
+"text": "Add Runway to ChatGPT and make videos without leaving the chat. Describe what you want, then keep directing: new angle, new style, faster pace. Even a doodle becomes a finished video.",
+"ext_id": "1450009376463718",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"ChatGPT's new Astra model has a hidden trick.\"（ChatGPT 新的 Astra 模型有个隐藏技巧）；画面：女主讲者坐在桌前对镜头，笔记本电脑在侧，字幕 \"ChatGPT's new Astra model has a hidden trick\"。",
+"卖点": "给 ChatGPT 加上 Runway 插件，就能在对话里直接做完整视频，之后像导演一样一直改（换角度、换风格、加快节奏），连一张涂鸦都能变成成片。",
+"录屏出现": "无真实录屏。16–20 秒是一段「过肩看女主在笔记本上打字」的情景镜头，笔记本屏幕里是深色聊天界面（蓝色气泡、一张缩略图），小到看不清文字，不是录屏。",
+"成片出现": "5–10 秒：三段成片（5–6 秒列车外挂悬崖的动作镜头、7–8 秒动画风格金鲤鱼飞行、9–10 秒复古电视广告：举着搅拌机的惊喜女主）；25–30 秒：同一人骑绿色小摩托沿海岸，先真人质感（25–26 秒）后切成卡通风格（27–30 秒），对应 New angle / new style / faster pace；34–36 秒：笔记本上的灯塔铅笔涂鸦变成带光束和海浪的成片。",
+"结尾": "口播 \"Wanna try it?\"（想试试吗）；38–40 秒黑底 runway 标志 + 小字 \"Try Runway\"。没有评论关键词或链接。",
+"出镜": "数字人对镜头（推断：女主与成片里的人物是同一张脸，成片里还出现卡通版，整条疑为 AI 生成）：整屏、中近景，室内浅色砖墙+绿植的桌前（0–4、31–33 秒），窗边椅子上坐着、腿上放场记板（21–24 秒），举手指向镜头（13–15 秒）。"
+}
+},
+{
+"title": "Runway：You can now create AI videos directly inside Claude by connecting Runway.",
+"url": "https://www.facebook.com/ads/library/?id=1897125251641004",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 44.7,
+"published": "2026-11-09",
+"stats": {
+"ad_rank": 562,
+"ad_total": 1215,
+"days_running": 4,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1897125251641004-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 562（创作者口播：某一类视频的具体做法）。拍法：整屏口播开场 + 成片快闪（写实、广告、动画）→ 上下分屏演示 Claude 里添加 Runway 连接器 → 录屏打提示词出一条带自己和狗的成片 → 时间线讲 Claude 能剪辑、加字幕和动效字 → 手绘草图转成片 → 评论 video、私信发链接和优惠码收尾",
+"region": "海外",
+"text": "You can now create AI videos directly inside Claude by connecting Runway.\n\nThat means you can describe a product ad, a realistic scene, or an animated world and have the footage generated right in the conversation.\n\nThe useful part is being able to work through the idea in the same place you’re making it. Start with a rough concept, ask Claude to help flesh it out, then use Runway to bring the vis",
+"ext_id": "1897125251641004",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Claude's new model, Opus 5.5, can now generate insanely realistic videos\"（Claude 的新模型 Opus 5.5 现在能做出逼真到离谱的视频）。0–2 秒真人整屏对镜头，胸前 Claude 星标，字幕 \"CLAUDE'S NEW MODEL / OPUS 5.5 / CAN NOW GENERATE\"；2–3 秒切成片：男人戴眼镜穿燕尾服扛火箭筒，背景是着火的酒店。",
+"卖点": "在 Claude 里装 Runway，一句话就能出写实视频、广告和整部动画，Claude 还能帮你剪辑：加字幕、做动效字，直接做成一条剪好的片子，不用学视频制作。",
+"录屏出现": "13–14 秒：Claude 对话里的提示词 \"Create a fast Pixar-style 3D animated action-comedy scene in one continuous vertical...\"，带 \"Runway Generate video · Seedance 2.5\" 的结果卡，输入框写着 Opus 5.5 High；15–16 秒：Claude 的 Add custom connector 弹窗，名称栏、MCP server URL 栏，16 秒填入 Runway 和 https://mcp.runwayml.com/mcp；17 秒：Connectors 列表里 Runway 已勾选；18–19 秒：Claude 输入框附两张图（讲者和他的狗），虚拟键盘打 \"Make a jungle adventure with me and Hank: we race across a rope bridge, it collapses behind us, and we make it to the ledge\"（做一个丛林冒险：我和 Hank 跑过绳桥，桥在身后塌掉，我们跳到崖边）；20–22 秒：消息发出，\"Runway Generate video · Seedance 2.5\" 结果卡里是丛林奔跑成片；23–25 秒：视频剪辑时间线，轨道标 Title / Video / Dialogue / Captions / Music / Sound，旁边有 Claude 标记；29–30 秒：对话里 \"Turn my sketch into the next scene.\" 附一张手绘草图；37–38 秒：Instagram 评论抽屉，评论 \"VIDEO\"；39–44 秒：私信里自动回复 \"Here's your link to add Runway to Claude\" 和 \"You can also use code OPUS50 for 50% off any paid plan for your first month\"（Instagram 页面，推断）。",
+"成片出现": "2–12 秒：三段成片（扛火箭筒的燕尾服男人、手拿 \"IT'S BETTER WITH AI\" 能量饮料的跳伞男人、讲者和紫色毛怪、狗在奇幻蘑菇森林奔跑的 3D 动画）；20–22 秒：丛林绳桥奔跑成片；26–28 秒：带标题 \"THE ADVENTURES OF DAN & HANK\" 动效字的成片；31–36 秒：手绘矿车草图 → 讲者和狗坐矿车穿过金币宝库的写实成片。",
+"结尾": "口播 \"If you want to try it, just comment video and I'll send you the link to add Runway to Claude today. You can also use code Opus 50 for 50% off any paid plan for your first month.\"（想试就评论 video，我今天把给 Claude 加 Runway 的链接发你；也可以用 Opus 50，首月任意付费套餐半价）；37–44 秒屏幕上半先演示评论 \"VIDEO\"、再演示私信里收到链接和优惠码，字幕跟读 \"TO TRY IT / AND I'LL SEND / TO ADD RUNWAY / USE CODE OPUS50 / FOR 50% OFF / ANY PAID PLAN / FIRST MONTH\"。",
+"出镜": "真人对镜头。讲者近景，戴圆框眼镜和八字胡，灰蓝 T 恤，背后绿植墙和一个史努比玩偶；0–2 秒整屏，15–25、29–30、37–44 秒用上下分屏（上屏幕，下真人半身），其余时间整屏成片或整屏录屏。成片里的主角是他本人的脸，狗也是他的狗（提示词里写了 \"me and Hank\"）。"
+}
+},
+{
+"title": "Runway：Comment \"RUNWAY\" to get this tool.",
+"url": "https://www.facebook.com/ads/library/?id=2935213356855284",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 30.6,
+"published": "2026-10-23",
+"stats": {
+"ad_rank": 634,
+"ad_total": 1215,
+"days_running": 20,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-8fa137a821c83e62c64f4fbe-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 634（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人口播点明「ChatGPT 聊天出视频」→ 设置里连接 Runway MCP 的快速录屏 → 提示词出成片 → 内置编辑器改图 → 两个模型同镜头并排对比 → 评论关键词领链接",
+"region": "海外",
+"text": "Comment \"RUNWAY\" to get this tool.\n\nMost people still open a whole separate tab every time they need a clip made.\n\nRunway MCP connects @runwayapp to the AI chat you already use, so images and video generate inside the conversation.\n\nYou get Gen-4.5, Seedance 2.5, GPT Image 2, Kling 3.0, Veo 3.1 and Nano Banana Pro. Generations run on your Runway credits.\n\nCode MCP50 gets you 50% off your first mon",
+"ext_id": "2935213356855284",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"ChatGPT can now make you a full video just by you chatting with it and it's all thanks to Runway MCP.\"（ChatGPT 现在能让你聊天就做出完整视频，全靠 Runway MCP）；画面：上半屏 ChatGPT + Runway 卡片，对话 \"Make me a soda ad video\"，里面是黏土风格汽水罐和螃蟹的成片，下半屏真人在紫色背景前。",
+"卖点": "在 ChatGPT 设置里一键连上 Runway MCP，无需单独 API 密钥，聊天就出成片，改图用 Runway 自带编辑器，同一镜头还能让 Veo 和 Kling 并排对比。",
+"录屏出现": "3 秒：ChatGPT 文字输入界面（只看到 \"for this product:\"）；6 秒：Runway MCP 标题卡；7–9 秒：设置里搜索 Ru…、出现 Runway 应用卡片、点 Connect；10–11 秒：示意动画 No API key → Sign in with Runway → Connected；12–13 秒：ChatGPT 深色输入框，附汽水罐图，提示词 \"…using Runway in an all white clay texture in 3D space…\"；16–19 秒：Runway 图片编辑器，输入 \"Add a large hand grabbing the truck…\"、Prompt versions、生成结果；20–21 秒：Runway 模型列表 \"Access to all the latest models\"（Gen-4.5、Seedance 2.0、GPT Image 2、Kling 3.0、Veo 3.1、Nano Banana Pro 等）；27–30 秒：Instagram 评论框动画，逐字打出 Runway。",
+"成片出现": "0–2 秒：黏土风格汽水罐广告成片；4–5 秒：两段电影感镜头（戴头盔男子扶车、墙上黑白色物体，细节看不清）；14–15 秒：吉他弹奏成片（对话里先小窗、15 秒近景）；18–19 秒：大手抓起卡车的改图结果；22–26 秒：同一辆白色跑车特写，先 Veo 3.1，再 Kling 3.0，25–26 秒左右分屏 Veo 3.1 VS Kling 3.0。",
+"结尾": "口播 \"Comment Runway and I'll send you the link to try it for yourself.\"（评论 Runway，我把试用链接发你）；27–30 秒紫色卡：大字 Comment + Instagram 评论框里打出 Runway，下方真人。",
+"出镜": "真人对镜头：男，黑 T 恤，紫色灯光背景，胸口以上，带领夹麦。多数时间是上下分屏：上半屏放录屏/成片，下半屏真人；3 秒、7–9 秒、12–13 秒、16–19 秒下半屏被录屏的虚化延伸占据，看不到真人。"
+}
+},
+{
+"title": "InVideo：You can create realistic AI influencer videos directly inside ChatGPT 👀",
+"url": "https://www.facebook.com/ads/library/?id=3003620133338897",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "InVideo",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 40.3,
+"published": "2026-11-04",
+"stats": {
+"ad_rank": 18,
+"ad_total": 34,
+"days_running": 8,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/3003620133338897-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "InVideo 34 条在投广告里排第 18（创作者口播：某一类视频的具体做法）。拍法：AI 网红对镜头开场（横版嵌竖屏）→ 网页复制安装提示词、粘进 ChatGPT → 输入一句话需求 → 网红风成片轮播 → 编辑器时间线演示去停顿、加字幕 → 评论 MCP 领设置",
+"region": "海外",
+"text": "You can create realistic AI influencer videos directly inside ChatGPT 👀\n\nThis is the workflow I used with Invideo to generate AI videos and edit them in the same conversation.\n\nConnect @invideo.io to ChatGPT using the MCP setup, upload your character, product or location references, and describe what you want to create.\n\nSomething as simple as: “Make a 30-second vertical video featuring this chara",
+"ext_id": "3003620133338897",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"You can make influencer videos like this, directly inside ChatGPT\"（你可以直接在 ChatGPT 里做这样的网红视频）。0–4 秒一位女网红（看起来是 AI 生成的人物，推断）在葡萄牙街头广场对镜头自拍说话，横版 16:9 画面嵌在竖屏中间，上下留白；字幕 \"you can make influencer videos / directly inside ChatGPT\"，influencer 和 ChatGPT 为黄色。",
+"卖点": "把 InVideo 通过 MCP 接进 ChatGPT，上传角色和产品，一句话让它做 30 秒竖版自然 UGC 网红视频，还能在同一个对话里继续剪（去停顿、加字幕、加音效），不用换工具。",
+"录屏出现": "9–12 秒：invideo.io 页面（\"copy the setup prompt\" / \"Give your agent a real video editor\"）、点 Copy prompt，ChatGPT 对话里粘贴安装提示词（\"Set up invideo's video editor as an MCP server for yourself, ChatGPT...\"）；17–19 秒：ChatGPT 输入框附上产品图和人物图，逐字打 \"make me a 30 second vertical influencer video for this\"；25–30 秒：视频编辑器时间线界面，字幕 \"cut pauses / add captions / add captions and sound effects\"；36 秒：时间线缩略图加 ChatGPT 输入框叠在画面上，字幕 \"right from ChatGPT\"。",
+"成片出现": "0–6 秒：女网红和男网红（AI 生成人物，推断）对镜头说话；6–9 秒：两人在观景台聊天；12–17 秒：男生在沙滩对镜头说话；20–24 秒：车内自拍、浴室涂唇彩、街头自拍几段网红风成片；29–36 秒：餐厅吃薯条、夹娃娃机、超市推车、雨中遮雨几段 vlog 风成片；38–40 秒：咖啡馆女生吃羊角面包。",
+"结尾": "口播 \"Want to get the setup? Comment MCP and I'll send it\"（想要设置方法？评论 MCP 我发你）；37 秒黑底字卡 \"want to get the setup?\"，38–40 秒字幕 \"comment MCP\"（MCP 橙色）叠在咖啡馆成片上。",
+"出镜": "数字人对镜头（AI 生成的一男一女网红角色，推断；没有真人讲者）。横版 16:9 嵌在竖屏中间，上下白边；以自拍视角在街头、沙滩等场景对镜头说话；讲到操作时画面换成录屏或字卡。"
+}
+},
+{
+"title": "InVideo：Comment ‘INVIDEO’ for the full setup video on our YouTube and access to the invi",
+"url": "https://www.facebook.com/ads/library/?id=1083712670965204",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "InVideo",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 60.9,
+"published": "2026-10-16",
+"stats": {
+"ad_rank": 19,
+"ad_total": 34,
+"days_running": 27,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-meta-library/media/path-238823d9d633c29c1706d401-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "InVideo 34 条在投广告里排第 19（创作者口播：某一类视频的具体做法）。拍法：真人对镜头加上下分屏展示 Vox 拼贴成片 → 整屏录屏演示 Claude 添加 InVideo 连接器、输入提示词附参考 → 叠代码日志展示它写动效 → 多轨时间线回放 → 讲者收尾引导",
+"region": "海外",
+"text": "Comment ‘INVIDEO’ for the full setup video on our YouTube and access to the invideo MCP.\n\nConnect Claude to invideo via MCP and you can make Vox-style motion graphic explainers without touching After Effects. Claude generates the assets using 250+ AI models, codes the motion graphics, and builds a fully editable multi-track timeline in the invideo editor, ready for you to fine-tune.",
+"ext_id": "1083712670965204",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"With Claude you can now make these collage style videos without animating a single frame\"（用 Claude 你现在能做这种拼贴风视频，不用动画一帧）。0–3 秒上下分屏：上半 Claude 图标压在 Thanos 拼贴画上，2 秒起 Thanos 成片出字 \"THANOS / THE MAD TITAN\"；下半真人对镜头；字幕 \"With Claude / make these / collage style\"。",
+"卖点": "把 InVideo 的 MCP 接进 Claude，让 Claude 调用 250+ 个图像和视频模型出素材、再写代码做动效，最终给你的是 InVideo 编辑器里可继续精修的多轨时间线，而不是一个 MP4；样片是 Vox 风格拼贴漫画解说。",
+"录屏出现": "10–13 秒：InVideo 编辑器多轨时间线；16–21 秒：Claude 首页（\"Open Claude\"）、InVideo Editor 连接器页显示 Connected 和工具清单、对话里附录屏文件和 Vox references 文件夹，提示 \"make me a vox style motion graphics explainer ... 5 reasons why Dr. Doom is more dangerous than Thanos\"，InVideo 项目页里一批生成图；23–31 秒：Claude 左下账户菜单 → Settings → Customize → Connectors → Discover → 搜 invideo → Connect；31–40 秒：输入完整提示词，点 + 选 Add files or photos / Add folder，附 10 个录屏文件，Claude 回复 \"Style locked: halftone paper, torn edges and bold serif captions. Opening invideo now\"；40–42 秒：InVideo 项目页并排出图；43–44 秒：250+ 模型名单滚动；45–49 秒：Claude 写代码（build.py、scenes.js、overlays.js）叠在成片之上；50–57 秒：InVideo 编辑器多轨时间线，\"Claude bot\" 光标依次标 Reading、Placing clips、Layering textures、Mixing audio、Finishing、Hitting play。",
+"成片出现": "0–9 秒：拼贴漫画风成片（Thanos、Doctor Doom、Franklin、\"HELL.\"、Hulk 对 Thanos，7–9 秒三联条带 \"FAKE GOD\" 台词）；40–42 秒：Claude 在 InVideo 里生成的图片（半色调漫画风）；45–48 秒：带倒计时和烧毁转场的 Doom 动效；51–57 秒：时间线里的 Thanos 成片、倒数 2 1、火山地狱画面、Hulk 对 Thanos 拼贴。",
+"结尾": "口播被截断在 \"If you want the setup details for this,\"（语音转写只听到这句）；58–60 秒字幕 \"comment / the setup details / for this\"，关键词没有听清，广告文案写 Comment 'INVIDEO'；没有结尾卡或按钮，视频结束在讲者整屏近景。",
+"出镜": "真人对镜头。男讲者黑 T 恤带领夹麦，背景是彩色玩具和货架，近景胸像；0–14 秒上下分屏（上素材/录屏，下真人）；22、49–50、58–60 秒整屏近景；16–21、23–48 秒无人出镜，整屏录屏。"
+}
+},
+{
+"title": "Dreamina：#Ad One photo of my phone camera grip became a Black Friday video and a matching",
+"url": "https://www.facebook.com/ads/library/?id=1660370688971836",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Dreamina",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 45.9,
+"published": "2026-11-12",
+"stats": {
+"ad_rank": 142,
+"ad_total": 193,
+"days_running": 1,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1660370688971836-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Dreamina 193 条在投广告里排第 142（创作者口播：某一类视频的具体做法）。拍法：先放产品特写成片当钩子 → 真人坐椅子对镜头抛问题 → 上屏幕录屏下真人小框演示模板挑选、换产品、存素材 → 同一产品再套海报模板加黑五标题 → 成片回放 → 简介链接引导",
+"region": "海外",
+"text": "#Ad One photo of my phone camera grip became a Black Friday video and a matching poster. I recreated a viral video format in Dreamina Marketing Studio, then used Claude × Dreamina to generate a second product shot.\n🎁 Black Friday limited-time offer: Monthly plans start at just $0.29 for eligible new members. CapCut Pro members can also enter a limited-time raffle for a chance to win up to 10 free ",
+"ext_id": "1660370688971836",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕，前 5 秒没有口播也没有字幕。0–3 秒是手戴白手套擦拭手机云台的产品特写（擦机身、手机夹、旋钮），右上角常驻角标 \"Dreamina AI / MARKETING STUDIO\"；口播从 5.8 秒才开始，6 秒出字幕 \"Could I recreate\"。",
+"卖点": "只用一张手机云台产品照，在 Dreamina Marketing Studio 里套用爆款科技广告模板，一键换成自己的产品；再套海报模板加黑五标题，几分钟得到一条黑五视频和一张风格一致的海报。",
+"录屏出现": "11–18 秒：Dreamina Marketing Studio 网页界面（左侧 Create / Explore / Assets / Elements / Marketing Studio），热门模板列表（每日更新），产品展示网格，可按产品类目或平台筛选；18–24 秒：选中一个模板点 Recreate this template，Choose product 上传云台照，点 Generate，22–23 秒出换成云台的视频播放；24–27 秒：Set up element 弹窗给云台起名 grid，提示 \"Element saved. Reuse it with @ anytime\"；28–32 秒：Posters 模板网格，选 \"Carry more worry less live bold\" 托特包海报，Choose product 换成云台；32–34 秒：Edit text 面板，输入 \"Black Friday\"，点 Generate（Dreaming...）。",
+"成片出现": "0–6 秒：云台产品特写视频（擦拭、手机夹、旋钮、底座、三脚架全景）；22–23 秒：Dreamina 生成的换品视频（云台在米色背景上）；35–37 秒：蓝底黄星海报，云台立在中间，标题 \"Black Friday\"，右侧并排视频；38–43 秒：整屏云台特写视频，字幕 \"campaign / minutes / Black / and a / poster\"。",
+"结尾": "口播 \"Try Dreamina Marketing Studio through the link in my bio\"（通过我简介里的链接试试 Dreamina Marketing Studio）；43–45 秒大标题字幕 \"Try Dreamina Marketing Studio\" + 小字 \"through the link in my bio\"。视频里没有评论领链接的画面，评论关键词只在广告文案里。",
+"出镜": "真人对镜头（画面里看不出是不是数字人）。女讲者坐在白色扶手椅上，深色无袖衬衫，浅灰墙背景，中景到膝上景别；6–10 秒整屏，叠大标题字幕 \"A viral tech ad\"；11–37 秒画中画：下方是她的竖框半身，上方是笔记本屏幕的界面录屏；43–45 秒整屏。"
+}
+},
+{
+"title": "Runway：Comment “GPT” and I’ll send you the link for 50% off your first month!",
+"url": "https://www.facebook.com/ads/library/?id=1109293711807222",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Runway",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 38.7,
+"published": "2026-10-21",
+"stats": {
+"ad_rank": 978,
+"ad_total": 1215,
+"days_running": 23,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1109293711807222-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Runway 1215 条在投广告里排第 978（创作者口播：某一类视频的具体做法）。拍法：真人对镜头报结论 → 成片快闪 → 上下分屏演示插件安装和长提示词、进度条 → 画中画展示上传素材与追问 → 成片 + 片场花絮比喻 → 评论 GPT 领链接",
+"region": "海外",
+"text": "Comment “GPT” and I’ll send you the link for 50% off your first month!\n\nAstra plans it. @runwayapp creates it. 🎬\n\nGenerate cinematic videos, animations, and motion graphics directly inside ChatGPT using the Runway plugin.\n\n#MadeWithRunway #chatgpt #ai #animation #motiondesign",
+"ext_id": "1109293711807222",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Ask Astra for a video and get full cinematic videos\"（让 Astra 做视频，得到完整的电影感视频）。0–3 秒真人（光头男）站在雪山里整屏对镜头，字幕 \"ASK ASTRA / FOR A VIDEO / AND GET FULL CINEMATIC VIDEOS\"；3 秒切成片：金字塔前持弓男人。",
+"卖点": "在 ChatGPT 桌面端装 Runway 插件，给 Astra 一个具体想法，它就在同一个对话里规划并出片（电影感视频、动画、动态图形），还能换风格、选视频模型、改分辨率。",
+"录屏出现": "8–10 秒：ChatGPT 插件页 Runway 页面，点 Install plugin，弹出 Runway MCP 授权窗（Allow access）；11–17 秒：ChatGPT 桌面端输入框提示词 \"Runway Generate a studio quality product ad video for my skateboard brand VARIS make multiple consistent shots...\"，13–15 秒推理强度滑杆 Light→Extra High（模型 GPT-6 Astra），16–17 秒进度 16%→20%；20–25 秒：对话窗口里附讲者照片，Astra 回复 \"Runway supports Seedance 2.5, I'm preparing consistent shots...\" 并追问画幅，24–25 秒进度 10%。37–38 秒的 \"COMMENT: GPT\" 输入条是字幕卡样式，不是真录屏（推断）。",
+"成片出现": "3–6 秒：成片两段（金字塔前持弓男人；骑恐龙穿过浮空岛丛林，字幕 INSANE ANIMATION）；26–27 秒：滑板手在垂直坡道上腾空、滑行（对应前面的 VARIS 滑板广告提示词）；29–30 秒：片场拍摄花絮式画面（讲者蹲在摄影机后，摄影棚灯光）；33–34 秒：暴风雨海盗船上的男人对镜头说话。成片里人物是否都是讲者本人，部分看不清。",
+"结尾": "口播 \"Add Runway to ChatGPT and I will send you the link to get 50% off any paid plan for your first month once you comment GPT\"（把 Runway 加进 ChatGPT，评论 GPT 我把链接发你，首月任意付费方案半价）；33–34 秒字幕 \"I'LL SEND YOU THE LINK FOR 50% OFF\"；37–38 秒屏幕出现评论输入条 \"COMMENT: GPT\" 加箭头按钮。",
+"出镜": "真人对镜头。光头男讲者近景到中景，黑 T 恤带领夹麦，背景是暖色串灯和设备；开头和结尾整屏；8–17 秒上下分屏（上录屏，下讲者），讲者上方叠 Runway + ChatGPT 图标；20–25 秒讲者模糊放大作背景，ChatGPT 窗口浮在中间；0–1 秒雪山场景和 33–34 秒海盗船是成片画面里的讲者（推断是 AI 合成）。"
+}
+},
+{
+"title": "OpenArt：No prompting skills?",
+"url": "https://www.facebook.com/ads/library/?id=4642218296058834",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "OpenArt",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 59.4,
+"published": "2026-11-11",
+"stats": {
+"ad_rank": 747,
+"ad_total": 805,
+"days_running": 2,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/4642218296058834-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "OpenArt 805 条在投广告里排第 747（官方宣告：一张产品图出整条广告片）。拍法：博主对镜头讲“爆款 AI 账号”开场 → 上下分屏：上半屏放账号页/录屏/成片 → 四步（连 Claude、给照片+想法、要 10 条、定时每天出）→ 成片轮播 → 工具箱收尾 + 按钮「Try it on OpenArt」",
+"region": "海外",
+"text": "No prompting skills? No problem. Ask Claude or ChatGPT for a UGC product ad video with OpenArt.",
+"ext_id": "4642218296058834",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"One video like this got 40 million views and the page is selling a scarf.\"（一条这样的视频拿了 4000 万播放，这个账号卖的是一条围巾）。画面：上半屏是 TikTok 账号 necktwins 的视频，标「40.7M VIEWS」，下半屏是女讲者对镜头，逐词跳出大字幕。",
+"卖点": "这类 4000 万播放的账号全是 AI 做的、卖的是真产品；把 OpenArt 连到 Claude，给产品照和一个想法，就能批量出视频并定时每天发。",
+"录屏出现": "0–12 秒：上半屏是别人的 TikTok 账号页（necktwins 围巾账号、100% AI-GENERATED 标注的视频墙、cozypetcarry 宠物连帽衫账号，标「REAL PRODUCT ✓」）；13–15 秒：Claude 添加自定义连接器（Name：OpenArt、Remote MCP server URL，列表显示 Connected），字幕「STEP 1 · CONNECT OPENART」；16–19 秒：附连帽衫照输入 \"Make an Instagram Reel ad for my hoodie: airport gate, everyone wants one. Realistic, like it was filmed on a phone.\"（给我的连帽衫做一条 Instagram Reel 广告：机场登机口，人人都想要，写实，像手机拍的），字幕「STEP 2 · PHOTO + 1 IDEA」；19–23 秒：Claude 回复 \"Here's the scene: she walks up to the gate, pulls the hood up, the pillow puffs out, and the gate agent cracks up. Generating it on OpenArt now.\" 和进度条；27–30 秒：\"Love it. Make 10 more: new places, new people, same hoodie.\"，字幕「STEP 3 · ASK FOR 10 MORE」；31–34 秒：New scheduled task（Page A · airport skits，每天 9:00 AM），列出 Page A airport skits、Page B story format、Page C unboxings，字幕「STEP 4 · SCHEDULE IT DAILY」。",
+"成片出现": "23–26 秒：第一条成片（机场登机口，女生戴帽子和颈枕）；28–30 秒：10 条变体缩略图（不同地点、不同人）；35–36 秒：三个手机竖屏 Reel（Comedy skits / Story format / Unboxings，标「Posted · just now」）；37–55 秒：多条成片轮播（飞机上睡觉、孩子捂嘴偷笑、颈枕特写、机场、健身房），字幕「EVERY DAY, EVERY PLATFORM」「USED TO NEED A MARKETING TEAM」「NOW: JUST YOU + OPENART」。",
+"结尾": "口播 \"If you make any kind of video for your brand, your clients, or your own page, this belongs in your toolbox. Try it out now and have fun creating. Peace!\"（只要你给品牌、客户或自己的账号做视频，这个就该放进你的工具箱。现在就试试，玩得开心，拜！）；51–55 秒上半屏成片上有粉色按钮「Try it on OpenArt →」，鼠标点击；56–58 秒黑底 OpenArt 标志。",
+"出镜": "真人对镜头（女性博主，坐在麦克风前、紫蓝灯光书架背景，中近景）。上下分屏：上半屏放素材（别人账号页、录屏、成片），下半屏是博主，每个词跳出大字幕；56–58 秒全屏黑底标志。"
+}
+},
+{
+"title": "Creatify：Claude Opus 4.8 + Seedance 2.0, live inside Creatify AdFlow.",
+"url": "https://www.facebook.com/ads/library/?id=27263005786731576",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Creatify",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 15.7,
+"published": "2026-07-01",
+"stats": {
+"days_running": 135,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/27263005786731576-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Creatify 的 MCP 广告（创作者口播：现在能在 AI 助手里直接出片）。拍法：上半屏 AI 数字人在车内自拍推荐唇釉 + 下半屏节点画布展示背后的工作流，全程一句话字幕「Claude + Seedance」，无结尾引导",
+"region": "海外",
+"text": "Claude Opus 4.8 + Seedance 2.0, live inside Creatify AdFlow. Drop a product photo + a reference image, and our AI agent scripts, casts, and renders a scroll-stopping ad — end to end. No shoots. No editors. Just prompts.",
+"ext_id": "27263005786731576",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"This is my favorite lip product right now\"（这是我现在最喜欢的唇部产品，从 2 秒起；0–2 秒无声）；画面：上半屏车内自拍的女子（0–1 秒举手自拍，2 秒起坐正），顶部 creatify 标志，字幕 \"Claude Opus 4.8 + Seedance 2.0\"。",
+"卖点": "Creatify AdFlow 里接上 Claude Opus 4.8 和 Seedance 2.0，给产品图和参考图，智能体自己写脚本、选演员、渲染整条广告。",
+"录屏出现": "0–15 秒下半屏整段：节点式画布（产品图、人物图、文字节点、视频节点连线），镜头缓缓平移，节点上的文字看不清；没有对话框。",
+"成片出现": "0–15 秒上半屏整段：AI 数字人在车内自拍视角推荐唇釉（0–1 秒举手自拍，3–6 秒举起粉色唇釉，7–11 秒涂唇釉，12–15 秒对镜头说话）。",
+"结尾": "没有明确引导，只放了标志：顶部 creatify 标志贯穿全程，没有结尾字卡或按钮（正文写的 AdFlow 和输入方式也没在画面里出现）。",
+"出镜": "数字人对镜头（口播自称 \"I'm not even real\"）：上半屏，女，车内驾驶座自拍视角，胸口以上，棕色皮椅；下半屏是工作流画布，标志条在最上方。"
+}
+},
+{
+"title": "Arcads：With the Arcads MCP Connector, GTP6 astra can create AI video ads directly from ",
+"url": "https://www.facebook.com/ads/library/?id=2144846646244016",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Arcads",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 38.2,
+"published": "2026-09-14",
+"stats": {
+"days_running": 60,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2144846646244016-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Arcads 的 MCP 广告（官方宣告：一张产品图出整条广告片）。拍法：真人自拍惊讶反应开场 → 手机拍屏幕展示同一脚本的三种风格成片（白板、Pixar、UGC）→ 倒叙演示：手绘分镜 → 上传 → 在 ChatGPT 加 Arcads 连接器 → 粘贴提示词 → 对照手绘和成片 → 评论领提示词",
+"region": "海外",
+"text": "With the Arcads MCP Connector, GTP6 astra can create AI video ads directly from your prompts.\n\nAsk GPT to:\n\n* Research competitors.\n* Generate winning ad angles.\n* Write scripts.\n* Produce multiple AI video ads with Arcads.\n\nEverything happens in a single workflow.\n\nFrom one prompt to dozens of launch-ready creatives.\n\nThousands of companies already use Arcads to produce Meta, TikTok, and social a",
+"ext_id": "2144846646244016",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒真人女生（戴眼镜、手扶眼镜张大嘴）对着自拍镜头，字幕「Wait... ChatGPT Astra6 can do WHAAAT?!」（等等……ChatGPT Astra6 居然能做这个?!）；2–3 秒切到屏幕里一条手绘白板动画广告，字幕「Watch your drawing come to life!!」（看你的手绘动起来）。无人声。",
+"卖点": "在 ChatGPT（GPT-6 Astra）里装上 Arcads 连接器，把一张手绘分镜图丢进去，就能出白板风、Pixar 3D 风、真人 UGC 风的同一条广告。",
+"录屏出现": "2–3 秒：ChatGPT 页面里的白板广告（OVER 50?）；7–9 秒：输入 \"…take this exact same script and storyboard but make it a pixar style ad\"（拿同样的脚本和分镜，改成皮克斯风格广告），字幕「Change into any style」（换成任何风格）；18–19 秒：上传手绘分镜图，字幕「Upload the drawing」（上传手绘）；20–22 秒：ChatGPT 的 New Plugin 弹窗，Name 填 Arcads、Description 填 Create video ads、Server URL 为 https://mcp.arcads.ai（部分被遮挡），字幕「Add Arcads」；23 秒：长提示词（\"Using the Arcads MCP, Create a whiteboard comic doodle ad…\" 只有开头能看清），字幕「Paste this prompt」「Comment ASTRA to get it」（粘贴这段提示词，评论 ASTRA 领取）；24 秒：模型选择，字幕「Choose GPT-6 ASTRA」；25–27 秒：输入 \"Great now take this exact same script and storyboard but make it a UGC ad\"，字幕「Even UGC from your simple drawings」（简单手绘也能出 UGC）；2–25 秒底部一直有字幕条「Your new ads set up Arcads.ai + GPT6 ASTRA」。",
+"成片出现": "2–6 秒：白板简笔画广告（OVER 50?、1 SCOOP、WATER、SHAKE，产品 AG1）；9–14 秒：Pixar 风 3D 动画（老年男人喝 AG1）；28–34 秒：真人 UGC 风（一位中年男人拿 AG1 包装、舀粉、摇杯、喝）；36–37 秒：简笔画版和 3D 版「DAILY SUPPORT」（ENERGY、BRAIN）对照，字幕「Insane」。",
+"结尾": "没有口播。23 秒字幕「Comment ASTRA to get it」（评论 ASTRA 领取）；结尾 35–37 秒对照手绘分镜和成片，字幕「Crazy adherence to your idea」（对你的创意还原度很高）、「Insane」，没有标志或链接画面。",
+"出镜": "真人对镜头只在 0–1 秒：女生自拍视角，室内、近景，戴眼镜，夸张惊讶表情；之后是手机拍电脑屏幕的录屏（有手指点击、手握笔画分镜），无人讲解。"
+}
+},
+{
+"title": "Creatify：Claude x Creatify is a cheat code for Ad generation🔥 ",
+"url": "https://www.facebook.com/ads/library/?id=1757332412168280",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Creatify",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "口播广告",
+"ai_made": "部分AI",
+"duration_s": 67.7,
+"published": "2026-09-18",
+"stats": {
+"days_running": 56,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1757332412168280-poster.jpg",
+"tags": [
+"竖屏",
+"创作者口播",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Creatify 的 MCP 广告（创作者口播：现在能在 AI 助手里直接出片）。拍法：真人口播喊「干掉营销公司」→ 讲 Creatify 数据背书 → 上方叠 GitHub / 终端录屏教三步装 skill → 成片轮播 → 讲 QA 和同线程改稿、批量 → 评论关键词领链接",
+"region": "海外",
+"text": "Claude x Creatify is a cheat code for Ad generation🔥 \n\nComment “Ads” for the link to check it out",
+"ext_id": "1757332412168280",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"Claude and Creatify have completely killed marketing agencies.\"（Claude 加 Creatify 把营销代理公司彻底干掉了）；画面：戴棒球帽的男子整屏对镜头，顶部图标 Claude + Creatify = 火焰、标签 Cheat code for generating Ads，黄白逐词大字幕。",
+"卖点": "在 Claude Code 里装 Creatify 的视频广告 skill、配上 API 密钥，贴一个产品链接就能写脚本、选广告格式、配数字人、渲染整条广告，带 QA 检查，改动在同一对话里回复，还能批量跑一整份产品链接。",
+"录屏出现": "19–21 秒：Creatify 的 GitHub 仓库页（video-ad-generator，Quick Install：git clone … ~/.claude/skills/video-ad-generator）；22 秒：终端黑屏窄条；23–24 秒：Creatify API dashboard 设置页；28–33 秒：终端 \"Both credentials are saved. You're fully configured\"，输入 \"Using the creatify skill generate a video ad for [product url]\"；34–39 秒：终端表格（Visual Style / Avatar / Script / Script Hook / Model / Format 等设置）；60–62 秒：终端里一批产品链接（文字太小看不清）。均为上方窄条，下方真人。",
+"成片出现": "40–46 秒：Creatify 项目页里一条竖版成片（黄色背心女士数字人对镜头，字幕如 \"iconic Royal Oak spirit\"、\"blended with Swatch's bold colors.\"，46 秒切到一枚橙色联名手表的产品图）。",
+"结尾": "口播 \"If you comment ads, I'll send you the link to try it out.\"（评论 ads，我把试用链接发你）；屏幕只有逐词黄字幕，没有按钮或卡片。",
+"出镜": "真人对镜头：男，深蓝棒球帽、深色 T 恤，室内房间（背景有标语画、绿植、橙色灯），胸口以上。整屏为主（0–18、25–27、47–59、63–67 秒）；演示段落（19–24、28–46、60–62 秒）上方叠录屏窄条、下方保留真人。"
+}
+},
+{
+"title": "Artlist：无（动态广告，广告库只给了未展开的模板文案）",
+"url": "https://www.facebook.com/ads/library/?id=1051499874051887",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Artlist",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 35.5,
+"published": "2026-07-21",
+"stats": {
+"days_running": 30,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1051499874051887-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Artlist 的 MCP 广告（官方宣告：一张产品图出整条广告片）。拍法：纯界面 + 画外音的对话式演示：Claude 里连 Artlist MCP → 一句话出竖版社媒素材 → 要横版 → 要落地页（主图视频 + 图用 Nano Banana / Seedance）→ 字幕和口播收尾「去 Artlist.io」（无人出镜）",
+"region": "海外",
+"text": "无（动态广告，广告库只给了未展开的模板文案）",
+"ext_id": "1051499874051887",
+"picked": true,
+"breakdown": {
+"开头3秒": "口播原话 \"What's that? Artlist MCP for Claude?\"（这是什么？Artlist 的 Claude MCP？）。画面：黑底，Claude 标志、「Connect MCP」按钮、黄色 Artlist 标志，字幕「What's that?」「Artlist MCP」「for Claude?」。",
+"卖点": "Artlist 的 MCP 接进 Claude 后，对话里就能为一件产品出社媒广告（竖版、横版）和落地页的主图视频，用的是 Nano Banana 和 Seedance。",
+"录屏出现": "0–5 秒：界面卡片（Claude + Connect MCP + Artlist）、Claude 星形标志、首页文字「what will we create today?」；6–8 秒：输入 \"Use Artlist to create a social campaign for this wearable brand\"（用 Artlist 给这个可穿戴品牌做社媒活动），附戒指产品照；11–14 秒：输入 \"Let's create a horizontal version too\"（也做一个横版）；16–17 秒：输入框 \"…landing page and use Artlist to show off our product\"（做落地页，用 Artlist 展示产品）；18–21 秒：Claude 显示 Thinking…，落地页骨架加载；27–29 秒：Claude 星形加载动画。界面右下角显示 Sonnet 5。",
+"成片出现": "8–10 秒：三张竖版素材（手戴戒指、男演员展示戒指、戒指产品图）；14–15 秒：横版成片（男人在健身房举戒指说话）；22–26 秒：落地页做好（首屏「A ring that gives your body a voice.」、首屏视频、「Three ways Lia changes how you listen.」图片卡），字幕「Generate a header video」「Artlist close-up here...」「Use Nano Banana for the image」「and Seedance for the product shot」。",
+"结尾": "口播 \"Go to Artlist and start creating without limits.\"（去 Artlist，没有限制地开始创作）+ \"Easy. Very easy.\"；字幕「Go to Artlist.io」「start creating without limits」，33 秒黄色「Start Now」按钮 + Artlist.io，34 秒黄色 Artlist 标志。",
+"出镜": "无人对镜头（只有画外音，像对话式配音，念出输入的话和 Claude 的回复）。素材里有一位 AI 男演员展示戒指（15 秒画面里他在说话），是素材内容。整屏横版黑底，界面卡片居中。"
+}
+},
+{
+"title": "Arcads：With the Arcads MCP Connector, Claude can create AI video ads directly from your",
+"url": "https://www.facebook.com/ads/library/?id=2180845506172495",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Arcads",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 23.4,
+"published": "2026-11-02",
+"stats": {
+"days_running": 11,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/2180845506172495-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"口播",
+"真人出镜",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Arcads 的 MCP 广告（官方宣告：一张产品图出整条广告片）。拍法：真人自拍惊讶反应 → 展示 Claude 直接做广告失败 → 录屏教程：加 Arcads 自定义连接器 → 一句话要 100 条广告 → 画布和成片展示 → 评论 Claude 领“广告工厂”",
+"region": "海外",
+"text": "With the Arcads MCP Connector, Claude can create AI video ads directly from your prompts.\n\nAsk Claude to:\n\n* Research competitors.\n* Generate winning ad angles.\n* Write scripts.\n* Produce multiple AI video ads with Arcads.\n\nEverything happens in a single workflow.\n\nFrom one prompt to dozens of launch-ready creatives.\n\nThousands of companies already use Arcads to produce Meta, TikTok, and social ad",
+"ext_id": "2180845506172495",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：真人女生（戴粉色墨镜，坐在壁炉前，自拍式近景）从看笔记本到摘墨镜张嘴惊讶，字幕「I could literally KISS the business owner that showed me this!!」（我真想亲那位给我看这个的老板!!）。无人声。",
+"卖点": "Claude 本来做不了广告素材，但在 Claude 里加一个 Arcads MCP 连接器，一句话就能要几十上百条广告变体。",
+"录屏出现": "3–4 秒：Claude 输入 \"create 500 ads for my product : https://drinkolipop.com/\"（给我的产品做 500 条广告），回复 \"Sorry, I can't do that, I'm unable to create photos and videos from an url.\"，字幕「claude is the worst at marketing」「unable to create visuals」；7–12 秒：笔记本屏幕上点 Customize → Add custom connector → 粘贴 https://mcp.arcads.ai → Add，字幕「Click \"Customize\"」「Choose \"custom connectors\"」「Paste Arcads MCP」；13–14 秒：Claude 首页（Afternoon, SalomeAI）附饮料罐图，输入 \"Create 100 ads variation of my product with arcads.ai\"，字幕「Just ask Claude for your ads」（直接让 Claude 给你出广告）；15 秒：生成中，字幕「Arcads is cooking...」；16–22 秒：Arcads 工作流画布，几十张广告节点。",
+"成片出现": "16–22 秒：nura 气泡饮料的一批广告成片，标语如「THE 9PM CRAVING, SOLVED. Zero sugar. Zero guilt. Every single time.」「Shop the Pour」「Tap to taste」，其中有带播放键的视频，字幕「It's Arcads!」。",
+"结尾": "没有口播。19–22 秒字幕「Comment \"Claude\" to create your own ads factory」（评论 Claude，建你自己的广告工厂）；16–18 秒 Arcads 标志。",
+"出镜": "真人对镜头只在 0–2 秒和 5–6 秒：女生自拍式近景，室内，先惊讶后得意地手指向下（引导看后面）；其余全是手机拍电脑屏幕的录屏，无人讲解。"
+}
+},
+{
+"title": "Luma AI：The brief changed again.",
+"url": "https://www.facebook.com/ads/library/?id=3872808466204519",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "Luma AI",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 31.3,
+"published": "2026-11-06",
+"stats": {
+"days_running": 7,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/3872808466204519-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "Luma AI 的 MCP 广告（官方宣告：一张产品图出整条广告片）。拍法：故事化开头（黑五时间紧）→ 字幕卡「Connect Luma to ChatGPT / Claude」→ 对话录屏：问最佳广告 → 上传产品照 → 5 个角度 → 换背景 / 灯光 / 格式成片 → 结尾字幕卡「Luma MCP Now in Claude and ChatGPT」（无人声）",
+"region": "海外",
+"text": "The brief changed again.\nLuma MCP brings Luma’s pre-set workflows into Claude and ChatGPT.\nStart with the product photo. Make the angles. Change the scene. Add the offer. Get to the finished creative.",
+"ext_id": "3872808466204519",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0 秒木墙挂钟，钟面写「BLACK FRIDAY」；1–2 秒办公室里纸飞满天，字幕「Q4 moves weekly.」（Q4 每周都在变）；3 秒手敲键盘，字幕「So should your creative.」（创意也该如此）。无人声。",
+"卖点": "Luma MCP 把 Luma 预设好的工作流带进 Claude 和 ChatGPT：从产品照出多角度图，换背景、换灯光、换尺寸格式，直接得到成品广告。",
+"录屏出现": "5–6 秒：卡片「Connect Luma to ChatGPT / Claude」；7–10 秒：对话框输入 \"Which of my Black Friday ads performed best last week?\"（我的黑五广告哪条上周表现最好？）；11 秒：返回排名，#1 Top ad 点击率 2.5% CTR，另一条 1.3% CTR；12–16 秒：附鞋照，输入 \"Use Luma to turn this product photo into new ads inspired by the best one.\"（用 Luma 把这张产品照做成受最佳广告启发的新广告）；17–19 秒：Luma 显示 Generated 5 angles（Front、Side、3/4、Back、Close-up）。",
+"成片出现": "11 秒：最佳广告缩略图（粉色鞋、黑白格地面、Up to 30% off）；17–19 秒：5 个角度图；20–22 秒：换背景（草地）；23–24 秒：换灯光（日落光）；25–26 秒：换格式（地铁灯箱、砖墙横幅）；27–28 秒：成品广告在电脑网页上出现、女职员喝咖啡。",
+"结尾": "没有口播。29 秒「Luma MCP」，30 秒「Luma MCP Now in Claude and ChatGPT」+「Run Luma's pre-set workflows from your chat.」（在对话里运行 Luma 的预设工作流）。",
+"出镜": "无人对镜头讲话。开头和结尾有 AI 生成风格的办公室人物（男职员打电话、女职员坐电脑前），是故事化素材，不是讲解者（推断为 AI 生成）。整屏竖版。"
+}
+},
+{
+"title": "CapCut：캡컷 꿀팁 가이드북 보내드릴게요!",
+"url": "https://www.facebook.com/ads/library/?id=1675315854196644",
+"page_url": "https://vivago-mcp-scripts.vercel.app/#/samples",
+"brand": "CapCut",
+"industry": "AI与软件",
+"sub_industry": "视频生成",
+"kind": "信息流广告",
+"ai_made": "部分AI",
+"duration_s": 27.9,
+"published": "2026-11-09",
+"stats": {
+"days_running": 4,
+"collected_at": "2026-11-14"
+},
+"cover": "https://pub-056d3e2f47c14d3f979dbfd19cf287b0.r2.dev/vivago-ad-patterns/media/1675315854196644-poster.jpg",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why_cn": "CapCut 的 MCP 广告（官方宣告：一张产品图出整条广告片）。拍法：手拿产品的炫酷效果开头（韩文字幕提问）→ 电脑录屏一步步教：加文字、选动画、导出、叠视频、遮罩 → 展示 CapCut PC 内 AI 生成页 → 成品 + 字幕引导留言领折扣链接",
+"region": "海外",
+"text": "캡컷 꿀팁 가이드북 보내드릴게요!\n캡컷 사용하는 친구에게 공유해주세요😆\n\n원본 영상만 있으면\n도넛 형태의 텍스트가 제품을 감싸는듯한\n애니메이션을 정말 쉽게 만들 수 있는데요\n\n아무 댓글이나 달아주시면 \n자세한 설명을 추가한 가이드북 보내드릴게요🥳\n\n공지! \n캡컷 플러그인 얼리 액세스는 현재 \nChatGPT PC 데스크톱 앱에서만 이용 가능해요!\n프롬프트를 그대로 복사해서 붙여넣기만 하면 끝! \nChatGPT 모바일 앱과 웹 버전에 대한 연동 지원은 \n11월 중순에 점진적으로 오픈될 예정이라고 합니다😊\n\n@capcutapp 제작지원\n#CapCutPC#CapCutDidThat #capcutmarketing #캡컷",
+"ext_id": "1675315854196644",
+"picked": true,
+"breakdown": {
+"开头3秒": "画面和字幕：0–1 秒手拿黑色保温杯，杯子周围有环形文字「TUMBLER」绕转，韩文字幕「요즘 SNS에서 핫한」（最近 SNS 上很火的）「이런 효과 어떻게 함?!」（这种效果怎么做?!）。无人声。",
+"卖点": "用 CapCut PC 端几步做出“甜甜圈形环绕文字绕着产品转”的效果，还能在里面用 AI 生成产品广告；评论留言领教程。",
+"录屏出现": "2–17 秒：CapCut PC 剪辑界面，韩文字幕逐步讲解：2 秒「캡컷PC 열고」（打开 CapCut PC）、3 秒输入文字 TUMBLER、4–6 秒「애니메이션 - 반복 누르고」（动画，点循环）和「도넛을 선택하면」（选择甜甜圈）、8 秒「위치&사이즈 조절하고」（调整位置和大小）、9 秒「한 번 내보내주세요!」（导出一次）、10–12 秒「편집한 영상은 밑으로」「원본 영상은 올려준다음」（把导出的视频拖到下面轨道，再放原视频；10–11 秒字幕末尾几个字符看不清）、13 秒「배경제거를 해주기!」（做背景移除）、15–17 秒「마스크」「필요한 부분만」「마스킹 해주면 되는데」（只保留需要的部分，做遮罩）；18–20 秒：CapCut PC 里的 AI 生成页，模型 Dreamina Seedance 2.5，字幕「캡컷 PC하나로」「이미지&영상 생성부터」（只用 CapCut PC，从图片和视频生成开始）。画面里没有出现 ChatGPT（文案里提到的 ChatGPT 插件，视频里看不到）。",
+"成片出现": "0–1 秒：环绕文字效果成片；7 秒：效果预览，字幕「이렇게 됨!」（就变成这样!）；21 秒：同一个保温杯加粉色魔法棒特效（字幕「영상편집까지 가능한데」，连视频编辑都可以）；22–27 秒：环绕文字保温杯、粉色魔法棒等成片。",
+"结尾": "没有口播。字幕「할인링크 필요하신 분들은 댓글 남겨주세요!」（需要折扣链接的请留言）（25–27 秒），24 秒闪过 CapCut 黑五促销网页；文案还写「아무 댓글이나 달아주시면 자세한 설명을 추가한 가이드북 보내드릴게요」（随便留言就发带详细说明的指南）。",
+"出镜": "无人出镜，只有一只手拿保温杯。整屏竖版，素材混合手拿产品的实拍和电脑屏幕录屏。"
+}
+}
+]

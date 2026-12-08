@@ -1,0 +1,38 @@
+# 给 AI 用：爆款视频库
+
+写给 Claude（或别的 AI 助手）。本机仓库 `C:\Users\langh\repos\baokuan-video-library`。这是一个**参考片库**：只有链接、数据、标签和看点，没有原片文件。
+用户做 AI 广告片、产品发布片、数字人片、科普短视频；他要的水平是「新片场编辑推荐里的 AI 宣传片那个档次或稍低」。
+
+## 三种查法（任选）
+1. **插件**（装过的话工具名是 `mcp__baokuan-video-library__*`）：`search_videos`、`get_video`、`list_facets`。
+2. **命令行**（没装插件就用这个，输出 JSON）：
+   ```
+   python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py search "视频生成 快剪" --kind 产品发布片 --min_views 1000000 --max_duration 60 --limit 8
+   python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py get <卡号>
+   python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py facets
+   ```
+3. **直接读** `catalog.json`（一个大数组，十来兆，别整份读进上下文：用 python / jq 过滤）。字段见 `tools/adapters/SCHEMA.md`，合成时加的字段见 README「字段」一节。
+
+## 用户给了主题让你挑参考片
+1. 先定片种（`kind`）和行业；用户做的多半是 AI 产品的发布片 / 广告 → `industry=AI与软件`，再用赛道词做 `query`（视频生成、Agent、开发者工具…）。要 AI 制作的标杆加 `ai_made=AI`。
+2. 先 `picked_only=true` 搜（人挑过的：奖项榜单、策展人打分、公司团队标过好的、人工整理的来源），不够再放开按热度排。
+3. 挑 3–5 条**差别拉开**的（不同结构、不同手法），每条给：片名、一句理由、原片链接和看板链接。让用户点开看原片拍板，不要只给文字描述。
+4. 用户选定后，**先看原片再动手**：把原片链接交给 neon 技能（或便宜模型的子代理）看，拆镜头、节奏、文案结构；库里的「看点」只是引子，不能代替看片。X 上的片子在公司 launch 库详情页（`page_url`）有逐帧、切点、字体、调色的近似分析。
+
+## 数据怎么读（别读错）
+- `stats.views` 是 `stats.collected_at` 那天的数。品牌官方频道的高播放常含广告投放，不等于自然爆款；想看「内容本身好不好」，优先看点赞率、`team_marks`（公司团队标记，人数）、`rating`（launchvideo.com 策展人打分 1–5）、`awards`。
+- `why_auto: true` 的看点是机器标签拼的，不是人的评价；没有这个字段的是人写的评语或人工整理。
+- `heat`：千万以上 / 百万以上 / 十万以上 / 一万以上 / 一万以下（按播放）；投放前 1% / 前 5% / 靠后（Meta 广告库里该品牌在投广告的排名）；获奖 / 上榜（无播放数）；无热度数据。
+- `ai_made`：全AI / 部分AI / 非AI / 不确定。来源是 `search-ai-ads` 的「部分AI」只表示标题自称用了 AI。
+- `picked: true`：人挑过的。`internal: true`：来自公司内部站，`page_url` 是内部站地址，别发给外人。
+
+## 和别的库怎么配
+- 挑画面风格、运镜、脚本结构：`video-style-atlas` 插件（`search_styles`）。这里每条的 `uses` 字段用的是它的「用途」取值（产品发布 / 宣传广告 / 品牌片 / 数字人口播…），可以直接拿去当 `use` 参数。
+- 发布片的 6 种脚本结构：风格图鉴里 `kind=脚本结构` 的 `launchtpl-*` 卡。
+- 做片流程：ai-film 插件（`ai-film-start` 开工，`ai-film-breakdown` 拆参考片）。
+
+## 规矩
+- 只借结构和手法，画面、文案、角色按用户的产品重新设计；成片里不出现别家品牌、不照搬别家文案。
+- 不批量下载原片；要看片交给子代理或 neon，看完不留原片文件在仓库里。
+- 生成任何视频前先报哪几段、怎么做、多少钱，等用户明确同意。
+- 库里没有的片子，用户说「把这条加进去」：照 README「继续加条目」做。

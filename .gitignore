@@ -1,0 +1,13 @@
+__pycache__/
+# 公司内部站的原始数据（体积大，含同事姓名），只留本机；转好的 items.json 进仓库
+raw/launchlab/launches-index.json
+raw/launchlab/team-marks.json
+raw/launchlab/details/
+raw/mcpads/data.json
+raw/_cache/
+raw/_x/
+dist/
+raw/opus55lab/*.json
+!raw/opus55lab/items.json
+raw/opus55lab/app.js
+raw/opus55lab/index.html

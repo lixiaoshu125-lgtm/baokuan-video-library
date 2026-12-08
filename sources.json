@@ -1,0 +1,135 @@
+{
+ "_说明": "爆款视频库的来源清单。每个来源的数据在 raw/<key>/items.json（格式见 tools/adapters/SCHEMA.md），采集说明在 raw/<key>/NOTE.md。tools/build_catalog.py 按这份清单合成 catalog.json；清单里没有的 raw 文件夹也会并进来（名字用文件夹名），并在生成时提醒补登记。",
+ "sources": [
+  {
+   "key": "launchlab",
+   "name": "AIwatch launch 视频库",
+   "url": "https://launchvideo-clone.vercel.app/",
+   "internal": true,
+   "what": "公司内部站：X 上的 AI 产品 launch 视频，每条有播放 / 点赞 / 时长 / 剪辑难度等机器标签；92 条有 launchvideo.com 策展人打分和评语，99 条是工作室作品，团队成员的标记按人数汇总。只收默认库（main）加人工策展的。",
+   "how": "python -I -X utf8 tools/adapters/internal_sites.py --fetch"
+  },
+  {
+   "key": "mcpads",
+   "name": "Vivago MCP 广告拆解站",
+   "url": "https://vivago-mcp-scripts.vercel.app/",
+   "internal": true,
+   "what": "公司内部站：Meta 广告库里竞品（Runway 为主）的 MCP 类视频广告，逐条拆了开头 3 秒、卖点、录屏和成片出现时间、结尾。热度用「品牌在投广告里的排名」和投放天数。",
+   "how": "python -I -X utf8 tools/adapters/internal_sites.py --fetch"
+  },
+  {
+   "key": "opus55lab",
+   "name": "Opus 5.5 客户视频库",
+   "url": "https://opus55-video-lab.vercel.app/",
+   "internal": true,
+   "what": "老板做的内部站：全网用 Claude 做的宣传片、动效片、解说片、故事片、MV、游戏和教程（X 帖为主、少量抖音），每条有中文标题和概述、风格、做法路线、模型和工具、复刻难度。全部收了；详情页的提示词原文和三档复刻路线没批量取，去 page_url 看。",
+   "how": "python -I -X utf8 tools/adapters/opus55lab.py --fetch"
+  },
+  {
+   "key": "yt-official",
+   "name": "品牌官方 YouTube 频道",
+   "url": "https://www.youtube.com/",
+   "what": "65 个品牌官方频道（清单 tools/adapters/youtube_channels.json）里 10 秒–5 分钟、播放最高的各 20 条。片种和看点是机器写的。",
+   "how": "python -I -X utf8 tools/adapters/youtube_channels.py"
+  },
+  {
+   "key": "digitaling",
+   "name": "数英 DIGITALING 项目库",
+   "url": "https://www.digitaling.com/projects",
+   "what": "国内广告 / 营销项目库的精选项目。"
+  },
+  {
+   "key": "adquan",
+   "name": "广告门案例库",
+   "url": "https://www.adquan.com/",
+   "what": "国内广告案例。"
+  },
+  {
+   "key": "cn-awards",
+   "name": "国内奖项与榜单",
+   "url": "",
+   "what": "TopDigital、金瞳奖、长城奖、ONE SHOW 大中华区、B站营销榜等。"
+  },
+  {
+   "key": "bilibili",
+   "name": "B站高播放广告 / 发布片",
+   "url": "https://www.bilibili.com/",
+   "what": "B站上播放高的品牌广告、发布片、AI 宣传片，数据用公开接口核对。"
+  },
+  {
+   "key": "yt-ads-leaderboard",
+   "name": "YouTube Ads Leaderboard",
+   "url": "https://www.thinkwithgoogle.com/",
+   "what": "Think with Google 的年度 / 季度最受欢迎广告榜。"
+  },
+  {
+   "key": "cannes-lions",
+   "name": "戛纳国际创意节",
+   "url": "https://www.canneslions.com/",
+   "what": "影片类全场大奖和金奖。"
+  },
+  {
+   "key": "superbowl",
+   "name": "超级碗广告（USA Today Ad Meter）",
+   "url": "https://admeter.usatoday.com/",
+   "what": "每年 Ad Meter 前十。"
+  },
+  {
+   "key": "ad-awards",
+   "name": "海外广告奖与年度榜",
+   "url": "",
+   "what": "D&AD、The One Show、Clio、Webby、Adweek / Ad Age 年度最佳。"
+  },
+  {
+   "key": "tech-launch-classics",
+   "name": "科技发布片名作",
+   "url": "",
+   "what": "Apple、Nothing、Notion、Figma、OpenAI 等常被当参考的发布片。"
+  },
+  {
+   "key": "ai-brand-ads",
+   "name": "品牌 AI 广告案例",
+   "url": "",
+   "what": "公开报道过的品牌 AI 制作广告（可口可乐、Toys\"R\"Us、Kalshi 等）。"
+  },
+  {
+   "key": "ai-platform-showcase",
+   "name": "AI 视频平台官方案例",
+   "url": "",
+   "what": "Runway、Veo、Sora、可灵、即梦、Luma、Pika、Higgsfield 等官方展示片。"
+  },
+  {
+   "key": "ai-films",
+   "name": "AI 影像比赛与工作室作品",
+   "url": "",
+   "what": "Runway AIFF、Curious Refuge、The Dor Brothers、国内 AIGC 导演和电影节 AIGC 单元。"
+  },
+  {
+   "key": "xinpianchang-indirect",
+   "name": "新片场（间接收的）",
+   "url": "https://www.xinpianchang.com/recommend/editor",
+   "what": "新片场全站有滑块验证，没有直接采；只收搜索结果和它官方账号公开提到的推荐作品。"
+  },
+  {
+   "key": "search-ai-ads",
+   "name": "关键词搜到的 AI 广告片（YouTube + B站）",
+   "url": "",
+   "what": "按「AI commercial」「AI广告片」等关键词搜索，按标题机器筛掉教程，留播放高的。标题自称 AI 制作，没人核过。",
+   "how": "python -I -X utf8 tools/adapters/search_ai_ads.py"
+  }
+ ],
+ "blocked": [
+  {
+   "name": "新片场编辑推荐页",
+   "url": "https://www.xinpianchang.com/recommend/editor",
+   "date": "2026-12-07",
+   "why": "脚本访问返回火山引擎的「安全检测」页，内置浏览器打开后弹滑块验证，列表页也进不去。没有绕。用户在浏览器里自己拖一次滑块后可以再采（见 进度.md）。"
+  },
+  {
+   "name": "TikTok Creative Center · Top Ads",
+   "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+   "date": "2026-12-07",
+   "why": "不登录只给 4 条，「View More」要登录 TikTok 商务账号。没有登录、没有绕。用户自己登录后可以再采（每条有行业、目标、点赞、CTR 档、预算档）。"
+  }
+ ]
+}

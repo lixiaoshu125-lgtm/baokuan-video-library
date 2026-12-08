@@ -1,0 +1,52 @@
+# 关键词搜到的 AI 广告 / 宣传片（YouTube + B站）
+
+- 采集日期：2026-12-07，共 45 条
+- 怎么采的：yt-dlp 的 ytsearch40 / bilisearch30 取搜索结果元数据，B站数据用公开接口 x/web-interface/view 补；不下载视频
+- 筛法：标题同时含 AI 类词和广告 / 宣传片类词、不含教程类词；YouTube 播放 ≥ 2 万、B站 ≥ 3 万；8 秒–6 分钟
+- 注意：全是按标题机器筛的，没人看过片；「部分AI」只表示标题自称用了 AI；YouTube 的没有发布日期和点赞（搜索结果不给），跑 tools/enrich.py search-ai-ads 可以补
+
+## 逐个关键词
+
+- YouTube「AI commercial made with Veo 3」：搜到 40 条，留 5 条
+- YouTube「AI generated commercial」：搜到 40 条，留 16 条
+- YouTube「AI spec ad」：搜到 40 条，留 3 条
+- YouTube「AI commercial Sora」：搜到 40 条，留 2 条
+- YouTube「Kling AI commercial」：搜到 40 条，留 1 条
+- YouTube「Runway Gen-4 commercial」：搜到 40 条，留 0 条
+- YouTube「Seedance AI commercial」：搜到 40 条，留 1 条
+- YouTube「AI brand film」：搜到 40 条，留 0 条
+- YouTube「AI generated ad campaign」：搜到 40 条，留 1 条
+- YouTube「AI fashion film」：搜到 40 条，留 0 条
+- YouTube「AI car commercial」：搜到 40 条，留 6 条
+- YouTube「AI perfume commercial」：搜到 40 条，留 1 条
+- YouTube「AI product commercial」：搜到 40 条，留 0 条
+- YouTube「AI beer commercial spec」：搜到 40 条，留 0 条
+- YouTube「AI Nike spec ad」：搜到 40 条，留 0 条
+- YouTube「AI luxury commercial」：搜到 40 条，留 1 条
+- YouTube「AI food commercial」：搜到 40 条，留 2 条
+- YouTube「Higgsfield AI commercial」：搜到 40 条，留 0 条
+- YouTube「Midjourney Runway commercial」：搜到 40 条，留 2 条
+- YouTube「AI ad Veo 3 brand」：搜到 40 条，留 0 条
+- YouTube「AI trailer brand film made with AI」：搜到 40 条，留 0 条
+- YouTube「AI watch commercial」：搜到 40 条，留 4 条
+- YouTube「AI sneaker commercial」：搜到 40 条，留 0 条
+- YouTube「AI cosmetics commercial」：搜到 40 条，留 0 条
+- YouTube「AI tourism promo film」：搜到 40 条，留 0 条
+- B站「AI广告片」：搜到 20 条，留 0 条
+- B站「AIGC广告」：搜到 0 条，留 0 条
+- B站「AI宣传片」：搜到 0 条，留 0 条
+- B站「AIGC宣传片」：搜到 0 条，留 0 条
+- B站「AI品牌片」：搜到 0 条，留 0 条
+- B站「可灵 广告片」：搜到 30 条，留 0 条
+- B站「即梦 广告片」：搜到 30 条，留 0 条
+- B站「Seedance 广告」：搜到 20 条，留 0 条
+- B站「AI 产品广告 TVC」：搜到 30 条，留 0 条
+- B站「AIGC 文旅宣传片」：搜到 0 条，留 0 条
+- B站「AI 汽车广告」：搜到 30 条，留 0 条
+- B站「AI 概念广告」：搜到 20 条，留 0 条
+- B站「Sora 广告片」：搜到 0 条，留 0 条
+- B站「Veo3 广告」：搜到 20 条，留 0 条
+- B站「AI 美妆广告」：搜到 20 条，留 0 条
+- B站「AI 城市宣传片」：搜到 0 条，留 0 条
+- B站「AIGC 品牌短片」：搜到 20 条，留 0 条
+- B站「AI 制作 TVC」：搜到 20 条，留 0 条

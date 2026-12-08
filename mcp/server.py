@@ -1,0 +1,243 @@
+"""爆款视频库 MCP 插件（不依赖第三方包，标准输入输出 JSON-RPC），也能当命令行检索脚本用。
+
+给 Claude / Codex 等 AI 客户端用：按片种、行业、热度、关键词搜参考片，按卡号取一条的完整信息。
+注册（Claude Code / Claude 桌面版 Code 页）：
+  claude mcp add --scope user baokuan-video-library -- python -I -X utf8 <本仓库>/mcp/server.py
+命令行（不装插件也能查，输出 JSON）：
+  python -I -X utf8 mcp/server.py search "Runway 口播" --kind 口播广告 --limit 5
+  python -I -X utf8 mcp/server.py get mcpads-2547591879060004
+  python -I -X utf8 mcp/server.py facets
+"""
+import io, json, re, sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BOARD = "http://127.0.0.1:8772/site/index.html"
+KINDS = ["产品发布片", "功能演示", "品牌片", "电视广告", "信息流广告", "口播广告", "AI制作短片", "MV与创意短片", "科普解说", "动效片", "游戏交互", "教程", "其他"]
+INDUSTRIES = ["AI与软件", "消费电子", "汽车出行", "美妆个护", "食品饮料", "服饰运动", "游戏娱乐", "金融", "电商零售",
+              "文旅地产", "公益政府", "医疗健康", "教育", "家居家电", "其他"]
+_cat = None
+
+
+def catalog():
+    global _cat
+    if _cat is None:
+        _cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+    return _cat
+
+
+def brief(s):
+    st = s.get("stats") or {}
+    return {k: v for k, v in {
+        "id": s["id"], "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"),
+        "行业": s.get("industry"), "AI制作": s.get("ai_made"), "时长秒": s.get("duration_s"), "发布": s.get("published"),
+        "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
+        "标签": s.get("tags"), "奖项": s.get("awards"),
+        "看点": ("（机器标签）" if s.get("why_auto") and "机器" not in (s.get("why_cn") or "") else "") + (s.get("why_cn") or ""),
+        "原片": s.get("url"), "来源": s.get("source_name"), "看板": f"{BOARD}#{s['id']}"}.items() if v not in (None, "", [])}
+
+
+def hay(s):
+    return " ".join(str(s.get(k) or "") for k in ("id", "title", "title_cn", "brand", "maker", "kind", "industry", "sub_industry",
+                                                   "tags", "awards", "why_cn", "text", "source_name", "channel")).lower()
+
+
+def search_videos(query="", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
+                  min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15):
+    items = catalog()
+    if kind:
+        items = [s for s in items if s.get("kind") == kind]
+    if industry:
+        items = [s for s in items if s.get("industry") == industry or industry in (s.get("sub_industry") or "")]
+    if ai_made:
+        want = {"AI": ("全AI", "部分AI")}.get(ai_made, (ai_made,))
+        items = [s for s in items if s.get("ai_made") in want]
+    if region:
+        items = [s for s in items if s.get("region") == region]
+    if source:
+        items = [s for s in items if s.get("source") == source or source in (s.get("source_name") or "")]
+    if min_views:
+        items = [s for s in items if ((s.get("stats") or {}).get("views") or 0) >= min_views]
+    if max_duration:
+        items = [s for s in items if s.get("duration_s") and s["duration_s"] <= max_duration]
+    if min_duration:
+        items = [s for s in items if s.get("duration_s") and s["duration_s"] >= min_duration]
+    if since:
+        items = [s for s in items if str(s.get("published") or "") >= since]
+    if picked_only:
+        items = [s for s in items if s.get("picked")]
+    if award_only:
+        items = [s for s in items if s.get("awards")]
+    words = [w for w in re.split(r"[\s,，、;；/]+", (query or "").lower()) if w]
+    note = ""
+    if words:
+        scored = [(sum(1 for w in words if w in h), s) for s, h in ((s, hay(s)) for s in items)]
+        full = [s for n, s in scored if n == len(words)]
+        if full:
+            items = full
+        else:  # 没有全部命中的：退回命中最多的，并说明
+            best = max((n for n, _ in scored), default=0)
+            items = [s for n, s in scored if n == best and n > 0]
+            note = f"没有同时含全部关键词的，下面是命中 {best}/{len(words)} 个词的。" if items else "关键词没有命中任何条目，换词或去掉关键词只用筛选。"
+    key = {"views": lambda s: -(s.get("hot_score") or 0),
+           "new": lambda s: "".join(chr(255 - ord(c)) for c in str(s.get("published") or "")),
+           "likes": lambda s: -((s.get("stats") or {}).get("likes") or 0),
+           "default": lambda s: (0 if s.get("picked") else 1, -(s.get("hot_score") or 0))}.get(sort) or (lambda s: 0)
+    items = sorted(items, key=key)
+    limit = max(1, min(int(limit or 15), 50))
+    out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
+    if note:
+        out["说明"] = note
+    out["下一步"] = ("把候选的「看板」或「原片」链接给用户看，让用户拍板，不要只给文字描述。选定后 get_video(id) 取全部信息，"
+                  "再去看原片（交给 neon 技能或便宜模型的子代理看）拆结构；只借结构和手法，不照搬画面、文案和别家品牌。"
+                  "播放量是采集那天的数，可能含广告投放；带「机器标签」的看点不是人的评价。")
+    return out
+
+
+def get_video(id):
+    s = next((x for x in catalog() if x["id"] == id), None)
+    if not s:
+        cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id.lower() in (x.get("title") or "").lower()]
+        return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
+    out = {k: v for k, v in s.items() if k not in ("media", "hot_score")}
+    out["看板"] = f"{BOARD}#{s['id']}"
+    thumb = ROOT / "site" / "thumbs" / f"{s['id']}.jpg"
+    if thumb.exists():
+        out["本地封面"] = str(thumb)
+    out["怎么用这条参考片"] = ("1) 库里只有链接和元数据，要先看原片：把原片链接交给 neon 技能或便宜模型的子代理看，拆镜头、节奏、文案结构；"
+                          "2) 只借结构和手法，画面、文案、角色按用户的产品重新设计，成片里不出现别家品牌；"
+                          "3) 要挑画面风格、运镜、脚本结构，去 video-style-atlas 插件（search_styles，用途和这里的 uses 字段对得上）；"
+                          "4) 生成任何视频前先报哪几段、多少钱，等用户同意。")
+    return out
+
+
+def list_facets():
+    c = catalog()
+    return {"总数": len(c), "人挑过的": sum(1 for s in c if s.get("picked")),
+            "按片种": Counter(s.get("kind") for s in c).most_common(),
+            "按行业": Counter(s.get("industry") for s in c).most_common(),
+            "按AI制作": Counter(s.get("ai_made") for s in c).most_common(),
+            "按热度": Counter(s.get("heat") for s in c).most_common(),
+            "按地区": Counter(s.get("region") for s in c).most_common(),
+            "按来源（source 参数填括号里的短名）": [f"{n}（{k}）：{v}" for (k, n), v in
+                                       Counter((s.get("source"), s.get("source_name")) for s in c).most_common()],
+            "常见标签": Counter(t for s in c for t in s.get("tags") or []).most_common(60),
+            "看板": BOARD + "（先在仓库里跑 python -I -X utf8 tools/serve.py）"}
+
+
+TOOLS = [
+    {"name": "search_videos",
+     "description": "在爆款视频库里搜参考片：产品发布片、功能演示、品牌片、电视广告、信息流广告、口播广告、AI 制作的宣传片和短片。每条有原片链接、品牌、行业、时长、发布时间、播放点赞（注明采集日期）、风格手法标签和一句话看点。做片前用它挑 3–5 条同类参考片给用户看，再去看原片拆结构。",
+     "inputSchema": {"type": "object", "properties": {
+         "query": {"type": "string", "description": "关键词，中英文都行，空格分开要同时命中：品牌、片名、标签、赛道，如『Runway 口播』『三维渲染 耳机』『视频生成 快剪』"},
+         "kind": {"type": "string", "enum": KINDS, "description": "片种"},
+         "industry": {"type": "string", "description": "行业：" + " / ".join(INDUSTRIES) + "；AI与软件 下面还能填细分赛道词，如『视频生成』『开发者工具』"},
+         "ai_made": {"type": "string", "enum": ["AI", "全AI", "部分AI", "非AI", "不确定"], "description": "是不是 AI 制作的；填 AI = 全AI 或 部分AI"},
+         "region": {"type": "string", "enum": ["国内", "海外"]},
+         "source": {"type": "string", "description": "来源短名，先用 list_facets 看有哪些"},
+         "min_views": {"type": "integer", "description": "播放量下限，如 1000000"},
+         "min_duration": {"type": "number", "description": "时长下限（秒）"},
+         "max_duration": {"type": "number", "description": "时长上限（秒），如只要 30 秒内的填 30"},
+         "since": {"type": "string", "description": "只要这天之后发布的，YYYY-MM-DD"},
+         "picked_only": {"type": "boolean", "description": "只要人挑过的（奖项榜单、策展人打分、团队标记、人工整理的来源）"},
+         "award_only": {"type": "boolean", "description": "只要获奖 / 上榜的"},
+         "sort": {"type": "string", "enum": ["default", "views", "new", "likes"], "description": "default＝人挑过的在前再按热度"},
+         "limit": {"type": "integer", "default": 15}}}},
+    {"name": "get_video",
+     "description": "按卡号取一条参考片的全部信息：链接、数据、标签、看点、发布文案节选；MCP 广告还有逐条拆解（开头 3 秒、卖点、录屏和成片出现时间、结尾）。",
+     "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "string", "description": "卡号，如 mcpads-2547591879060004"}}}},
+    {"name": "list_facets",
+     "description": "列出库里有哪些片种、行业、热度档、来源、常见标签，各多少条，以及看板地址。",
+     "inputSchema": {"type": "object", "properties": {}}},
+]
+FUNCS = {"search_videos": search_videos, "get_video": get_video, "list_facets": list_facets}
+
+
+def reply(id_, result=None, error=None):
+    msg = {"jsonrpc": "2.0", "id": id_}
+    if error:
+        msg["error"] = error
+    else:
+        msg["result"] = result
+    sys.stdout.write(json.dumps(msg, ensure_ascii=False) + "\n")
+    sys.stdout.flush()
+
+
+def handle(req):
+    m, id_ = req.get("method"), req.get("id")
+    if id_ is None:
+        return
+    if m == "initialize":
+        ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
+        reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
+                    "serverInfo": {"name": "baokuan-video-library", "version": "1.0.0"},
+                    "instructions": "爆款视频库：做广告片、发布片、宣传片前，先 search_videos 挑几条同类参考片给用户看原片，选定后 get_video 取全部信息，再看原片拆结构。只借结构和手法，不照搬。"})
+    elif m == "ping":
+        reply(id_, {})
+    elif m == "tools/list":
+        reply(id_, {"tools": TOOLS})
+    elif m == "tools/call":
+        p = req.get("params") or {}
+        fn = FUNCS.get(p.get("name"))
+        if not fn:
+            reply(id_, error={"code": -32602, "message": f"没有这个工具：{p.get('name')}"})
+            return
+        try:
+            res = fn(**(p.get("arguments") or {}))
+            reply(id_, {"content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False, indent=1)}]})
+        except Exception as e:
+            reply(id_, {"content": [{"type": "text", "text": f"出错：{e}"}], "isError": True})
+    elif m in ("resources/list", "prompts/list"):
+        reply(id_, {"resources": []} if m == "resources/list" else {"prompts": []})
+    else:
+        reply(id_, error={"code": -32601, "message": f"不支持 {m}"})
+
+
+def cli(argv):
+    import argparse
+    ap = argparse.ArgumentParser(description="爆款视频库命令行检索")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("search")
+    s.add_argument("query", nargs="?", default="")
+    for a in ("kind", "industry", "ai_made", "region", "source", "since", "sort"):
+        s.add_argument("--" + a, default="")
+    for a in ("min_views", "limit"):
+        s.add_argument("--" + a, type=int, default=0)
+    for a in ("min_duration", "max_duration"):
+        s.add_argument("--" + a, type=float, default=0)
+    s.add_argument("--picked_only", action="store_true")
+    s.add_argument("--award_only", action="store_true")
+    g = sub.add_parser("get")
+    g.add_argument("id")
+    sub.add_parser("facets")
+    a = vars(ap.parse_args(argv))
+    cmd = a.pop("cmd")
+    if cmd == "search":
+        a["sort"] = a["sort"] or "default"
+        a["limit"] = a["limit"] or 15
+        res = search_videos(**a)
+    else:
+        res = get_video(a["id"]) if cmd == "get" else list_facets()
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
+
+def main():
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", newline="\n")
+    if len(sys.argv) > 1:
+        return cli(sys.argv[1:])
+    sys.stdin = io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8")
+    for line in sys.stdin:
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            req = json.loads(line)
+        except json.JSONDecodeError:
+            reply(None, error={"code": -32700, "message": "不是 JSON"})
+            continue
+        handle(req)
+
+
+if __name__ == "__main__":
+    main()

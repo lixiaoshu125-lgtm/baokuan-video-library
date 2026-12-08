@@ -1,0 +1,120 @@
+# 爆款视频库（baokuan-video-library）
+
+把值得当参考的产品发布片、广告片、品牌片、AI 制作的宣传片收成一个能检索的库：**人在看板上挑，AI 用插件或命令行搜**。做片前先来这里找同类参考片，看数据不靠印象。
+
+- 只存元数据、链接和封面缩略图，**不存原片**。
+- 本地仓库，没有推到 GitHub，没有在线版（里面有公司内部站的数据，公开前要先筛，见最后一节）。
+- 做法照 `C:\Users\langh\repos\video-style-atlas`（视频风格图鉴）：数据文件 + 本地看板 + 给 AI 的检索工具。两个库字段对得上：这里每条的 `uses` 用的是风格图鉴的「用途」取值。
+
+<!-- 数字区：tools/build_catalog.py 之后照 统计.json 手改，或直接看 ai/速查.md（自动生成，永远是最新的） -->
+## 现在有多少（__DATE__）
+
+__STATS__
+
+最新数字以 `统计.json` 和 `ai/速查.md` 为准（每次重建自动更新）。每个来源怎么采的、卡在哪，看 `raw/<来源>/NOTE.md`。
+
+## 第一次用（新电脑 / 新账号）
+
+要求：Python 3.10+（标准库就够；下封面要 `pip install pillow`；补 YouTube 数据要 `yt-dlp`）。
+
+```powershell
+cd C:\Users\langh\repos\baokuan-video-library
+python -I -X utf8 tools/serve.py
+```
+
+浏览器开 `http://127.0.0.1:8772/site/index.html`。左栏按片种、AI 制作、热度、时长、行业、地区、来源筛，上面搜索和排序，点开一条看看点、数据和原片链接。
+
+给 AI 装插件（装一次，所有会话都能用；不装也行，AI 可以直接跑命令行）：
+
+```powershell
+claude mcp add --scope user baokuan-video-library -- python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py
+```
+
+## AI 怎么用
+
+写在 [给AI用.md](给AI用.md)。一句话：新会话先读 `ai/速查.md`（一屏），再读 `ai/精选-<片种>.md` 或跑检索，**不要整份读 `catalog.json`**。
+
+```powershell
+python -I -X utf8 mcp/server.py search "视频生成 快剪" --kind 产品发布片 --min_views 1000000 --max_duration 60 --limit 8
+python -I -X utf8 mcp/server.py search --ai_made AI --kind 信息流广告 --picked_only
+python -I -X utf8 mcp/server.py get mcpads-2547591879060004
+python -I -X utf8 mcp/server.py facets
+```
+
+插件的三个工具和命令行一一对应：`search_videos`、`get_video`、`list_facets`。
+
+跟 AI 说话的例子：
+- 「去爆款视频库挑 5 条 AI 视频工具的 30 秒发布片当参考，要差别拉开的。」
+- 「参考爆款视频库里的 `launchlab-1729510078959497562`，先看原片拆结构，再给我们的产品写一版镜头表。」
+
+## 目录
+
+| 什么 | 在哪 |
+|---|---|
+| 来源清单、被卡住没收到的站 | `sources.json`（`sources` 和 `blocked`） |
+| 每个来源的条目和采集说明 | `raw/<来源>/items.json`、`raw/<来源>/NOTE.md`；格式 `tools/adapters/SCHEMA.md` |
+| 总目录（AI 和检索工具读） | `catalog.json`（`tools/build_catalog.py` 生成） |
+| 给 AI 读的小索引 | `ai/速查.md`、`ai/精选-<片种>.md`、`ai/全部.jsonl`（`tools/build_ai_index.py` 生成） |
+| 统计 | `统计.json` |
+| 看板 | `site/index.html`，数据 `site/catalog.js`，封面 `site/thumbs/` |
+| 插件 + 命令行检索 | `mcp/server.py`（只用标准库） |
+| 采集进度、下一批做什么 | `进度.md` |
+
+脚本：
+
+| 脚本 | 干什么 |
+|---|---|
+| `tools/rebuild.py` | 一条命令重建全部（补数据 → 合目录 → 下封面 → 索引）。加完条目跑它 |
+| `tools/adapters/internal_sites.py [--fetch]` | 公司 launch 视频库、MCP 广告拆解站 → `raw/launchlab`、`raw/mcpads` |
+| `tools/adapters/opus55lab.py [--fetch]` | 老板的 Opus 5.5 客户视频库 → `raw/opus55lab` |
+| `tools/adapters/youtube_channels.py` | 品牌官方 YouTube 频道播放最高的短片 → `raw/yt-official`（频道清单 `youtube_channels.json`） |
+| `tools/adapters/search_ai_ads.py` | 关键词搜 YouTube / B站 的 AI 广告片 → `raw/search-ai-ads` |
+| `tools/enrich.py [--refresh] [来源…]` | 给 YouTube / B站 链接补播放、点赞、时长、日期、封面，标出失效链接 |
+| `tools/fetch_thumbs.py [--all]` | 下封面缩略图（默认只下人挑过的和 10 万播放以上的） |
+
+## 字段
+
+来源文件里写的字段见 `tools/adapters/SCHEMA.md`（片名、链接、品牌、行业、片种、是否 AI 制作、时长、发布时间、热度数据和采集日期、封面、标签、奖项、一句话看点）。合成 `catalog.json` 时再加：
+
+| 字段 | 含义 |
+|---|---|
+| `id` | 卡号：`<来源短名>-<平台上的编号>` |
+| `source` / `source_name` / `also_in` | 来源短名、中文名；同一条片在别的来源也收过时列在 `also_in` |
+| `platform` | 原片在哪：X / YouTube / B站 / Meta 广告库 / 抖音… |
+| `heat` / `hot_score` | 热度档（千万以上 / 百万以上 / 十万以上 / 一万以上 / 一万以下 / 投放前 1%…）和排序用的分 |
+| `picked` | 人挑过的：奖项榜单、策展人打分 ≥ 4、公司团队正面标记 ≥ 2、人工整理的来源 |
+| `why_auto` | `true` = 看点是机器标签拼的，不是人的评价 |
+| `uses` | 对应 video-style-atlas 的「用途」，可直接当它 `search_styles` 的 `use` 参数 |
+| `internal` | 来自公司内部站，`page_url` 别发给外人 |
+| `media.poster` | 看板用的封面：本地 `thumbs/<id>.jpg`，没下的用外链 |
+| 来源专有 | `team_marks`（公司团队标记人数）、`rating`（launchvideo.com 策展人 1–5 分）、`cuts_per_minute`、`editing_level`、`breakdown`（MCP 广告逐条拆解）、`models` / `stack` / `remake_level`（Opus 视频库：用的模型、工具、复刻难度 1–3） |
+
+片种：产品发布片 / 功能演示 / 品牌片 / 电视广告 / 信息流广告 / 口播广告 / AI制作短片 / MV与创意短片 / 科普解说 / 动效片 / 游戏交互 / 教程 / 其他。
+
+## 继续加条目
+
+**加一条片**（用户说「把这条加进去」）：在 `raw/manual/items.json`（没有就新建，一个 JSON 数组）里加一条，照 `SCHEMA.md` 填 `title url brand industry kind ai_made tags why_cn region`；YouTube / B站 链接的播放、时长、封面不用填。然后 `python -I -X utf8 tools/rebuild.py`。
+
+**加一个来源**：
+1. 在 `sources.json` 的 `sources` 里登记（key、名字、网址、里面有什么）。
+2. 把条目写进 `raw/<key>/items.json`，同文件夹写 `NOTE.md`（网址、条数、采集日期、怎么采的、卡在哪）。能脚本化的写成 `tools/adapters/<key>.py`；要读网页整理的派便宜模型的子代理或 neon 去做，把 `SCHEMA.md` 给它。
+3. `python -I -X utf8 tools/rebuild.py`，开看板看一眼，更新 `进度.md` 和本文件的数字，提交。
+
+**更新热度数据**：`python -I -X utf8 tools/enrich.py --refresh` 重取 YouTube / B站 的数；内部站的加 `--fetch` 重跑对应 adapter；再 `tools/rebuild.py --no-enrich`。
+
+规矩：
+- 链接必须是真抓到的，不凭记忆编；数字必须是页面上看到的，写 `collected_at`。
+- 验证码、滑块、登录墙不绕。卡住的记进 `sources.json` 的 `blocked` 和 `进度.md`。
+- 不批量下载原片。
+- 看点没人写过就标 `why_auto: true`，别把机器标签写成评价。
+
+## 没收到的（被卡住）
+
+见 `sources.json` 的 `blocked` 和 `进度.md`。主要是**新片场编辑推荐页**（全站滑块验证）和 **TikTok Creative Center Top Ads**（要登录）。
+
+## 要公开之前
+
+现在不能直接公开：
+- `launchlab`、`mcpads`、`opus55lab` 三个来源来自公司内部站（`internal: true`），`page_url` 指向内部站，`team_marks` 是同事的标记（已只留人数，不留人名），MCP 广告的 `breakdown` 是公司内部做的拆解。公开版要先定这些带不带。
+- 封面缩略图是各品牌和创作者的画面，公开站用外链还是本地图要想清楚。
+- 公开做法可以照 video-style-atlas 的 `tools/pack_site.py`（打一个纯静态的 `dist/`）。

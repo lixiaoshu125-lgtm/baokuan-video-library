@@ -1,0 +1,26 @@
+{
+ "_说明": "品牌官方 YouTube 频道清单。tools/adapters/youtube_channels.py 用 yt-dlp 取每个频道最近 600 条的标题、播放、时长（不下载视频），留 10 秒–5 分钟里播放最高的 top 条。加频道就在这里加一行，重跑脚本。handle 写错的会在 NOTE.md 里列出来。",
+ "top": 20,
+ "channels": [
+  ["Apple", "Apple", "消费电子"], ["Google", "Google", "AI与软件"], ["Samsung", "Samsung", "消费电子"],
+  ["Microsoft", "Microsoft", "AI与软件"], ["OpenAI", "OpenAI", "AI与软件"], ["anthropic-ai", "Anthropic", "AI与软件"],
+  ["GoogleDeepMind", "Google DeepMind", "AI与软件"], ["RunwayML", "Runway", "AI与软件"], ["Kling_ai", "可灵 Kling", "AI与软件"],
+  ["LumaLabsAI", "Luma", "AI与软件"], ["higgsfield", "Higgsfield", "AI与软件"], ["pika_art", "Pika", "AI与软件"],
+  ["elevenlabsio", "ElevenLabs", "AI与软件"], ["HeyGen", "HeyGen", "AI与软件"], ["Synthesia", "Synthesia", "AI与软件"],
+  ["Notion", "Notion", "AI与软件"], ["Figma", "Figma", "AI与软件"], ["linear", "Linear", "AI与软件"],
+  ["cursor_ai", "Cursor", "AI与软件"], ["perplexity_ai", "Perplexity", "AI与软件"], ["Vercel", "Vercel", "AI与软件"],
+  ["Stripe", "Stripe", "金融"], ["canva", "Canva", "AI与软件"], ["Adobe", "Adobe", "AI与软件"],
+  ["Shopify", "Shopify", "电商零售"], ["Squarespace", "Squarespace", "AI与软件"], ["Slack", "Slack", "AI与软件"],
+  ["framer", "Framer", "AI与软件"], ["arcinternet", "Arc / The Browser Company", "AI与软件"], ["Duolingo", "Duolingo", "教育"],
+  ["NothingTechnology", "Nothing", "消费电子"], ["DJI", "DJI 大疆", "消费电子"], ["Xiaomi", "Xiaomi 小米", "消费电子"],
+  ["HuaweiMobile", "Huawei 华为", "消费电子"], ["GoPro", "GoPro", "消费电子"], ["Sony", "Sony", "消费电子"],
+  ["dyson", "Dyson", "家居家电"], ["teenageengineering", "Teenage Engineering", "消费电子"], ["insta360", "Insta360", "消费电子"],
+  ["oneplus", "OnePlus", "消费电子"], ["Meta", "Meta", "AI与软件"], ["PlayStation", "PlayStation", "游戏娱乐"],
+  ["Tesla", "Tesla", "汽车出行"], ["BMW", "BMW", "汽车出行"], ["MercedesBenz", "Mercedes-Benz", "汽车出行"],
+  ["Porsche", "Porsche", "汽车出行"], ["Volvo", "Volvo", "汽车出行"], ["Audi", "Audi", "汽车出行"], ["rivian", "Rivian", "汽车出行"],
+  ["nike", "Nike", "服饰运动"], ["adidas", "adidas", "服饰运动"], ["patagonia", "Patagonia", "服饰运动"], ["redbull", "Red Bull", "食品饮料"],
+  ["CocaCola", "Coca-Cola", "食品饮料"], ["pepsi", "Pepsi", "食品饮料"], ["Heineken", "Heineken", "食品饮料"], ["liquiddeath", "Liquid Death", "食品饮料"],
+  ["dove", "Dove", "美妆个护"], ["OldSpice", "Old Spice", "美妆个护"], ["LEGO", "LEGO", "游戏娱乐"], ["IKEA", "IKEA", "家居家电"],
+  ["Airbnb", "Airbnb", "文旅地产"], ["Spotify", "Spotify", "游戏娱乐"], ["burberry", "Burberry", "服饰运动"], ["CHANEL", "CHANEL", "美妆个护"]
+ ]
+}

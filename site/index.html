@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>爆款视频库</title>
+<style>
+:root{--bg:#f5f4f0;--bg1:#ffffff;--bg2:#eeece6;--line:#e0ddd5;--t1:#1d2026;--t2:#4a505b;--t3:#858a93;--acc:#c2410c;--acc2:#0d6a7a;--warn:#f2b01e;--lime:#c6f36b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t1);font:14.5px/1.6 "PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+a{color:var(--acc2)}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+aside{background:var(--bg1);border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.logo{font-weight:800;font-size:19px}.logo b{color:var(--acc)}
+.sub{color:var(--t3);font-size:12px;margin:3px 0 14px}
+.grp{color:var(--t3);font-size:11.5px;letter-spacing:2px;margin:16px 6px 4px}
+.nav button{display:flex;justify-content:space-between;gap:8px;width:100%;background:none;border:0;color:var(--t2);padding:4px 10px;border-radius:7px;cursor:pointer;font:inherit;font-size:13.5px;text-align:left}
+.nav button:hover{background:var(--bg2)}
+.nav button.on{background:rgba(194,65,12,.10);color:var(--acc);font-weight:700}
+.nav .n{color:var(--t3);font-size:12px;flex:none}
+main{padding:24px 28px 60px;min-width:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
+#q{background:var(--bg1);border:1px solid var(--line);color:var(--t1);border-radius:10px;padding:9px 14px;width:340px;max-width:100%;font:inherit}
+.hint{color:var(--t3);margin:6px 0 16px;font-size:13px}
+.how{background:var(--bg1);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;font-size:13px;color:var(--t2)}
+.how b{color:var(--t1);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--bg1);border:1px solid var(--line);box-shadow:0 1px 3px rgba(30,30,20,.06);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--acc)}
+.thumb{position:relative;aspect-ratio:16/9;background:#e8e5de;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .none{height:100%;display:flex;align-items:center;justify-content:center;color:var(--t3);font-size:12.5px;background:linear-gradient(150deg,var(--bg2),var(--bg));padding:10px;text-align:center}
+.badge{position:absolute;top:7px;left:7px;font-size:11px;padding:1px 8px;border-radius:20px;background:rgba(255,255,255,.92);color:var(--t2);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.dur{position:absolute;bottom:7px;right:7px;font-size:11px;padding:0 6px;border-radius:5px;background:rgba(0,0,0,.72);color:#fff}
+.ai{position:absolute;top:7px;right:7px;font-size:11px;padding:1px 8px;border-radius:20px;background:var(--lime);color:#111;font-weight:700}
+.pk{position:absolute;bottom:7px;left:7px;font-size:11px;padding:1px 8px;border-radius:20px;background:rgba(255,190,80,.95);color:#111;font-weight:700}
+.meta{padding:9px 12px 11px}
+.meta h3{margin:0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta .by{color:var(--t3);font-size:12px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta p{margin:4px 0 0;color:var(--t2);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta p.auto{color:var(--t3)}
+.tags{display:flex;gap:5px;margin-top:7px;flex-wrap:wrap}
+.tag{font-size:11px;color:var(--t2);border:1px solid var(--line);border-radius:20px;padding:0 7px;white-space:nowrap}
+.tag.hot{color:#111;background:var(--warn);border-color:var(--warn);font-weight:700}
+.tag.kd{color:var(--acc);border-color:currentColor;font-weight:600}
+.more{display:block;margin:22px auto;background:var(--bg2);border:1px solid var(--line);color:var(--t1);border-radius:10px;padding:8px 22px;cursor:pointer;font:inherit}
+.mask{position:fixed;inset:0;background:rgba(40,42,46,.45);display:none;align-items:center;justify-content:center;padding:22px;z-index:9}
+.mask.on{display:flex}
+.mask .wrap{position:relative;max-width:1220px;width:100%;display:flex;justify-content:center;padding:0 40px}
+.panel{position:relative;background:var(--bg1);border:1px solid var(--line);border-radius:14px;max-width:1140px;width:100%;max-height:92vh;display:grid;grid-template-columns:minmax(300px,480px) 1fr;overflow:hidden}
+.pv{background:var(--bg2);padding:10px;overflow:auto}
+.pv img{width:100%;max-height:56vh;object-fit:contain;border-radius:8px;display:block;background:#111}
+.pv .go{display:block;margin:10px 0 4px;text-align:center;background:var(--acc);color:#fff;text-decoration:none;border-radius:9px;padding:9px;font-weight:700}
+.pv .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.pv .nums div{background:var(--bg1);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px;color:var(--t3)}
+.pv .nums b{display:block;color:var(--t1);font-size:15px}
+.doc{padding:24px 28px;overflow:auto}
+.doc h2{margin:0;font-size:20px;line-height:1.4;padding-right:30px}.doc .en{color:var(--t3);font-size:13px;margin-top:3px}
+.doc h4{color:var(--acc);margin:16px 0 4px;font-size:14px}
+.doc p{color:var(--t2);margin:4px 0;word-break:break-word}
+.doc code{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12px;color:#2b5d50;word-break:break-all}
+.ask{margin-top:18px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 13px;font-size:13px;color:var(--t2)}
+.ask b{color:var(--acc)}
+.x{position:absolute;top:10px;right:16px;background:none;border:0;color:var(--t2);font-size:28px;cursor:pointer;z-index:2}
+.lic{color:var(--t3);font-size:12px;margin-top:10px}
+.sorts{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:-8px 0 14px;font-size:12.5px;color:var(--t3)}
+.sorts button{background:var(--bg1);border:1px solid var(--line);color:var(--t2);border-radius:20px;padding:2px 11px;cursor:pointer;font:inherit}
+.sorts button.on{border-color:var(--acc);color:var(--acc)}
+.navp{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(255,255,255,.95);border:1px solid var(--line);color:var(--t1);width:38px;height:56px;border-radius:9px;font-size:22px;cursor:pointer}
+.navp.prev{left:-4px}.navp.next{right:-4px}
+@media (max-width:860px){.app{grid-template-columns:1fr}aside{position:static;height:auto}.panel{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="logo">爆款<b>视频库</b></div>
+    <div class="sub">发布片 / 广告 / 品牌片 / AI 宣传片 · 挑参考片用</div>
+    <div class="nav" id="nav"></div>
+  </aside>
+  <main>
+    <div class="top"><h1>挑参考片，<span>看数据不靠印象</span></h1>
+      <input id="q" placeholder="搜：品牌、片名、标签，如 Runway 口播、可口可乐、三维渲染…"></div>
+    <div class="hint" id="count"></div>
+    <div class="sorts" id="sorts"></div>
+    <div class="how">
+      <div><b>① 我挑你做</b>看中一条，跟 AI 说「参考爆款视频库里的 <code>卡号</code>，给我的产品做一条同结构的片」。AI 会先去看原片再动手。</div>
+      <div><b>② 你挑我看</b>把产品和片种丢给 AI：「去爆款视频库挑 5 条同类参考片」，回这里点开原片拍板。</div>
+      <div><b>③ 看清数据来历</b>播放量是采集那天的数，可能含广告投放；灰字的看点是机器标签，黑字的是人写的评语或整理。</div>
+      <div><b>④ 只存链接</b>库里不放原片，点「去看原片」到 X / YouTube / B站 / 广告库看。</div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <button class="more" id="more">再显示 60 条</button>
+  </main>
+</div>
+<div class="mask" id="mask"><div class="wrap"><button class="navp prev" id="prevb" title="上一条（←）">‹</button><div class="panel" id="panel"></div><button class="navp next" id="nextb" title="下一条（→）">›</button></div></div>
+<script src="catalog.js"></script>
+<script>
+const C = window.CATALOG || [], META = window.CATALOG_META || {};
+const KINDS = ["产品发布片","功能演示","品牌片","电视广告","信息流广告","口播广告","AI制作短片","MV与创意短片","科普解说","动效片","游戏交互","教程","其他"];
+const AIS = ["全AI","部分AI","非AI","不确定"];
+const HEATS = ["千万以上","百万以上","十万以上","一万以上","一万以下","投放前 1%","投放前 5%","投放靠后","获奖 / 上榜（无播放数）","无热度数据"];
+const DURS = [["15 秒以内",0,15],["15–30 秒",15,30],["30–60 秒",30,60],["1–2 分钟",60,120],["2–5 分钟",120,300],["5 分钟以上",300,1e9]];
+const SORTS = [["默认","人挑过的在前"],["hot","热度最高"],["new","最新发布"],["like","点赞最多"],["rate","点赞率最高"]];
+let f = {kind:"全部", industry:"全部", ai:"全部", heat:"全部", dur:"全部", region:"全部", source:"全部", picked:false, award:false}, q = "", shown = 60, sortBy = "默认", list = [];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = n => n == null ? "" : n >= 1e8 ? (n/1e8).toFixed(1)+" 亿" : n >= 1e4 ? (n/1e4).toFixed(n >= 1e6 ? 0 : 1)+" 万" : String(n);
+const dur = s => s ? (s >= 60 ? Math.floor(s/60)+":"+String(Math.round(s%60)).padStart(2,"0") : Math.round(s)+" 秒") : "";
+const sources = [...new Map(C.map(s => [s.source, s.source_name])).entries()];
+const industries = [...new Set(C.map(s => s.industry))];
+for (const s of C) s._h = [s.id,s.title,s.title_cn,s.brand,s.maker,s.kind,s.industry,s.sub_industry,s.ai_made,(s.tags||[]).join(" "),(s.awards||[]).join(" "),s.why_cn,s.text,s.source_name,s.platform,s.channel].join(" ").toLowerCase();
+const durOk = s => { if (f.dur==="全部") return true; const d = DURS.find(x => x[0]===f.dur); return s.duration_s != null && s.duration_s >= d[1] && s.duration_s < d[2]; };
+const T = {
+  kind: s => f.kind==="全部" || s.kind===f.kind, industry: s => f.industry==="全部" || s.industry===f.industry,
+  ai: s => f.ai==="全部" || s.ai_made===f.ai, heat: s => f.heat==="全部" || s.heat===f.heat, dur: durOk,
+  region: s => f.region==="全部" || s.region===f.region, source: s => f.source==="全部" || s.source===f.source,
+  picked: s => !f.picked || s.picked, award: s => !f.award || (s.awards||[]).length,
+  q: s => !q || q.toLowerCase().split(/\s+/).every(w => s._h.includes(w)),
+};
+const matchExcept = k => s => Object.keys(T).every(t => t===k || T[t](s));
+function btn(kind, val, label, n){ return `<button data-k="${kind}" data-v="${esc(val)}" class="${f[kind]===val?'on':''}"><span>${esc(label)}</span><span class="n">${n}</span></button>` }
+function group(title, key, vals, get){
+  const base = C.filter(matchExcept(key)); const cnt = new Map();
+  for (const s of base){ const v = get(s); cnt.set(v, (cnt.get(v)||0)+1); }
+  let h = `<div class="grp">${title}</div>` + btn(key,"全部","全部",base.length);
+  for (const v of vals){ const [val,label] = Array.isArray(v) ? v : [v,v]; const n = cnt.get(val)||0; if (n || f[key]===val) h += btn(key,val,label,n); }
+  return h;
+}
+function nav(){
+  let h = group("片种","kind",KINDS,s=>s.kind) + group("AI 制作","ai",AIS,s=>s.ai_made) + group("热度（采集时的播放）","heat",HEATS,s=>s.heat);
+  const base = C.filter(matchExcept("dur"));
+  h += `<div class="grp">时长</div>` + btn("dur","全部","全部",base.length);
+  for (const [l,a,b] of DURS){ const n = base.filter(s => s.duration_s!=null && s.duration_s>=a && s.duration_s<b).length; if(n) h += btn("dur",l,l,n); }
+  h += group("行业","industry",industries,s=>s.industry) + group("地区","region",["国内","海外"],s=>s.region) + group("来源","source",sources,s=>s.source);
+  const b2 = C.filter(matchExcept("picked")), b3 = C.filter(matchExcept("award"));
+  h += `<div class="grp">筛选</div><button data-k="picked" class="${f.picked?'on':''}"><span>只看人挑过的</span><span class="n">${b2.filter(s=>s.picked).length}</span></button>
+    <button data-k="award" class="${f.award?'on':''}"><span>只看获奖 / 上榜</span><span class="n">${b3.filter(s=>(s.awards||[]).length).length}</span></button>`;
+  $("#nav").innerHTML = h;
+}
+function thumb(s){
+  const p = (s.media||{}).poster;
+  const b = `<span class="badge">${esc(s.platform)}</span>${s.ai_made==="全AI"||s.ai_made==="部分AI"?`<span class="ai">${esc(s.ai_made)}</span>`:""}${s.picked?`<span class="pk">${(s.awards||[]).length?"获奖 / 上榜":"人挑过"}</span>`:""}${s.duration_s?`<span class="dur">${dur(s.duration_s)}</span>`:""}`;
+  return `<div class="thumb">${p?`<img src="${esc(p)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=none>封面读不到（外链失效或被挡）</div>'">`:`<div class="none">没有封面</div>`}${b}</div>`;
+}
+const likeRate = s => { const st = s.stats||{}; return st.views >= 5000 && st.likes ? st.likes/st.views : -1; };
+function sorted(a){
+  const v = s => s.hot_score||0;
+  if (sortBy==="hot") return [...a].sort((x,y) => v(y)-v(x));
+  if (sortBy==="new") return [...a].sort((x,y) => String(y.published||"").localeCompare(String(x.published||"")));
+  if (sortBy==="like") return [...a].sort((x,y) => ((y.stats||{}).likes||0) - ((x.stats||{}).likes||0));
+  if (sortBy==="rate") return [...a].sort((x,y) => likeRate(y)-likeRate(x));
+  return [...a].sort((x,y) => (y.picked?1:0)-(x.picked?1:0) || v(y)-v(x));
+}
+function heatTag(s){ const st = s.stats||{};
+  if (st.views) return `<span class="tag hot">${num(st.views)} 播放</span>`;
+  if (st.ad_rank) return `<span class="tag hot">在投第 ${st.ad_rank} / ${st.ad_total}</span>`;
+  return (s.awards||[]).length ? `<span class="tag hot">获奖 / 上榜</span>` : ""; }
+function render(){
+  list = sorted(C.filter(matchExcept("")));
+  $("#count").textContent = `${list.length} 条（全库 ${C.length} 条、${META["来源数"]||""} 个来源，${META["生成日期"]||""} 生成）· 点开看看点和数据，详情里 ← → 翻，按 / 搜索`;
+  $("#sorts").innerHTML = "排序：" + SORTS.map(([k,l]) => `<button data-s="${k}" class="${sortBy===k?'on':''}">${l}</button>`).join("");
+  $("#grid").innerHTML = list.slice(0, shown).map(s => `<div class="card" data-id="${esc(s.id)}">${thumb(s)}
+    <div class="meta"><h3>${esc(s.title)}</h3><div class="by">${esc(s.brand)}${s.published?" · "+esc(s.published):""} · ${esc(s.source_name)}</div>
+    <p class="${s.why_auto?"auto":""}">${esc(s.why_cn)}</p>
+    <div class="tags">${heatTag(s)}<span class="tag kd">${esc(s.kind)}</span>${(s.tags||[]).slice(0,3).map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div></div></div>`).join("");
+  $("#more").style.display = list.length > shown ? "block" : "none";
+  nav();
+}
+function openCard(id){
+  const s = C.find(x => x.id===id); if(!s) return;
+  const st = s.stats||{}, p = (s.media||{}).poster;
+  const cell = (l,v) => v!=null && v!=="" ? `<div><b>${esc(v)}</b>${l}</div>` : "";
+  const row = (t, v) => v ? `<h4>${t}</h4><p>${esc(v)}</p>` : "";
+  const bd = s.breakdown ? Object.entries(s.breakdown).filter(([,v])=>v).map(([k,v]) => `<p><b>${esc(k)}：</b>${esc(v)}</p>`).join("") : "";
+  $("#panel").innerHTML = `<button class="x" onclick="closeP()">×</button><div class="pv">
+    ${p?`<a href="${esc(s.url)}" target="_blank" rel="noopener"><img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()"></a>`:""}
+    <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">去看原片（${esc(s.platform)}）↗</a>
+    <div class="nums">${cell("播放",st.views!=null?num(st.views):null)}${cell("点赞",st.likes!=null?num(st.likes):null)}${cell("评论",st.comments!=null?num(st.comments):null)}${cell("转发",st.shares!=null?num(st.shares):null)}${cell("收藏",st.saves!=null?num(st.saves):null)}${cell("在投排名",st.ad_rank?st.ad_rank+" / "+st.ad_total:null)}${cell("已投天数",st.days_running)}${cell("时长",dur(s.duration_s))}${cell("每分钟切数",s.cuts_per_minute)}</div>
+    <p style="color:var(--t3);font-size:12px;margin:8px 2px">${st.collected_at?`数据采集于 ${esc(st.collected_at)}，之后会变；播放量可能含广告投放。`:"这条没有采到热度数据。"}</p></div>
+    <div class="doc"><h2>${esc(s.title)}</h2>
+    <div class="en">${s.title_cn?esc(s.title_cn)+" · ":""}${esc(s.brand)}${s.maker?" · 制作 "+esc(s.maker):""}${s.published?" · "+esc(s.published)+(s.published_approx?"（约）":""):""}</div>
+    <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}</span><span class="tag">${esc(s.industry)}${s.sub_industry?" · "+esc(s.sub_industry):""}</span><span class="tag">AI 制作：${esc(s.ai_made)}</span><span class="tag">${esc(s.region)}</span><span class="tag hot">${esc(s.heat)}</span></div>
+    <h4>看点${s.why_auto?"（机器标签，没人写过评语）":""}</h4><p>${esc(s.why_cn)}</p>
+    ${(s.awards||[]).length?`<h4>奖项 / 上榜</h4><p>${esc(s.awards.join("；"))}</p>`:""}
+    ${(s.tags||[]).length?`<h4>风格和手法</h4><div class="tags">${s.tags.map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div>`:""}
+    ${s.team_marks?`<h4>公司团队标记（人数）</h4><p>${esc(Object.entries(s.team_marks).map(([k,n])=>k+" × "+n).join("、"))}${s.team_dislike?"；不喜欢 × "+s.team_dislike:""}</p>`:""}
+    ${bd?`<h4>逐条拆解（来自 MCP 广告拆解站）</h4>${bd}`:""}
+    ${row("发布文案 / 广告正文（节选）", s.text)}
+    <h4>链接</h4><p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></p>
+    ${s.page_url?`<p>收录页：<a href="${esc(s.page_url)}" target="_blank" rel="noopener">${esc(s.page_url)}</a>${s.internal?"（公司内部站）":""}</p>`:""}
+    <div class="ask">跟 AI 这样说：<b>参考爆款视频库里的 ${esc(s.id)}，先看原片拆结构，再给我的〔产品〕做一条〔时长〕的〔片种〕</b></div>
+    <div class="lic">来源：${esc(s.source_name)}${(s.also_in||[]).length?"；也出现在："+esc(s.also_in.join("、")):""}<br>卡号：<code>${esc(s.id)}</code>　片子版权归品牌和制作方，这里只存链接和元数据。</div></div>`;
+  $("#mask").classList.add("on");
+}
+function closeP(){ if(location.hash) history.replaceState(null,"",location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
+$("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
+  const k = b.dataset.k; if (k==="picked" || k==="award") f[k] = !f[k]; else f[k] = b.dataset.v; shown = 60; render(); });
+let tq; $("#q").addEventListener("input", e => { clearTimeout(tq); tq = setTimeout(() => { q = e.target.value.trim(); shown = 60; render(); }, 180); });
+$("#more").onclick = () => { shown += 60; render(); };
+$("#sorts").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; sortBy = b.dataset.s; shown = 60; render(); });
+function step(d){ const id = decodeURIComponent(location.hash.slice(1)); const L = list.length ? list : C;
+  const i = L.findIndex(x => x.id===id); if(i<0) return; const n = L[(i + d + L.length) % L.length]; history.replaceState(null,"","#"+n.id); openCard(n.id); }
+$("#prevb").onclick = () => step(-1); $("#nextb").onclick = () => step(1);
+$("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if(c) location.hash = c.dataset.id; });
+$("#mask").addEventListener("click", e => { if(e.target.id==="mask" || e.target.classList.contains("wrap")) closeP(); });
+document.addEventListener("keydown", e => {
+  if (e.key==="Escape") closeP();
+  const open = $("#mask").classList.contains("on");
+  if (open && e.key==="ArrowLeft") step(-1);
+  if (open && e.key==="ArrowRight") step(1);
+  if (!open && e.key==="/" && document.activeElement!==$("#q")){ e.preventDefault(); $("#q").focus(); }
+});
+const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); if(h) openCard(h); else closeP(); };
+window.addEventListener("hashchange", fromHash); render(); fromHash();
+</script>
+</body>
+</html>

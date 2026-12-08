@@ -1,0 +1,1936 @@
+[
+{
+"title": "Introducing Sora — OpenAI’s text-to-video model",
+"url": "https://www.youtube.com/watch?v=HK6y8DAPN_0",
+"brand": "OpenAI Sora",
+"maker": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"超现实",
+"电影感",
+"无对白",
+"Sora"
+],
+"why_cn": "2024年2月Sora首发片，用一分钟左右的多段提示词演示东京街头、猛犸象等镜头，引爆“文生视频”话题，是AI视频模型发布片的起点。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Sora——OpenAI文生视频模型",
+"stats": {
+"views": 4228370,
+"likes": 57526,
+"collected_at": "2026-12-07"
+},
+"duration_s": 623,
+"published": "2024-02-17",
+"cover": "https://i.ytimg.com/vi/HK6y8DAPN_0/hqdefault.jpg",
+"platform_title": "Introducing Sora — OpenAI’s text-to-video model",
+"channel": "OpenAI"
+},
+{
+"title": "Introducing Sora 2",
+"url": "https://www.youtube.com/watch?v=gzneGhpXwjU",
+"brand": "OpenAI Sora 2",
+"maker": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"口播",
+"电影感",
+"强音效",
+"Sora"
+],
+"why_cn": "Sora 2发布片，强调物理更真实、画面与声音同步生成，并介绍Sora App与客串功能，是新一代带音频视频模型的发布方式参考。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Sora 2",
+"stats": {
+"views": 552854,
+"comments": 1700,
+"collected_at": "2026-12-07"
+},
+"duration_s": 1239,
+"published": "2025-09-30",
+"cover": "https://i.ytimg.com/vi/gzneGhpXwjU/hqdefault.jpg",
+"platform_title": "Introducing Sora 2",
+"channel": "OpenAI"
+},
+{
+"title": "This is Sora 2",
+"url": "https://www.youtube.com/watch?v=lEcg6AJ6DVY",
+"brand": "OpenAI Sora 2",
+"maker": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"强音效",
+"电影感",
+"超现实",
+"Sora"
+],
+"why_cn": "OpenAI用一分钟短片展示Sora 2的画面和音效，切换多种风格与镜头，是展示AI视频“带声音”能力的快节奏样片。",
+"region": "海外",
+"lang": "en",
+"title_cn": "这就是Sora 2",
+"stats": {
+"views": 855677,
+"likes": 14268,
+"comments": 3000,
+"collected_at": "2026-12-07"
+},
+"duration_s": 57,
+"published": "2025-09-30",
+"cover": "https://i.ytimg.com/vi/lEcg6AJ6DVY/hqdefault.jpg",
+"platform_title": "This is Sora 2",
+"channel": "OpenAI"
+},
+{
+"title": "Sound on for Sora 2",
+"url": "https://www.youtube.com/watch?v=1PaoWKvcJP0",
+"brand": "OpenAI Sora 2",
+"maker": "OpenAI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"强音效",
+"电影感",
+"Sora"
+],
+"why_cn": "“Sound on”主题的Sora 2片，约两分钟，重点演示音画同步、对白与环境声，适合看如何把音频作为发布卖点。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Sora 2 开声音",
+"stats": {
+"views": 558023,
+"likes": 11085,
+"comments": 1300,
+"collected_at": "2026-12-07"
+},
+"duration_s": 134,
+"published": "2025-09-30",
+"cover": "https://i.ytimg.com/vi/1PaoWKvcJP0/hqdefault.jpg",
+"platform_title": "Sound on for Sora 2",
+"channel": "OpenAI"
+},
+{
+"title": "air head · Made by shy kids with Sora",
+"url": "https://www.youtube.com/watch?v=9oryIMNVtto",
+"brand": "OpenAI × shy kids",
+"maker": "shy kids",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"幽默",
+"超现实",
+"Sora"
+],
+"why_cn": "多伦多团队shy kids用Sora做的短片《Air Head》，主角是气球脑袋的男人，早期最出圈的AI短片之一，后期靠大量人工剪辑和调色补足连贯性。",
+"region": "海外",
+"lang": "en",
+"title_cn": "气球头 air head",
+"stats": {
+"views": 250528,
+"likes": 8217,
+"comments": 703,
+"collected_at": "2026-12-07"
+},
+"duration_s": 81,
+"published": "2024-04-05",
+"cover": "https://i.ytimg.com/vi/9oryIMNVtto/hqdefault.jpg",
+"platform_title": "air head · Made by shy kids with Sora",
+"channel": "OpenAI"
+},
+{
+"title": "Gold Record Teaser · Made by Paul Trillo with Sora",
+"url": "https://www.youtube.com/watch?v=7y2s9ZsI8fM",
+"brand": "OpenAI × Paul Trillo",
+"maker": "Paul Trillo",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"电影感",
+"Sora"
+],
+"why_cn": "导演Paul Trillo用Sora做的《The Golden Record》预告，用旅行者金唱片意象串联画面，展示Sora在艺术短片里的用法。",
+"region": "海外",
+"lang": "en",
+"title_cn": "金唱片 预告",
+"stats": {
+"views": 80841,
+"likes": 1561,
+"comments": 218,
+"collected_at": "2026-12-07"
+},
+"duration_s": 71,
+"published": "2024-04-04",
+"cover": "https://i.ytimg.com/vi/7y2s9ZsI8fM/hqdefault.jpg",
+"platform_title": "Gold Record Teaser · Made by Paul Trillo with Sora",
+"channel": "OpenAI"
+},
+{
+"title": "Thank you, mom | Official Open AI x Tribeca Short Film (2024)",
+"url": "https://www.youtube.com/watch?v=9nTlU8U54WA",
+"brand": "OpenAI × Tribeca",
+"maker": "MTH Studio",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"情感",
+"Sora"
+],
+"why_cn": "MTH Studio为OpenAI x Tribeca短片计划创作的《Thank you, mom》，用Sora讲亲情故事，是电影节首批Sora短片之一。",
+"region": "海外",
+"lang": "en",
+"title_cn": "谢谢你，妈妈",
+"stats": {
+"views": 159,
+"likes": 2,
+"collected_at": "2026-12-07"
+},
+"duration_s": 221,
+"published": "2025-12-23",
+"cover": "https://i.ytimg.com/vi/9nTlU8U54WA/hqdefault.jpg",
+"platform_title": "Thank you, mom | Official Open AI x Tribeca Short Film (2024)",
+"channel": "MTH Studio"
+},
+{
+"title": "Meet Veo 3, our latest video generation model",
+"url": "https://www.youtube.com/watch?v=ODyROOW1dCo",
+"brand": "Google Veo 3",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"强音效",
+"电影感",
+"超现实",
+"Veo"
+],
+"why_cn": "Google I/O 2025发布Veo 3：首次把对白、音效、配乐和画面一起生成，片中演示多段带声音的AI镜头，掀起“声音也由AI生成”的讨论。",
+"region": "海外",
+"lang": "en",
+"title_cn": "认识Veo 3",
+"stats": {
+"views": 359551,
+"likes": 1832,
+"comments": 205,
+"collected_at": "2026-12-07"
+},
+"duration_s": 71,
+"published": "2025-05-30",
+"cover": "https://i.ytimg.com/vi/ODyROOW1dCo/hqdefault.jpg",
+"platform_title": "Meet Veo 3, our latest video generation model",
+"channel": "Google"
+},
+{
+"title": "Veo 3 demo | Sailor and the sea",
+"url": "https://www.youtube.com/watch?v=mCFMn0UkRt0",
+"brand": "Google DeepMind",
+"maker": "Google DeepMind",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"Veo"
+],
+"why_cn": "Veo 3官方演示短片“Sailor and the sea”，一个老水手在海上说话的单镜头，展示对白唇形与海浪环境声同步的生成效果。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Veo 3 演示：水手与海",
+"stats": {
+"views": 555049,
+"likes": 2030,
+"comments": 217,
+"collected_at": "2026-12-07"
+},
+"duration_s": 8,
+"published": "2025-05-20",
+"cover": "https://i.ytimg.com/vi/mCFMn0UkRt0/hqdefault.jpg",
+"platform_title": "Veo 3 demo | Sailor and the sea",
+"channel": "Google DeepMind"
+},
+{
+"title": "Veo 3.1 - Designed to empower creatives",
+"url": "https://www.youtube.com/watch?v=I06Ef8alr2Y",
+"brand": "Google Veo 3.1",
+"maker": "Google DeepMind",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"口播",
+"Veo"
+],
+"why_cn": "Veo 3.1官方介绍，重点是更强的叙事和更细的镜头控制，配合Flow做创作；可看谷歌如何把视频模型包装成创作者工具。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Veo 3.1——为创作者而设计",
+"stats": {
+"views": 122194,
+"likes": 1734,
+"comments": 122,
+"collected_at": "2026-12-07"
+},
+"duration_s": 90,
+"published": "2025-10-15",
+"cover": "https://i.ytimg.com/vi/I06Ef8alr2Y/hqdefault.jpg",
+"platform_title": "Veo 3.1 - Designed to empower creatives",
+"channel": "Google DeepMind"
+},
+{
+"title": "Veo 3.1 and more artistic control in Flow",
+"url": "https://www.youtube.com/watch?v=B78BJuPxmBU",
+"brand": "Google Flow",
+"maker": "Google DeepMind",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"界面录屏",
+"Veo"
+],
+"why_cn": "Veo 3.1与Flow的更多艺术控制演示，包括参考图、延展镜头等功能，只有45秒，适合学习功能演示片的节奏。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Flow中的Veo 3.1与更多艺术控制",
+"stats": {
+"views": 48643,
+"likes": 753,
+"comments": 72,
+"collected_at": "2026-12-07"
+},
+"duration_s": 45,
+"published": "2025-10-15",
+"cover": "https://i.ytimg.com/vi/B78BJuPxmBU/hqdefault.jpg",
+"platform_title": "Veo 3.1 and more artistic control in Flow",
+"channel": "Google DeepMind"
+},
+{
+"title": "Veo 3 in Gemini is now in the UK",
+"url": "https://www.youtube.com/watch?v=ecTqFLS-9mg",
+"brand": "Google Gemini × Veo 3",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"竖屏",
+"强音效",
+"Veo"
+],
+"why_cn": "Veo 3在Gemini应用登陆英国的宣传片，33秒，用多个提示词一镜到底演示一句话出带声音视频，是消费级功能推广的样例。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Gemini里的Veo 3登陆英国",
+"stats": {
+"views": 177261,
+"likes": 1223,
+"comments": 98,
+"collected_at": "2026-12-07"
+},
+"duration_s": 33,
+"published": "2025-05-30",
+"cover": "https://i.ytimg.com/vi/ecTqFLS-9mg/hqdefault.jpg",
+"platform_title": "Veo 3 in Gemini is now in the UK",
+"channel": "Google"
+},
+{
+"title": "Turn your photos into videos using Veo 3 in Gemini",
+"url": "https://www.youtube.com/watch?v=KqaKDhwTW1Q",
+"brand": "Google Gemini",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"竖屏",
+"界面录屏",
+"Veo"
+],
+"why_cn": "Google官方的“用Veo 3把照片变视频”功能片，25秒，用真实照片转动态演示，卖点是人人可用。",
+"region": "海外",
+"lang": "en",
+"title_cn": "在Gemini中用Veo 3把照片变成视频",
+"stats": {
+"views": 254289,
+"likes": 1762,
+"comments": 142,
+"collected_at": "2026-12-07"
+},
+"duration_s": 24,
+"published": "2025-07-22",
+"cover": "https://i.ytimg.com/vi/KqaKDhwTW1Q/hqdefault.jpg",
+"platform_title": "Turn your photos into videos using Veo 3 in Gemini",
+"channel": "Google"
+},
+{
+"title": "Introducing Gemini Omni: Create Anything from Anything",
+"url": "https://www.youtube.com/watch?v=KUyRq7szZsM",
+"brand": "Google Gemini Omni",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"超现实"
+],
+"why_cn": "Gemini Omni“任意内容生成任意内容”的发布片，55秒，约2600万播放，用连续变幻的画面演示多模态生成。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Gemini Omni",
+"stats": {
+"views": 26091777,
+"likes": 5338,
+"comments": 295,
+"collected_at": "2026-12-07"
+},
+"duration_s": 54,
+"published": "2026-05-19",
+"cover": "https://i.ytimg.com/vi/KUyRq7szZsM/hqdefault.jpg",
+"platform_title": "Introducing Gemini Omni: Create Anything from Anything",
+"channel": "Google"
+},
+{
+"title": "Create with Flow | How to use Google’s AI Creative Studio",
+"url": "https://www.youtube.com/watch?v=oKjDeMtBZ4g",
+"brand": "Google Flow",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"界面录屏",
+"口播"
+],
+"why_cn": "Google官方介绍Flow这款AI创意工作室，约3分钟，从提示词到剪辑完整走一遍，是AI电影工具教学型官方片的样本。",
+"region": "海外",
+"lang": "en",
+"title_cn": "用Flow创作",
+"stats": {
+"views": 2382429,
+"likes": 20543,
+"comments": 676,
+"collected_at": "2026-12-07"
+},
+"duration_s": 190,
+"published": "2026-03-04",
+"cover": "https://i.ytimg.com/vi/oKjDeMtBZ4g/hqdefault.jpg",
+"platform_title": "Create with Flow | How to use Google’s AI Creative Studio",
+"channel": "Google"
+},
+{
+"title": "ANCESTRA by Eliza McNitt",
+"url": "https://www.youtube.com/watch?v=HEs9miwtwh4",
+"brand": "Primordial Soup × Google DeepMind",
+"maker": "Eliza McNitt",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"情感",
+"Veo"
+],
+"why_cn": "达伦·阿伦诺夫斯基Primordial Soup与谷歌DeepMind合作，Eliza McNitt执导的《ANCESTRA》，以母亲生产与宇宙起源交织，混合实拍与Veo生成画面。",
+"region": "海外",
+"lang": "en",
+"title_cn": "祖先",
+"stats": {
+"views": 63229,
+"likes": 1546,
+"comments": 193,
+"collected_at": "2026-12-07"
+},
+"duration_s": 484,
+"published": "2025-06-13",
+"cover": "https://i.ytimg.com/vi/HEs9miwtwh4/hqdefault.jpg",
+"platform_title": "ANCESTRA by Eliza McNitt",
+"channel": "Primordial Soup"
+},
+{
+"title": "ANCESTRA Trailer",
+"url": "https://www.youtube.com/watch?v=QUCIA6HALcg",
+"brand": "Primordial Soup × Google DeepMind",
+"maker": "Eliza McNitt",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"Veo"
+],
+"why_cn": "《ANCESTRA》预告，41秒，用宇宙诞生与母体意象制造史诗感，是好莱坞导演用Veo做的第一批短片之一。",
+"region": "海外",
+"lang": "en",
+"title_cn": "《祖先》预告",
+"stats": {
+"views": 31823,
+"likes": 322,
+"comments": 90,
+"collected_at": "2026-12-07"
+},
+"duration_s": 40,
+"published": "2025-05-20",
+"cover": "https://i.ytimg.com/vi/QUCIA6HALcg/hqdefault.jpg",
+"platform_title": "ANCESTRA Trailer",
+"channel": "Primordial Soup"
+},
+{
+"title": "The Making of ANCESTRA | Darren Aronofsky x Google DeepMind",
+"url": "https://www.youtube.com/watch?v=WLDARkKs-T4",
+"brand": "Google × Darren Aronofsky",
+"maker": "Google",
+"industry": "AI与软件",
+"kind": "其他",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"Veo"
+],
+"why_cn": "《ANCESTRA》幕后：阿伦诺夫斯基与谷歌DeepMind团队讲实拍与Veo如何结合、AI镜头怎么筛选，适合了解专业团队用AI的流程。",
+"region": "海外",
+"lang": "en",
+"title_cn": "ANCESTRA 制作幕后",
+"stats": {
+"views": 219271,
+"likes": 1529,
+"comments": 136,
+"collected_at": "2026-12-07"
+},
+"duration_s": 512,
+"published": "2025-06-13",
+"cover": "https://i.ytimg.com/vi/WLDARkKs-T4/hqdefault.jpg",
+"platform_title": "The Making of ANCESTRA | Darren Aronofsky x Google DeepMind",
+"channel": "Google"
+},
+{
+"title": "\"Electric Pink\" by Henry Daubrez  • Google I/O 2025",
+"url": "https://www.youtube.com/watch?v=BmECe8LlQik",
+"brand": "Google I/O 2025 × Henry Daubrez",
+"maker": "Henry Daubrez",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"超现实",
+"电影感",
+"Veo"
+],
+"why_cn": "Henry Daubrez在Google I/O 2025展示的AI短片《Electric Pink》，用饱和色彩和超现实造型演示Veo的美学潜力，作者本人是知名广告导演。",
+"region": "海外",
+"lang": "en",
+"title_cn": "电光粉",
+"stats": {
+"views": 21891,
+"likes": 698,
+"comments": 131,
+"collected_at": "2026-12-07"
+},
+"duration_s": 315,
+"published": "2025-05-20",
+"cover": "https://i.ytimg.com/vi/BmECe8LlQik/hqdefault.jpg",
+"platform_title": "\"Electric Pink\" by Henry Daubrez  • Google I/O 2025",
+"channel": "Henry Daubrez"
+},
+{
+"title": "THE CLEANER | Flow By Google | Veo 3 | Gen AI Short Film",
+"url": "https://www.youtube.com/watch?v=pD4q9zwWvRg",
+"brand": "Google Flow × Dave Clark",
+"maker": "Dave Clark",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"强音效",
+"Veo"
+],
+"why_cn": "Flow出品、导演Dave Clark用Veo 3做的短片《THE CLEANER》，约3分钟，带声音与对白，24万播放，是Veo 3做叙事短片的代表作。",
+"region": "海外",
+"lang": "en",
+"title_cn": "清洁工",
+"stats": {
+"views": 246626,
+"likes": 3975,
+"comments": 569,
+"collected_at": "2026-12-07"
+},
+"duration_s": 194,
+"published": "2025-06-01",
+"cover": "https://i.ytimg.com/vi/pD4q9zwWvRg/hqdefault.jpg",
+"platform_title": "THE CLEANER | Flow By Google | Veo 3 | Gen AI Short Film",
+"channel": "Director Dave Clark"
+},
+{
+"title": "Gen-3 Alpha: Available Now | Runway",
+"url": "https://www.youtube.com/watch?v=nByslCkykj8",
+"brand": "Runway Gen-3 Alpha",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"无对白",
+"Runway"
+],
+"why_cn": "Runway Gen-3 Alpha上线官宣片，112万播放，展示人物表情、转场和镜头运动的进步，是2024年AI视频竞争的标志节点之一。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Gen-3 Alpha：现已可用",
+"stats": {
+"views": 1120601,
+"likes": 5573,
+"comments": 529,
+"collected_at": "2026-12-07"
+},
+"duration_s": 142,
+"published": "2024-07-01",
+"cover": "https://i.ytimg.com/vi/nByslCkykj8/hqdefault.jpg",
+"platform_title": "Gen-3 Alpha: Available Now | Runway",
+"channel": "Runway"
+},
+{
+"title": "Introducing Runway Gen-4 | Runway",
+"url": "https://www.youtube.com/watch?v=uRkfzKYFOxc",
+"brand": "Runway Gen-4",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"故事片",
+"Runway"
+],
+"why_cn": "Runway Gen-4发布片，强调角色与场景在多镜头中保持一致，片内穿插短片《The Herd》等案例，约8分钟，是“一致性”卖点的代表发布方式。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Runway Gen-4",
+"stats": {
+"views": 324375,
+"likes": 7112,
+"comments": 738,
+"collected_at": "2026-12-07"
+},
+"duration_s": 501,
+"published": "2025-03-31",
+"cover": "https://i.ytimg.com/vi/uRkfzKYFOxc/hqdefault.jpg",
+"platform_title": "Introducing Runway Gen-4 | Runway",
+"channel": "Runway"
+},
+{
+"title": "The Herd | Gen-4 | Runway",
+"url": "https://www.youtube.com/watch?v=Z0P6qjMUl34",
+"brand": "Runway Gen-4",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"Runway"
+],
+"why_cn": "Runway官方Gen-4短片《The Herd》，约两分钟，用同一批角色和场景展示多镜头一致性，是Gen-4的标杆演示片。",
+"region": "海外",
+"lang": "en",
+"title_cn": "牧群",
+"stats": {
+"views": 59209,
+"likes": 503,
+"comments": 70,
+"collected_at": "2026-12-07"
+},
+"duration_s": 108,
+"published": "2025-04-01",
+"cover": "https://i.ytimg.com/vi/Z0P6qjMUl34/hqdefault.jpg",
+"platform_title": "The Herd | Gen-4 | Runway",
+"channel": "Runway"
+},
+{
+"title": "Introducing Act-One | Runway",
+"url": "https://www.youtube.com/watch?v=z3F0ei62Kmk",
+"brand": "Runway Act-One",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"口播",
+"数字人",
+"Runway"
+],
+"why_cn": "Runway Act-One发布片：用一段真人表演视频驱动AI角色的表情和口型，演示低成本做表演型动画，是“表演迁移”类功能的代表。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Act-One",
+"stats": {
+"views": 207953,
+"likes": 3605,
+"comments": 281,
+"collected_at": "2026-12-07"
+},
+"duration_s": 82,
+"published": "2024-10-22",
+"cover": "https://i.ytimg.com/vi/z3F0ei62Kmk/hqdefault.jpg",
+"platform_title": "Introducing Act-One | Runway",
+"channel": "Runway"
+},
+{
+"title": "Introducing Runway Aleph | A new way to edit, transform and generate video.",
+"url": "https://www.youtube.com/watch?v=KUHx-2uz_qI",
+"brand": "Runway Aleph",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"实拍",
+"混剪",
+"Runway"
+],
+"why_cn": "Runway Aleph发布片，演示对已有视频做换天气、换物体、换角度等编辑与生成，展示“视频编辑也由AI完成”的方向。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Runway Aleph",
+"stats": {
+"views": 245804,
+"likes": 4635,
+"comments": 319,
+"collected_at": "2026-12-07"
+},
+"duration_s": 67,
+"published": "2025-07-25",
+"cover": "https://i.ytimg.com/vi/KUHx-2uz_qI/hqdefault.jpg",
+"platform_title": "Introducing Runway Aleph | A new way to edit, transform and generate video.",
+"channel": "Runway"
+},
+{
+"title": "Introducing Gen-4.5 | Runway",
+"url": "https://www.youtube.com/watch?v=ei2PsDpPbB4",
+"brand": "Runway Gen-4.5",
+"maker": "Runway",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"Runway"
+],
+"why_cn": "Runway Gen-4.5发布片，约1.5分钟，强调动态质量和提示词遵循，用一组高质量镜头做展示。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Gen-4.5",
+"stats": {
+"views": 125203,
+"likes": 1711,
+"comments": 199,
+"collected_at": "2026-12-07"
+},
+"duration_s": 88,
+"published": "2025-12-01",
+"cover": "https://i.ytimg.com/vi/ei2PsDpPbB4/hqdefault.jpg",
+"platform_title": "Introducing Gen-4.5 | Runway",
+"channel": "Runway"
+},
+{
+"title": "Total Pixel Space",
+"url": "https://www.youtube.com/watch?v=zpAeygE4d1A",
+"brand": "Runway AI Film Festival",
+"maker": "Jacob Adler",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"超现实",
+"无对白"
+],
+"why_cn": "Jacob Adler的《Total Pixel Space》，约9分钟，哲学随笔式讲述像素空间里所有图像的可能，获首届Runway AI电影节大奖，是AI短片入围影展的代表。",
+"region": "海外",
+"lang": "en",
+"published": "2024-12-22",
+"awards": [
+"Runway AI Film Festival 2023 Grand Prix（首届大奖）"
+],
+"stats": {
+"views": 100918,
+"likes": 2806,
+"comments": 211,
+"collected_at": "2026-12-07"
+},
+"duration_s": 568,
+"cover": "https://i.ytimg.com/vi/zpAeygE4d1A/hqdefault.jpg",
+"platform_title": "Total Pixel Space",
+"channel": "Jacob Adler"
+},
+{
+"title": "JAILBIRD",
+"url": "https://www.youtube.com/watch?v=-87zR06PkOc",
+"brand": "Runway AI Film Festival",
+"maker": "Andrew Salter",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"情感",
+"Runway"
+],
+"why_cn": "Andrew Salter的《JAILBIRD》，Runway AI电影节相关作品，3分半的情感短片，可看AI短片如何靠叙事而非技术炫技。",
+"region": "海外",
+"lang": "en",
+"stats": {
+"views": 10086,
+"likes": 119,
+"comments": 13,
+"collected_at": "2026-12-07"
+},
+"duration_s": 219,
+"published": "2025-06-08",
+"cover": "https://i.ytimg.com/vi/-87zR06PkOc/hqdefault.jpg",
+"platform_title": "JAILBIRD",
+"channel": "Andrew Salter"
+},
+{
+"title": "AI Film Festival 2024 | Runway Studios",
+"url": "https://www.youtube.com/watch?v=tbuZXvNrXYM",
+"brand": "Runway AI Film Festival",
+"maker": "Runway Studios",
+"industry": "AI与软件",
+"kind": "其他",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"混剪",
+"Runway"
+],
+"why_cn": "Runway Studios的AI Film Festival 2024宣传短片，37秒，剪入历届参赛作品片段，可看电影节如何自我宣传。",
+"region": "海外",
+"lang": "en",
+"title_cn": "AI电影节 2024",
+"stats": {
+"views": 8597,
+"likes": 138,
+"comments": 11,
+"collected_at": "2026-12-07"
+},
+"duration_s": 36,
+"published": "2023-09-07",
+"cover": "https://i.ytimg.com/vi/tbuZXvNrXYM/hqdefault.jpg",
+"platform_title": "AI Film Festival 2024 | Runway Studios",
+"channel": "Runway"
+},
+{
+"title": "BEATRICE | AI Short Film | Runway Gen:48 Grand Prix Winner",
+"url": "https://www.youtube.com/watch?v=8JOcCFmnXu4",
+"brand": "Runway Gen:48",
+"maker": "OLD NEW RARE",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"Runway"
+],
+"why_cn": "OLD NEW RARE的《BEATRICE》，Gen:48（48小时AI电影挑战）大奖作品，两分钟内讲完整故事，可看限时赛事里短片的叙事节奏。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Runway Gen:48 大奖"
+],
+"stats": {
+"views": 1488,
+"likes": 30,
+"comments": 4,
+"collected_at": "2026-12-07"
+},
+"duration_s": 115,
+"published": "2024-09-20",
+"cover": "https://i.ytimg.com/vi/8JOcCFmnXu4/hqdefault.jpg",
+"platform_title": "BEATRICE | AI Short Film | Runway Gen:48 Grand Prix Winner",
+"channel": "OLD NEW RARE"
+},
+{
+"title": "HOME | GEN:48 Fourth Edition Grand Prix Winner",
+"url": "https://www.youtube.com/watch?v=ad_QPI9oYg4",
+"brand": "Runway Gen:48",
+"maker": "Ezra Li",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"情感",
+"电影感",
+"Runway"
+],
+"why_cn": "Ezra Li的《HOME》，Gen:48第四届大奖作品，约3分钟，片尾完成度和情绪是亮点，适合学习限时赛的作品设计。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Runway Gen:48 第四届大奖"
+],
+"stats": {
+"views": 6526,
+"likes": 77,
+"comments": 23,
+"collected_at": "2026-12-07"
+},
+"duration_s": 176,
+"published": "2025-05-11",
+"cover": "https://i.ytimg.com/vi/ad_QPI9oYg4/hqdefault.jpg",
+"platform_title": "HOME | GEN:48 Fourth Edition Grand Prix Winner",
+"channel": "Ezra Li"
+},
+{
+"title": "Feast | AI Short Film | Winner of Runway Gen:48 Fourth Edition",
+"url": "https://www.youtube.com/watch?v=yZefgqg2OU8",
+"brand": "Runway Gen:48",
+"maker": "Alex Naghavi",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"超现实",
+"Runway"
+],
+"why_cn": "Alex Naghavi的《Feast》，Runway Gen:48第四届获奖短片，两分钟，近1.2万播放，以食物与饥饿为核心意象。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Runway Gen:48 第四届获奖"
+],
+"stats": {
+"views": 11970,
+"likes": 140,
+"comments": 21,
+"collected_at": "2026-12-07"
+},
+"duration_s": 123,
+"published": "2025-04-28",
+"cover": "https://i.ytimg.com/vi/yZefgqg2OU8/hqdefault.jpg",
+"platform_title": "Feast | AI Short Film | Winner of Runway Gen:48 Fourth Edition",
+"channel": "Alex Naghavi"
+},
+{
+"title": "LET US EXPLORE | AI Short Film | Runway Gen:48 Winner \"Best Character\"",
+"url": "https://www.youtube.com/watch?v=7K65pYWa220",
+"brand": "Runway Gen:48",
+"maker": "Gabe Michael",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"幽默",
+"Runway"
+],
+"why_cn": "Gabe Michael的《LET US EXPLORE》，获Gen:48“最佳角色”奖，约1.5分钟，4.5万播放，可看AI短片如何塑造角色。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Runway Gen:48 最佳角色"
+],
+"stats": {
+"views": 45116,
+"likes": 1091,
+"comments": 99,
+"collected_at": "2026-12-07"
+},
+"duration_s": 85,
+"published": "2023-10-22",
+"cover": "https://i.ytimg.com/vi/7K65pYWa220/hqdefault.jpg",
+"platform_title": "LET US EXPLORE | AI Short Film | Runway Gen:48 Winner \"Best Character\"",
+"channel": "Gabe Michael"
+},
+{
+"title": "LAPSE | AI Short Film Runway Gen:48 | Winner \"Best Craft\"",
+"url": "https://www.youtube.com/watch?v=qfC9u96wHXw",
+"brand": "Runway Gen:48",
+"maker": "YZA Voku",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"Runway"
+],
+"why_cn": "YZA Voku的《LAPSE》，获Gen:48“最佳制作”奖，近两分钟，画面完成度高，约1.4万播放。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Runway Gen:48 最佳制作"
+],
+"stats": {
+"views": 14269,
+"likes": 540,
+"comments": 68,
+"collected_at": "2026-12-07"
+},
+"duration_s": 107,
+"published": "2024-02-05",
+"cover": "https://i.ytimg.com/vi/qfC9u96wHXw/hqdefault.jpg",
+"platform_title": "LAPSE | AI Short Film Runway Gen:48 | Winner \"Best Craft\"",
+"channel": "YZA Voku"
+},
+{
+"title": "The Frost: Part 1 (2023) and Part 2 (2024)",
+"url": "https://www.youtube.com/watch?v=DNyxZi9Gp_4",
+"brand": "Waymark",
+"maker": "Waymark",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"超现实",
+"纪录感"
+],
+"why_cn": "Waymark的《The Frost》第一、二部，用AI生成画面和合成配音讲述冰冷世界的故事，是早期AI叙事短片的重要作品。",
+"region": "海外",
+"lang": "en",
+"title_cn": "霜 第一、二部",
+"published": "2025-01-28",
+"stats": {
+"views": 43953,
+"likes": 295,
+"collected_at": "2026-12-07"
+},
+"duration_s": 1433,
+"cover": "https://i.ytimg.com/vi/DNyxZi9Gp_4/hqdefault.jpg",
+"platform_title": "The Frost: Part 1 (2023) and Part 2 (2024)",
+"channel": "Waymark"
+},
+{
+"title": "Kling 3.0 Model: Everyone a Director. It’s Time.",
+"url": "https://www.youtube.com/watch?v=XD_7FNPhZQY",
+"brand": "可灵 Kling AI",
+"maker": "Kling AI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"口播",
+"可灵"
+],
+"why_cn": "Kling 3.0发布片，约2分钟，口号“人人都是导演”，强调多镜头叙事、音画同步与角色一致，是可灵向“AI导演”定位升级的官方宣言。",
+"region": "海外",
+"lang": "en",
+"title_cn": "可灵3.0：人人都是导演",
+"stats": {
+"views": 46949,
+"likes": 844,
+"comments": 103,
+"collected_at": "2026-12-07"
+},
+"duration_s": 114,
+"published": "2026-02-04",
+"cover": "https://i.ytimg.com/vi/XD_7FNPhZQY/hqdefault.jpg",
+"platform_title": "Kling 3.0 Model: Everyone a Director. It’s Time.",
+"channel": "Kling AI"
+},
+{
+"title": "Meet KLING 4.0 | You Call the Shots",
+"url": "https://www.youtube.com/watch?v=nlM7kL3kv_Y",
+"brand": "可灵 Kling AI",
+"maker": "Kling AI",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"口播",
+"可灵"
+],
+"why_cn": "Kling 4.0发布片，约2分钟，“你来指挥”，约16万播放，展示新一代模型更强的镜头控制和叙事能力。",
+"region": "海外",
+"lang": "en",
+"title_cn": "认识可灵4.0",
+"stats": {
+"views": 164247,
+"likes": 496,
+"comments": 116,
+"collected_at": "2026-12-07"
+},
+"duration_s": 114,
+"published": "2026-09-28",
+"cover": "https://i.ytimg.com/vi/nlM7kL3kv_Y/hqdefault.jpg",
+"platform_title": "Meet KLING 4.0 | You Call the Shots",
+"channel": "Kling AI"
+},
+{
+"title": "NEXTGEN Creative Contest | Lost & Found",
+"url": "https://www.youtube.com/watch?v=wcgqz5q1x7A",
+"brand": "可灵 Kling AI",
+"maker": "Kling AI NextGen",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"情感",
+"可灵"
+],
+"why_cn": "可灵NextGen创意大赛入围作品《Lost & Found》，约2分钟，可看官方大赛如何用短片展示模型的叙事上限。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"可灵 NextGen 创意大赛"
+],
+"stats": {
+"views": 8335,
+"likes": 15,
+"comments": 3,
+"collected_at": "2026-12-07"
+},
+"duration_s": 132,
+"published": "2025-10-23",
+"cover": "https://i.ytimg.com/vi/wcgqz5q1x7A/hqdefault.jpg",
+"platform_title": "NEXTGEN Creative Contest | Lost & Found",
+"channel": "Kling AI"
+},
+{
+"title": "NEXTGEN Creative Contest | VIRAL: The Last Reel",
+"url": "https://www.youtube.com/watch?v=SgI7YyOQs84",
+"brand": "可灵 Kling AI",
+"maker": "Kling AI NextGen",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"幽默",
+"故事片",
+"可灵"
+],
+"why_cn": "NextGen创意大赛作品《VIRAL: The Last Reel》，约2.5分钟，以病毒视频为主题的叙事短片，展示可灵的多镜头生成能力。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"可灵 NextGen 创意大赛"
+],
+"stats": {
+"views": 6986,
+"likes": 25,
+"comments": 2,
+"collected_at": "2026-12-07"
+},
+"duration_s": 151,
+"published": "2025-10-23",
+"cover": "https://i.ytimg.com/vi/SgI7YyOQs84/hqdefault.jpg",
+"platform_title": "NEXTGEN Creative Contest | VIRAL: The Last Reel",
+"channel": "Kling AI"
+},
+{
+"title": "NEXTGEN Creative Contest | Alzheimer",
+"url": "https://www.youtube.com/watch?v=Rt1DaZz0tZQ",
+"brand": "可灵 Kling AI",
+"maker": "Kling AI NextGen",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"情感",
+"故事片",
+"可灵"
+],
+"why_cn": "NextGen创意大赛作品《Alzheimer》，近7分钟，以阿尔茨海默症为题的情感短片，是可灵长片叙事的案例。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"可灵 NextGen 创意大赛"
+],
+"stats": {
+"views": 6795,
+"likes": 40,
+"comments": 2,
+"collected_at": "2026-12-07"
+},
+"duration_s": 414,
+"published": "2025-10-27",
+"cover": "https://i.ytimg.com/vi/Rt1DaZz0tZQ/hqdefault.jpg",
+"platform_title": "NEXTGEN Creative Contest | Alzheimer",
+"channel": "Kling AI"
+},
+{
+"title": "ByteDance's Dreamina Seedance 2.0 4K: Built for Every Detail",
+"url": "https://www.youtube.com/watch?v=Uh0hlPkwmGQ",
+"brand": "字节 Dreamina Seedance 2.0",
+"maker": "BytePlus",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"即梦"
+],
+"why_cn": "BytePlus发布的Seedance 2.0 4K演示，35秒，强调每个细节的分辨率与稳定性，是字节面向海外推Seedance的官方物料。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Seedance 2.0 4K：为每个细节而生",
+"stats": {
+"views": 19270,
+"likes": 70,
+"comments": 2,
+"collected_at": "2026-12-07"
+},
+"duration_s": 34,
+"published": "2026-06-23",
+"cover": "https://i.ytimg.com/vi/Uh0hlPkwmGQ/hqdefault.jpg",
+"platform_title": "ByteDance's Dreamina Seedance 2.0 4K: Built for Every Detail",
+"channel": "BytePlus"
+},
+{
+"title": "ByteDance's Dreamina Seedance 2.0 4K: Every Detail Has a Story",
+"url": "https://www.youtube.com/watch?v=OlqRqjWGEAY",
+"brand": "字节 Dreamina Seedance 2.0",
+"maker": "BytePlus",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"故事片",
+"即梦"
+],
+"why_cn": "BytePlus发布的Seedance 2.0 4K“每个细节都有故事”，一分钟，用多场景故事镜头展示模型质感。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Seedance 2.0 4K：每个细节都有故事",
+"stats": {
+"views": 1709,
+"likes": 17,
+"comments": 1,
+"collected_at": "2026-12-07"
+},
+"duration_s": 59,
+"published": "2026-06-23",
+"cover": "https://i.ytimg.com/vi/OlqRqjWGEAY/hqdefault.jpg",
+"platform_title": "ByteDance's Dreamina Seedance 2.0 4K: Every Detail Has a Story",
+"channel": "BytePlus"
+},
+{
+"title": "Seedance 2.5 in 4K | Take a Closer Look",
+"url": "https://www.youtube.com/watch?v=sF9SexIUUk8",
+"brand": "字节 Dreamina Seedance 2.5",
+"maker": "BytePlus",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"即梦"
+],
+"why_cn": "Seedance 2.5 4K官方展示，31秒，约74万播放，快节奏拼接多种风格的高质量镜头。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Seedance 2.5 4K：近距离欣赏",
+"stats": {
+"views": 744462,
+"likes": 37,
+"comments": 4,
+"collected_at": "2026-12-07"
+},
+"duration_s": 30,
+"published": "2026-11-17",
+"cover": "https://i.ytimg.com/vi/sF9SexIUUk8/hqdefault.jpg",
+"platform_title": "Seedance 2.5 in 4K | Take a Closer Look",
+"channel": "BytePlus"
+},
+{
+"title": "Wan 2.2, the generative AI model built for the language of film",
+"url": "https://www.youtube.com/watch?v=ktDogWm7Hac",
+"brand": "阿里 Wan 2.2",
+"maker": "Alibaba Cloud",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"无对白"
+],
+"why_cn": "阿里云发布的Wan 2.2官方片，约1.5分钟，强调“为电影语言打造”，演示光影、构图和运镜控制。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Wan 2.2：为电影语言而生的生成式AI",
+"stats": {
+"views": 36434,
+"likes": 680,
+"comments": 77,
+"collected_at": "2026-12-07"
+},
+"duration_s": 102,
+"published": "2025-07-28",
+"cover": "https://i.ytimg.com/vi/ktDogWm7Hac/hqdefault.jpg",
+"platform_title": "Wan 2.2, the generative AI model built for the language of film",
+"channel": "Alibaba Cloud"
+},
+{
+"title": "Christmas Magic, Made with AI ✨ | Wan 2.6 Holiday Short Film",
+"url": "https://www.youtube.com/watch?v=o-bxChmO5Ew",
+"brand": "阿里 Wan 2.6",
+"maker": "Alibaba Cloud",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"情感",
+"电影感",
+"Wan"
+],
+"why_cn": "阿里云官方用Wan 2.6做的圣诞短片，25秒，用温暖场景展示模型的节日题材能力。",
+"region": "海外",
+"lang": "en",
+"title_cn": "用AI创造的圣诞魔法",
+"stats": {
+"views": 776,
+"likes": 1,
+"comments": 1,
+"collected_at": "2026-12-07"
+},
+"duration_s": 25,
+"published": "2025-12-22",
+"cover": "https://i.ytimg.com/vi/o-bxChmO5Ew/hqdefault.jpg",
+"platform_title": "Christmas Magic, Made with AI ✨ | Wan 2.6 Holiday Short Film",
+"channel": "Alibaba Cloud"
+},
+{
+"title": "Introducing Luma Dream Machine - Next Generation AI Video",
+"url": "https://www.youtube.com/watch?v=Zb3tffmBPRE",
+"brand": "Luma Dream Machine",
+"maker": "Luma",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"超现实",
+"电影感",
+"无对白"
+],
+"why_cn": "2024年6月Luma Dream Machine首发片，34秒，约20万播放，一批大规模真实感镜头引发“Sora之外的另一选择”热议。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Luma Dream Machine",
+"stats": {
+"views": 197495,
+"likes": 1631,
+"comments": 233,
+"collected_at": "2026-12-07"
+},
+"duration_s": 33,
+"published": "2024-06-12",
+"cover": "https://i.ytimg.com/vi/Zb3tffmBPRE/hqdefault.jpg",
+"platform_title": "Introducing Luma Dream Machine - Next Generation AI Video",
+"channel": "Luma"
+},
+{
+"title": "Luma AI - Introducing Ray2",
+"url": "https://www.youtube.com/watch?v=LQHlOdLP2_E",
+"brand": "Luma Ray2",
+"maker": "Luma",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"Luma"
+],
+"why_cn": "Luma Ray2官方介绍片，70秒，强调更自然的运动和物理，是Luma第二代模型的主打展示。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Ray2",
+"stats": {
+"views": 93385,
+"likes": 1664,
+"comments": 173,
+"collected_at": "2026-12-07"
+},
+"duration_s": 69,
+"published": "2025-01-15",
+"cover": "https://i.ytimg.com/vi/LQHlOdLP2_E/hqdefault.jpg",
+"platform_title": "Luma AI - Introducing Ray2",
+"channel": "Luma"
+},
+{
+"title": "Luma AI - This is Ray3",
+"url": "https://www.youtube.com/watch?v=z2UIcD2xvsA",
+"brand": "Luma Ray3",
+"maker": "Luma",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"Luma"
+],
+"why_cn": "Luma官方Ray3展示片，约1分钟，强调推理型视频模型与HDR等能力。",
+"region": "海外",
+"lang": "en",
+"title_cn": "这就是Ray3",
+"stats": {
+"views": 43173,
+"likes": 992,
+"comments": 86,
+"collected_at": "2026-12-07"
+},
+"duration_s": 64,
+"published": "2025-09-18",
+"cover": "https://i.ytimg.com/vi/z2UIcD2xvsA/hqdefault.jpg",
+"platform_title": "Luma AI - This is Ray3",
+"channel": "Luma"
+},
+{
+"title": "Luma AI - Introducing Ray3 Modify",
+"url": "https://www.youtube.com/watch?v=4s-wRxtSKC0",
+"brand": "Luma Ray3 Modify",
+"maker": "Luma",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"实拍",
+"混剪",
+"Luma"
+],
+"why_cn": "Luma Ray3 Modify演示，44秒，用真人表演素材改风格、改场景，是视频到视频编辑的功能片。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Ray3 Modify",
+"stats": {
+"views": 42076,
+"likes": 447,
+"comments": 30,
+"collected_at": "2026-12-07"
+},
+"duration_s": 44,
+"published": "2025-12-18",
+"cover": "https://i.ytimg.com/vi/4s-wRxtSKC0/hqdefault.jpg",
+"platform_title": "Luma AI - Introducing Ray3 Modify",
+"channel": "Luma"
+},
+{
+"title": "Luma AI - Introducing Modify Video",
+"url": "https://www.youtube.com/watch?v=3j5Mo15RmS0",
+"brand": "Luma Modify Video",
+"maker": "Luma",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"实拍",
+"混剪",
+"Luma"
+],
+"why_cn": "Luma Modify Video功能介绍，约1分钟，演示对已拍视频做风格和场景改写，适合参考AI编辑功能的演示方式。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Modify Video",
+"stats": {
+"views": 100176,
+"likes": 1706,
+"comments": 95,
+"collected_at": "2026-12-07"
+},
+"duration_s": 64,
+"published": "2025-06-04",
+"cover": "https://i.ytimg.com/vi/3j5Mo15RmS0/hqdefault.jpg",
+"platform_title": "Luma AI - Introducing Modify Video",
+"channel": "Luma"
+},
+{
+"title": "Introducing Midjourney V1 Video",
+"url": "https://www.youtube.com/watch?v=E9PvSeIO5NY",
+"brand": "Midjourney V1 Video",
+"maker": "Midjourney",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"超现实",
+"极简",
+"Midjourney"
+],
+"why_cn": "Midjourney首个视频模型V1发布片，约2分半，演示图生视频的美术感，9900万播放，说明Midjourney用户基数和审美号召力。",
+"region": "海外",
+"lang": "en",
+"title_cn": "介绍Midjourney V1视频",
+"stats": {
+"views": 99207467,
+"likes": 3483,
+"collected_at": "2026-12-07"
+},
+"duration_s": 144,
+"published": "2025-06-19",
+"cover": "https://i.ytimg.com/vi/E9PvSeIO5NY/hqdefault.jpg",
+"platform_title": "Introducing Midjourney V1 Video",
+"channel": "Midjourney"
+},
+{
+"title": "Hell Grind | Official Trailer | Higgsfield Original Series",
+"url": "https://www.youtube.com/watch?v=CVzfQuC0aMU",
+"brand": "Higgsfield",
+"maker": "Higgsfield",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"强音效"
+],
+"why_cn": "Higgsfield原创系列《Hell Grind》官方预告，约3分钟，约26万播放，平台自制剧集预告，可看平台如何用原创内容做自我展示。",
+"region": "海外",
+"lang": "en",
+"title_cn": "地狱磨练 官方预告",
+"stats": {
+"views": 256846,
+"likes": 3961,
+"comments": 1000,
+"collected_at": "2026-12-07"
+},
+"duration_s": 188,
+"published": "2026-05-19",
+"cover": "https://i.ytimg.com/vi/CVzfQuC0aMU/hqdefault.jpg",
+"platform_title": "Hell Grind | Official Trailer | Higgsfield Original Series",
+"channel": "Higgsfield AI"
+},
+{
+"title": "Passport Rush | AI Animated Short Film | Higgsfield Originals(2026)",
+"url": "https://www.youtube.com/watch?v=ZncA70OAgPw",
+"brand": "Higgsfield",
+"maker": "Higgsfield Animation",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"手绘动画",
+"幽默"
+],
+"why_cn": "Higgsfield Originals的AI动画短片《Passport Rush》，约4.5分钟，22万播放，可看平台出品的动画叙事水平。",
+"region": "海外",
+"lang": "en",
+"title_cn": "护照冲刺",
+"stats": {
+"views": 224659,
+"likes": 6137,
+"comments": 563,
+"collected_at": "2026-12-07"
+},
+"duration_s": 274,
+"published": "2026-09-25",
+"cover": "https://i.ytimg.com/vi/ZncA70OAgPw/hqdefault.jpg",
+"platform_title": "Passport Rush | AI Animated Short Film | Higgsfield Originals(2026)",
+"channel": "Higgsfield Animation"
+},
+{
+"title": "DON'T POISON IVY – Full AI Animated Short Film (Higgsfield Film Festival)",
+"url": "https://www.youtube.com/watch?v=v3jtZYGOrWw",
+"brand": "Higgsfield Film Festival",
+"maker": "Higgsfield Film Festival",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"手绘动画",
+"幽默"
+],
+"why_cn": "Higgsfield电影节参赛动画短片《DON’T POISON IVY》，约15分钟，可看平台电影节里的长一点的AI动画作品。",
+"region": "海外",
+"lang": "en",
+"stats": {
+"views": 361924,
+"likes": 5783,
+"comments": 334,
+"collected_at": "2026-12-07"
+},
+"duration_s": 938,
+"published": "2026-09-14",
+"cover": "https://i.ytimg.com/vi/v3jtZYGOrWw/hqdefault.jpg",
+"platform_title": "DON'T POISON IVY – Full AI Animated Short Film (Higgsfield Film Festival)",
+"channel": "JOEY"
+},
+{
+"title": "Who Won $1,000,000? Higgsfield Global Film Festival Winners",
+"url": "https://www.youtube.com/watch?v=VaNWoD7JORo",
+"brand": "Higgsfield Global Film Festival",
+"maker": "Higgsfield",
+"industry": "AI与软件",
+"kind": "其他",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"混剪"
+],
+"why_cn": "Higgsfield全球电影节颁奖回顾，约24分钟，揭晓奖金100万美元的获奖者，可了解平台电影节的评奖标准和获奖片类型。",
+"region": "海外",
+"lang": "en",
+"stats": {
+"views": 221874,
+"likes": 3388,
+"comments": 248,
+"collected_at": "2026-12-07"
+},
+"duration_s": 1419,
+"published": "2026-11-01",
+"cover": "https://i.ytimg.com/vi/VaNWoD7JORo/hqdefault.jpg",
+"platform_title": "Who Won $1,000,000? Higgsfield Global Film Festival Winners",
+"channel": "Higgsfield AI"
+},
+{
+"title": "Higgsfield x OpenAI | Official Launch",
+"url": "https://www.youtube.com/watch?v=xj47xORqWV0",
+"brand": "Higgsfield × OpenAI",
+"maker": "Higgsfield",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"极简",
+"界面录屏"
+],
+"why_cn": "Higgsfield与OpenAI合作发布的官方短片，19秒，用快速演示宣布新功能上线。",
+"region": "海外",
+"lang": "en",
+"title_cn": "Higgsfield × OpenAI 官方发布",
+"stats": {
+"views": 10836,
+"likes": 118,
+"comments": 5,
+"collected_at": "2026-12-07"
+},
+"duration_s": 19,
+"published": "2025-04-24",
+"cover": "https://i.ytimg.com/vi/xj47xORqWV0/hqdefault.jpg",
+"platform_title": "Higgsfield x OpenAI | Official Launch",
+"channel": "Higgsfield AI"
+},
+{
+"title": "PixVerse V5.6 is officially LIVE!",
+"url": "https://www.youtube.com/watch?v=nu4_8F3sbXk",
+"brand": "PixVerse",
+"maker": "PixVerse",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"强音效",
+"卡点音乐",
+"超现实"
+],
+"why_cn": "PixVerse V5.6官方上线片，72秒，用多段风格化镜头展示多镜头与音频能力。",
+"region": "海外",
+"lang": "en",
+"title_cn": "PixVerse V5.6正式上线",
+"stats": {
+"views": 1349,
+"likes": 20,
+"comments": 5,
+"collected_at": "2026-12-07"
+},
+"duration_s": 71,
+"published": "2026-01-26",
+"cover": "https://i.ytimg.com/vi/nu4_8F3sbXk/hqdefault.jpg",
+"platform_title": "PixVerse V5.6 is officially LIVE!",
+"channel": "PixVerse"
+},
+{
+"title": "The Uninvited Sea | PixVerse Canvas Creator Showcase — by JaneDoeCreates",
+"url": "https://www.youtube.com/watch?v=vx-zI5X4YMs",
+"brand": "PixVerse",
+"maker": "JaneDoeCreates",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"超现实",
+"电影感"
+],
+"why_cn": "PixVerse Canvas创作者展示片《The Uninvited Sea》，2分40秒，海面幻想叙事，可看PixVerse推广创作者作品的方式。",
+"region": "海外",
+"lang": "en",
+"title_cn": "不速之海",
+"stats": {
+"views": 90,
+"likes": 6,
+"comments": 3,
+"collected_at": "2026-12-07"
+},
+"duration_s": 161,
+"published": "2026-06-12",
+"cover": "https://i.ytimg.com/vi/vx-zI5X4YMs/hqdefault.jpg",
+"platform_title": "The Uninvited Sea | PixVerse Canvas Creator Showcase — by JaneDoeCreates",
+"channel": "PixVerse"
+},
+{
+"title": "PixVerse Canvas Workflow: 《Batu Khan-6》 Winter War Showcase",
+"url": "https://www.youtube.com/watch?v=WkzdhRombi8",
+"brand": "PixVerse",
+"maker": "PixVerse",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"电影感",
+"国风"
+],
+"why_cn": "PixVerse Canvas工作流展示《Batu Khan-6》冬季战争片段，37秒，战争史诗题材，展示多镜头战场场景的生成水平。",
+"region": "海外",
+"lang": "en",
+"title_cn": "拔都汗-6：冬季战争",
+"stats": {
+"views": 331,
+"likes": 8,
+"comments": 2,
+"collected_at": "2026-12-07"
+},
+"duration_s": 36,
+"published": "2026-08-17",
+"cover": "https://i.ytimg.com/vi/WkzdhRombi8/hqdefault.jpg",
+"platform_title": "PixVerse Canvas Workflow: 《Batu Khan-6》 Winter War Showcase",
+"channel": "PixVerse"
+},
+{
+"title": "Hailuo AI Video Challenge | Award-Winning | Work: Children Favored by the Moon | Creator: AIGC_GUAN",
+"url": "https://www.youtube.com/watch?v=W_jodbWS5yQ",
+"brand": "海螺 Hailuo AI / MiniMax",
+"maker": "AIGC_GUAN",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"超现实",
+"电影感",
+"海螺"
+],
+"why_cn": "Hailuo AI视频挑战赛获奖作品《Children Favored by the Moon》，61秒，创作者AIGC_GUAN，可看官方挑战赛获奖片的美术水准。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Hailuo AI Video Challenge 获奖"
+],
+"stats": {
+"views": 5937,
+"likes": 30,
+"comments": 24,
+"collected_at": "2026-12-07"
+},
+"duration_s": 61,
+"published": "2025-02-11",
+"cover": "https://i.ytimg.com/vi/W_jodbWS5yQ/hqdefault.jpg",
+"platform_title": "Hailuo AI Video Challenge | Award-Winning | Work: Children Favored by the Moon | Creator: AIGC_GUAN",
+"channel": "MiniMax Design"
+},
+{
+"title": "Hailuo AI Video Challenge 🎥 Montage Track | Bronze Award | The Door to Desire #hailuoai #ai",
+"url": "https://www.youtube.com/watch?v=LPKR7qnrJEw",
+"brand": "海螺 Hailuo AI / MiniMax",
+"maker": "MiniMax Design",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"混剪",
+"超现实",
+"海螺"
+],
+"why_cn": "Hailuo AI视频挑战赛“混剪赛道”铜奖《The Door to Desire》，71秒，用AI做情绪混剪，可参考混剪赛道作品。",
+"region": "海外",
+"lang": "en",
+"awards": [
+"Hailuo AI Video Challenge 混剪赛道 铜奖"
+],
+"stats": {
+"views": 7838,
+"likes": 76,
+"comments": 15,
+"collected_at": "2026-12-07"
+},
+"duration_s": 71,
+"published": "2024-11-08",
+"cover": "https://i.ytimg.com/vi/LPKR7qnrJEw/hqdefault.jpg",
+"platform_title": "Hailuo AI Video Challenge 🎥 Montage Track | Bronze Award | The Door to Desire #hailuoai #ai",
+"channel": "MiniMax Design"
+},
+{
+"title": "Hailuo AI (MiniMax) x NYU Gen Art AI Film Hackathon Winners Showcase",
+"url": "https://www.youtube.com/watch?v=5Dc_7YLZhWI",
+"brand": "海螺 Hailuo AI / MiniMax",
+"maker": "MiniMax Design",
+"industry": "AI与软件",
+"kind": "其他",
+"ai_made": "全AI",
+"tags": [
+"纪录感",
+"混剪",
+"海螺"
+],
+"why_cn": "Hailuo AI与NYU Gen Art AI电影黑客松的获奖作品合集，约8分钟，可看学生团队用海螺做的多种短片。",
+"region": "海外",
+"lang": "en",
+"stats": {
+"views": 9602,
+"likes": 21,
+"comments": 3,
+"collected_at": "2026-12-07"
+},
+"duration_s": 491,
+"published": "2025-04-27",
+"cover": "https://i.ytimg.com/vi/5Dc_7YLZhWI/hqdefault.jpg",
+"platform_title": "Hailuo AI (MiniMax) x NYU Gen Art AI Film Hackathon Winners Showcase",
+"channel": "MiniMax Design"
+},
+{
+"title": "«I PROMISE» | AI Short Film | Higgsfield Talent Contest",
+"url": "https://www.youtube.com/watch?v=Sup8uTHk5oo",
+"brand": "Higgsfield Talent Contest",
+"maker": "Bruno4madz",
+"industry": "AI与软件",
+"kind": "AI制作短片",
+"ai_made": "全AI",
+"tags": [
+"故事片",
+"情感",
+"电影感"
+],
+"why_cn": "Bruno4madz参加Higgsfield人才大赛的AI短片《I PROMISE》，7分钟，约4.8万播放，可看平台竞赛中的个人叙事作品。",
+"region": "海外",
+"lang": "en",
+"stats": {
+"views": 48149,
+"likes": 456,
+"comments": 39,
+"collected_at": "2026-12-07"
+},
+"duration_s": 419,
+"published": "2026-11-25",
+"cover": "https://i.ytimg.com/vi/Sup8uTHk5oo/hqdefault.jpg",
+"platform_title": "«I PROMISE» | AI Short Film | Higgsfield Talent Contest",
+"channel": "Bruno4madz"
+},
+{
+"title": "史诗级国产AI视频生成！3分钟生成大片质感广告片！",
+"url": "https://www.bilibili.com/video/BV1x2Hae7E1n",
+"brand": "海螺 Hailuo AI / MiniMax",
+"maker": "MiniMaxDesign（官方账号）",
+"industry": "AI与软件",
+"kind": "产品发布片",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"超现实"
+],
+"why_cn": "MiniMax海螺官方账号发布的AI视频样片，53秒，强调3分钟生成大片质感广告片，是国内AI视频官方宣传的早期案例。",
+"region": "国内",
+"lang": "zh",
+"published": "2024-09-01",
+"duration_s": 53,
+"stats": {
+"views": 10458,
+"likes": 129,
+"comments": 20,
+"shares": 13,
+"saves": 57,
+"collected_at": "2026-12-07"
+},
+"cover": "https://i1.hdslb.com/bfs/archive/268b1631f9864af63a2cec5449759ee5d6a17729.jpg",
+"platform_title": "史诗级国产AI视频生成！3分钟生成大片质感广告片！",
+"channel": "MiniMaxDesign"
+},
+{
+"title": "用2帧画面开启想象",
+"url": "https://www.bilibili.com/video/BV1VYEczsEJS",
+"brand": "通义万相 / 千问AI平台",
+"maker": "千问AI平台（官方账号）",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"超现实",
+"混剪"
+],
+"why_cn": "千问AI平台官方账号发布，介绍用首尾两帧生成视频的功能与示例，3分多钟，约1.3万播放。",
+"region": "国内",
+"lang": "zh",
+"published": "2025-05-13",
+"duration_s": 205,
+"stats": {
+"views": 13310,
+"likes": 104,
+"comments": 6,
+"shares": 8,
+"saves": 29,
+"collected_at": "2026-12-07"
+},
+"cover": "https://i0.hdslb.com/bfs/archive/2f0d7da7ebee8ee6dd331b3aba2ea8829a33f75d.jpg",
+"platform_title": "用2帧画面开启想象",
+"channel": "千问AI平台"
+},
+{
+"title": "Seedance2.0第二弹，没错，这些都是AI视频",
+"url": "https://www.bilibili.com/video/BV13oFjzJEaL",
+"brand": "即梦 / Seedance 2.0",
+"maker": "AIwood爱屋（B站UP主）",
+"industry": "AI与软件",
+"kind": "功能演示",
+"ai_made": "全AI",
+"tags": [
+"电影感",
+"强音效",
+"混剪"
+],
+"why_cn": "AIwood爱屋发布的Seedance 2.0第二弹样片集，1分16秒，83.5万播放，用多段高写实镜头说明“这些都是AI视频”，在B站传播很广。",
+"region": "国内",
+"lang": "zh",
+"published": "2026-02-06",
+"duration_s": 76,
+"stats": {
+"views": 835273,
+"likes": 14335,
+"comments": 1098,
+"shares": 6155,
+"saves": 4268,
+"collected_at": "2026-12-07"
+},
+"cover": "https://i1.hdslb.com/bfs/archive/780cb3ff29cba005f0b180e0618df62a4ef721b2.jpg",
+"platform_title": "Seedance2.0第二弹，没错，这些都是AI视频",
+"channel": "AIwood爱屋研究室"
+}
+]
