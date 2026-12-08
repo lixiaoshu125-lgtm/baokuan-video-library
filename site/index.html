@@ -104,7 +104,7 @@ const AIS = ["全AI","部分AI","非AI","不确定"];
 const HEATS = ["千万以上","百万以上","十万以上","一万以上","一万以下","投放前 1%","投放前 5%","投放靠后","获奖 / 上榜（无播放数）","无热度数据"];
 const DURS = [["15 秒以内",0,15],["15–30 秒",15,30],["30–60 秒",30,60],["1–2 分钟",60,120],["2–5 分钟",120,300],["5 分钟以上",300,1e9]];
 const SORTS = [["默认","人挑过的在前"],["hot","热度最高"],["new","最新发布"],["like","点赞最多"],["rate","点赞率最高"]];
-let f = {kind:"全部", industry:"全部", ai:"全部", heat:"全部", dur:"全部", region:"全部", source:"全部", picked:false, award:false}, q = "", shown = 60, sortBy = "默认", list = [];
+let f = {kind:"全部", industry:"全部", ai:"全部", heat:"全部", dur:"全部", region:"全部", source:"全部", conf:"全部", picked:false, award:false}, q = "", shown = 60, sortBy = "默认", list = [];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num = n => n == null ? "" : n >= 1e8 ? (n/1e8).toFixed(1)+" 亿" : n >= 1e4 ? (n/1e4).toFixed(n >= 1e6 ? 0 : 1)+" 万" : String(n);
@@ -116,6 +116,7 @@ const durOk = s => { if (f.dur==="全部") return true; const d = DURS.find(x =>
 const T = {
   kind: s => f.kind==="全部" || s.kind===f.kind, industry: s => f.industry==="全部" || s.industry===f.industry,
   ai: s => f.ai==="全部" || s.ai_made===f.ai, heat: s => f.heat==="全部" || s.heat===f.heat, dur: durOk,
+  conf: s => f.conf==="全部" || s.kind_conf===f.conf,
   region: s => f.region==="全部" || s.region===f.region, source: s => f.source==="全部" || s.source===f.source,
   picked: s => !f.picked || s.picked, award: s => !f.award || (s.awards||[]).length,
   q: s => !q || q.toLowerCase().split(/\s+/).every(w => s._h.includes(w)),
@@ -134,6 +135,7 @@ function nav(){
   const base = C.filter(matchExcept("dur"));
   h += `<div class="grp">时长</div>` + btn("dur","全部","全部",base.length);
   for (const [l,a,b] of DURS){ const n = base.filter(s => s.duration_s!=null && s.duration_s>=a && s.duration_s<b).length; if(n) h += btn("dur",l,l,n); }
+  h += group("片种分类可信度","conf",["高","中","低"],s=>s.kind_conf);
   h += group("行业","industry",industries,s=>s.industry) + group("地区","region",["国内","海外"],s=>s.region) + group("来源","source",sources,s=>s.source);
   const b2 = C.filter(matchExcept("picked")), b3 = C.filter(matchExcept("award"));
   h += `<div class="grp">筛选</div><button data-k="picked" class="${f.picked?'on':''}"><span>只看人挑过的</span><span class="n">${b2.filter(s=>s.picked).length}</span></button>
@@ -182,7 +184,7 @@ function openCard(id){
     <p style="color:var(--t3);font-size:12px;margin:8px 2px">${st.collected_at?`数据采集于 ${esc(st.collected_at)}，之后会变；播放量可能含广告投放。`:"这条没有采到热度数据。"}</p></div>
     <div class="doc"><h2>${esc(s.title)}</h2>
     <div class="en">${s.title_cn?esc(s.title_cn)+" · ":""}${esc(s.brand)}${s.maker?" · 制作 "+esc(s.maker):""}${s.published?" · "+esc(s.published)+(s.published_approx?"（约）":""):""}</div>
-    <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}</span><span class="tag">${esc(s.industry)}${s.sub_industry?" · "+esc(s.sub_industry):""}</span><span class="tag">AI 制作：${esc(s.ai_made)}</span><span class="tag">${esc(s.region)}</span><span class="tag hot">${esc(s.heat)}</span></div>
+    <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}（分类可信度${esc(s.kind_conf)}）</span><span class="tag">${esc(s.industry)}${s.sub_industry?" · "+esc(s.sub_industry):""}</span><span class="tag">AI 制作：${esc(s.ai_made)}</span><span class="tag">${esc(s.region)}</span><span class="tag hot">${esc(s.heat)}</span></div>
     <h4>看点${s.why_auto?"（机器标签，没人写过评语）":""}</h4><p>${esc(s.why_cn)}</p>
     ${(s.awards||[]).length?`<h4>奖项 / 上榜</h4><p>${esc(s.awards.join("；"))}</p>`:""}
     ${(s.tags||[]).length?`<h4>风格和手法</h4><div class="tags">${s.tags.map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div>`:""}

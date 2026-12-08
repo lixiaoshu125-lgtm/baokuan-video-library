@@ -30,7 +30,7 @@ def catalog():
 def brief(s):
     st = s.get("stats") or {}
     return {k: v for k, v in {
-        "id": s["id"], "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"),
+        "id": s["id"], "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"), "分类可信度": s.get("kind_conf"),
         "行业": s.get("industry"), "AI制作": s.get("ai_made"), "时长秒": s.get("duration_s"), "发布": s.get("published"),
         "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
         "标签": s.get("tags"), "奖项": s.get("awards"),
@@ -44,8 +44,10 @@ def hay(s):
 
 
 def search_videos(query="", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
-                  min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15):
+                  min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
     items = catalog()
+    if kind and not include_low_conf:  # 按片种筛时默认不要「低」可信度的（标题关键词猜的）
+        items = [s for s in items if s.get("kind_conf") != "低"]
     if kind:
         items = [s for s in items if s.get("kind") == kind]
     if industry:
@@ -142,6 +144,7 @@ TOOLS = [
          "since": {"type": "string", "description": "只要这天之后发布的，YYYY-MM-DD"},
          "picked_only": {"type": "boolean", "description": "只要人挑过的（奖项榜单、策展人打分、团队标记、人工整理的来源）"},
          "award_only": {"type": "boolean", "description": "只要获奖 / 上榜的"},
+         "include_low_conf": {"type": "boolean", "description": "按片种筛时默认去掉分类可信度「低」的（片种是按标题关键词或机器低置信度猜的）；要把它们也算上填 true"},
          "sort": {"type": "string", "enum": ["default", "views", "new", "likes"], "description": "default＝人挑过的在前再按热度"},
          "limit": {"type": "integer", "default": 15}}}},
     {"name": "get_video",
@@ -208,6 +211,7 @@ def cli(argv):
         s.add_argument("--" + a, type=float, default=0)
     s.add_argument("--picked_only", action="store_true")
     s.add_argument("--award_only", action="store_true")
+    s.add_argument("--include_low_conf", action="store_true")
     g = sub.add_parser("get")
     g.add_argument("id")
     sub.add_parser("facets")

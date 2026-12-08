@@ -30,14 +30,14 @@ def line(s):
 with (AI / "全部.jsonl").open("w", encoding="utf-8") as f:
     for s in cat:
         stt = s.get("stats") or {}
-        f.write(json.dumps({"id": s["id"], "t": s["title"][:80], "b": s.get("brand"), "k": s["kind"], "ind": s["industry"],
+        f.write(json.dumps({"id": s["id"], "t": s["title"][:80], "b": s.get("brand"), "k": s["kind"], "kc": s.get("kind_conf"), "ind": s["industry"],
                             "sub": s.get("sub_industry"), "ai": s["ai_made"], "d": s.get("duration_s"), "date": s.get("published"),
                             "v": stt.get("views"), "l": stt.get("likes"), "heat": s["heat"], "pick": bool(s.get("picked")),
                             "tags": s.get("tags"), "why": (s.get("why_cn") or "")[:160], "auto": bool(s.get("why_auto")),
                             "src": s["source"], "url": s["url"]}, ensure_ascii=False, separators=(",", ":")) + "\n")
 kinds = [k for k, _ in Counter(s["kind"] for s in cat).most_common()]
 for k in kinds:
-    L = sorted((s for s in cat if s["kind"] == k), key=lambda s: -(s.get("hot_score") or 0))
+    L = sorted((s for s in cat if s["kind"] == k and s.get("kind_conf") != "低"), key=lambda s: -(s.get("hot_score") or 0))
     pk, rest = [s for s in L if s.get("picked")][:40], [s for s in L if not s.get("picked")][:20]
     (AI / f"精选-{k}.md").write_text(
         f"# {k}：先看这些（共 {len(L)} 条，{st['生成日期']} 生成）\n\n每行：卡号｜片名｜品牌｜时长｜发布｜热度｜AI 制作｜标签｜看点｜原片链接。"
@@ -65,6 +65,10 @@ python -I -X utf8 mcp/server.py get <卡号>
 | 来源（search 的 --source 填短名） | 收进 |
 |---|---|
 {tbl((f"{r['name']}（{r['key']}）", r['收进']) for r in st['按来源'])}
+
+## 片种分类可信度（kind_conf）
+高＝人逐条看过或原站标「高」；中＝原站 / 子代理整理、只抽查过；低＝按标题关键词或机器低置信度猜的。精选清单和按片种的检索默认不含「低」。
+{tbl(st['按分类可信度'])}
 
 ## AI 制作
 {tbl(st['按AI制作'])}

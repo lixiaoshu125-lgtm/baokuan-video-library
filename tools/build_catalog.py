@@ -84,6 +84,8 @@ def main():
             it["tags"] = [str(t).strip() for t in (it.get("tags") or []) if str(t).strip()][:8]
             it["region"] = it.get("region") if it.get("region") in ("国内", "海外") else "海外"
             c = canon(it["url"])
+            # 分类可信度：高＝人逐条看过或原站标「高」；中＝原站 / 子代理整理、只抽查过；低＝按标题关键词或机器低置信度猜的
+            it.setdefault("kind_conf", {"yt-official": "低", "search-ai-ads": "低", "mcpads": "高"}.get(key, "中"))
             it.update(source=key, source_name=src["name"], platform=platform(it["url"]), uses=USES[it["kind"]])
             if src.get("internal"):
                 it["internal"] = True
@@ -124,7 +126,7 @@ def main():
             it["picked"] = True  # 人挑过的：奖项榜单、策展人打分、团队标记、子来源人工整理
         thumb = ROOT / "site" / "thumbs" / f"{i}.jpg"
         it["media"] = {"poster": f"thumbs/{i}.jpg" if thumb.exists() else it.get("cover")}
-    first = ["id", "title", "title_cn", "brand", "kind", "industry", "ai_made", "heat", "why_cn", "url"]
+    first = ["id", "title", "title_cn", "brand", "kind", "kind_conf", "industry", "ai_made", "heat", "why_cn", "url"]
     cat = [{**{k: it[k] for k in first if it.get(k) is not None}, **{k: v for k, v in it.items() if k not in first and v is not None}}
            for it in order]
     (ROOT / "catalog.json").write_text(json.dumps(cat, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -142,7 +144,8 @@ def main():
              "按行业": Counter(x["industry"] for x in cat).most_common(),
              "按AI制作": Counter(x["ai_made"] for x in cat).most_common(),
              "按热度": Counter(x["heat"] for x in cat).most_common(),
-             "按地区": Counter(x["region"] for x in cat).most_common(), "提醒": warn}
+             "按地区": Counter(x["region"] for x in cat).most_common(),
+             "按分类可信度": Counter(x["kind_conf"] for x in cat).most_common(), "提醒": warn}
     (ROOT / "统计.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "site").mkdir(exist_ok=True)
     (ROOT / "site" / "catalog.js").write_text(

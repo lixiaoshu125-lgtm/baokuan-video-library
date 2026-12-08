@@ -98,6 +98,7 @@ def launchlab():
             "title": title, "url": url, "page_url": LAB + "#/launch/" + x["slug"],
             "brand": x["company_name"], "industry": "AI与软件", "sub_industry": x.get("track"),
             "kind": "品牌片" if is_studio else KIND.get(x.get("release_video_type"), "其他"),
+            "kind_conf": "高" if is_studio else {"high": "高", "medium": "中", "low": "低"}.get(x.get("release_video_type_confidence"), "低"),
             "ai_made": "不确定", "duration_s": x.get("duration_s"), "published": x.get("launched_at"),
             "stats": {"views": x["views"], "likes": x["likes"], "comments": x["comments"], "shares": x["reposts"],
                       "saves": x["saves"], "collected_at": collected},
@@ -154,7 +155,7 @@ def mcpads():
             why += "拍法：" + bd["shoot"]
         out.append({
             "title": f"{a['brand']}：{first}", "url": a["url"], "page_url": MCP + "#/samples",
-            "brand": a["brand"], "industry": "AI与软件", "sub_industry": "视频生成", "kind": kind,
+            "brand": a["brand"], "industry": "AI与软件", "sub_industry": "视频生成", "kind": kind, "kind_conf": "高",
             "ai_made": "部分AI", "duration_s": float(a["dur"]) if a.get("dur") else None, "published": a.get("start"),
             "stats": {**{k: int(float(a[f])) for k, f in (("ad_rank", "fpRank"), ("ad_total", "fpTotal"),
                                                            ("days_running", "days")) if a.get(f) not in (None, "")},
