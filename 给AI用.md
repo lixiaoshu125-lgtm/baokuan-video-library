@@ -3,6 +3,8 @@
 写给 Claude（或别的 AI 助手）。本机仓库 `C:\Users\langh\repos\baokuan-video-library`。这是一个**参考片库**：只有链接、数据、标签和看点，没有原片文件。
 用户做 AI 广告片、产品发布片、数字人片、科普短视频；他要的水平是「新片场编辑推荐里的 AI 宣传片那个档次或稍低」。
 
+在线版（不在这台电脑上也能用）：看板 https://lixiaoshu125-lgtm.github.io/baokuan-video-library/ ；AI 入口 https://lixiaoshu125-lgtm.github.io/baokuan-video-library/llms.txt 。
+
 ## 三种查法（任选）
 1. **插件**（装过的话工具名是 `mcp__baokuan-video-library__*`）：`search_videos`、`get_video`、`list_facets`。
 2. **命令行**（没装插件就用这个，输出 JSON）：

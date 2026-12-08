@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOARD = "http://127.0.0.1:8772/site/index.html"
+ONLINE = "https://lixiaoshu125-lgtm.github.io/baokuan-video-library/"  # 在线看板，同事也能开
 KINDS = ["产品发布片", "功能演示", "品牌片", "电视广告", "信息流广告", "口播广告", "AI制作短片", "MV与创意短片", "科普解说", "动效片", "游戏交互", "教程", "其他"]
 INDUSTRIES = ["AI与软件", "消费电子", "汽车出行", "美妆个护", "食品饮料", "服饰运动", "游戏娱乐", "金融", "电商零售",
               "文旅地产", "公益政府", "医疗健康", "教育", "家居家电", "其他"]
@@ -35,7 +36,7 @@ def brief(s):
         "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
         "标签": s.get("tags"), "奖项": s.get("awards"),
         "看点": ("（机器标签）" if s.get("why_auto") and "机器" not in (s.get("why_cn") or "") else "") + (s.get("why_cn") or ""),
-        "原片": s.get("url"), "来源": s.get("source_name"), "看板": f"{BOARD}#{s['id']}"}.items() if v not in (None, "", [])}
+        "原片": s.get("url"), "来源": s.get("source_name"), "看板": f"{ONLINE}#{s['id']}"}.items() if v not in (None, "", [])}
 
 
 def hay(s):

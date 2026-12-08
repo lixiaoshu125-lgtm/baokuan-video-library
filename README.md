@@ -3,7 +3,8 @@
 把值得当参考的产品发布片、广告片、品牌片、AI 制作的宣传片收成一个能检索的库：**人在看板上挑，AI 用插件或命令行搜**。做片前先来这里找同类参考片，看数据不靠印象。
 
 - 只存元数据、链接和封面缩略图，**不存原片**。
-- 本地仓库，没有推到 GitHub，没有在线版（里面有公司内部站的数据，公开前要先筛，见最后一节）。
+- **在线看板（发给同事用这个）：https://lixiaoshu125-lgtm.github.io/baokuan-video-library/**；GitHub 公开仓库 https://github.com/lixiaoshu125-lgtm/baokuan-video-library ，推送到 main 后约 1–2 分钟网页自动更新。
+- **给任何 AI 用：把 https://lixiaoshu125-lgtm.github.io/baokuan-video-library/llms.txt 这个网址丢给它**，里面写了按什么顺序读哪些文件。
 - 做法照 `C:\Users\langh\repos\video-style-atlas`（视频风格图鉴）：数据文件 + 本地看板 + 给 AI 的检索工具。两个库字段对得上：这里每条的 `uses` 用的是风格图鉴的「用途」取值。
 
 <!-- 数字区：tools/build_catalog.py 之后照 统计.json 手改，或直接看 ai/速查.md（自动生成，永远是最新的） -->
@@ -136,9 +137,5 @@ python -I -X utf8 mcp/server.py facets
 
 见 `sources.json` 的 `blocked` 和 `进度.md`。主要是**新片场编辑推荐页**（全站滑块验证）和 **TikTok Creative Center Top Ads**（要登录）。
 
-## 要公开之前
-
-现在不能直接公开：
-- `launchlab`、`mcpads`、`opus55lab` 三个来源来自公司内部站（`internal: true`），`page_url` 指向内部站，`team_marks` 是同事的标记（已只留人数，不留人名），MCP 广告的 `breakdown` 是公司内部做的拆解。公开版要先定这些带不带。
-- 封面缩略图是各品牌和创作者的画面，公开站用外链还是本地图要想清楚。
-- 公开做法可以照 video-style-atlas 的 `tools/pack_site.py`（打一个纯静态的 `dist/`）。
+## 公开的事（2026-12-08 用户定）
+用户原话：「即使我之前给你的内部的网站，其实也是公开的，所以不需要太在意是否必须私有，直接公开就行。这个网站也是要给同事直接使用的。」所以仓库和在线版都是公开的。仍然不进仓库的只有内部站的原始下载文件（体积大、带同事姓名，见 `.gitignore`）；目录里的团队标记只有人数。在线版由 `tools/pack_site.py` 打包、`.github/workflows/pages.yml` 发布。
