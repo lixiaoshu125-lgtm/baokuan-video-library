@@ -190,6 +190,7 @@ function render(){
 function player(s){
   const u = s.url || "", p = (s.media||{}).poster, v = (s.media||{}).video; let m;
   const fr = src => `<div class="ply"><iframe src="${src}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+  if ((s.media||{}).embed) return fr(s.media.embed);
   if (v) return `<video class="plv" controls preload="none" playsinline ${p?`poster="${esc(p)}"`:""} src="${esc(v)}"></video>`;
   if ((m = u.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/))) return fr("https://www.youtube-nocookie.com/embed/"+m[1]+"?rel=0");
   if ((m = u.match(/bilibili\.com\/video\/(BV\w+)/))) return fr("https://player.bilibili.com/player.html?bvid="+m[1]+"&autoplay=0&high_quality=1");

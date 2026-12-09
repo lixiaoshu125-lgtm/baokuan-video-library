@@ -143,6 +143,8 @@ def main():
             it["picked"] = True  # 人挑过的：奖项榜单、策展人打分、团队标记、子来源人工整理
         thumb = ROOT / "site" / "thumbs" / f"{i}.jpg"
         it["media"] = {"poster": f"thumbs/{i}.jpg" if thumb.exists() else it.get("cover")}
+        if it.get("embed"):
+            it["media"]["embed"] = it.pop("embed")   # 来源站自己提供的嵌入播放器（新片场的「嵌入代码」）
         if it["source"] == "mcpads" and str(it.get("cover") or "").endswith("-poster.jpg"):
             it["media"]["video"] = it["cover"][:-len("-poster.jpg")] + ".mp4"   # MCP 广告拆解站自己存的成片，网页里能直接放
     # 用户 2026-12-08 定：只留发布片 / 广告 / AI 做的宣传片 / 大牌广告；游戏演示、教程、访谈发布会片段这类不进库（raw 里还在）
