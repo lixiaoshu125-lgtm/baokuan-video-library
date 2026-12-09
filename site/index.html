@@ -195,7 +195,7 @@ function player(s){
   if ((m = u.match(/bilibili\.com\/video\/(BV\w+)/))) return fr("https://player.bilibili.com/player.html?bvid="+m[1]+"&autoplay=0&high_quality=1");
   if ((m = u.match(/vimeo\.com\/(\d+)/))) return fr("https://player.vimeo.com/video/"+m[1]);
   if ((m = u.match(/(?:x|twitter)\.com\/[^/]+\/status\/(\d+)/))) return `<div class="tw" data-tw="${m[1]}">${p?`<img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<div class="twtip">正在载入 X 上的视频…（载不出来说明这台电脑连不上 X，点下面的按钮去原帖看）</div></div>`;
-  return p?`<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()"></a><div class="twtip">这条在品牌官网上，没法嵌进来，点下面的按钮去看。</div>`:"";
+  return p?`<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()"></a><div class="twtip">${/xinpianchang/.test(u)?"新片场的片嵌不进别的网页，点下面的按钮去新片场看。":"这条在品牌官网上，没法嵌进来，点下面的按钮去看。"}</div>`:"";
 }
 let twLoading;
 function loadTw(){ return twLoading || (twLoading = new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "https://platform.twitter.com/widgets.js"; sc.async = true; sc.onload = () => window.twttr.ready(ok); sc.onerror = no; document.head.appendChild(sc); })); }

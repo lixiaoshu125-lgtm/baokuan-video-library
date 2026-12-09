@@ -1,8 +1,18 @@
-# 想学「AI制作手法」看这些（精选 145 条，2026-12-08 生成）
+# 想学「AI制作手法」看这些（精选 182 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
 - `opus55lab-2102514581684052169`｜Clawd 角色 p5 水彩歌词动画 MV｜NotinReality｜157秒｜2026-09-22｜294万播放｜MV与创意短片｜图形动画｜学：幽默与创意、故事与情感、AI制作手法｜Opus 用 p5 手绘 2.5 分钟 Clawd 动画 MV，294 万播放 7357 赞；纯代码 MV 标杆。｜https://x.com/other__reality/status/2102514581684052169
+- `xinpianchang-editor-13511833`｜汤臣倍健 X 南极科考 | 全AI品牌片 敢探极境｜欧阳英豪｜159秒｜2025-10-16｜26万播放｜品牌片｜AI生成影像｜学：故事与情感、AI制作手法｜汤臣倍健×南极科考全AI品牌片，播放26万居本批最高、点赞3175、人气6.3万；真实品牌，品牌片标杆。｜https://www.xinpianchang.com/a13511833
+- `xinpianchang-editor-13590648`｜抖音 华彩传承｜AIGC短片｜Jason江顺｜134秒｜2026-01-25｜17万播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜抖音《华彩传承》，真人KOL实拍加AI场景，MAXMAD制作，播放17万、点赞1820、人气5.4万；混合做法值得学。｜https://www.xinpianchang.com/a13590648
+- `xinpianchang-editor-13598463`｜霸王茶姬｜天马乘风 纯AI CNY｜野渡YEDO｜57秒｜2026-02-05｜17万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜霸王茶姬马年CNY全AI TVC，编辑精选，站内人气4.2万、播放16.8万；说明里列出品牌方与代理分工，适合学AI春节品牌片。｜https://www.xinpianchang.com/a13598463
+- `xinpianchang-editor-13624031`｜霸王茶姬｜青蓝翼马 纯AI Experimental｜徐鼎轩｜65秒｜2026-03-14｜16万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜霸王茶姬青蓝翼马全AI实验片，播放16.2万、点赞1373、人气2.7万；作者称用算法呈现新中式美学与CG质感。｜https://www.xinpianchang.com/a13624031
+- `xinpianchang-editor-13732594`｜让川出品｜美团外卖《决战“这一杯”》｜CHUAN让川｜100秒｜2026-06-27｜15万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜美团外卖纯AI TVC，站内人气16.7万居本批第二，播放15万、点赞1237；编辑精选，适合学AI做餐饮品牌片的画面与质感。｜https://www.xinpianchang.com/a13732594
+- `xinpianchang-editor-13717503`｜荣耀600｜ image2video 海外版｜何鑫铭_Sean｜103秒｜2026-06-13｜14万播放｜电视广告｜AI生成影像｜学：AI制作手法、画面与运镜｜荣耀600海外版，标题注明image2video，站内人气110849、13.8万播放；资料未明说全AI，需人眼确认。｜https://www.xinpianchang.com/a13717503
+- `xinpianchang-editor-13720757`｜「AI短片」TMALL  ｜ LOVE YOU DEEPLY｜阿鸡_Aji｜155秒｜2026-06-16｜13万播放｜电视广告｜AI生成影像｜学：AI制作手法、节奏与剪辑｜天猫情感短片，作者说明114个镜头仅8个实拍，用真实采集的人像动作控AI精度；播放13万、人气2.6万，手法可学。｜https://www.xinpianchang.com/a13720757
+- `xinpianchang-editor-13741089`｜戛纳首批 AI 获奖广告《最后一个真实的人》| The RealReal｜高分获奖合集｜119秒｜2026-07-06｜12万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜戛纳首批AI金狮之一《最后一个真实的人》，奖项为硬证据，播放11.9万、点赞901；适合学AI奖项级剧情广告。｜https://www.xinpianchang.com/a13741089
+- `xinpianchang-editor-13867989`｜「全AI」汤臣倍健 | 在南极找星星的人｜阿鸡_Aji｜253秒｜2026-11-07｜11万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜汤臣倍健南极题材全AI TVC，真实品牌客户，有代理与制作团队署名，播放10.7万、人气2.6万；长篇叙事标杆。｜https://www.xinpianchang.com/a13867989
+- `xinpianchang-editor-13846102`｜天猫双11 | 因你而值得—导演版｜乌龟快跑TurtlePro｜181秒｜2026-10-16｜8万播放｜电视广告｜AI生成影像｜学：AI制作手法、故事与情感｜天猫双11全AI制作导演版，站内人气49033、7.7万播放；作者写明情绪递进结构，可学AI品牌片叙事与做法。｜https://www.xinpianchang.com/a13846102
 - `ad-awards-2c8d02f98e`｜The Lost Class｜Change the Ref｜120秒｜2023-04-09｜92播放｜品牌片｜混合｜学：故事与情感、开头钩子、AI制作手法｜One Show 2022全场最佳、D&AD黑铅笔，用AI技术让遇难学生成年后写信给议员，开头一句Dear就抓人｜https://www.youtube.com/watch?v=_qwgZUutt9I
 - `opus55lab-2120088745139638375`｜芝诺悖论：手指为何永远碰不到的 3D 解说片｜An Xuan｜44秒｜2026-11-10｜2336万播放｜科普解说｜三维渲染｜学：画面与运镜、AI制作手法、文案与结构｜Fable做的芝诺悖论3D解说，2336万播放、9938赞，镜头逐级缩进到电子云，公开源码；学科普镜头设计｜https://x.com/anxuanng/status/2120088745139638375
 - `opus55lab-2103534482930491441`｜Claude Pop 纸感 MV 通宵重制｜anabology｜306秒｜2026-09-25｜2019万播放｜MV与创意短片｜AI生成影像｜学：AI制作手法、画面与运镜、声音与配乐｜Claude Pop纸感MV，2018万播放、1.65万赞，公开长提示词；学AI MV整体做法｜https://x.com/anabology/status/2103534482930491441
@@ -90,22 +100,46 @@
 - `opus55lab-2105304249060274631`｜Python 作曲、Blender 渲染的钢琴黑猫 3D 短片｜Kevin Ngo｜72秒｜2026-09-30｜20万播放｜AI制作短片｜三维渲染｜学：画面与运镜、声音与配乐、AI制作手法｜Python作曲加Blender渲染的72秒钢琴黑猫短片，19.7万播放、赞率1.4%，公开做法；学代码生成3D短片｜https://x.com/kevin_t_ngo/status/2105304249060274631
 - `ai-brand-ads-310751ed9f`｜Volvo - For Life // AI generated spec commercial｜沃尔沃 Volvo｜49秒｜2024-07-04｜20万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜沃尔沃 AI 概念广告，全程 AI 生成接近实拍，19.5 万播放 1583 赞；AI 汽车片标杆。｜https://www.youtube.com/watch?v=TLxpfN23fGA
 - `ai-brand-ads-1d58bed38c`｜POOF | AI Short Film｜Pizza Later｜59秒｜2024-07-12｜19万播放｜AI制作短片｜AI生成影像｜学：幽默与创意、声音与配乐、AI制作手法｜Pizza Later《POOF》59秒荒诞喜剧，19万播放3854赞(赞率2%)；AI角色表演与音效节奏｜https://www.youtube.com/watch?v=t_SgA6ymPuc
+- `xinpianchang-editor-11901844`｜百度2022C4-AI人工智能创意赛｜万物皆可AI｜杭州映众｜138秒｜2022-05-17｜17万播放｜品牌片｜混合｜学：幽默与创意、AI制作手法｜百度万物皆可AI创意赛，定格动画手法，站内人气25737、16.8万播放；AI主题创意参考。｜https://www.xinpianchang.com/a11901844
 - `opus55lab-2105652289038131301`｜AI in Public 黑底细线品牌故事片｜Hamza Khalid｜20秒｜2026-10-01｜17万播放｜品牌片｜图形动画｜学：文案与结构、AI制作手法｜20秒黑底细线动画，从机械计算讲到口号，16.8万播放点赞率1%；学极简排版与口号收束。｜https://x.com/humzaakhalid/status/2105652289038131301
+- `xinpianchang-editor-13735643`｜纯AI短片 ｜ 游本昌的第一个机器人｜阿鸡_Aji｜199秒｜2026-06-30｜15万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜游本昌主题全AI短片，原计划实拍加AI动画后改全AI，播放15万、点赞1848；情感叙事强，适合学AI长情感片。｜https://www.xinpianchang.com/a13735643
+- `xinpianchang-editor-13034091`｜陕西文旅AIGC宣传片｜AI奇妙夜｜109秒｜2024-05-06｜15万播放｜品牌片｜AI生成影像｜学：画面与运镜、AI制作手法｜陕西文旅AIGC概念宣传片，作者说明用ChatGPT、MJ、SD等工具，播放15万、人气2.2万；适合学AI文旅片流程。｜https://www.xinpianchang.com/a13034091
+- `xinpianchang-editor-12763993`｜【AIGC】在成都遇见未来——致敬世界科幻大会｜关键帧KeyCG｜113秒｜2023-10-22｜15万播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜成都世界科幻大会致敬片，机器熊猫科梦串起古今成都，作者称仅一周完成；播放14.5万，学快速制作。｜https://www.xinpianchang.com/a12763993
 - `opus55lab-2103835273813496100`｜Apple 发布会风一镜到底品牌片｜zero｜29秒｜2026-09-26｜14万播放｜产品发布片｜图形动画｜学：界面动效、声音与配乐、AI制作手法｜纯代码Apple发布会风一镜到底片，14万播放2192赞，54拍卡点，提示词公开，学代码动效与卡点。｜https://x.com/twoclipping/status/2103835273813496100
 - `ai-films-991c8b2d79`｜Project J - Official Short Film | AI Sci-Fi Action Movie mad｜REALM DREAMER｜795秒｜2026-03-01｜13万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、声音与配乐、画面与运镜｜13 分钟 AI 科幻动作片，用 Seedance 做，13 万播放 4817 赞；长篇动作片参考。｜https://www.youtube.com/watch?v=VcU2h1mbm0g
+- `xinpianchang-editor-13044856`｜《浪漫广西 福寿家园》广西“三月三”AI概念宣传片｜廖凌峰｜270秒｜2024-05-14｜13万播放｜品牌片｜AI生成影像｜学：画面与运镜、AI制作手法｜广西三月三AI概念宣传片，270秒，播放12.8万、人气5.3万；城市文旅宣传片代表，学AI地域文化画面。｜https://www.xinpianchang.com/a13044856
+- `xinpianchang-editor-13607598`｜YEDO 丨 Zendure AI 品牌TVC｜野渡YEDO｜116秒｜2026-02-26｜13万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜Zendure品牌纯AI TVC，客户疆海科技，野渡YEDO代理制作，播放12.7万、人气1.3万；适合学AI科技品牌片。｜https://www.xinpianchang.com/a13607598
 - `ai-platform-showcase-7876cd1d06`｜Introducing Gen-4.5 | Runway｜Runway Gen-4.5｜88秒｜2025-12-01｜13万播放｜产品发布片｜AI生成影像｜学：AI制作手法、画面与运镜｜Runway自家模型发布片，88秒，12.5万播放点赞率1.4%；学用高质量镜头展示模型能力。｜https://www.youtube.com/watch?v=ei2PsDpPbB4
 - `koubo-ads-66015aab13`｜48% of People Thought This AI Was a Real Human | Introducing｜Tavus｜109秒｜2026-10-01｜13万播放｜口播广告｜真人口播｜学：开头钩子、AI制作手法｜Tavus 发布 Griffin，以 48% 观众误认为真人的实验结果作钩子，播放 12.5 万、赞 1585，钩子可学。｜https://www.youtube.com/watch?v=lHw6yoyPkpo
+- `xinpianchang-editor-13039013`｜AIGC-牛奶牧场创意视频｜山奈｜25秒｜2024-05-09｜12万播放｜信息流广告｜AI生成影像｜学：AI制作手法、画面与运镜｜AIGC牛奶牧场视频，全AI，25秒竖屏，11.9万播放、站内人气17983；可学AI快消品镜头做法。｜https://www.xinpianchang.com/a13039013
 - `opus55lab-2103469807375208546`｜一句话做 Distilbook 40 秒产品片｜Ajith｜40秒｜2026-09-25｜11万播放｜产品发布片｜界面录屏与动效｜学：AI制作手法、界面动效｜一句提示词让 Opus 5.5 做 40 秒产品宣传片，10.9 万播放，完整提示词公开，是 AI 做宣传片的现成做法。｜https://x.com/ajith_io/status/2103469807375208546
+- `xinpianchang-editor-13633012`｜VAPORESSO × AFA 全AI剧情广告片｜微风之翼｜153秒｜2026-03-23｜10万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜VAPORESSO×AFA全AI剧情广告，作者称在广告圈引起震动，播放10万、人气2万；真实品牌，适合学AI剧情广告。｜https://www.xinpianchang.com/a13633012
 - `ai-platform-showcase-70cdcfbd63`｜Total Pixel Space｜Runway AI Film Festival｜568秒｜2024-12-22｜10万播放｜AI制作短片｜AI生成影像｜学：文案与结构、故事与情感、AI制作手法｜首届Runway AI电影节大奖，9分钟哲学随笔，10万播放，可学AI短片靠文案和结构立住｜https://www.youtube.com/watch?v=zpAeygE4d1A
+- `xinpianchang-editor-13768501`｜让川出品｜美团闪购《冰临全城》｜CHUAN让川｜116秒｜2026-08-01｜10万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜让川出品美团闪购《冰临全城》全AI TVC，116秒，播放9.8万、人气9295；真实平台品牌，适合学AI夏季促销片。｜https://www.xinpianchang.com/a13768501
+- `xinpianchang-editor-13607349`｜《逃离博物馆》丨凯迪拉克 x 潘同学｜潘同学Armin｜148秒｜2026-02-26｜9万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜凯迪拉克×潘同学《逃离博物馆》全AI车广，148秒，播放9.1万、点赞896、人气8千；适合学AI汽车场景创意。｜https://www.xinpianchang.com/a13607349
+- `xinpianchang-editor-13742308`｜戛纳首批 AI 获奖短片《Lorem Ipsum - 日本武士篇》｜AIGC精选｜111秒｜2026-07-07｜8万播放｜电视广告｜AI生成影像｜学：AI制作手法、幽默与创意｜2026戛纳电影单元铜狮获奖AI系列《Lorem Ipsum》日本武士篇，奖项为硬证据，播放8.4万；适合学AI获奖创意。｜https://www.xinpianchang.com/a13742308
+- `xinpianchang-editor-13742348`｜戛纳首批 AI 获奖短片《Lorem Ipsum - 西部牛仔篇》｜AIGC精选｜113秒｜2026-07-07｜8万播放｜电视广告｜AI生成影像｜学：AI制作手法、幽默与创意｜2026戛纳铜狮AI系列《Lorem Ipsum》西部牛仔篇，奖项为硬证据，播放8.2万；与武士篇同系列，学风格套路。｜https://www.xinpianchang.com/a13742348
+- `xinpianchang-editor-13843655`｜AIVA｜neO dimensiOn｜NOC¹⁰连一｜69秒｜2026-10-14｜8万播放｜电视广告｜AI生成影像｜学：画面与运镜、AI制作手法｜赛力斯AITO汽车全AI TVC，真实车企客户，人气2.9万、播放7.8万；资料列出代理与制作，适合学AI汽车科技感画面。｜https://www.xinpianchang.com/a13843655
 - `opus55lab-2103099194693271874`｜小机器人 Pip 困在 AI 生成的世界｜Pradeep Kapoor｜75秒｜2026-09-24｜8万播放｜AI制作短片｜图形动画｜学：AI制作手法、故事与情感、画面与运镜｜Remotion全代码十余种画风的小机器人短片，公开完整提示词，点赞率0.9%；学风格切换。｜https://x.com/pradeepXkapoor/status/2103099194693271874
+- `xinpianchang-editor-13726007`｜HappyOyster 1.0 全球首发短片：The Pearl-Master｜低聚体AI｜135秒｜2026-06-22｜8万播放｜电视广告｜AI生成影像｜学：AI制作手法、故事与情感｜HappyOyster 1.0全球首发短片，AI工具首发配套片，135秒，播放7.6万；适合学AI产品发布短片。｜https://www.xinpianchang.com/a13726007
+- `xinpianchang-editor-13757019`｜伊利舒化｜假如世界没有牛奶｜JohnnyChen｜231秒｜2026-07-21｜8万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜伊利舒化《假如世界没有牛奶》全AI TVC，真实品牌，人气2.6万、播放7.5万；假设式创意适合学品牌叙事。｜https://www.xinpianchang.com/a13757019
 - `ai-brand-ads-8ad208c96f`｜Kalshi - YOLO (Viral AI Ad)｜Kalshi｜46秒｜2025-07-10｜7万播放｜电视广告｜AI生成影像｜学：幽默与创意、AI制作手法｜Veo 3做的Kalshi广告，PJ Ace两天做完、成本低；7万播放、0.7%赞，学低成本荒诞AI广告。｜https://www.youtube.com/watch?v=mzXFURkcCt4
+- `xinpianchang-editor-13742331`｜戛纳首批 AI 获奖短片《Lorem Ipsum - 教父篇》｜AIGC精选｜103秒｜2026-07-07｜7万播放｜电视广告｜AI生成影像｜学：AI制作手法、幽默与创意｜2026戛纳铜狮AI系列《Lorem Ipsum》教父篇，奖项为硬证据，播放7.1万；与同系列并看更能学套路。｜https://www.xinpianchang.com/a13742331
+- `xinpianchang-editor-13783423`｜大话西游周星驰AI合作片《有情有义就是主角》｜制片阿辉｜275秒｜2026-08-14｜7万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜网易大话西游与周星驰合作的全AI片，客户为游戏项目组，275秒，人气1.2万；适合学IP情怀类长片。｜https://www.xinpianchang.com/a13783423
 - `ai-films-7b4f68e023`｜Proxy｜The Dor Brothers｜75秒｜2026-08-02｜6万播放｜AI制作短片｜AI生成影像｜学：节奏与剪辑、声音与配乐、AI制作手法｜Dor Brothers的76秒AI科幻短片，6.1万播放、点赞3439（5.6%），节奏紧凑强音效，可学AI短片节奏｜https://www.youtube.com/watch?v=2O4oaSYAQsw
 - `ai-brand-ads-882c19f76a`｜IKEA Open it. Live it ! (Veo3 AI spec ad)｜宜家 IKEA｜12秒｜2025-06-22｜6万播放｜电视广告｜AI生成影像｜学：AI制作手法、画面与运镜｜用Veo3做的12秒宜家概念广告，几个家居场景快切，画面接近实拍，5.9万播放399赞，AI家居广告参考｜https://www.youtube.com/watch?v=4Rpi1ZMKy74
+- `xinpianchang-editor-13750680`｜Wonder Boy丨Michael Owenx｜张卫东｜104秒｜2026-07-15｜6万播放｜电视广告｜AI生成影像｜学：AI制作手法、开头钩子｜火山引擎联合迈克尔·欧文的Seedance 2.5世界杯短片，编辑精选，人气3万；适合学AI工具借体育明星做发布宣传。｜https://www.xinpianchang.com/a13750680
 - `ai-platform-showcase-19463949d4`｜The Herd | Gen-4 | Runway｜Runway Gen-4｜108秒｜2025-04-01｜6万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、故事与情感｜Runway官方Gen-4短片，同一批角色多镜头一致性，108秒；学AI短片的一致性展示。｜https://www.youtube.com/watch?v=Z0P6qjMUl34
+- `xinpianchang-editor-13798221`｜京东x释小龙《寻找真功夫》AIGC｜希希叔叔｜187秒｜2026-08-27｜6万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜京东×释小龙《寻找真功夫》AIGC，187秒，播放5.9万、人气5千；真实电商品牌合作，适合学AI品牌联名片。｜https://www.xinpianchang.com/a13798221
+- `xinpianchang-editor-13668807`｜中国国家地理 X 超威｜重生之我是变色龙｜伦天洪｜218秒｜2026-04-27｜6万播放｜电视广告｜AI生成影像｜学：幽默与创意、AI制作手法｜国家地理×超威《重生之我是变色龙》，作者称100%由AI生成，拍不到的自然画面靠AI实现；播放5.8万，适合学产品广告。｜https://www.xinpianchang.com/a13668807
+- `xinpianchang-editor-13751267`｜礼来（中国）｜爱的谶语 HEAR DIR｜楚门的世界 Truman｜158秒｜2026-07-15｜6万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜礼来中国临床研发中心合作全AI公益向品牌片，人气2.8万；医疗题材做情感叙事，补冷门行业类别。｜https://www.xinpianchang.com/a13751267
 - `launchlab-2058242209695379585`｜Higgsfield AI 🧩：We made a cartoon episode without leaving Cl｜Higgsfield AI 🧩｜68秒｜2026-05-23｜5万播放｜功能演示｜混合｜学：AI制作手法、节奏与剪辑｜点赞率2.1%，用Claude写故事加图像模型生成卡通片，可学AI制作手法的展示型演示｜https://x.com/higgsfield_ai/status/2058242209695379585
+- `xinpianchang-editor-13214638`｜阿里云天池大赛十周年AIGC形象片｜与光同尘｜138秒｜2024-11-08｜5万播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜阿里云天池大赛十周年AIGC形象片，AI加VFX，跨混沌远古未来三重时空，播放4.8万；真实企业形象片。｜https://www.xinpianchang.com/a13214638
+- `xinpianchang-editor-13642528`｜再见麻烦 x 美团｜Jingle｜195秒｜2026-04-02｜5万播放｜电视广告｜AI生成影像｜学：故事与情感、AI制作手法｜美团《再见麻烦》全AI TVC，195秒，人气1.8万、播放4.8万；真实平台品牌的长片，补互联网服务类。｜https://www.xinpianchang.com/a13642528
 - `ai-platform-showcase-72c384a674`｜Kling 3.0 Model: Everyone a Director. It’s Time.｜可灵 Kling AI｜114秒｜2026-02-04｜5万播放｜产品发布片｜混合｜学：文案与结构、AI制作手法｜可灵3.0官方发布片，约2分钟，口号人人都是导演，强调多镜头叙事和角色一致，4.7万播放844赞，AI视频工具发布参考｜https://www.youtube.com/watch?v=XD_7FNPhZQY
 - `ai-brand-ads-3e5928ac5a`｜Puppramin - The Most Unhinged Veo 3 Fake AI Pharma Ad｜Puppramin（虚构药品）｜82秒｜2025-05-29｜5万播放｜电视广告｜AI生成影像｜学：幽默与创意、AI制作手法｜Veo 3做的虚构药品恶搞广告，4.6万播放829赞，点赞率1.8%，把医药广告腔推到荒诞，适合学AI广告模仿。｜https://www.youtube.com/watch?v=OBiG1Ao_P1Q
 - `ai-platform-showcase-2c0094c7ab`｜LET US EXPLORE | AI Short Film | Runway Gen:48 Winner "Best ｜Runway Gen:48｜85秒｜2023-10-22｜5万播放｜AI制作短片｜AI生成影像｜学：故事与情感、幽默与创意、AI制作手法｜Runway Gen:48 最佳角色奖，85 秒，4.5 万播放，可学 AI 短片的角色塑造与幽默。｜https://www.youtube.com/watch?v=7K65pYWa220
+- `xinpianchang-editor-13767444`｜字节  Seedance 2.5官方宣传片《消失的袜子》｜盘马弯弓｜271秒｜2026-07-31｜4万播放｜电视广告｜AI生成影像｜学：幽默与创意、AI制作手法｜字节Seedance 2.5官方宣传片《消失的袜子》，271秒，播放4.5万、人气9908；官方工具宣传片，可学创意叙事。｜https://www.xinpianchang.com/a13767444
 - `ai-platform-showcase-d5b45976ea`｜Wan 2.2, the generative AI model built for the language of f｜阿里 Wan 2.2｜102秒｜2025-07-28｜4万播放｜产品发布片｜AI生成影像｜学：画面与运镜、AI制作手法｜阿里Wan 2.2官方片，102秒演示光影构图运镜控制，3.6万播放680赞（赞率1.9%），可学AI视频发布片。｜https://www.youtube.com/watch?v=ktDogWm7Hac
 - `ai-brand-ads-6b54e92c39`｜233M views in THREE DAYS - Viral AI Commercial for David Bec｜IM8（贝克汉姆健康品牌）｜51秒｜2025-08-27｜3万播放｜信息流广告｜AI生成影像｜学：幽默与创意、AI制作手法｜PJ Ace用Veo做的IM8病毒式AI广告，夸张超现实品牌叙事，靠创意而非逼真度出圈，AI广告参考｜https://www.youtube.com/watch?v=ER5P_wH0E9Q
 - `launchlab-2072767395832500655`｜Pika：Everything is better in blocks.｜Pika｜33秒｜2026-07-02｜2万播放｜产品发布片｜界面录屏与动效｜学：界面动效、AI制作手法｜3人标记（动效好2、特效好1），33秒讲照片变体素世界，高密度剪辑，可学特效型功能的演示。｜https://x.com/pika_labs/status/2072767395832500655
@@ -138,9 +172,12 @@
 - `opus55lab-2122000027543617844`｜Portal 2 素材 Blender 渲染同人短片｜vogel｜39秒｜2026-11-15｜35万播放｜AI制作短片｜三维渲染｜学：AI制作手法｜Fable用Portal 2素材在Blender渲染的39秒同人短片，34.9万播放赞率0.42%，作者称只完成一半。｜https://x.com/ryanvogel/status/2122000027543617844
 - `launchlab-2115973917529838081`｜Sonilo：Back for another scare.｜Sonilo｜102秒｜2026-10-30｜18万播放｜AI制作短片｜混合｜学：故事与情感、AI制作手法｜Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。｜https://x.com/Sonilo_music/status/2115973917529838081
 - `koubo-ads-e97a40fe1d`｜DYOA (Design Your Own Avatar): First. Ever. 100%. AI. Avatar｜Creatify｜103秒｜2024-09-27｜17万播放｜口播广告｜真人口播｜学：AI制作手法｜Creatify 官方片，宣布首个纯 AI 从零生成的数字人，用成品说明能力，播放 16 万、赞 135，偏能力展示。｜https://www.youtube.com/watch?v=2-0qhsy2nRk
+- `xinpianchang-editor-13609867`｜AI电影 ｜《钳秦攻势》概念先导片｜柿子_ALEX｜213秒｜2026-02-28｜15万播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜《钳秦攻势》概念先导片，站内人气近10万、播放14.6万；作者称约160个镜头、200万字提示词，但属影视概念片非广告。｜https://www.xinpianchang.com/a13609867
+- `xinpianchang-editor-12275321`｜吉利汽车 创意广告 耗时40天 2022年7月｜张世豪-视狐影视｜80秒｜2022-12-06｜14万播放｜信息流广告｜三维渲染｜学：画面与运镜、AI制作手法｜吉利汽车创意广告，作者标注耗时40天，站内人气14138；汽车创意视觉参考。｜https://www.xinpianchang.com/a12275321
 - `ai-brand-ads-a7950d3ac4`｜Adidas "Beyond The Blue" AI Commercial (Midjourney + @Runway｜阿迪达斯 adidas｜31秒｜2024-01-10｜7万播放｜电视广告｜AI生成影像｜学：AI制作手法、声音与配乐｜BOMAN用Midjourney加Runway做的阿迪达斯31秒概念广告，展示出图再动起来的常用流程，强音效。｜https://www.youtube.com/watch?v=LnCpGsZgTkI
 - `opus55lab-2103132260589338762`｜用 App 改版素材做竖屏小猪情书短片｜jack friks｜20秒｜2026-09-24｜5万播放｜信息流广告｜图形动画｜学：AI制作手法、故事与情感｜Opus用现成小猪素材一次做出带音效的竖屏情书剧情片，结尾引出App，学用素材做信息流短剧。｜https://x.com/jackfriks/status/2103132260589338762
 - `ai-brand-ads-b198731a18`｜华为问界M6广告片，实拍+AIGC还能这么玩？｜华为问界 M6｜93秒｜2026-07-03｜3万播放｜电视广告｜混合｜学：AI制作手法、画面与运镜｜华为问界 M6 广告，实拍打底加 AIGC 补足难拍场景，2.9 万播放，可作汽车广告的 AI 混合制作参考。｜https://www.bilibili.com/video/BV12PTs6wEah
+- `xinpianchang-editor-13602474`｜即梦Seedance 2.0 | 十年一梦，再AI 一次｜2XLabs｜109秒｜2026-02-12｜3万播放｜品牌片｜AI生成影像｜学：AI制作手法、故事与情感｜即梦Seedance 2.0×爱乐之城十周年AI创作，109秒，播放2.6万；工具方活动片，可学致敬经典。｜https://www.xinpianchang.com/a13602474
 - `ai-brand-ads-54f5f9b410`｜AIGC短片《THE TURN》 | 假如我给小米澎程创作AI宣传片｜小米｜211秒｜2026-07-31｜2万播放｜品牌片｜AI生成影像｜学：故事与情感、AI制作手法｜UP 主假想给小米做的 AI 宣传片，3 分钟叙事完整，2.3 万播放 565 赞；可看 AI 汽车片节奏。｜https://www.bilibili.com/video/BV13mGu6LEAs
 - `ai-brand-ads-624cc950ec`｜比亚迪海豹环保主题概念片｜比亚迪 海豹｜74秒｜2024-08-09｜7451播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜UP主用AI做的比亚迪环保概念片，自然与城市对照画面，点赞率约2.7%，国内AI汽车叙事样本｜https://www.bilibili.com/video/BV1NpYveDEU7
 - `ai-brand-ads-c263413598`｜【AIGC】汽车宣传系列——小米汽车｜小米汽车｜66秒｜2024-05-31｜5035播放｜品牌片｜AI生成影像｜学：AI制作手法、画面与运镜｜2024年国内较早的AI汽车宣传片，约1分钟AI生成车身与场景，可看当时AI品牌片的做法与局限｜https://www.bilibili.com/video/BV1jn4y197RT

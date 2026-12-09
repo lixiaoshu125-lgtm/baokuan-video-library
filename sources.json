@@ -123,15 +123,16 @@
    "url": "",
    "what": "",
    "how": ""
+  },
+  {
+   "key": "xinpianchang-editor",
+   "name": "新片场编辑精选",
+   "url": "https://www.xinpianchang.com/recommend/editor",
+   "what": "编辑精选里的 AI 广告、AI 宣传片，加互联网 / 数码广告、科技 / 企业宣传片、竖屏广告各人气前 20。",
+   "how": "用户过滑块验证后在内置浏览器里读列表页；见 raw/xinpianchang-editor/NOTE.md"
   }
  ],
  "blocked": [
-  {
-   "name": "新片场编辑推荐页",
-   "url": "https://www.xinpianchang.com/recommend/editor",
-   "date": "2026-12-07",
-   "why": "脚本访问返回火山引擎的「安全检测」页，内置浏览器打开后弹滑块验证，列表页也进不去。没有绕。用户在浏览器里自己拖一次滑块后可以再采（见 进度.md）。"
-  },
   {
    "name": "TikTok Creative Center · Top Ads",
    "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",

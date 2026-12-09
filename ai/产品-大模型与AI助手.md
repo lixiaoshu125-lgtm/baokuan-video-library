@@ -1,4 +1,4 @@
-# 给「大模型与AI助手」做的片（精选 59 条，2026-12-08 生成）
+# 给「大模型与AI助手」做的片（精选 60 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -48,6 +48,7 @@
 - `launchlab-2082502439597678688`｜Lenny Rachitsky：Fable is really good at launch videos｜Lenny Rachitsky｜33秒｜2026-07-29｜28万播放｜功能演示｜界面录屏与动效｜学：AI制作手法、界面动效｜团队标记动效好、整体好；28万播放、点赞1360，展示Fable一次生成发布视频，与AI做发布片直接相关｜https://x.com/lennysan/status/2082502439597678688
 - `koubo-ads-49486aafae`｜Cluely (Cheating Tool for Literally Everything)｜Cluely｜99秒｜2025-04-20｜20万播放｜口播广告｜真人口播｜学：开头钩子、文案与结构｜创始人 Roy Lee 对镜头做的 Cluely 上线片，靠争议性 cheat 概念制造话题，播放近 20 万、赞 2718，AI 创始人出镜样本。｜https://www.youtube.com/watch?v=Rz3LD7u2KX8
 - `opus55lab-2103703135902740699`｜TypingMind 15 秒网址一键产品发布片｜Tony Dinh｜15秒｜2026-09-26｜20万播放｜产品发布片｜界面录屏与动效｜学：界面动效、AI制作手法｜只给网址由 Opus 抓 logo 截图，30 分钟出 15 秒发布片；19.7 万播放 1038 赞，公开提示词。｜https://x.com/tdinh_me/status/2103703135902740699
+- `xinpianchang-editor-11901844`｜百度2022C4-AI人工智能创意赛｜万物皆可AI｜杭州映众｜138秒｜2022-05-17｜17万播放｜品牌片｜混合｜学：幽默与创意、AI制作手法｜百度万物皆可AI创意赛，定格动画手法，站内人气25737、16.8万播放；AI主题创意参考。｜https://www.xinpianchang.com/a11901844
 - `tech-launch-classics-7b8f8c2b8e`｜Generations of farming | with ChatGPT | Super Bowl 2026｜OpenAI｜157秒｜2026-02-05｜9万播放｜电视广告｜实拍｜学：故事与情感、文案与结构｜OpenAI 2026 超级碗广告，用农耕世代的人物故事讲 ChatGPT，可学不堆功能、以情感叙事做 AI 品牌广告。｜https://www.youtube.com/watch?v=4rzeW4dbvlQ
 - `launchlab-2112317553762840595`｜Gemini Notebook：Now you can co-create Slide Decks & Video Ov｜Gemini Notebook｜68秒｜2026-10-19｜9万播放｜产品发布片｜混合｜学：文案与结构、界面动效｜Gemini Notebook 68秒，界面录屏加真人讲解，8.5万播放、971赞（1.1%）；功能讲解结构清楚。｜https://x.com/Gemini_Notebook/status/2112317553762840595
 - `launchlab-2112222911218291051`｜Stefano Ermon：1/4 Today, we’re releasing Mercury 3.｜Stefano Ermon｜30秒｜2026-10-19｜4万播放｜产品发布片｜界面录屏与动效｜学：声音与配乐、节奏与剪辑｜团队标配乐好、整体好各 1，3.7 万播放 781 赞；Mercury 3 高密度剪辑模型发布片。｜https://x.com/StefanoErmon/status/2112222911218291051

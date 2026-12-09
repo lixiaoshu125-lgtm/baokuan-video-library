@@ -1,4 +1,4 @@
-# 给「Agent与办公效率」做的片（精选 141 条，2026-12-08 生成）
+# 给「Agent与办公效率」做的片（精选 142 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -87,6 +87,7 @@
 - `tech-launch-classics-c6dae5d1b4`｜Meet Notion Calendar｜Notion｜80秒｜2024-01-17｜14万播放｜功能演示｜界面录屏与动效｜学：界面动效、文案与结构｜界面录屏加极简风格演示数据打通，14万播放点赞率0.9%；学功能演示的克制节奏。｜https://www.youtube.com/watch?v=C4Q2ezioTUM
 - `launchlab-2090777400153985093`｜arcads AI：We just turned Slack into a marketing department｜arcads AI｜61秒｜2026-08-21｜13万播放｜产品发布片｜混合｜学：开头钩子、节奏与剪辑｜arcads 61秒，13.5万播放，1人标整体好；「把Slack变营销部门」拟人化钩子清晰。｜https://x.com/arcads_ai/status/2090777400153985093
 - `launchlab-0c620a88-38b1-48a6-b46f-`｜Radical AI：We are building autonomous scientific discovery.｜Radical AI｜33秒｜2026-04-01｜8万播放｜功能演示｜混合｜学：开头钩子、文案与结构、界面动效｜launchvideo策展人打4分；真人出镜混剪，“比人快370倍”数据开场，8.5万播放，可学科研类Agent叙事｜https://x.com/RadicalAI/status/2039386317533204847?s=20
+- `xinpianchang-editor-13849055`｜封神创意！把 “握手” 做成整部广告的核心符号｜广告精选｜60秒｜2026-10-20｜8万播放｜电视广告｜看不出｜学：幽默与创意、文案与结构｜Harvey（法律AI工具）广告，以握手为核心符号，60秒；AI软件品牌片，可学符号化创意与文案。｜https://www.xinpianchang.com/a13849055
 - `launchlab-2010728877455294898`｜Manus：What if you can go from a real-time conversation to a ｜Manus｜46秒｜2026-01-12｜8万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑｜Manus从对话到成品的发布片，团队标整体好×2，46秒快节奏混剪，学成果导向的展示。｜https://x.com/ManusAI/status/2010728877455294898
 - `launchlab-2069452644851298537`｜The Grid：You don't find out how painful running an agent is ｜The Grid｜27秒｜2026-06-23｜8万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑、文案与结构｜团队3次标记（值得复刻2、节奏好）；27秒用命令行配置的痛点开头，7.9万播放，短小痛点型发布片。｜https://x.com/The_GridAI/status/2069452644851298537
 - `launchlab-2079258477151834420`｜Tavus：Introducing Tavus Presentation Mode.｜Tavus｜52秒｜2026-07-20｜8万播放｜产品发布片｜界面录屏与动效｜学：声音与配乐、界面动效｜团队标记 4 次（整体好×2、配乐好×2），52 秒纯配乐录屏，可学数字人演示类产品的配乐与界面。｜https://x.com/tavus/status/2079258477151834420
