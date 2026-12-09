@@ -78,6 +78,7 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
   <aside>
     <div class="logo">爆款<b>视频库</b></div>
     <div class="sub">发布片 / 广告 / 品牌片 / AI 宣传片 · 挑参考片用</div>
+    <button id="reset" style="width:100%;margin:0 0 6px;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:7px;cursor:pointer;font:inherit;font-weight:700;display:none">← 回到全部视频</button>
     <div class="nav" id="nav"></div>
   </aside>
   <main>
@@ -160,7 +161,10 @@ function heatTag(s){ const st = s.stats||{};
   if (st.views) return `<span class="tag hot">${num(st.views)} 播放</span>`;
   if (st.ad_rank) return `<span class="tag hot">在投第 ${st.ad_rank} / ${st.ad_total}</span>`;
   return (s.awards||[]).length ? `<span class="tag hot">获奖 / 上榜</span>` : ""; }
+const F0 = JSON.stringify(f);
+function resetAll(){ f = JSON.parse(F0); q = ""; $("#q").value = ""; shown = 60; sortBy = "默认"; render(); window.scrollTo(0,0); }
 function render(){
+  $("#reset").style.display = (JSON.stringify(f)!==F0 || q) ? "block" : "none";
   list = sorted(C.filter(matchExcept("")));
   $("#count").textContent = `${list.length} 条（全库 ${C.length} 条、${META["来源数"]||""} 个来源，${META["生成日期"]||""} 生成）· 点开看看点和数据，详情里 ← → 翻，按 / 搜索`;
   $("#sorts").innerHTML = "排序：" + SORTS.map(([k,l]) => `<button data-s="${k}" class="${sortBy===k?'on':''}">${l}</button>`).join("");
@@ -201,6 +205,7 @@ function closeP(){ if(location.hash) history.replaceState(null,"",location.pathn
 $("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
   const k = b.dataset.k; if (k==="picked" || k==="award") f[k] = !f[k]; else f[k] = b.dataset.v; shown = 60; render(); });
 let tq; $("#q").addEventListener("input", e => { clearTimeout(tq); tq = setTimeout(() => { q = e.target.value.trim(); shown = 60; render(); }, 180); });
+$("#reset").onclick = resetAll; document.querySelector(".logo").style.cursor="pointer"; document.querySelector(".logo").onclick = resetAll;
 $("#more").onclick = () => { shown += 60; render(); };
 $("#sorts").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; sortBy = b.dataset.s; shown = 60; render(); });
 function step(d){ const id = decodeURIComponent(location.hash.slice(1)); const L = list.length ? list : C;
