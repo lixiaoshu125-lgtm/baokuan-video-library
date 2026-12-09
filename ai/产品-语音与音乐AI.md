@@ -1,4 +1,4 @@
-# 给「语音与音乐AI」做的片（精选 37 条，2026-12-08 生成）
+# 给「语音与音乐AI」做的片（精选 53 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -10,6 +10,7 @@
 - `launchlab-2057155693623361667`｜ElevenLabs：Introducing Speech Engine.｜ElevenLabs｜54秒｜2026-05-20｜5万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、界面动效｜ElevenLabs Speech Engine发布片，团队标整体好×4，54秒，学语音产品如何用基础节奏讲清楚。｜https://x.com/ElevenLabs/status/2057155693623361667
 - `launchlab-2092253206709420404`｜ElevenLabs：Introducing Composer, a section-by-section song e｜ElevenLabs｜59秒｜2026-08-25｜4万播放｜产品发布片｜混合｜学：界面动效、画面与运镜｜团队标记整体好×4、特效好×2、动效好×1，59秒歌曲编辑器发布片，3.7万播放515赞，动效与特效可学｜https://x.com/ElevenLabs/status/2092253206709420404
 - `launchlab-2051438210065322244`｜xAI：Two voices.｜xAI｜21秒｜2026-05-04｜8002万播放｜产品发布片｜界面录屏与动效｜学：开头钩子、界面动效｜团队标动效好×2、整体好；8000万播放，21秒猜哪个是AI克隆人声的钩子；学语音产品的互动钩子｜https://x.com/xai/status/2051438210065322244
+- `launchlab-1930338779967172672`｜Bland：Today we’re excited to introduce Bland TTS, the first ｜Bland｜150秒｜2025-06-04｜4597万播放｜产品发布片｜混合｜学：开头钩子、节奏与剪辑｜团队标『开头好』，150 秒高密度剪辑，4600 万播放 4028 赞，开头钩子范本｜https://x.com/usebland/status/1930338779967172672
 - `launchlab-2104572127617994917`｜ElevenLabs：Introducing Eleven v4 and Eleven v4 Turbo, our fa｜ElevenLabs｜156秒｜2026-09-28｜424万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑、文案与结构｜423万播放、1.8万赞（约0.42%）；156秒快节奏混剪，适合学语音模型的功能分段讲法。｜https://x.com/ElevenLabs/status/2104572127617994917
 - `launchlab-2082152596739862853`｜Fish Audio：Today we’ve raised $52M Seed and we are announcin｜Fish Audio｜144秒｜2026-07-28｜364万播放｜产品发布片｜混合｜学：界面动效、文案与结构｜Fish Audio融资加发布，团队标整体好2，364万播放8151赞；广告级动效讲语音克隆卖点｜https://x.com/FishAudio/status/2082152596739862853
 - `launchlab-2031411140820152560`｜Fish Audio：Today we launch Fish Audio S2, a new generation o｜Fish Audio｜50秒｜2026-03-10｜263万播放｜功能演示｜界面录屏与动效｜学：界面动效、节奏与剪辑｜团队标记整体好×2、动效好×2、值得复刻×1；260万播放，界面录屏加高密度剪辑演示TTS卖点｜https://x.com/FishAudio/status/2031411140820152560
@@ -18,6 +19,7 @@
 - `opus55lab-2111790148010860860`｜Audio Studio 开源 MCP：一句话生成 BGM 与音效 61 秒｜KANA｜東京AI映像｜61秒｜2026-10-18｜67万播放｜产品发布片｜界面录屏与动效｜学：界面动效、文案与结构｜开源音频MCP的61秒演示片，Remotion代码做成，67万播放5873赞；提示词到波形的界面动效｜https://x.com/KanaWorks_AI/status/2111790148010860860
 - `launchlab-1894833497824481593`｜Hume AI：Today, we’re releasing Octave: the first LLM built f｜Hume AI｜74秒｜2025-02-26｜39万播放｜产品发布片｜界面录屏与动效｜学：界面动效、节奏与剪辑｜Hume Octave发布片，标了整体好2、动效好1，39万播放3406赞；语音产品演示与动效参考｜https://x.com/hume_ai/status/1894833497824481593
 - `launchlab-2107503346504634463`｜ElevenLabs：Introducing ElevenAgents Architect.｜ElevenLabs｜67秒｜2026-10-06｜37万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑、文案与结构｜团队标节奏好、整体好各 1，36.8 万播放；ElevenAgents 广告级动效录屏发布片。｜https://x.com/ElevenLabs/status/2107503346504634463
+- `launchlab-2082201169443905798`｜OpenAI Developers：We're introducing two new transcription mo｜OpenAI Developers｜131秒｜2026-07-28｜24万播放｜产品发布片｜混合｜学：文案与结构、节奏与剪辑｜13万播放，点赞率1.1%、每分钟5.5切，转写模型发布，可学API类新品的高密度讲解与结构｜https://x.com/OpenAIDevs/status/2082201169443905798
 - `launchlab-2062563982452408526`｜ElevenLabs：Introducing Flows Agent in ElevenCreative.｜ElevenLabs｜49秒｜2026-06-04｜23万播放｜产品发布片｜界面录屏与动效｜学：开头钩子、节奏与剪辑、界面动效｜团队标节奏好、特效好、开头好、整体好；23万播放；创作类Agent首发，学开头与特效节奏｜https://x.com/ElevenLabs/status/2062563982452408526
 - `launchlab-2088351507167289515`｜Pika：Sound on!｜Pika｜75秒｜2026-08-14｜22万播放｜产品发布片｜混合｜学：节奏与剪辑、声音与配乐｜团队标节奏好2人、整体好1人；音频模型发布片，真人出镜大型复杂片，75秒，可学声音类产品怎么「演」｜https://x.com/pika_labs/status/2088351507167289515
 - `launchlab-0ad12eb2-0595-4f3c-aecb-`｜Microsoft AI：MAI‑Transcribe‑1 makes speech‑to‑text clearer, ｜Microsoft AI｜38秒｜2026-04-02｜10万播放｜功能演示｜界面录屏与动效｜学：文案与结构｜launchvideo策展人打4分，38秒短平快语音转写演示，9.9万播放993赞，可学简洁讲清单一卖点｜https://x.com/MicrosoftAI/status/2039704404664684692?s=20
@@ -34,8 +36,22 @@
 - `launchlab-2049525607328027025`｜AssemblyAI：Introducing the Voice Agent API.｜AssemblyAI｜62秒｜2026-04-29｜1902播放｜产品发布片｜界面录屏与动效｜学：文案与结构｜团队2次标记整体好；62秒Voice Agent API发布片，一个WebSocket讲清卖点，开发者向文案简洁可学。｜https://x.com/AssemblyAI/status/2049525607328027025
 - `launchlab-2000980784425931067`｜AI at Meta：🔉 Introducing SAM Audio, the first unified model ｜AI at Meta｜69秒｜2025-12-16｜125万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑｜Meta的SAM Audio发布，124万播放、6440赞；每分钟12.2切的快节奏，仅机器标签，可看模型发布混剪｜https://x.com/AIatMeta/status/2000980784425931067
 - `opus55lab-2103443265509011593`｜Gemini TTS 日语配音产品介绍片｜KEITO💻AIディレクター｜101秒｜2026-09-25｜124万播放｜产品发布片｜图形动画｜学：声音与配乐、AI制作手法｜Gemini TTS配音加代码动画的日语介绍片，101秒、124万播放，可学配音驱动的贴纸风｜https://x.com/keitowebai/status/2103443265509011593
+- `launchlab-2102781516107370894`｜Google AI Studio：introducing Gemini 3.8 Flash TTS and Gemini｜Google AI Studio｜60秒｜2026-09-23｜81万播放｜产品发布片｜混合｜学：文案与结构、节奏与剪辑｜Gemini TTS 60秒，80万播放、3259赞；高密度剪辑展示语音，可学声音类产品的展示。｜https://x.com/GoogleAIStudio/status/2102781516107370894
+- `launchlab-2107108790374195375`｜ElevenLabs：The best ads have a jingle that you're still humm｜ElevenLabs｜32秒｜2026-10-05｜81万播放｜功能演示｜混合｜学：声音与配乐、界面动效｜ElevenLabs 32秒，80万播放，1人标动效好；围绕广告歌曲展开，可学音乐类产品的钩子。｜https://x.com/ElevenLabs/status/2107108790374195375
 - `opus55lab-2119919644836347926`｜Claude 用 LilyPond 写贝多芬式奏鸣曲并出片｜imjustnewatai｜171秒｜2026-11-09｜75万播放｜MV与创意短片｜图形动画｜学：AI制作手法、声音与配乐｜纯代码出的五线谱加钢琴卷帘可视化，每个音符来自源文件，75万播放，学音乐可视化的做法。｜https://x.com/imjustnewatai/status/2119919644836347926
+- `launchlab-1909300782673101265`｜ElevenLabs：Introducing the official ElevenLabs MCP server.｜ElevenLabs｜114秒｜2025-04-07｜54万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、界面动效｜MCP 服务发布 114 秒，54 万播放 4322 赞（0.8%），录屏加讲解，可学开发者功能发布｜https://x.com/ElevenLabs/status/1909300782673101265
+- `launchlab-1925840420187025892`｜kyutai：Talk to https://t.co/1ZcGtCwvgx 🔊, the most modular v｜kyutai｜93秒｜2025-05-23｜28万播放｜功能演示｜混合｜学：文案与结构｜kyutai 语音 AI 架构演示 93 秒，创始人出镜，28 万播放，偏技术讲解｜https://x.com/kyutai_labs/status/1925840420187025892
+- `launchlab-2011047335892303875`｜kyutai：We’re excited to introduce Pocket TTS: a 100M-paramet｜kyutai｜105秒｜2026-01-13｜24万播放｜产品发布片｜混合｜学：文案与结构｜kyutai TTS 模型发布 105 秒，24 万播放 3633 赞（1.5%），点赞率好，可学技术类讲法｜https://x.com/kyutai_labs/status/2011047335892303875
+- `launchlab-2115973917529838081`｜Sonilo：Back for another scare.｜Sonilo｜102秒｜2026-10-30｜18万播放｜AI制作短片｜混合｜学：故事与情感、AI制作手法｜Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。｜https://x.com/Sonilo_music/status/2115973917529838081
+- `launchlab-2037658400004477278`｜OpenAI Developers：Build voice agents that do real work.｜OpenAI Developers｜125秒｜2026-03-27｜17万播放｜功能演示｜混合｜学：文案与结构、节奏与剪辑｜16.7万播放，语音智能体诊所演示，可学用场景化demo讲平台能力｜https://x.com/OpenAIDevs/status/2037658400004477278
 - `launchlab-2090136227617952145`｜ElevenLabs：Eleven v3 Conversational, our most expressive mod｜ElevenLabs｜82秒｜2026-08-19｜12万播放｜产品发布片｜界面录屏与动效｜学：界面动效、声音与配乐｜团队标记整体好×2，82 秒带人声的录屏发布片，12 万播放，可学语音类产品如何用录屏加人声演示。｜https://x.com/ElevenLabs/status/2090136227617952145
+- `launchlab-1932123389344485415`｜Higgsfield AI 🧩：We're in our Rap Icon era.｜Higgsfield AI 🧩｜26秒｜2025-06-09｜12万播放｜功能演示｜混合｜学：幽默与创意、节奏与剪辑｜玩『说唱偶像』梗的 26 秒创意展示，11.8 万播放，可学幽默创意｜https://x.com/higgsfield_ai/status/1932123389344485415
+- `launchlab-2102767444334977323`｜Invideo：The era of manually building sound beds is ending.｜Invideo｜49秒｜2026-09-23｜11万播放｜功能演示｜界面录屏与动效｜学：声音与配乐、节奏与剪辑｜invideo 声音设计 49秒，录屏加快节奏混剪，11万播放；可学音效类功能怎么演示。｜https://x.com/invideoOfficial/status/2102767444334977323
+- `launchlab-1917968996910911731`｜ElevenLabs：We’re launching Sound Effects in Studio today.｜ElevenLabs｜147秒｜2025-05-01｜5万播放｜产品发布片｜混合｜学：节奏与剪辑、声音与配乐｜ElevenLabs 音效功能发布 147 秒，快节奏混剪，可学声音类产品的发布｜https://x.com/ElevenLabs/status/1917968996910911731
+- `launchlab-1953178867016819167`｜ElevenLabs：Yesterday we launched Eleven Music - the world’s ｜ElevenLabs｜142秒｜2025-08-06｜4万播放｜产品发布片｜混合｜学：文案与结构、故事与情感｜联合创始人出镜讲解 Eleven Music 142 秒，口播加多素材，可学创始人口播结构｜https://x.com/ElevenLabs/status/1953178867016819167
 - `launchlab-2079960975524913317`｜ElevenLabs：Introducing Vocals on ElevenMusic.｜ElevenLabs｜42秒｜2026-07-22｜3万播放｜产品发布片｜混合｜学：声音与配乐、界面动效｜团队标记整体好、特效好；3.3万播放、点赞410，可学音乐AI功能的声画配合｜https://x.com/ElevenLabs/status/2079960975524913317
 - `launchlab-2069781366573601179`｜ElevenLabs：Sports AI with Colin Cowherd is live in the FOX S｜ElevenLabs｜89秒｜2026-06-24｜9439播放｜功能演示｜混合｜学：开头钩子、声音与配乐｜团队标开头好、配乐好各1人；高密度剪辑，89秒，可学体育场景的语音AI上线片｜https://x.com/ElevenLabs/status/2069781366573601179
+- `launchlab-2069861135298527616`｜Retell AI：We launched Conductor.｜Retell AI｜94秒｜2026-06-24｜3901播放｜产品发布片｜混合｜学：文案与结构、节奏与剪辑｜团队标「节奏好」，用「90秒做5件事」的结构演示新功能，可学清单式演示结构｜https://x.com/retellai/status/2069861135298527616
+- `launchlab-2058891258882371624`｜Krisp：We just shipped one of our most requested features 🚀｜Krisp｜30秒｜2026-05-25｜707播放｜产品发布片｜混合｜学：文案与结构｜团队标「整体好」，30秒新功能发布，数据较低，可学简洁的功能宣布｜https://x.com/krispHQ/status/2058891258882371624
+- `launchlab-1929463041290326301`｜BandLab：What happens when we let the dice decide our beat?｜BandLab｜52秒｜2025-06-02｜600播放｜功能演示｜界面录屏与动效｜学：界面动效、声音与配乐｜团队标『整体好』，52 秒广告级动效的功能演示，播放极低，仅作动效参考｜https://x.com/BandLab/status/1929463041290326301
 - `launchlab-8957204068417712621`｜ElevenLabs Visual Identity and Brand Films｜ElevenLabs｜48秒｜2026-01-01｜无热度数据｜品牌片｜混合｜学：画面与运镜｜Monument Studio做的ElevenLabs品牌片，电影化、动态优先地解释语音AI，可学AI品牌视觉体系｜https://www.monument.ltd/

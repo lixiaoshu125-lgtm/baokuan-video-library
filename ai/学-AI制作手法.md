@@ -1,4 +1,4 @@
-# 想学「AI制作手法」看这些（精选 137 条，2026-12-08 生成）
+# 想学「AI制作手法」看这些（精选 145 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -47,6 +47,7 @@
 - `opus55lab-2103875279588602225`｜Opus 联动 AE 的 10 秒产品发布片｜Higgsfield AI 🧩｜10秒｜2026-09-26｜83万播放｜产品发布片｜混合｜学：AI制作手法、界面动效｜Higgsfield官方示例：Opus 5.5加AE，30分钟做出10秒发布片，83万播放2414赞，流程可复刻。｜https://x.com/higgsfield_ai/status/2103875279588602225
 - `opus55lab-2106027834217259394`｜《Feel the AGI》：一条提示词整夜跑出的 MV｜Min Choi｜270秒｜2026-10-02｜81万播放｜MV与创意短片｜图形动画｜学：节奏与剪辑、AI制作手法｜Suno做歌加一条提示词跑12小时出MV，80万播放、5241赞，Andreessen转发；学逐词歌词动态排版｜https://x.com/minchoi/status/2106027834217259394
 - `opus55lab-2119884452054937656`｜Higgsfield MCP 接入 Fable 5.2 发布广告片｜Higgsfield AI 🧩｜90秒｜2026-11-09｜78万播放｜产品发布片｜AI生成影像｜学：文案与结构、AI制作手法、结尾引导｜90 秒 Higgsfield 发布片，78 万播放，按提示、骨骼重建、生成资产、成果展示、试用号召展开，结构清楚。｜https://x.com/higgsfield/status/2119884452054937656
+- `launchlab-2014090404769976744`｜Runway：Introducing Image to Video for Gen-4.5, the world's b｜Runway｜69秒｜2026-01-21｜76万播放｜产品发布片｜混合｜学：AI制作手法、画面与运镜｜Runway 大型复杂片，69 秒，76 万播放 4129 赞，画面质感与快剪值得拆｜https://x.com/runwayml/status/2014090404769976744
 - `opus55lab-2103483923783373039`｜生成绿幕舞蹈配代码动态排版 15 秒｜さんかくてん｜15秒｜2026-09-25｜74万播放｜动效片｜混合｜学：节奏与剪辑、AI制作手法、声音与配乐｜GPT Images 出舞姿、Grok 绿幕舞蹈、Opus 动态排版，74 万播放 3702 赞；多工具串联卡点参考。｜https://x.com/sankakuten91256/status/2103483923783373039
 - `opus55lab-2105757136219504862`｜超人一镜到底穿越 20 种画风｜Chetaslua｜40秒｜2026-10-01｜70万播放｜动效片｜图形动画｜学：画面与运镜、幽默与创意、AI制作手法｜纯代码做的40秒一镜到底，穿越20种画风，70万播放4316赞；可学一镜到底的转场构思｜https://x.com/chetaslua/status/2105757136219504862
 - `opus55lab-2102437977435893771`｜女孩问 Claude 你爱什么：剪纸绘本短片｜Kevin Ngo｜28秒｜2026-09-22｜67万播放｜AI制作短片｜图形动画｜学：故事与情感、AI制作手法｜Opus用JS画每一帧的剪纸绘本，28秒67万播放、点赞6186（0.9%），结尾圈出you，可学情感收束｜https://x.com/kevin_t_ngo/status/2102437977435893771
@@ -58,6 +59,7 @@
 - `tech-launch-classics-3a0be45025`｜Sound on for Sora 2｜OpenAI｜134秒｜2025-09-30｜56万播放｜产品发布片｜混合｜学：AI制作手法、声音与配乐、画面与运镜｜Sora 2发布片，56万播放1.1万赞，点赞率2%，强音效电影感，用成片本身证明带声视频生成能力。｜https://www.youtube.com/watch?v=1PaoWKvcJP0
 - `opus55lab-2120383964686729410`｜Fable 5.2 写交响乐：训练过程式 MV｜imjustnewatai｜129秒｜2026-11-11｜55万播放｜MV与创意短片｜图形动画｜学：文案与结构、声音与配乐、AI制作手法｜54.8 万播放、6976 赞，用随机噪声逐步学会调性与旋律的训练过程做 129 秒 MV，可学概念化结构与音乐同步。｜https://x.com/imjustnewatai/status/2120383964686729410
 - `opus55lab-2124231511499026436`｜18 个仓库地铁线路图动效片｜Florence｜33秒｜2026-11-21｜51万播放｜动效片｜三维渲染｜学：画面与运镜、界面动效、AI制作手法｜镜头沿地铁线飞过18个动效GitHub仓库，每站弹出卡片，51万播放4676赞，学用线路图串内容。｜https://x.com/flxrnc/status/2124231511499026436
+- `launchlab-1945189222542880909`｜Runway：Introducing Act-Two, our next-generation motion captu｜Runway｜72秒｜2025-07-15｜50万播放｜产品发布片｜混合｜学：AI制作手法、画面与运镜｜Runway Act-Two 动作捕捉发布 72 秒，50 万播放 2220 赞，广告级动效质感｜https://x.com/runwayml/status/1945189222542880909
 - `ai-films-b61b147ebf`｜原创AI动画《阿房宫》｜欲望？人心？史上最强那把火究竟是什么？｜（B站 AI 动画）｜947秒｜2026-03-13｜50万播放｜AI制作短片｜图形动画｜学：故事与情感、AI制作手法｜原创AI动画《阿房宫》近16分钟，49.5万播放、3.2万赞，点赞率远超同类，学国风叙事完整度。｜https://www.bilibili.com/video/BV1UAwnzZEfy
 - `opus55lab-2106817463388430831`｜披萨女友：自写歌配写实生成镜头 MV｜Obie Fernandez｜229秒｜2026-10-04｜48万播放｜MV与创意短片｜AI生成影像｜学：幽默与创意、AI制作手法、声音与配乐｜自写歌加Midjourney、Seedance写实镜头，字卡代码排，48万播放；学AI MV流水线与幽默｜https://x.com/obie/status/2106817463388430831
 - `opus55lab-2106081142143168580`｜人类进步史压进一天：3 分钟一次成片｜imjustnewatai｜189秒｜2026-10-02｜43万播放｜科普解说｜图形动画｜学：文案与结构、声音与配乐、AI制作手法｜一句话Fable 5.5一次成片，3分钟把人类发明排进一天时钟，原创配乐，43万播放8136赞，点赞率约1.9%｜https://x.com/imjustnewatai/status/2106081142143168580
@@ -92,6 +94,7 @@
 - `opus55lab-2103835273813496100`｜Apple 发布会风一镜到底品牌片｜zero｜29秒｜2026-09-26｜14万播放｜产品发布片｜图形动画｜学：界面动效、声音与配乐、AI制作手法｜纯代码Apple发布会风一镜到底片，14万播放2192赞，54拍卡点，提示词公开，学代码动效与卡点。｜https://x.com/twoclipping/status/2103835273813496100
 - `ai-films-991c8b2d79`｜Project J - Official Short Film | AI Sci-Fi Action Movie mad｜REALM DREAMER｜795秒｜2026-03-01｜13万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、声音与配乐、画面与运镜｜13 分钟 AI 科幻动作片，用 Seedance 做，13 万播放 4817 赞；长篇动作片参考。｜https://www.youtube.com/watch?v=VcU2h1mbm0g
 - `ai-platform-showcase-7876cd1d06`｜Introducing Gen-4.5 | Runway｜Runway Gen-4.5｜88秒｜2025-12-01｜13万播放｜产品发布片｜AI生成影像｜学：AI制作手法、画面与运镜｜Runway自家模型发布片，88秒，12.5万播放点赞率1.4%；学用高质量镜头展示模型能力。｜https://www.youtube.com/watch?v=ei2PsDpPbB4
+- `koubo-ads-66015aab13`｜48% of People Thought This AI Was a Real Human | Introducing｜Tavus｜109秒｜2026-10-01｜13万播放｜口播广告｜真人口播｜学：开头钩子、AI制作手法｜Tavus 发布 Griffin，以 48% 观众误认为真人的实验结果作钩子，播放 12.5 万、赞 1585，钩子可学。｜https://www.youtube.com/watch?v=lHw6yoyPkpo
 - `opus55lab-2103469807375208546`｜一句话做 Distilbook 40 秒产品片｜Ajith｜40秒｜2026-09-25｜11万播放｜产品发布片｜界面录屏与动效｜学：AI制作手法、界面动效｜一句提示词让 Opus 5.5 做 40 秒产品宣传片，10.9 万播放，完整提示词公开，是 AI 做宣传片的现成做法。｜https://x.com/ajith_io/status/2103469807375208546
 - `ai-platform-showcase-70cdcfbd63`｜Total Pixel Space｜Runway AI Film Festival｜568秒｜2024-12-22｜10万播放｜AI制作短片｜AI生成影像｜学：文案与结构、故事与情感、AI制作手法｜首届Runway AI电影节大奖，9分钟哲学随笔，10万播放，可学AI短片靠文案和结构立住｜https://www.youtube.com/watch?v=zpAeygE4d1A
 - `opus55lab-2103099194693271874`｜小机器人 Pip 困在 AI 生成的世界｜Pradeep Kapoor｜75秒｜2026-09-24｜8万播放｜AI制作短片｜图形动画｜学：AI制作手法、故事与情感、画面与运镜｜Remotion全代码十余种画风的小机器人短片，公开完整提示词，点赞率0.9%；学风格切换。｜https://x.com/pradeepXkapoor/status/2103099194693271874
@@ -99,6 +102,7 @@
 - `ai-films-7b4f68e023`｜Proxy｜The Dor Brothers｜75秒｜2026-08-02｜6万播放｜AI制作短片｜AI生成影像｜学：节奏与剪辑、声音与配乐、AI制作手法｜Dor Brothers的76秒AI科幻短片，6.1万播放、点赞3439（5.6%），节奏紧凑强音效，可学AI短片节奏｜https://www.youtube.com/watch?v=2O4oaSYAQsw
 - `ai-brand-ads-882c19f76a`｜IKEA Open it. Live it ! (Veo3 AI spec ad)｜宜家 IKEA｜12秒｜2025-06-22｜6万播放｜电视广告｜AI生成影像｜学：AI制作手法、画面与运镜｜用Veo3做的12秒宜家概念广告，几个家居场景快切，画面接近实拍，5.9万播放399赞，AI家居广告参考｜https://www.youtube.com/watch?v=4Rpi1ZMKy74
 - `ai-platform-showcase-19463949d4`｜The Herd | Gen-4 | Runway｜Runway Gen-4｜108秒｜2025-04-01｜6万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、故事与情感｜Runway官方Gen-4短片，同一批角色多镜头一致性，108秒；学AI短片的一致性展示。｜https://www.youtube.com/watch?v=Z0P6qjMUl34
+- `launchlab-2058242209695379585`｜Higgsfield AI 🧩：We made a cartoon episode without leaving Cl｜Higgsfield AI 🧩｜68秒｜2026-05-23｜5万播放｜功能演示｜混合｜学：AI制作手法、节奏与剪辑｜点赞率2.1%，用Claude写故事加图像模型生成卡通片，可学AI制作手法的展示型演示｜https://x.com/higgsfield_ai/status/2058242209695379585
 - `ai-platform-showcase-72c384a674`｜Kling 3.0 Model: Everyone a Director. It’s Time.｜可灵 Kling AI｜114秒｜2026-02-04｜5万播放｜产品发布片｜混合｜学：文案与结构、AI制作手法｜可灵3.0官方发布片，约2分钟，口号人人都是导演，强调多镜头叙事和角色一致，4.7万播放844赞，AI视频工具发布参考｜https://www.youtube.com/watch?v=XD_7FNPhZQY
 - `ai-brand-ads-3e5928ac5a`｜Puppramin - The Most Unhinged Veo 3 Fake AI Pharma Ad｜Puppramin（虚构药品）｜82秒｜2025-05-29｜5万播放｜电视广告｜AI生成影像｜学：幽默与创意、AI制作手法｜Veo 3做的虚构药品恶搞广告，4.6万播放829赞，点赞率1.8%，把医药广告腔推到荒诞，适合学AI广告模仿。｜https://www.youtube.com/watch?v=OBiG1Ao_P1Q
 - `ai-platform-showcase-2c0094c7ab`｜LET US EXPLORE | AI Short Film | Runway Gen:48 Winner "Best ｜Runway Gen:48｜85秒｜2023-10-22｜5万播放｜AI制作短片｜AI生成影像｜学：故事与情感、幽默与创意、AI制作手法｜Runway Gen:48 最佳角色奖，85 秒，4.5 万播放，可学 AI 短片的角色塑造与幽默。｜https://www.youtube.com/watch?v=7K65pYWa220
@@ -117,6 +121,7 @@
 - `mcpads-27263005786731576`｜Creatify：Claude Opus 4.8 + Seedance 2.0, live inside Creatif｜Creatify｜16秒｜2026-07-01｜无热度数据｜口播广告｜混合｜学：AI制作手法、画面与运镜｜已投135天；数字人车内自拍推荐唇釉，下半屏节点画布展示背后工作流，自称「我不是真人」，长投放有说服力｜https://www.facebook.com/ads/library/?id=27263005786731576
 - `mcpads-1474383231223795`｜Runway：A Runway chegou ao Claude Opus 5.5.｜Runway｜29秒｜2026-10-21｜投放前 5%｜信息流广告｜界面录屏与动效｜学：文案与结构、AI制作手法｜Runway 在投广告第 37，辣酱图配冷面喜剧提示词，结构同系列；信息流参考。｜https://www.facebook.com/ads/library/?id=1474383231223795
 - `mcpads-2036840844385119`｜Runway：Runway अब GPT-6 Astra में है। प्रोडक्ट फ़ोटो दो, ऐड ब｜Runway｜29秒｜2026-09-21｜投放前 5%｜信息流广告｜界面录屏与动效｜学：文案与结构、AI制作手法｜Runway 在投广告排第 48，竖屏标题卡、录屏、字幕收尾，结构清晰；信息流广告参考。｜https://www.facebook.com/ads/library/?id=2036840844385119
+- `koubo-ads-cc0011c631`｜Arcads AI - ⚡ Create high-performing video ads with AI actor｜Arcads｜48秒｜2025-12-19｜170万播放｜口播广告｜真人口播｜学：AI制作手法｜Arcads 48 秒竖屏 AI 演员样片，播放超 160 万但赞仅 5，可参考 AI UGC 成片样子，数据存疑。｜https://www.youtube.com/watch?v=qF9EwNCH6Lo
 - `search-ai-ads-iCR1OmL-8Ys`｜Planet Mountain Dew - AI Made TV Ad｜Dankchungus｜53秒｜2023-05-16｜151万播放｜信息流广告｜AI生成影像｜学：AI制作手法、幽默与创意｜创作者自制 Mountain Dew AI 概念广告，151 万播放 6 万赞，点赞率高；但无人核过，只作玩法参考。｜https://www.youtube.com/watch?v=iCR1OmL-8Ys
 - `search-ai-ads-Zrg4t3_PdLM`｜Pizza Nuggets Ad 1993 (Found Footage) - AI Made｜AI Lost Media｜114秒｜2023-04-28｜150万播放｜信息流广告｜AI生成影像｜学：幽默与创意、AI制作手法｜AI做的1993年披萨块找回素材广告，150万播放3.4万赞（赞率2.2%），评语为机器所写，可学怪诞复古感。｜https://www.youtube.com/watch?v=Zrg4t3_PdLM
 - `mcpads-2310878459763756`｜OpenArt：Comment “MCP” to try it out.｜OpenArt｜37秒｜2026-11-05｜投放靠后｜口播广告｜真人口播｜学：开头钩子、AI制作手法｜805条里排第205；数字人口播并在片中自揭「视频不是真的」，数字人视频墙拼图，可学真人感口播写法｜https://www.facebook.com/ads/library/?id=2310878459763756
@@ -124,12 +129,15 @@
 - `search-ai-ads-MI7Tq6sRxE4`｜2024 Chevy Goliath - AI TV ad｜Turbodong2000｜71秒｜2023-09-26｜135万播放｜AI制作短片｜AI生成影像｜学：幽默与创意、AI制作手法｜自称AI制作的雪佛兰概念广告，135万播放4.3万赞(赞率3%)；可看AI概念广告的创意，没人核过｜https://www.youtube.com/watch?v=MI7Tq6sRxE4
 - `opus55lab-2103443265509011593`｜Gemini TTS 日语配音产品介绍片｜KEITO💻AIディレクター｜101秒｜2026-09-25｜124万播放｜产品发布片｜图形动画｜学：声音与配乐、AI制作手法｜Gemini TTS配音加代码动画的日语介绍片，101秒、124万播放，可学配音驱动的贴纸风｜https://x.com/keitowebai/status/2103443265509011593
 - `mcpads-3003620133338897`｜InVideo：You can create realistic AI influencer videos direct｜InVideo｜40秒｜2026-11-04｜投放靠后｜口播广告｜混合｜学：AI制作手法、文案与结构｜34条里排第18；AI网红横版嵌竖屏开场，复制提示词装进ChatGPT再出UGC成片，编辑器演示去停顿加字幕｜https://www.facebook.com/ads/library/?id=3003620133338897
+- `koubo-ads-5fdf97f96f`｜NEW: Create AI Avatars That Talk, Walk & Act!｜Synthesia｜138秒｜2025-11-13｜91万播放｜口播广告｜混合｜学：AI制作手法、界面动效｜Synthesia 官方发布片，展示数字人能说能走能表演，口播加界面演示，播放近 91 万，偏功能展示。｜https://www.youtube.com/watch?v=c0U0zENVVgs
 - `opus55lab-2107180724399075488`｜Pokermon 网页游戏预告片｜Anshu｜47秒｜2026-10-05｜78万播放｜产品发布片｜图形动画｜学：AI制作手法、幽默与创意｜Fable一小时做出宝可梦×Balatro卡牌游戏及预告片，78万播放5495赞，公开提示词，学游戏预告。｜https://x.com/anshuc/status/2107180724399075488
 - `opus55lab-2119919644836347926`｜Claude 用 LilyPond 写贝多芬式奏鸣曲并出片｜imjustnewatai｜171秒｜2026-11-09｜75万播放｜MV与创意短片｜图形动画｜学：AI制作手法、声音与配乐｜纯代码出的五线谱加钢琴卷帘可视化，每个音符来自源文件，75万播放，学音乐可视化的做法。｜https://x.com/imjustnewatai/status/2119919644836347926
 - `opus55lab-2109351162038100347`｜瓦罗兰特击杀集锦配巨型立体字｜dealer｜46秒｜2026-10-11｜64万播放｜动效片｜混合｜学：节奏与剪辑、声音与配乐、AI制作手法｜Claude Code自动剪卡点集锦，每段叠半透明立体字，64万播放，可学卡点加立体字｜https://x.com/relaeddealer/status/2109351162038100347
 - `search-ai-ads-v-4T-ACzKBE`｜Ford Mundo Car Commercial - AI TV Ad｜Turbodong2000｜88秒｜2023-07-30｜50万播放｜电视广告｜AI生成影像｜学：AI制作手法｜自称AI制作的概念汽车广告，49.7万播放点赞率2.7%偏高；可看AI做广告，但没人核过。｜https://www.youtube.com/watch?v=v-4T-ACzKBE
 - `search-ai-ads-cO_-H9_MdAA`｜McDonald's AI Commercial: A Taste of Tomorrow｜MetaPuppet｜34秒｜2024-07-11｜37万播放｜信息流广告｜AI生成影像｜学：AI制作手法、幽默与创意｜创作者自制的AI麦当劳概念广告，36.9万播放赞率0.45%，评语为机器所写没人核过，可补AI概念广告类别。｜https://www.youtube.com/watch?v=cO_-H9_MdAA
 - `opus55lab-2122000027543617844`｜Portal 2 素材 Blender 渲染同人短片｜vogel｜39秒｜2026-11-15｜35万播放｜AI制作短片｜三维渲染｜学：AI制作手法｜Fable用Portal 2素材在Blender渲染的39秒同人短片，34.9万播放赞率0.42%，作者称只完成一半。｜https://x.com/ryanvogel/status/2122000027543617844
+- `launchlab-2115973917529838081`｜Sonilo：Back for another scare.｜Sonilo｜102秒｜2026-10-30｜18万播放｜AI制作短片｜混合｜学：故事与情感、AI制作手法｜Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。｜https://x.com/Sonilo_music/status/2115973917529838081
+- `koubo-ads-e97a40fe1d`｜DYOA (Design Your Own Avatar): First. Ever. 100%. AI. Avatar｜Creatify｜103秒｜2024-09-27｜17万播放｜口播广告｜真人口播｜学：AI制作手法｜Creatify 官方片，宣布首个纯 AI 从零生成的数字人，用成品说明能力，播放 16 万、赞 135，偏能力展示。｜https://www.youtube.com/watch?v=2-0qhsy2nRk
 - `ai-brand-ads-a7950d3ac4`｜Adidas "Beyond The Blue" AI Commercial (Midjourney + @Runway｜阿迪达斯 adidas｜31秒｜2024-01-10｜7万播放｜电视广告｜AI生成影像｜学：AI制作手法、声音与配乐｜BOMAN用Midjourney加Runway做的阿迪达斯31秒概念广告，展示出图再动起来的常用流程，强音效。｜https://www.youtube.com/watch?v=LnCpGsZgTkI
 - `opus55lab-2103132260589338762`｜用 App 改版素材做竖屏小猪情书短片｜jack friks｜20秒｜2026-09-24｜5万播放｜信息流广告｜图形动画｜学：AI制作手法、故事与情感｜Opus用现成小猪素材一次做出带音效的竖屏情书剧情片，结尾引出App，学用素材做信息流短剧。｜https://x.com/jackfriks/status/2103132260589338762
 - `ai-brand-ads-b198731a18`｜华为问界M6广告片，实拍+AIGC还能这么玩？｜华为问界 M6｜93秒｜2026-07-03｜3万播放｜电视广告｜混合｜学：AI制作手法、画面与运镜｜华为问界 M6 广告，实拍打底加 AIGC 补足难拍场景，2.9 万播放，可作汽车广告的 AI 混合制作参考。｜https://www.bilibili.com/video/BV12PTs6wEah

@@ -1273,7 +1273,14 @@
 "id": "launchlab-2123127584342921652",
 "title": "Pika：Today, we’re excited to share Enact, a research preview of scenes that respond to you.",
 "brand": "Pika",
-"tier": "备选",
+"tier": "精选",
+"note": "Pika 150秒发布片，46万播放，真人出镜讲解 Enact 研究预览；适合学长片讲新概念的叙述与结构。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -1311,6 +1318,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 460842.0,
 "media": {
 "poster": "thumbs/launchlab-2123127584342921652.jpg"
@@ -2730,6 +2738,12 @@
 "title": "Higgsfield AI 🧩：Kling Image 4.0 is LIVE on Higgsfield.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "24秒模型上线公告，3.3万播放，无看点可学",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -2767,6 +2781,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 33527.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2122880999499714560/img/AejBCdSddm1L0OkV.jpg"
@@ -3952,6 +3967,12 @@
 "title": "Higgsfield AI 🧩：GPT-6.2 Astra is LIVE on Higgsfield.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "75秒模型上线公告，只有机器标签，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -3990,6 +4011,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 225542.0,
 "media": {
 "poster": "thumbs/launchlab-2122751206187802945.jpg"
@@ -7107,7 +7129,14 @@
 "id": "launchlab-2121319866712076769",
 "title": "NVIDIA：Meet GR00T 2, our most advanced, open System One model for robotics research.",
 "brand": "NVIDIA",
-"tier": "备选",
+"tier": "精选",
+"note": "NVIDIA 35秒机器人模型发布，76万播放、3244赞；可参考硬核技术用短片幅讲清能力。",
+"product": "硬件与机器人",
+"learn": [
+"开头钩子",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -7146,6 +7175,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 765480.0,
 "media": {
 "poster": "thumbs/launchlab-2121319866712076769.jpg"
@@ -7766,6 +7796,13 @@
 "title": "Cognition (Devin)：Introducing: Devin Apps",
 "brand": "Cognition (Devin)",
 "tier": "备选",
+"note": "Devin Apps 118秒发布，24万播放；真人出镜加产品演示，可学编程类产品的演示结构。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -7804,6 +7841,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 243308.0,
 "media": {
 "poster": "thumbs/launchlab-2121255137914077300.jpg"
@@ -8476,6 +8514,12 @@
 "title": "Higgsfield AI 🧩：Seedance 2.5 Flash is LIVE on Higgsfield.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "19秒模型上线公告，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -8514,6 +8558,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 52263.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2120851904158646272/img/kCkEVgfGNlGHBt7o.jpg"
@@ -10244,7 +10289,14 @@
 "id": "launchlab-2120571551313506317",
 "title": "Higgsfield AI 🧩：Up to 60% OFF SALE is LIVE.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "31秒促销广告，207万播放但仅691赞，有1人标节奏好；只学促销信息的短节奏表达。",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"结尾引导"
+],
+"form": "真人口播",
 "kind": "信息流广告",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -10286,6 +10338,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 2074669.0,
 "media": {
 "poster": "thumbs/launchlab-2120571551313506317.jpg"
@@ -13621,6 +13674,13 @@
 "title": "Google：Today, we're expanding our eighth-generation TPU portfolio with two new systems built spec",
 "brand": "Google",
 "tier": "备选",
+"note": "Google TPU 114秒发布片，32万播放、1757赞；可参考硬件新品用真人加画面讲清卖点。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -13659,6 +13719,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 325274.0,
 "media": {
 "poster": "thumbs/launchlab-2119788086490001906.jpg"
@@ -13760,7 +13821,14 @@
 "id": "launchlab-2119746849917878279",
 "title": "CapCut：Introducing Seedream 5.5.",
 "brand": "CapCut",
-"tier": "备选",
+"tier": "精选",
+"note": "CapCut 仅10秒却有71.6万播放、9643赞，点赞率1.3%，极短片幅下的钩子和节奏值得拆。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -13799,6 +13867,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 4,
 "hot_score": 716026.0,
 "media": {
 "poster": "thumbs/launchlab-2119746849917878279.jpg"
@@ -17223,6 +17292,13 @@
 "title": "OpenAI Developers：Today, we’re bringing GPT-Image-2.6 to Codex and the API.",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "OpenAI 87秒发布，39万播放、3777赞；可学模型能力上线时的展示结构和示例选取。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"AI制作手法"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -17261,6 +17337,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 393342.0,
 "media": {
 "poster": "thumbs/launchlab-2118124753340756055.jpg"
@@ -18226,7 +18303,14 @@
 "id": "launchlab-2118010388621000770",
 "title": "shawn：Agents can now control phones.",
 "brand": "shawn",
-"tier": "备选",
+"tier": "精选",
+"note": "创始人式发布，61秒，22万播放；一句话钩子「Agents can now control phones」可学。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -18265,6 +18349,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 222987.0,
 "media": {
 "poster": "thumbs/launchlab-2118010388621000770.jpg"
@@ -22361,7 +22446,14 @@
 "id": "launchlab-2115973917529838081",
 "title": "Sonilo：Back for another scare.",
 "brand": "Sonilo",
-"tier": "备选",
+"tier": "精选",
+"note": "Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。",
+"product": "语音与音乐AI",
+"learn": [
+"故事与情感",
+"AI制作手法"
+],
+"form": "混合",
 "kind": "AI制作短片",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -22399,6 +22491,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 177829.0,
 "media": {
 "poster": "thumbs/launchlab-2115973917529838081.jpg"
@@ -22834,6 +22927,13 @@
 "title": "HyperFrames：the AI slop launch video killer is here",
 "brand": "HyperFrames",
 "tier": "备选",
+"note": "HyperFrames 自称取代烂发布片，4.5万播放、603赞；标题钩子强，可看它如何自证。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"幽默与创意"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -22872,6 +22972,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 44580.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2115862395134590976/img/mH3JuC0B037b-2j_.jpg"
@@ -23791,7 +23892,15 @@
 "id": "launchlab-2115593097044426997",
 "title": "Farza 🇵🇰🇺🇸：Today, we're shipping real-time graphics.",
 "brand": "Farza 🇵🇰🇺🇸",
-"tier": "备选",
+"tier": "精选",
+"note": "Farza 147秒发布，127万播放、1.17万赞；创始人式真人讲解加实时图形展示，数据远超同类。",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"文案与结构",
+"结尾引导"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -23829,6 +23938,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 4,
 "hot_score": 1268045.0,
 "media": {
 "poster": "thumbs/launchlab-2115593097044426997.jpg"
@@ -26112,7 +26222,14 @@
 "id": "launchlab-2115094574339355056",
 "title": "Arushi Gandhi：Very excited to launch Avatar Arena!",
 "brand": "Arushi Gandhi",
-"tier": "备选",
+"tier": "精选",
+"note": "Avatar Arena 34秒发布，16万播放；真人讲解数字人产品，对本团队做数字人片有相关性。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -26151,6 +26268,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 161497.0,
 "media": {
 "poster": "thumbs/launchlab-2115094574339355056.jpg"
@@ -27101,6 +27219,13 @@
 "title": "Cognition (Devin)：We are entering a new dark age of cybersecurity.",
 "brand": "Cognition (Devin)",
 "tier": "备选",
+"note": "Devin Security 130秒，开头用「新黑暗时代」做强钩子，19.9万播放；可学安全类叙事。",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -27139,6 +27264,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 198933.0,
 "media": {
 "poster": "thumbs/launchlab-2114741368627335379.jpg"
@@ -27569,7 +27695,15 @@
 "id": "launchlab-2114081836544708655",
 "title": "Farza 🇵🇰🇺🇸：I have an announcement.",
 "brand": "Farza 🇵🇰🇺🇸",
-"tier": "备选",
+"tier": "精选",
+"note": "Farza 55秒创始人公告，点赞率约1.7%，口吻轻松有梗（比尔盖茨），适合学创始人口播式发布。",
+"product": "手机电脑等消费电子",
+"learn": [
+"开头钩子",
+"文案与结构",
+"故事与情感"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -27608,6 +27742,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 4,
 "hot_score": 85353.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2114081301619937280/img/CUIcftPfHpu6KBp8.jpg"
@@ -29351,6 +29486,13 @@
 "title": "Ideogram：Today, we’re introducing Ideogram's first vector model.",
 "brand": "Ideogram",
 "tier": "备选",
+"note": "Ideogram 96秒矢量模型发布，60万播放、1832赞；可参考生成类产品用成品图展示能力。",
+"product": "视频与图像生成工具",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -29389,6 +29531,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 607936.0,
 "media": {
 "poster": "thumbs/launchlab-2113300317584720259.jpg"
@@ -29445,7 +29588,14 @@
 "id": "launchlab-2113291928292790725",
 "title": "Jerry Liu：Today we’re releasing OCRia-1, a frontier VLM for document parsing that sets a new SOTA in",
 "brand": "Jerry Liu",
-"tier": "备选",
+"tier": "精选",
+"note": "OCRia-1 53秒发布，11万播放；创始人讲解加指标对比，可学技术模型卖点讲法。",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -29484,6 +29634,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 111581.0,
 "media": {
 "poster": "thumbs/launchlab-2113291928292790725.jpg"
@@ -30160,7 +30311,13 @@
 "title": "ComfyUI：Flux 3 Max is now available in ComfyUI",
 "brand": "ComfyUI",
 "tier": "备选",
-"kind": "产品发布片",
+"note": "24秒集成上线公告，3万播放，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
+"kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -30198,6 +30355,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 30118.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2112981797785276416/img/-Pko29Bm-RJIUeWO.jpg"
@@ -32017,7 +32175,14 @@
 "id": "launchlab-2112589666956570891",
 "title": "Adish Jain ☕️：today, we're launching the General Video Agent.",
 "brand": "Adish Jain ☕️",
-"tier": "备选",
+"tier": "精选",
+"note": "GVA 125秒，片子由自家视频Agent剪出，1人标整体好、点赞率1.8%；「自己做自己」可复用。",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -32063,6 +32228,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 5241.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2112526143618478080/img/4wyhCAYn76FdUrCK.jpg"
@@ -32072,7 +32238,14 @@
 "id": "launchlab-2112581900779012503",
 "title": "Anusha Ramesh：I launched the first image and video generation models at Google, and kept asking why all ",
 "brand": "Anusha Ramesh",
-"tier": "备选",
+"tier": "精选",
+"note": "前Google生成模型负责人出镜，84秒，16.9万播放；真人口播加高密度剪辑，开头问题钩子可学。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -32115,6 +32288,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 169421.0,
 "media": {
 "poster": "thumbs/launchlab-2112581900779012503.jpg"
@@ -34294,8 +34468,15 @@
 "id": "launchlab-2112162857567625568",
 "title": "Frederick James：Today we're launching Reception.",
 "brand": "Frederick James",
-"tier": "备选",
-"kind": "产品发布片",
+"tier": "精选",
+"note": "Reception 144秒创始人出镜，快节奏混剪，3.8万播放、445赞（1.2%）；创始人口播广告的好参考。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -34334,9 +34515,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 4,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 38241.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2112160692144898048/img/EuZVbJeqRXpy5HUo.jpg"
@@ -34499,7 +34683,14 @@
 "id": "launchlab-2112317553762840595",
 "title": "Gemini Notebook：Now you can co-create Slide Decks & Video Overviews to make sure you're getting *exactly* ",
 "brand": "Gemini Notebook",
-"tier": "备选",
+"tier": "精选",
+"note": "Gemini Notebook 68秒，界面录屏加真人讲解，8.5万播放、971赞（1.1%）；功能讲解结构清楚。",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -34542,6 +34733,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 85448.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2112317374183714816/img/Vvo1vev0Jv3Y-AUt.jpg"
@@ -35658,6 +35850,12 @@
 "title": "PlanetScale：huge_pages is a huge deal for huge workloads.",
 "brand": "PlanetScale",
 "tier": "备选",
+"note": "PlanetScale 74秒，1人标动效好，但仅2592播放；可单独学数据库类产品的动效。",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -35702,6 +35900,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 2592.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2111133311028674560/img/MOjBkSoTFUUF9VUv.jpg"
@@ -35813,6 +36012,13 @@
 "title": "Nous Research：Hermes Agent is a launch partner for @nvidia's RTX Spark across the new generation of lapt",
 "brand": "Nous Research",
 "tier": "备选",
+"note": "Hermes Agent 141秒，6.5万播放，广告级动效；可参考合作发布片的质感。",
+"product": "Agent与办公效率",
+"learn": [
+"界面动效",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -35855,6 +36061,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 64779.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2111130156672638976/img/7REpk3laES-Fuxh0.jpg"
@@ -37428,7 +37635,14 @@
 "id": "launchlab-2110778204873253046",
 "title": "Luke Wagner：Today we’re launching @neomatterai (YC F26), the operating system for in-house legal teams",
 "brand": "Luke Wagner",
-"tier": "备选",
+"tier": "精选",
+"note": "Neomatter 80秒，1人标整体好，高密度剪辑，法务垂类产品；垂直B2B发布片的节奏参考。",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -37474,6 +37688,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 9940.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2110777753910083584/img/ZBcEw1FeGB3dqEo9.jpg"
@@ -38040,7 +38255,14 @@
 "id": "launchlab-2110748819847630872",
 "title": "Ridd 🤿：introducing @inflight",
 "brand": "Ridd 🤿",
-"tier": "备选",
+"tier": "精选",
+"note": "inflight 82秒，66万播放、1人标动效好；快节奏混剪加界面动效，适合学原型反馈类产品展示。",
+"product": "Agent与办公效率",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -38086,6 +38308,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 661163.0,
 "media": {
 "poster": "thumbs/launchlab-2110748819847630872.jpg"
@@ -38149,9 +38372,16 @@
 "id": "launchlab-2110745378085638209",
 "title": "Snyk：Agents write code faster than security teams can triage it.",
 "brand": "Snyk",
-"tier": "备选",
-"kind": "产品发布片",
-"kind_conf": "高",
+"tier": "精选",
+"note": "Snyk 创始人出镜、快节奏混剪，1人标配乐好；但仅567播放，数据偏弱，可学配乐。",
+"product": "开发者工具与编程",
+"learn": [
+"声音与配乐",
+"节奏与剪辑"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
 "heat": "一万以下",
@@ -38192,9 +38422,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 567.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2110745310116937728/img/RUQwnXQgWNcNKF04.jpg"
@@ -38458,6 +38691,12 @@
 "title": "BAND：Keep your coding agents.",
 "brand": "BAND",
 "tier": "备选",
+"note": "BAND 71秒，1人标动效好，但仅176播放；只作动效参考。",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -38503,6 +38742,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 176.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2110719968673255424/img/JK8RYiMGpy9lF9IL.jpg"
@@ -38563,7 +38803,14 @@
 "id": "launchlab-2110709595887055015",
 "title": "bee：Introducing Bee Frontier and Bee Eclipse, two personal AI devices designed to remember the",
 "brand": "bee",
-"tier": "备选",
+"tier": "精选",
+"note": "Bee 两款AI硬件30秒发布，13.7万播放、1人标整体好；纯配乐加广告级动效，短片幅讲新品。",
+"product": "手机电脑等消费电子",
+"learn": [
+"画面与运镜",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -38609,6 +38856,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 136927.0,
 "media": {
 "poster": "thumbs/launchlab-2110709595887055015.jpg"
@@ -39181,6 +39429,13 @@
 "title": "Caleb Chan：What if you knew something was going to happen before it did?",
 "brand": "Caleb Chan",
 "tier": "备选",
+"note": "Lance 76秒，1人标整体好，开头「提前知道会发生什么」钩子；但点赞仅19，数据偏弱。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -39226,6 +39481,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 69575.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2110463194494021632/img/vIJXIyHEudrcbJKm.jpg"
@@ -39236,6 +39492,13 @@
 "title": "AI at Meta：We’re exploring how AI can accelerate health science research.",
 "brand": "AI at Meta",
 "tier": "备选",
+"note": "Meta 143秒健康科学研究介绍，20.7万播放；偏研究科普叙事，可学严肃主题的讲法。",
+"product": "大模型与AI助手",
+"learn": [
+"故事与情感",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -39278,6 +39541,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 207289.0,
 "media": {
 "poster": "thumbs/launchlab-2110441716507693450.jpg"
@@ -39589,7 +39853,15 @@
 "id": "launchlab-2110415339863617684",
 "title": "Composio：We’re giving away $1 million to agents.",
 "brand": "Composio",
-"tier": "备选",
+"tier": "精选",
+"note": "Composio 89秒，17.7万播放、1199赞，1人标整体好；「送100万美元给Agent」钩子可学。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"界面动效",
+"结尾引导"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -39635,6 +39907,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 177474.0,
 "media": {
 "poster": "thumbs/launchlab-2110415339863617684.jpg"
@@ -39697,7 +39970,14 @@
 "id": "launchlab-2110408928622452931",
 "title": "Mirage：Opus 5.5 and GPT-6 Astra can now color grade your videos at the level of a professional.",
 "brand": "Mirage",
-"tier": "备选",
+"tier": "精选",
+"note": "Mirage 27秒，17.4万播放，1人标整体好；纯配乐加录屏，把调色功能讲得短而直观。",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -39743,6 +40023,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 173858.0,
 "media": {
 "poster": "thumbs/launchlab-2110408928622452931.jpg"
@@ -40633,6 +40914,13 @@
 "title": "Google DeepMind：Gemini 4 Argon is now globally available.",
 "brand": "Google DeepMind",
 "tier": "备选",
+"note": "Gemini 4 Argon 165秒大厂模型发布，6.6万播放、1270赞；偏常规，可学长片结构。",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -40675,6 +40963,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 66409.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2110036236744237056/img/hNReq0FjAJTJUO4w.jpg"
@@ -41778,7 +42067,14 @@
 "id": "launchlab-2110069013384773741",
 "title": "Shreyas Bhardwaj：You can have Alzheimer's for 15 years and not know it.",
 "brand": "Shreyas Bhardwaj",
-"tier": "备选",
+"tier": "精选",
+"note": "阿尔茨海默症片，开头「可能15年没察觉」强钩子，12万播放，1人标整体好；故事型钩子可学。",
+"product": "其他软件与互联网服务",
+"learn": [
+"开头钩子",
+"故事与情感"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -41824,6 +42120,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 120750.0,
 "media": {
 "poster": "thumbs/launchlab-2110069013384773741.jpg"
@@ -42765,7 +43062,14 @@
 "id": "launchlab-2109691148943999167",
 "title": "AI at Meta：We’re excited to introduce the Muse Wonder series with Muse Wonder and Muse Wonder Full, o",
 "brand": "AI at Meta",
-"tier": "备选",
+"tier": "精选",
+"note": "Meta Muse Wonder 153秒，21万播放、2083赞（1%）；广告级动效，模型系列发布的结构参考。",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -42808,6 +43112,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 212821.0,
 "media": {
 "poster": "thumbs/launchlab-2109691148943999167.jpg"
@@ -46590,6 +46895,13 @@
 "title": "OpenAI Developers：Build richer, more interactive plugins for ChatGPT.",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "OpenAI 插件扩展151秒，界面录屏为主，11万播放；可学开发者功能的演示节奏。",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -46632,6 +46944,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 110679.0,
 "media": {
 "poster": "thumbs/launchlab-2107927072165548276.jpg"
@@ -47106,6 +47419,13 @@
 "title": "Higgsfield AI 🧩：Introducing Ad Multiplier in Ads Studio.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "Higgsfield Ad Multiplier 63秒，31万播放、1154赞；可学「一条爆款扩成多条」的讲法。",
+"product": "视频与图像生成工具",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -47148,6 +47468,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 311133.0,
 "media": {
 "poster": "thumbs/launchlab-2107891368542773634.jpg"
@@ -47826,6 +48147,13 @@
 "title": "OpenAI Developers：Let your app choose the right model, tool, or action in near real-time with Decisions API,",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "OpenAI Decisions API 72秒，76万播放、3117赞；录屏加快节奏混剪，API类产品演示参考。",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -47868,6 +48196,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 762720.0,
 "media": {
 "poster": "thumbs/launchlab-2107573382229188645.jpg"
@@ -48032,6 +48361,12 @@
 "title": "OpenArt：📷 Nano Banana 2.1 is now live on OpenArt!",
 "brand": "OpenArt",
 "tier": "备选",
+"note": "OpenArt 32秒，1人标叙事好，纯配乐；但仅3380播放，数据偏弱。",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -48077,6 +48412,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 3380.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2107543818761592832/img/4Xa_kobWk2NzBtwO.jpg"
@@ -48420,6 +48756,13 @@
 "title": "Haakam Aujla：Introducing AgentID by @agentmail, \"Sign in with Google\" for AI Agents",
 "brand": "Haakam Aujla",
 "tier": "备选",
+"note": "AgentID 60秒，37.7万播放、1279赞；「Agent版Google登录」类比易懂，可学类比式文案。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -48463,6 +48806,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 376827.0,
 "media": {
 "poster": "thumbs/launchlab-2107520017122443267.jpg"
@@ -48580,7 +48924,14 @@
 "id": "launchlab-2107509747863925052",
 "title": "Krea：Nano Banana 2.1 is now live in Krea.",
 "brand": "Krea",
-"tier": "备选",
+"tier": "精选",
+"note": "Krea 30秒，1人标整体好，点赞率约1.3%；录屏加高密度剪辑，模型上线片可学短而精的节奏。",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -48626,6 +48977,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 13808.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2107509667706613760/img/Avul3xgV-2NI7iQn.jpg"
@@ -48742,7 +49094,13 @@
 "title": "Microsoft：AI you can trust starts with questions.",
 "brand": "Microsoft",
 "tier": "备选",
-"kind": "功能演示",
+"note": "微软客户故事，AT&T数据科学家出镜，30秒；1人标整体好，但仅6.3万播放，可学用客户讲信任。",
+"product": "大模型与AI助手",
+"learn": [
+"故事与情感"
+],
+"form": "混合",
+"kind": "品牌片",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -48784,9 +49142,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"品牌片"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 62936.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2107489963814350848/img/m-3Tp92sabtbDhVe.jpg"
@@ -49427,6 +49787,13 @@
 "title": "Jan Senderek：Today we're launching Roma.",
 "brand": "Jan Senderek",
 "tier": "备选",
+"note": "Roma 64秒，13.7万播放；「自己做完的待办清单」定位句可学。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -49469,6 +49836,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 136653.0,
 "media": {
 "poster": "thumbs/launchlab-2107476474399985729.jpg"
@@ -50360,7 +50728,15 @@
 "id": "launchlab-2107154889478664342",
 "title": "Higgsfield AI 🧩：Introducing Higgsfield Ads Studio.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "Higgsfield Ads Studio 75秒，48万播放、2299赞；顶级制作标签、1人标整体好，快剪加纯配乐，是标杆。",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"界面动效",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -50407,6 +50783,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 5,
 "hot_score": 481809.0,
 "media": {
 "poster": "thumbs/launchlab-2107154889478664342.jpg"
@@ -51087,7 +51464,14 @@
 "id": "launchlab-2107108790374195375",
 "title": "ElevenLabs：The best ads have a jingle that you're still humming the next day.",
 "brand": "ElevenLabs",
-"tier": "备选",
+"tier": "精选",
+"note": "ElevenLabs 32秒，80万播放，1人标动效好；围绕广告歌曲展开，可学音乐类产品的钩子。",
+"product": "语音与音乐AI",
+"learn": [
+"声音与配乐",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -51133,6 +51517,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 805395.0,
 "media": {
 "poster": "thumbs/launchlab-2107108790374195375.jpg"
@@ -52024,6 +52409,12 @@
 "title": "Higgsfield AI 🧩：Ideogram 4.5 is live on Higgsfield.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "24秒模型上线公告，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -52066,6 +52457,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 34565.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2106005975530450944/img/VOHZhCvyQP5pqNDA.jpg"
@@ -53064,6 +53456,13 @@
 "title": "justin：Introducing Capy Desktop: the best way to orchestrate coding agents across all your device",
 "brand": "justin",
 "tier": "备选",
+"note": "Capy Desktop 102秒，5.3万播放；高密度剪辑展示多设备远程控制。",
+"product": "Agent与办公效率",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -53106,6 +53505,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 52617.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2105689517126737920/img/fYrEDuwb00csZ3yl.jpg"
@@ -53896,7 +54296,14 @@
 "id": "launchlab-2105412853914284117",
 "title": "Higgsfield AI 🧩：Introducing Higgsfield Genjutsu Restyle.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "Higgsfield Genjutsu 30秒，1人标叙事好，点赞率约1.6%；快剪加纯配乐，风格化转换适合学。",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -53943,6 +54350,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 42145.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2105412179881332737/img/PU-Tn2Thnzv_t1Pn.jpg"
@@ -55090,6 +55498,13 @@
 "title": "Invideo：\"/camera moves\" is now live on invideo Agent Two.",
 "brand": "Invideo",
 "tier": "备选",
+"note": "invideo 55秒，1人标叙事好；但仅2421播放，数据偏弱。",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -55135,6 +55550,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 2421.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2105306768658300929/img/Xe8h9OkDQbNRZeW1.jpg"
@@ -57818,6 +58234,12 @@
 "title": "Kris Kashtanova：We just launched Photoshop (beta) Relight 🎉",
 "brand": "Kris Kashtanova",
 "tier": "备选",
+"note": "15秒单功能公告，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -57859,6 +58281,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 31944.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2104579458925563904/img/N05D4BoBIhAZjYGC.jpg"
@@ -59537,7 +59960,14 @@
 "id": "launchlab-2103181273472852384",
 "title": "Krea：introducing custom apps in Krea Agent.",
 "brand": "Krea",
-"tier": "备选",
+"tier": "精选",
+"note": "Krea Agent 30秒，1人标节奏好，点赞率约1%；高密度剪辑展示自定义应用。",
+"product": "Agent与办公效率",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -59583,6 +60013,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 17631.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2103180993133965312/img/SaabGUVzaqQGvoeT.jpg"
@@ -61152,7 +61583,14 @@
 "id": "launchlab-2102860424156758104",
 "title": "Microsoft Surface：Today we’re introducing the next Surface Pro 12-inch and Surface Laptop 13-inch with Snapd",
 "brand": "Microsoft Surface",
-"tier": "备选",
+"tier": "精选",
+"note": "Surface 新品60秒，1人标整体好，广告级动效加纯配乐；硬件新品发布质感参考。",
+"product": "手机电脑等消费电子",
+"learn": [
+"画面与运镜",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -61198,6 +61636,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 28890.0,
 "media": {
 "poster": "https://pbs.twimg.com/media/HS7caT_XYAAOWlB.png"
@@ -62055,7 +62494,14 @@
 "id": "launchlab-2102781516107370894",
 "title": "Google AI Studio：introducing Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS, our most expressive audio ",
 "brand": "Google AI Studio",
-"tier": "备选",
+"tier": "精选",
+"note": "Gemini TTS 60秒，80万播放、3259赞；高密度剪辑展示语音，可学声音类产品的展示。",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -62098,6 +62544,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 806076.0,
 "media": {
 "poster": "thumbs/launchlab-2102781516107370894.jpg"
@@ -62359,7 +62806,14 @@
 "id": "launchlab-2102767444334977323",
 "title": "Invideo：The era of manually building sound beds is ending.",
 "brand": "Invideo",
-"tier": "备选",
+"tier": "精选",
+"note": "invideo 声音设计 49秒，录屏加快节奏混剪，11万播放；可学音效类功能怎么演示。",
+"product": "语音与音乐AI",
+"learn": [
+"声音与配乐",
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -62401,6 +62855,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 110302.0,
 "media": {
 "poster": "thumbs/launchlab-2102767444334977323.jpg"
@@ -66077,7 +66532,14 @@
 "id": "launchlab-2099553899804053992",
 "title": "Reward AI：Introducing OM-1, our first robot foundation model,  zero-shot generalizing to any robot: ",
 "brand": "Reward AI",
-"tier": "备选",
+"tier": "精选",
+"note": "Reward AI 139秒机器人模型，62万播放、2098赞；高密度剪辑展示多种机器人。",
+"product": "硬件与机器人",
+"learn": [
+"节奏与剪辑",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -66120,6 +66582,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 624035.0,
 "media": {
 "poster": "thumbs/launchlab-2099553899804053992.jpg"
@@ -66464,9 +66927,16 @@
 "id": "launchlab-2099513297779179911",
 "title": "Riverside：we ship a lot.",
 "brand": "Riverside",
-"tier": "备选",
-"kind": "产品发布片",
-"kind_conf": "高",
+"tier": "精选",
+"note": "Riverside 创始人出镜，31秒，1人标节奏好；但仅15赞，数据偏弱，可学更新汇总片的节奏。",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
 "heat": "一万以上",
@@ -66507,9 +66977,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 18518.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2099501435423780866/img/bnEgUdT3jGPzQVI0.jpg"
@@ -73044,7 +73517,14 @@
 "id": "launchlab-2090777400153985093",
 "title": "arcads AI：We just turned Slack into a marketing department",
 "brand": "arcads AI",
-"tier": "备选",
+"tier": "精选",
+"note": "arcads 61秒，13.5万播放，1人标整体好；「把Slack变营销部门」拟人化钩子清晰。",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -73090,6 +73570,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 134750.0,
 "media": {
 "poster": "thumbs/launchlab-2090777400153985093.jpg"
@@ -74456,6 +74937,12 @@
 "title": "NiceGen.ai：Seedance 2.5 is now LIVE on NiceGen AI.",
 "brand": "NiceGen.ai",
 "tier": "备选",
+"note": "NiceGen 96秒，1人标故事感好；但仅8524播放、6赞，数据偏弱。",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -74501,6 +74988,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 8524.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2090301341537296384/img/J--i6Jg-_tp1ZOWR.jpg"
@@ -76642,7 +77130,14 @@
 "id": "launchlab-2089748658157670454",
 "title": "Safi：107,000+ GitHub stars.",
 "brand": "Safi",
-"tier": "备选",
+"tier": "精选",
+"note": "Safi 80秒，9.5万播放，1人标整体好；用「10.7万星」数据开场，大型复杂快剪可学。",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -76689,6 +77184,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 95277.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2089746376548618240/img/7hslrOi5v5LOLYP6.jpg"
@@ -76952,7 +77448,14 @@
 "id": "launchlab-2089740614514733145",
 "title": "Egoist Machines：today we're launching AI Passport (@ycombinator S26) - web 4.0 is private, hyper-personali",
 "brand": "Egoist Machines",
-"tier": "备选",
+"tier": "精选",
+"note": "AI Passport 82秒，16万播放；创始人式快节奏混剪，YC新项目发布范例。",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -76996,6 +77499,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 161881.0,
 "media": {
 "poster": "thumbs/launchlab-2089740614514733145.jpg"
@@ -77428,7 +77932,14 @@
 "id": "launchlab-2089481600308597134",
 "title": "Michael Zhou：we’re launching Codag (@ycombinator S26) - the compression and control layer for agent too",
 "brand": "Michael Zhou",
-"tier": "备选",
+"tier": "精选",
+"note": "Codag 56秒，15万播放，1人标动效好；但点赞仅106，数据偏弱。",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -77474,6 +77985,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 154722.0,
 "media": {
 "poster": "thumbs/launchlab-2089481600308597134.jpg"
@@ -77660,7 +78172,14 @@
 "id": "launchlab-2089436604008181865",
 "title": "Tymek：Today, we're introducing @lato_ai, backed by @ycombinator.",
 "brand": "Tymek",
-"tier": "备选",
+"tier": "精选",
+"note": "Lato 51秒，1人标特效好，点赞率约0.4%；快节奏混剪，金融投资类产品发布参考。",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑",
+"画面与运镜"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -77706,6 +78225,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 81686.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2089427433527373824/img/RUlHjsW4LDl-utrS.jpg"
@@ -78783,6 +79303,13 @@
 "title": "LlamaIndex：Most document extraction APIs can't tell you where a value came from.",
 "brand": "LlamaIndex",
 "tier": "备选",
+"note": "LlamaIndex 52秒，1人标整体好；但仅1320播放，可学技术指标的呈现。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -78828,6 +79355,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 1320.0,
 "media": {
 "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2089381541881298945/pu/img/_HDctOyIzzymyqHH.jpg"
@@ -79498,8 +80026,15 @@
 "id": "launchlab-2088807960457699509",
 "title": "together.ai：Yutori's browser-use agents run in tight loops: screenshot, action, repeat, dozens of time",
 "brand": "together.ai",
-"tier": "备选",
-"kind": "功能演示",
+"tier": "精选",
+"note": "together.ai 创始人出镜，139秒，1人标值得复刻；但仅1820播放，可学案例型讲法。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"故事与情感"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -79540,9 +80075,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 1820.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2088797736338616320/img/0SrQMx9vovqRN7pa.jpg"
@@ -80314,7 +80852,14 @@
 "id": "launchlab-2088369680776040896",
 "title": "MOCHI.TV：ReelShort made $1B last year on microdramas.",
 "brand": "MOCHI.TV",
-"tier": "备选",
+"tier": "精选",
+"note": "Mochi 40秒，8万播放，1人标节奏好；用「ReelShort赚10亿」做钩子，快剪展示动漫短剧。",
+"product": "其他软件与互联网服务",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -80362,6 +80907,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 80630.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2088352467612585984/img/IzPSMC4Gkm93F2jU.jpg"
@@ -80540,6 +81086,13 @@
 "title": "Google：Yesterday we introduced Gemini 3.7 Flash, our most intelligent workhorse model yet for cod",
 "brand": "Google",
 "tier": "备选",
+"note": "Gemini 3.7 Flash 152秒，28万播放、927赞；大厂模型发布，常规结构。",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -80582,6 +81135,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 281666.0,
 "media": {
 "poster": "thumbs/launchlab-2088318274715136097.jpg"
@@ -81000,6 +81554,12 @@
 "title": "Resend：This October, we'll be joined by @sergical at Resend Forward.",
 "brand": "Resend",
 "tier": "备选",
+"note": "10秒活动预告，无声，仅宣布嘉宾，不是成片",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -81044,6 +81604,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 3767.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2088267137186148352/img/t7S32yAvYHg7QPzL.jpg"
@@ -81210,7 +81771,14 @@
 "id": "launchlab-2088193937580454241",
 "title": "Higgsfield AI 🧩：POV: you typed one sentence and got a full professional 30-sec commercial back.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "Higgsfield 30秒，1人标叙事好，点赞率约2.2%；「一句话得到30秒广告」钩子加录屏。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"故事与情感"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -81256,6 +81824,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 22673.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2088193869989163008/img/QbUpmclvPoIJGitP.jpg"
@@ -81433,6 +82002,13 @@
 "title": "Wan：Build.",
 "brand": "Wan",
 "tier": "备选",
+"note": "Wan 42秒，1人标值得复刻；但仅42赞，Agent技能上线片可看展示方式。",
+"product": "视频与图像生成工具",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -81479,6 +82055,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 35686.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2088092220071247872/img/QUuRgn2eLUHGB06J.jpg"
@@ -84266,6 +84843,13 @@
 "title": "Jonathan Waldorf：Enron's collapse was detectable years before it happened.",
 "brand": "Jonathan Waldorf",
 "tier": "备选",
+"note": "Enron 95秒，1人标整体好，以安然破产为钩子讲AI检测；但仅5148播放，数据偏弱。",
+"product": "其他软件与互联网服务",
+"learn": [
+"开头钩子",
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -84311,6 +84895,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 5148.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2087586391731425280/img/U7byYZQqwfbEEGVi.jpg"
@@ -85765,6 +86350,13 @@
 "title": "LTX.io：Introducing LTX-2.5, the world model the world builds on.",
 "brand": "LTX.io",
 "tier": "备选",
+"note": "创始人出镜加高密度剪辑（Lv9、每分钟23切），19万播放，可学大型模型发布片如何讲清核心升级",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -85806,6 +86398,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 193750.0,
 "media": {
 "poster": "thumbs/launchlab-2087255203489755243.jpg"
@@ -86783,6 +87376,13 @@
 "title": "Jerry Liu：Introducing ExtractBench, the most comprehensive benchmark for information extraction from",
 "brand": "Jerry Liu",
 "tier": "备选",
+"note": "团队标「故事感好」，用真人出镜加混剪讲基准测试发布，可学把技术评测讲成有叙事的短片",
+"product": "开发者工具与编程",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -86828,6 +87428,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 13881.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2087194456252375040/img/n5_g3AZ_m0dJ6sor.jpg"
@@ -87198,6 +87799,13 @@
 "title": "Osseus：Today, we’re launching Osseus (YC S26), the intelligent development platform making robot ",
 "brand": "Osseus",
 "tier": "备选",
+"note": "YC新品发布，真人出镜加高密度剪辑，团队标「整体好」，3.5万播放，可学创业公司发布片的开场与结构",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -87243,6 +87851,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 35683.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2087171123796688896/img/NfBLeH5iuS-WeUdz.jpg"
@@ -87663,7 +88272,14 @@
 "id": "launchlab-2086895728467812810",
 "title": "Michael Wang：Today, we’re launching Prodigy Research (YC S26), the frontier AI trading research lab.",
 "brand": "Michael Wang",
-"tier": "备选",
+"tier": "精选",
+"note": "66秒真人出镜高密度混剪，34.9万播放、1033赞，团队标「整体好」，可学YC式发布片的口播节奏",
+"product": "金融与电商零售",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -87709,6 +88325,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 349739.0,
 "media": {
 "poster": "thumbs/launchlab-2086895728467812810.jpg"
@@ -87762,57 +88379,6 @@
 "hot_score": 1135.0,
 "media": {
 "poster": "https://pbs.twimg.com/media/HPYWfdeW8AAc42Y.jpg"
-}
-},
-{
-"id": "launchlab-2086879971595661446",
-"title": "DOW Rapid Response：.@SECWAR “We just launched an ad campaign at the Department of War called ‘On the Shoulder",
-"brand": "DOW Rapid Response",
-"tier": "备选",
-"kind": "产品发布片",
-"kind_conf": "中",
-"industry": "AI与软件",
-"ai_made": "不确定",
-"heat": "一万以上",
-"why_cn": "（机器标签，没人写过评语）X 上 49,468 次观看，剪辑难度 Lv3「基础节奏 Demo」，新产品首发",
-"url": "https://x.com/DOWResponse/status/2086879971595661446",
-"page_url": "https://launchvideo-clone.vercel.app/#/launch/x-dowresponse-2086879971595661446",
-"sub_industry": "AI agent 平台",
-"duration_s": 37.01,
-"published": "2026-08-10",
-"stats": {
-"views": 49468,
-"likes": 702,
-"comments": 41,
-"shares": 136,
-"saves": 30,
-"collected_at": "2026-11-19"
-},
-"cover": "https://pbs.twimg.com/amplify_video_thumb/2086879302520328193/img/dklzjnZxrVtKNcfO.jpg",
-"tags": [
-"界面录屏",
-"有人声",
-"真人出镜",
-"基础节奏 Demo",
-"新产品首发"
-],
-"why_auto": true,
-"region": "海外",
-"lang": "en",
-"text": ".@SECWAR “We just launched an ad campaign at the Department of War called ‘On the Shoulders of Giants.’\n\nYou are standing on the shoulders of giants,",
-"ext_id": "2086879971595661446",
-"handle": "DOWResponse",
-"editing_level": 3,
-"source": "launchlab",
-"source_name": "AIwatch launch 视频库",
-"platform": "X",
-"uses": [
-"产品发布"
-],
-"internal": true,
-"hot_score": 49468.0,
-"media": {
-"poster": "https://pbs.twimg.com/amplify_video_thumb/2086879302520328193/img/dklzjnZxrVtKNcfO.jpg"
 }
 },
 {
@@ -88867,6 +89433,13 @@
 "title": "Google：We recently introduced Gemini Omni Flash, our first model in the new Omni family.",
 "brand": "Google",
 "tier": "备选",
+"note": "10秒快剪配乐，34万播放1313赞，Lv8广告级质感，可学超短模型发布预热片的剪辑",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -88910,6 +89483,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 343189.0,
 "media": {
 "poster": "thumbs/launchlab-2086814383582118356.jpg"
@@ -90124,6 +90698,13 @@
 "title": "OpenArt：The internet’s favorite presets just got an upgrade.",
 "brand": "OpenArt",
 "tier": "备选",
+"note": "30秒配乐快剪，团队标「整体好」，大型复杂片，可学预设功能类视频的快节奏展示",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -90170,6 +90751,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 2963.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2085819905325273088/img/0n5IE4WHIz54OegD.jpg"
@@ -91502,8 +92084,15 @@
 "id": "launchlab-2085487746186199503",
 "title": "Silen Naihin：Today we’re officially launching @explabsai on YC.",
 "brand": "Silen Naihin",
-"tier": "备选",
-"kind": "功能演示",
+"tier": "精选",
+"note": "创始人对镜头讲痛点，66秒1.4%点赞率，团队标「整体好」，可学口播式发布片的开场与卖点推进",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -91545,9 +92134,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 12083.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2085471092307849216/img/u-Sstu898dIBh7zt.jpg"
@@ -94177,6 +94769,13 @@
 "title": "Eta Atolia：We just launched @TareBioInc (@ycombinator S26)!",
 "brand": "Eta Atolia",
 "tier": "备选",
+"note": "生物技术YC发布，115秒真人出镜混剪，团队标「故事感好」，6.2万播放，可学冷门行业的讲述方式",
+"product": "公益文旅及其他品牌",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -94222,6 +94821,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 62220.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2084717782210650112/img/Lz2kjrW9E8z2ZhFn.jpg"
@@ -94670,6 +95270,12 @@
 "title": "Rhys：Doing Executor's YC launch today!",
 "brand": "Rhys",
 "tier": "备选",
+"note": "长录屏讲解为主、每分钟0.4切，缺少可学的制作点",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -94713,6 +95319,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 56012.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2084671000906735616/img/csz5cn4Vu1oBtA9g.jpg"
@@ -95095,8 +95702,15 @@
 "id": "launchlab-2084373120576815213",
 "title": "Trishala Jain：Today, we’re proud to launch Buildbox with @ycombinator 🌟",
 "brand": "Trishala Jain",
-"tier": "备选",
-"kind": "功能演示",
+"tier": "精选",
+"note": "创始人出镜加高密度剪辑，80秒点赞率1%，团队标「整体好」，可学创业者口播发布的节奏",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -95138,9 +95752,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 17369.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2084372385986461696/img/65VogCfhKuQDG5QV.jpg"
@@ -95205,7 +95822,14 @@
 "title": "Ali Haghani：every month I write up what's new in Circleback",
 "brand": "Ali Haghani",
 "tier": "备选",
-"kind": "产品发布片",
+"note": "月度更新长片，团队标「动效好」，真人出镜加界面动效，可学产品更新汇总的组织方式",
+"product": "Agent与办公效率",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "混合",
+"kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -95250,6 +95874,8 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 14004.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2084336406357585920/img/SuIX-s_ofgyiqy2n.jpg"
@@ -95799,6 +96425,12 @@
 "title": "@levelsio：All this talk about AGI destroying moats and everything made me want to ship again",
 "brand": "@levelsio",
 "tier": "备选",
+"note": "个人独立开发者的项目展示，看不出可学之处",
+"product": "其他软件与互联网服务",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -95841,6 +96473,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 147490.0,
 "media": {
 "poster": "thumbs/launchlab-2083654998404268188.jpg"
@@ -99258,6 +99891,13 @@
 "title": "Michael Pfister：i’ve been having an existential crisis about indie hacking.",
 "brand": "Michael Pfister",
 "tier": "备选",
+"note": "以「独立开发是否已死」的自问开场，团队标「故事感好」，6.8万播放，可学情绪化开头钩子",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感",
+"开头钩子"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -99304,6 +99944,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 68046.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2082566191022059520/img/7l6Fc_fFBep5igEX.jpg"
@@ -99314,6 +99955,13 @@
 "title": "Karan Brar：Every AI company should own its data, its models, and the research lab that keeps making t",
 "brand": "Karan Brar",
 "tier": "备选",
+"note": "55秒混剪，10.6万播放，团队标「整体好」，可学用观点开头的AI公司发布口播",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -99358,6 +100006,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 106284.0,
 "media": {
 "poster": "thumbs/launchlab-2082559782909849692.jpg"
@@ -100078,6 +100727,13 @@
 "title": "Hudson Griffith：Today we're launching Prized Sandboxes",
 "brand": "Hudson Griffith",
 "tier": "备选",
+"note": "60秒界面录屏加真人快剪，团队标「值得复刻」，可学开发者工具的痛点引入与演示节奏",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -100123,6 +100779,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 4202.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2082283235963445248/img/gu1cP5S0tZ-2BitT.jpg"
@@ -100584,8 +101241,15 @@
 "id": "launchlab-2082456416262983920",
 "title": "Fryd Wiatrowski：Robbie took @NotionHQ, @asana and @Dropbox to market.",
 "brand": "Fryd Wiatrowski",
-"tier": "备选",
-"kind": "功能演示",
+"tier": "精选",
+"note": "创始人叙事口播，从老创业者复出讲起，27.9万播放，团队标「整体好」，可学人物故事式开场",
+"product": "Agent与办公效率",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -100626,9 +101290,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 279191.0,
 "media": {
 "poster": "thumbs/launchlab-2082456416262983920.jpg"
@@ -100911,7 +101578,14 @@
 "id": "launchlab-2082201169443905798",
 "title": "OpenAI Developers：We're introducing two new transcription models in the API:",
 "brand": "OpenAI Developers",
-"tier": "备选",
+"tier": "精选",
+"note": "13万播放，点赞率1.1%、每分钟5.5切，转写模型发布，可学API类新品的高密度讲解与结构",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -100954,6 +101628,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 243996.0,
 "media": {
 "poster": "thumbs/launchlab-2082201169443905798.jpg"
@@ -106196,6 +106871,13 @@
 "title": "Darell：Test infrastructure shouldn’t bottleneck great engineering.",
 "brand": "Darell",
 "tier": "备选",
+"note": "团队标「节奏好」，广告级动效加真人出镜，76秒，可学测试基础设施类产品的节奏与动效",
+"product": "Agent与办公效率",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -106241,6 +106923,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 4284.0,
 "media": {
 "poster": "https://pbs.twimg.com/media/HN8KzYWa0AAnb5F.jpg"
@@ -106511,6 +107194,13 @@
 "title": "LangChain：.@Salesforce's Agentforce Vibes team just crossed 100M lines of accepted code.",
 "brand": "LangChain",
 "tier": "备选",
+"note": "客户案例片，创始人出镜讲Salesforce落地，团队标「整体好」，可学用客户数据说话的结构",
+"product": "开发者工具与编程",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -106556,6 +107246,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 8249.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2080364280960925697/img/VHll6M03aVIFkzaa.jpg"
@@ -107906,6 +108597,13 @@
 "title": "Braintrust：Box's early evals were manual, with responses marked in a spreadsheet or a Box Note.",
 "brand": "Braintrust",
 "tier": "备选",
+"note": "客户案例，152秒创始人出镜加广告级动效，团队标「整体好」，可学评测工具的案例叙事",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -107951,6 +108649,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 1831.0,
 "media": {
 "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2079995628810039296/pu/img/qo7b5L3easZYowlF.jpg"
@@ -110529,6 +111228,12 @@
 "title": "Mistral AI：Mistral is announcing an expanded global strategic partnership with @Microsoft to give ent",
 "brand": "Mistral AI",
 "tier": "备选",
+"note": "合作公告类，缺少可学的制作点",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -110572,6 +111277,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 76329.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2079593480674779136/img/hc_Y0II4HDaOoWld.jpg"
@@ -111660,6 +112366,13 @@
 "title": "aikido：The way we build software is changing.",
 "brand": "aikido",
 "tier": "备选",
+"note": "团队标「整体好」，创始人出镜加广告级动效，可学安全类产品的宣布与定位",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -111705,6 +112418,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 625.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2079545335106740224/img/u7lz5rOmZfcB29wk.jpg"
@@ -117527,9 +118241,16 @@
 "id": "launchlab-2075310019185389913",
 "title": "OpenAI：Meet Hiroki (@tomiyasu16).",
 "brand": "OpenAI",
-"tier": "备选",
-"kind": "产品发布片",
-"kind_conf": "高",
+"tier": "精选",
+"note": "客户故事：西兰花农户用模型管理农场，34.7万播放3073赞，团队标「整体好」，可学用真实人物讲产品价值",
+"product": "大模型与AI助手",
+"learn": [
+"故事与情感",
+"画面与运镜"
+],
+"form": "混合",
+"kind": "品牌片",
+"kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
 "heat": "十万以上",
@@ -117570,9 +118291,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"品牌片"
 ],
 "internal": true,
+"keep": 4,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 347152.0,
 "media": {
 "poster": "thumbs/launchlab-2075310019185389913.jpg"
@@ -119132,7 +119855,14 @@
 "id": "launchlab-2075117506793226345",
 "title": "Damien C. Tanner：Today we're launching @usetoyo to help anyone who feels overwhelmed by inboxes, tabs and f",
 "brand": "Damien C. Tanner",
-"tier": "备选",
+"tier": "精选",
+"note": "顶级制作Campaign级，团队标「动效好」，纯配乐快剪，可学情绪化的产品发布片",
+"product": "Agent与办公效率",
+"learn": [
+"画面与运镜",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -119179,6 +119909,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 41680.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2075117409099530240/img/EsjWfX6iwmsdY3iS.jpg"
@@ -120940,6 +121671,13 @@
 "title": "Higgsfield AI 🧩：The $100,000 Higgsfield App Contest is on.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "25秒竞赛宣传，点赞率1%，团队标「动效好」，可学活动奖金类宣传的快节奏界面动效",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -120985,6 +121723,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 53633.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2074877642021777408/img/Z2vVSw9dcRA251IZ.jpg"
@@ -122026,8 +122765,15 @@
 "id": "launchlab-2074631852347040216",
 "title": "Tom Kelly：Today we're launching our global brand campaign.",
 "brand": "Tom Kelly",
-"tier": "备选",
-"kind": "产品发布片",
+"tier": "精选",
+"note": "品牌战役，85.7万播放，仿药品广告「副作用可能包括」的幽默文案，团队标「节奏好」，可学反差式创意",
+"product": "开发者工具与编程",
+"learn": [
+"幽默与创意",
+"开头钩子"
+],
+"form": "混合",
+"kind": "品牌片",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -122069,9 +122815,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"品牌片"
 ],
 "internal": true,
+"keep": 4,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 857673.0,
 "media": {
 "poster": "thumbs/launchlab-2074631852347040216.jpg"
@@ -122232,7 +122980,14 @@
 "id": "launchlab-2074590480348725508",
 "title": "Adam：announcing internet rounds: the fastest and loudest way to raise money on the internet.",
 "brand": "Adam",
-"tier": "备选",
+"tier": "精选",
+"note": "Lv8广告级动效、每分钟23切，17.9万播放，可学高密度界面动效加快节奏的新品宣布",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -122275,6 +123030,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 179760.0,
 "media": {
 "poster": "thumbs/launchlab-2074590480348725508.jpg"
@@ -122336,7 +123092,14 @@
 "id": "launchlab-2074577662840832382",
 "title": "AI at Meta：Introducing Muse Image and Muse Video, the first media generation models developed by Meta",
 "brand": "AI at Meta",
-"tier": "备选",
+"tier": "精选",
+"note": "20秒高密度快剪、每分钟73切，71万播放2379赞，可学大厂模型发布的开场与剪辑节奏",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"开头钩子"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -122381,6 +123144,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 711216.0,
 "media": {
 "poster": "thumbs/launchlab-2074577662840832382.jpg"
@@ -122873,6 +123637,13 @@
 "title": "Willow：Introducing Willow Frontier Mini and Willow Frontier Pro.",
 "brand": "Willow",
 "tier": "备选",
+"note": "103秒界面录屏加真人出镜，36.7万播放，团队标「整体好」，可学模型分档发布的信息组织",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -122917,6 +123688,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 366759.0,
 "media": {
 "poster": "thumbs/launchlab-2074525110774681830.jpg"
@@ -127750,7 +128522,14 @@
 "id": "launchlab-2071776102633410684",
 "title": "Cerebras：Gemma 4 31B is now available in Public Preview on Cerebras.",
 "brand": "Cerebras",
-"tier": "备选",
+"tier": "精选",
+"note": "28万播放1422赞，Lv8广告级动效，可学芯片厂商讲模型上线的包装与节奏",
+"product": "硬件与机器人",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -127793,6 +128572,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 282027.0,
 "media": {
 "poster": "thumbs/launchlab-2071776102633410684.jpg"
@@ -128699,6 +129479,13 @@
 "title": "Framer：🌍 13 cities watched Framer Agents launch live, then started building the moment it dropped",
 "brand": "Framer",
 "tier": "备选",
+"note": "52秒直播发布回顾，团队标「节奏好」，快剪加广告级动效，可学线上发布活动的二次剪辑",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -128746,6 +129533,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 7721.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2070539578524803072/img/N9aMKcepkfD45FUx.jpg"
@@ -130531,7 +131319,14 @@
 "id": "launchlab-2069861135298527616",
 "title": "Retell AI：We launched Conductor.",
 "brand": "Retell AI",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标「节奏好」，用「90秒做5件事」的结构演示新功能，可学清单式演示结构",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -130577,6 +131372,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 3901.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2069861066679656448/img/8NU3dOGaJ8XgJOr8.jpg"
@@ -131772,6 +132568,13 @@
 "title": "OpenAI Developers：Over the past six months, we shipped 30+ models, features, and upgraded tools for the API.",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "半年30多个新功能的回顾，13.9万播放，点赞率0.85%，可学大量更新的高密度总结",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -131814,6 +132617,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 139559.0,
 "media": {
 "poster": "thumbs/launchlab-2069499656305090671.jpg"
@@ -139828,6 +140632,13 @@
 "title": "Parloa：Introducing Parloa’s Agent Skills: a better way for CX leaders to connect AI agents to the",
 "brand": "Parloa",
 "tier": "备选",
+"note": "42万播放，团队标「整体好」，创始人出镜高密度剪辑，可学企业级AI产品的发布叙述",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -139873,6 +140684,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 419970.0,
 "media": {
 "poster": "thumbs/launchlab-2065056532983632136.jpg"
@@ -143362,6 +144174,13 @@
 "title": "Google AI Studio：we had a bunch of new launches at I/O",
 "brand": "Google AI Studio",
 "tier": "备选",
+"note": "I/O发布回顾，多位出镜者讲新品，团队标「整体好」，可学多人口播串联的发布片",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -143407,6 +144226,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 23821.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2062910841414897664/img/DC1uo7BCLQTb0Dd4.jpg"
@@ -143726,6 +144546,12 @@
 "title": "Daniel：The AI bottleneck is power.",
 "brand": "Daniel",
 "tier": "备选",
+"note": "算力股宣传类，非产品成片",
+"product": "金融与电商零售",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -143767,6 +144593,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 48953.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2062605217565171712/img/S3Jo0wfyvtm3A-Oh.jpg"
@@ -146588,6 +147415,13 @@
 "title": "Quang HOANG：Today, we're officially introducing the new Vybe.",
 "brand": "Quang HOANG",
 "tier": "备选",
+"note": "团队标「故事感好」，用「从内部应用到新Vybe」的叙事讲产品升级，可学品牌重定位的讲法",
+"product": "Agent与办公效率",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -146633,6 +147467,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 17728.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2061842282618167296/img/J1fn_oUgMPt2ghAF.jpg"
@@ -152295,7 +153130,14 @@
 "id": "launchlab-2059644771262730624",
 "title": "Ronak Malde：Today, @MichaelElabd, @QuantumArjun, and I are excited to announce Trajectory.",
 "brand": "Ronak Malde",
-"tier": "备选",
+"tier": "精选",
+"note": "15.8万播放，团队标「字幕好」，大型复杂片，可学创始团队联合宣布的字幕与叙事",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"故事与情感"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -152341,6 +153183,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 158684.0,
 "media": {
 "poster": "thumbs/launchlab-2059644771262730624.jpg"
@@ -152403,7 +153246,14 @@
 "id": "launchlab-2059636517283176479",
 "title": "Runway：Introducing Runway MCP.",
 "brand": "Runway",
-"tier": "备选",
+"tier": "精选",
+"note": "45秒配乐广告级动效，点赞率1.4%，团队标「节奏好」，可学MCP类集成功能的快节奏展示",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -152449,6 +153299,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 35045.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2059635543051313155/img/jNbtOMKjLS5KlCE-.jpg"
@@ -153413,8 +154264,15 @@
 "id": "launchlab-2059315497154609301",
 "title": "Rohan Suri：We just launched the most powerful agent harness for GTM",
 "brand": "Rohan Suri",
-"tier": "备选",
-"kind": "产品发布片",
+"tier": "精选",
+"note": "创始人出镜讲GTM智能体，团队标「整体好」，可学口播加界面的产品发布",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -153456,9 +154314,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 14605.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2059307113286152192/img/OH6GaRluvBdngu4z.jpg"
@@ -153806,7 +154667,14 @@
 "id": "launchlab-2059278322287214750",
 "title": "Kushal Byatnal：Over 1 billion PDFs are created every day, but your agents still can’t read them reliably.",
 "brand": "Kushal Byatnal",
-"tier": "备选",
+"tier": "精选",
+"note": "53.5万播放、1283赞，团队标「动效好」，快节奏混剪，可学用「每天10亿份PDF」做数据钩子",
+"product": "Agent与办公效率",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -153852,6 +154720,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 535101.0,
 "media": {
 "poster": "thumbs/launchlab-2059278322287214750.jpg"
@@ -154180,6 +155049,12 @@
 "title": "Marc Lou：I made a game where you have to ship a startup every 30 days.",
 "brand": "Marc Lou",
 "tier": "备选",
+"note": "个人小游戏短片，非产品宣传",
+"product": "游戏娱乐",
+"learn": [
+"画面与运镜"
+],
+"form": "看不出",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -154222,6 +155097,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 143043.0,
 "media": {
 "poster": "thumbs/launchlab-2059006660715421971.jpg"
@@ -154434,6 +155310,13 @@
 "title": "Emma Uses AI：Director Mode is now live in CapCut Video Studio.",
 "brand": "Emma Uses AI",
 "tier": "备选",
+"note": "团队标「配乐好」，59秒演示，可学创作工具功能片的配乐与界面演示",
+"product": "视频与图像生成工具",
+"learn": [
+"声音与配乐",
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -154478,6 +155361,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 15208.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2058942645288783872/img/GiGKjrrlByCY0gWU.jpg"
@@ -154590,7 +155474,13 @@
 "id": "launchlab-2058891258882371624",
 "title": "Krisp：We just shipped one of our most requested features 🚀",
 "brand": "Krisp",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标「整体好」，30秒新功能发布，数据较低，可学简洁的功能宣布",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -154636,6 +155526,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 707.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2058890803875913728/img/eXIApcGS97A2T28c.jpg"
@@ -155003,7 +155894,14 @@
 "id": "launchlab-2058242209695379585",
 "title": "Higgsfield AI 🧩：We made a cartoon episode without leaving Claude.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "点赞率2.1%，用Claude写故事加图像模型生成卡通片，可学AI制作手法的展示型演示",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -155046,6 +155944,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 49247.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2058241882078281729/img/G9BJtLd8Eff9VTjY.jpg"
@@ -158295,6 +159194,13 @@
 "title": "HeyGen：“Smart Captions” - the most expensive but basic feature in video apps",
 "brand": "HeyGen",
 "tier": "备选",
+"note": "37.7万播放，用「最贵却最基础的功能」做开头钩子，可学开源功能类的反差文案",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -158336,6 +159242,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 376650.0,
 "media": {
 "poster": "thumbs/launchlab-2057123793907458232.jpg"
@@ -159458,8 +160365,15 @@
 "id": "launchlab-2056805728774402428",
 "title": "Claude：Scott Wu (@ScottWu46) runs @cognition, the team behind Devin, an AI software engineer buil",
 "brand": "Claude",
-"tier": "备选",
-"kind": "功能演示",
+"tier": "精选",
+"note": "Lv9大型复杂片，50.8万播放2957赞，Cognition创始人访谈式品牌片，可学人物叙事与结构",
+"product": "开发者工具与编程",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
+"kind": "品牌片",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -159497,9 +160411,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"品牌片"
 ],
 "internal": true,
+"keep": 4,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 507731.0,
 "media": {
 "poster": "thumbs/launchlab-2056805728774402428.jpg"
@@ -161202,7 +162118,14 @@
 "title": "PolyAI：Starting today, we're opening our Agentic Dialog Platform to every enterprise builder.",
 "brand": "PolyAI",
 "tier": "备选",
-"kind": "功能演示",
+"note": "35万播放，团队标「整体好」，创始人出镜高密度剪辑，可学开放平台类产品的发布叙述",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
+"kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -161247,6 +162170,8 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 354672.0,
 "media": {
 "poster": "thumbs/launchlab-2056404397089825165.jpg"
@@ -162419,8 +163344,15 @@
 "id": "launchlab-2055369563764924733",
 "title": "James Grugett：We just launched our 100% free coding agent everywhere.",
 "brand": "James Grugett",
-"tier": "备选",
-"kind": "产品发布片",
+"tier": "精选",
+"note": "16秒创始人出镜，免费编程智能体，点赞率1.4%，可学极短口播式发布的信息压缩",
+"product": "开发者工具与编程",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -162458,9 +163390,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"数字人口播",
+"宣传广告"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 51804.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2055155171202920448/img/1cHB1WqrWL3jtntk.jpg"
@@ -164465,7 +165400,14 @@
 "id": "launchlab-2054592126651134069",
 "title": "Eitan Borgnia：Today we're launching Jacq.",
 "brand": "Eitan Borgnia",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标「值得复刻」，64秒高密度混剪，可学小模型编程智能体的发布结构",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -164511,6 +165453,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 46086.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2054572273496215552/img/BItwKwOiy7M3oYYY.jpg"
@@ -169952,6 +170895,13 @@
 "title": "Kathryn Wu：Today we launched OpenClaw for Sales.",
 "brand": "Kathryn Wu",
 "tier": "备选",
+"note": "16.9万播放，团队标「整体好」，演示加真人出镜，可学销售智能体的短发布片",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -169996,6 +170946,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 168989.0,
 "media": {
 "poster": "thumbs/launchlab-2052403087437176907.jpg"
@@ -173231,6 +174182,13 @@
 "title": "philz1337x：✨ Clarity Upscaler now has a Pro version",
 "brand": "philz1337x",
 "tier": "备选",
+"note": "团队标「故事感好」，27秒演示新功能，4.8万播放，可学图像放大类工具的卖点表达",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -173274,6 +174232,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 48459.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2051527152970125312/img/t35HeQI56G1GKkdi.jpg"
@@ -173600,7 +174559,14 @@
 "id": "launchlab-2051358202399203483",
 "title": "nico laqua：Today, we're excited to launch AI Coverage (insurance for when your AI messes up).",
 "brand": "nico laqua",
-"tier": "备选",
+"tier": "精选",
+"note": "27秒快节奏混剪，13万播放，以「AI出错的保险」做创意概念，团队标「整体好」，可学概念型产品包装",
+"product": "金融与电商零售",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -173646,6 +174612,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 131599.0,
 "media": {
 "poster": "thumbs/launchlab-2051358202399203483.jpg"
@@ -175946,58 +176913,6 @@
 }
 },
 {
-"id": "launchlab-2049891697015087275",
-"title": "Georgios Konstantopoulos：pretty incredible to see @patrickc casually mentioning to @sama the agentic infra we built",
-"brand": "Georgios Konstantopoulos",
-"tier": "备选",
-"kind": "功能演示",
-"kind_conf": "高",
-"industry": "AI与软件",
-"ai_made": "不确定",
-"heat": "十万以上",
-"why_cn": "（机器标签，没人写过评语）X 上 104,159 次观看，剪辑难度 Lv6「快节奏混剪」，每分钟 3.1 切，API/开发者/开源",
-"url": "https://x.com/gakonst/status/2049891697015087275",
-"page_url": "https://launchvideo-clone.vercel.app/#/launch/x-gakonst-2049891697015087275",
-"sub_industry": "开发者工具",
-"duration_s": 115.86,
-"published": "2026-04-30",
-"stats": {
-"views": 104159,
-"likes": 557,
-"comments": 28,
-"shares": 32,
-"saves": 397,
-"collected_at": "2026-11-19"
-},
-"cover": "https://pbs.twimg.com/amplify_video_thumb/2049891264712384512/img/zNLIksAaqcqyBLEA.jpg",
-"tags": [
-"混剪",
-"有人声",
-"真人出镜",
-"快节奏混剪",
-"API/开发者/开源"
-],
-"why_auto": true,
-"region": "海外",
-"lang": "en",
-"text": "pretty incredible to see @patrickc casually mentioning to @sama the agentic infra we built in January for @tempo and @paradigm to transform how we wor",
-"ext_id": "2049891697015087275",
-"handle": "gakonst",
-"cuts_per_minute": 3.1,
-"editing_level": 6,
-"source": "launchlab",
-"source_name": "AIwatch launch 视频库",
-"platform": "X",
-"uses": [
-"产品发布"
-],
-"internal": true,
-"hot_score": 104159.0,
-"media": {
-"poster": "thumbs/launchlab-2049891697015087275.jpg"
-}
-},
-{
 "id": "launchlab-2049889012949647488",
 "title": "Figma：Now available in your Figma Make workflows:",
 "brand": "Figma",
@@ -176262,6 +177177,13 @@
 "title": "Google DeepMind：AI co-clinician is our new research initiative to help explore how multimodal agents could",
 "brand": "Google DeepMind",
 "tier": "备选",
+"note": "33万播放，医疗AI研究项目，创始人出镜，可学研究类产品如何讲清应用场景",
+"product": "大模型与AI助手",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -176302,6 +177224,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 333461.0,
 "media": {
 "poster": "thumbs/launchlab-2049867061279457761.jpg"
@@ -177033,6 +177956,13 @@
 "title": "Flask：Introducing Flask.",
 "brand": "Flask",
 "tier": "备选",
+"note": "策展人打3分，97秒大型复杂片，可学创意反馈类产品的清晰讲解结构",
+"product": "其他软件与互联网服务",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -177078,6 +178008,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 38735.0,
 "media": {
 "poster": "thumbs/launchlab-28934d01-7e85-47ea-896c-.jpg"
@@ -179154,6 +180085,13 @@
 "title": "emmett：i built an AI that runs my go-to-market.",
 "brand": "emmett",
 "tier": "备选",
+"note": "个人创业者讲自建营销AI，团队标「整体好」，15.9万播放，可学第一人称口播叙事",
+"product": "Agent与办公效率",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -179199,6 +180137,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 159048.0,
 "media": {
 "poster": "thumbs/launchlab-2049141815933080017.jpg"
@@ -179771,7 +180710,14 @@
 "id": "launchlab-2048780061164319076",
 "title": "Lovable：Introducing the Lovable mobile app.",
 "brand": "Lovable",
-"tier": "备选",
+"tier": "精选",
+"note": "14秒移动应用发布，38万播放、点赞率0.4%、每分钟13切，可学超短发布片",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑",
+"开头钩子"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -179815,6 +180761,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 381937.0,
 "media": {
 "poster": "thumbs/launchlab-2048780061164319076.jpg"
@@ -181573,7 +182520,14 @@
 "id": "launchlab-2047377079352877534",
 "title": "OpenAI Developers：GPT-5.5 is here.",
 "brand": "OpenAI Developers",
-"tier": "备选",
+"tier": "精选",
+"note": "58.9万播放、5635赞，GPT-5.5发布，每分钟4.8切，可学旗舰模型发布的节奏与文案",
+"product": "大模型与AI助手",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -181616,6 +182570,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 589382.0,
 "media": {
 "poster": "thumbs/launchlab-2047377079352877534.jpg"
@@ -182401,6 +183356,12 @@
 "title": "Daractenus：In the past 55 days, the president of the US has averaged about 20 social media posts a da",
 "brand": "Daractenus",
 "tier": "备选",
+"note": "政治类发帖统计，非产品成片",
+"product": "其他软件与互联网服务",
+"learn": [
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -182441,6 +183402,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 179213.0,
 "media": {
 "poster": "thumbs/launchlab-2047310527924199766.jpg"
@@ -185834,6 +186796,12 @@
 "title": "LlamaIndex 🦙：Let's talk content faithfulness.",
 "brand": "LlamaIndex 🦙",
 "tier": "备选",
+"note": "基准评测讲解，偏教程，缺乏制作亮点",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -185879,6 +186847,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 36395.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2045144646569906176/img/YXtFu-5Et8DDQQi_.jpg"
@@ -187777,6 +188746,13 @@
 "title": "LlamaIndex 🦙：Let's talk parsing tables.",
 "brand": "LlamaIndex 🦙",
 "tier": "备选",
+"note": "广告级动效，团队标「整体好」，可学基准评测系列的界面动效与讲述",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -187822,6 +188798,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 26257.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2044419864027152384/img/QVAwU41TgZ86qeN_.jpg"
@@ -189338,7 +190315,14 @@
 "id": "launchlab-2043695848790589741",
 "title": "Zeno Rocha：Big update.",
 "brand": "Zeno Rocha",
-"tier": "备选",
+"tier": "精选",
+"note": "Lv8广告级动效、每分钟13.5切，11.5万播放，可学自动化功能发布的动效包装",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -189381,6 +190365,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 115125.0,
 "media": {
 "poster": "thumbs/launchlab-2043695848790589741.jpg"
@@ -192033,6 +193018,13 @@
 "title": "Guillaume Luccisano：We started generating draft replies on OpenAI's Davinci model in late 2022.",
 "brand": "Guillaume Luccisano",
 "tier": "备选",
+"note": "85秒创始人叙述从Davinci到现在的经历，团队标「整体好」，可学用历史做开场的叙事",
+"product": "Agent与办公效率",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -192078,6 +193070,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 25040.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2041570463181369344/img/72gbs1j_aIOhzu3J.jpg"
@@ -193757,7 +194750,14 @@
 "id": "launchlab-2041184910946513050",
 "title": "sync.：today we are launching sync-3: the next evolution in lipsync",
 "brand": "sync.",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标「叙事好」，唇形同步模型发布，与数字人口播相关，可学AI模型发布片的叙事与动效",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -193803,6 +194803,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 33510.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2041184583224627200/img/RroWF4FewsmK1loF.jpg"
@@ -194578,6 +195579,13 @@
 "title": "ComfyUI：Wan2.7 is now live as a Partner Node in ComfyUI  — a comprehensive upgrade over 2.6 with b",
 "brand": "ComfyUI",
 "tier": "备选",
+"note": "21秒每分钟43切，3.2万播放，可学合作模型上线的快剪宣布",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -194620,6 +195628,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 32467.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2039979711229829120/img/HdP2XLn7trmT6PLS.jpg"
@@ -194630,6 +195639,13 @@
 "title": "Browser Use：Introducing: Free Tier for Browser Use Cloud 🚀",
 "brand": "Browser Use",
 "tier": "备选",
+"note": "创始人出镜快节奏，12.8万播放，可学免费版发布的快速口播",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -194672,6 +195688,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 128519.0,
 "media": {
 "poster": "thumbs/launchlab-2039892654260191702.jpg"
@@ -195828,7 +196845,14 @@
 "id": "launchlab-2039390599703662817",
 "title": "Browserbase：Browserbase helps you build agents that interact with the web.",
 "brand": "Browserbase",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标「值得复刻」，广告级动效，88秒，可学浏览器智能体类产品的包装",
+"product": "Agent与办公效率",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -195874,6 +196898,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 22791.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2039374830739632128/img/Rrvj8LtFipel9N53.jpg"
@@ -195935,6 +196960,13 @@
 "title": "Decagon：Chat.",
 "brand": "Decagon",
 "tier": "备选",
+"note": "用「Chat、Voice、Email、Post」的递进做钩子，团队标「叙事好」，可学概念引入",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"幽默与创意"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -195980,6 +197012,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 1501.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2039376298787930112/img/9WXZCiqPuSoxcftM.jpg"
@@ -197231,7 +198264,14 @@
 "id": "launchlab-2037658400004477278",
 "title": "OpenAI Developers：Build voice agents that do real work.",
 "brand": "OpenAI Developers",
-"tier": "备选",
+"tier": "精选",
+"note": "16.7万播放，语音智能体诊所演示，可学用场景化demo讲平台能力",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -197273,6 +198313,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 167519.0,
 "media": {
 "poster": "thumbs/launchlab-2037658400004477278.jpg"
@@ -199483,6 +200524,13 @@
 "title": "Picsart：Recraft V4 Exploration Mode now live in Picsart Flow and AI Playground!",
 "brand": "Picsart",
 "tier": "备选",
+"note": "38秒纯配乐广告级动效，团队标「节奏好」，可学模型接入类的快剪展示",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -199528,6 +200576,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 24001.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2036743339052011520/img/gojaNyJejz1KNnyQ.jpg"
@@ -200796,6 +201845,13 @@
 "title": "vibecode.dev：Today we're announcing the Vibecode CLI",
 "brand": "vibecode.dev",
 "tier": "备选",
+"note": "11.4万播放，140秒命令行产品发布，快节奏混剪，可学开发者工具发布的演示结构",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -200838,6 +201894,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 113894.0,
 "media": {
 "poster": "thumbs/launchlab-2035062916156989737.jpg"
@@ -201346,7 +202403,13 @@
 "title": "LiveKit：How can a voice agent tell when you’re actually interrupting it?",
 "brand": "LiveKit",
 "tier": "备选",
-"kind": "功能演示",
+"note": "创始人讲技术原理的长讲解，偏教学，播放与点赞一般",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
+"kind": "科普解说",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -201384,9 +202447,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"知识解说"
 ],
 "internal": true,
+"keep": 2,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 43671.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2034666548770603015/img/zcu8r6J_ab38uK5z.jpg"
@@ -204207,6 +205272,12 @@
 "title": "OpenAI Developers：Your videos can go further now.",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "OpenAI 开发者账号 168 秒高密度剪辑的 API 发布，30 万播放，可看大厂发布片节奏",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -204249,6 +205320,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 306075.0,
 "media": {
 "poster": "thumbs/launchlab-2032142448970121468.jpg"
@@ -206744,6 +207816,12 @@
 "title": "Daksh Gupta：Today we’re releasing Greptile Agent v4, our best code review agent yet.",
 "brand": "Daksh Gupta",
 "tier": "备选",
+"note": "Greptile 创始人出镜 55 秒发布，混剪加产品演示，10 万播放，可学短发布结构",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -206785,6 +207863,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 104938.0,
 "media": {
 "poster": "thumbs/launchlab-2029587555268845692.jpg"
@@ -207071,6 +208150,12 @@
 "title": "Submagic：Introducing our new Publishing feature.",
 "brand": "Submagic",
 "tier": "备选",
+"note": "团队标『整体好』，34 秒广告级动效的功能发布，但播放点赞很低，仅作动效参考",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -207116,6 +208201,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 11146.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2029240541745954817/img/hqAQDjNbnygBKpHY.jpg"
@@ -208553,6 +209639,13 @@
 "title": "Stitch by Google：One of our most requested features is here!",
 "brand": "Stitch by Google",
 "tier": "备选",
+"note": "Stitch 功能更新 38 秒录屏配纯配乐，18 万播放 2994 赞（1.6%），点赞率不错",
+"product": "其他软件与互联网服务",
+"learn": [
+"界面动效",
+"声音与配乐"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -208595,6 +209688,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 185614.0,
 "media": {
 "poster": "thumbs/launchlab-2027082165490794824.jpg"
@@ -208977,6 +210071,12 @@
 "title": "Sierra：Iconic fashion retailer @nextofficial launched its AI agent in just 6 weeks, meeting custo",
 "brand": "Sierra",
 "tier": "备选",
+"note": "客服 AI 客户案例片，团队标『整体好』，97 秒人物讲述加混剪，可学客户案例结构",
+"product": "Agent与办公效率",
+"learn": [
+"故事与情感"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -209022,6 +210122,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 892.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2026705374678790144/img/bIvwSUHF_5yoPcPd.jpg"
@@ -209955,6 +211056,12 @@
 "title": "Google DeepMind：We’re scaling up robotics in Europe.",
 "brand": "Google DeepMind",
 "tier": "备选",
+"note": "仅 4 秒的加速器招募公告，没有可学的内容",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -209994,6 +211101,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 291484.0,
 "media": {
 "poster": "thumbs/launchlab-2026268006209249564.jpg"
@@ -210310,7 +211418,13 @@
 "id": "launchlab-2025996254074081729",
 "title": "Hedra：Introducing the Full Hedra Platform API.",
 "brand": "Hedra",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标『节奏好』，31 秒高密度快剪的 API 发布，187 万播放 4739 赞，节奏范本",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -210357,6 +211471,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 1874359.0,
 "media": {
 "poster": "thumbs/launchlab-2025996254074081729.jpg"
@@ -210367,6 +211482,13 @@
 "title": "Yasser：Today, we’re announcing the @Chatbase x @Shopify integration.",
 "brand": "Yasser",
 "tier": "备选",
+"note": "创始人出镜的集成发布 74 秒，真人讲解加高密度剪辑，21 万播放，可学口播加画面混剪",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -210409,6 +211531,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 211230.0,
 "media": {
 "poster": "thumbs/launchlab-2025992657235841452.jpg"
@@ -214003,6 +215126,12 @@
 "title": "OpenAI Developers：We're introducing a new set of primitives in the Responses API for long-running agentic wo",
 "brand": "OpenAI Developers",
 "tier": "备选",
+"note": "OpenAI 开发者 135 秒 API 发布，32 万播放 1234 赞，高密度剪辑，可参考发布片节奏",
+"product": "开发者工具与编程",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -214045,6 +215174,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 322199.0,
 "media": {
 "poster": "thumbs/launchlab-2021286050623373500.jpg"
@@ -214103,6 +215233,12 @@
 "title": "Browserbase：We just built AWS Lambda with a browser built-in.",
 "brand": "Browserbase",
 "tier": "备选",
+"note": "团队标『特效好』，54 秒快节奏混剪的功能发布，6 万播放，可学特效与节奏",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -214148,6 +215284,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 62507.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2021249187824988160/img/YzLoEkZO_1gGxNSt.jpg"
@@ -214564,6 +215701,13 @@
 "title": "Hedra：Full body motion, audio driven timing, camera direction, and world control in one model.",
 "brand": "Hedra",
 "tier": "备选",
+"note": "Hedra 模型发布 59 秒高密度剪辑，35 万播放，展示动作与镜头控制能力",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"AI制作手法"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -214606,6 +215750,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 353172.0,
 "media": {
 "poster": "thumbs/launchlab-2019871494722187466.jpg"
@@ -214616,7 +215761,13 @@
 "title": "Higgsfield AI 🧩：KLING 3.0 EXCLUSIVE 2-YEAR OFFER.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
-"kind": "功能演示",
+"note": "主要是限时折扣促销，点赞率不错但属于推广素材，参考价值有限",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
+"kind": "信息流广告",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -214654,9 +215805,12 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"宣传广告",
+"社媒短片"
 ],
 "internal": true,
+"keep": 2,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 109949.0,
 "media": {
 "poster": "thumbs/launchlab-2019865213579981208.jpg"
@@ -214716,6 +215870,12 @@
 "title": "Rory Flynn：KODAK LANCIA → Kling 3.0 Multi-cut 🤯",
 "brand": "Rory Flynn",
 "tier": "备选",
+"note": "创作者分享的工作流展示，偏教程性质，不是完整的宣传片",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法"
+],
+"form": "界面录屏与动效",
 "kind": "信息流广告",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -214760,6 +215920,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 32912.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2019779089830211584/img/o_AYe_npf6Kk6oui.jpg"
@@ -214770,6 +215931,12 @@
 "title": "Higgsfield AI 🧩：2-YEAR EXCLUSIVE OFFER.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "11 秒限时优惠促销素材，没有可学的结构",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -214811,6 +215978,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 82886.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2019638151879462912/img/umb4PP3vTdt5vlTv.jpg"
@@ -215330,6 +216498,12 @@
 "title": "Higgsfield AI 🧩：FIRST access to UNLIMITED Kling 3.0 only on Higgsfield AI.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "10 秒的限时促销短素材，信息量小",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -215371,6 +216545,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 36922.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2019320873287839749/img/4PY9Qy_4ZYTNrFBW.jpg"
@@ -215381,6 +216556,12 @@
 "title": "Higgsfield AI 🧩：Kling 3.0 insanely CINEMATIC multi-shot results 🧩",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "15 秒多镜头生成效果展示，只是模型效果秀，缺少结构",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -215423,6 +216604,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 30589.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2019314736945590277/img/JBg_W7zr07kIjjza.jpg"
@@ -215433,6 +216615,12 @@
 "title": "Higgsfield AI 🧩：KLING 3.0 gives you PRO-GRADE camera movement.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "7 秒运镜功能小演示，太短没有结构",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -215473,6 +216661,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 32082.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2019304367200092161/img/qh4gI0p8RlJeLHbR.jpg"
@@ -219333,6 +220522,12 @@
 "title": "Hedra：Kling O1 is LIVE.",
 "brand": "Hedra",
 "tier": "备选",
+"note": "转发第三方模型上线的消息，纯配乐混剪，缺少自己的叙事",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -219375,6 +220570,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 503006.0,
 "media": {
 "poster": "thumbs/launchlab-2016228420041007146.jpg"
@@ -219849,6 +221045,13 @@
 "title": "Decart：Introducing Lucy 2.0: a World Editing Model running at 1080p, 30FPS in realtime.",
 "brand": "Decart",
 "tier": "备选",
+"note": "29 秒纯配乐高密度剪辑的模型发布，14.7 万播放，可学短快发布节奏",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -219891,6 +221094,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 147179.0,
 "media": {
 "poster": "thumbs/launchlab-2015937856351440971.jpg"
@@ -221184,6 +222388,12 @@
 "title": "Higgsfield AI 🧩：LAST 5 HOURS to get 85% OFF 🧩",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "限时折扣倒计时促销，点赞率高多半来自抽奖转发，不值得学",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -221225,6 +222435,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 98119.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2014417891588976640/img/0MK3AyLPrPA0gYXV.jpg"
@@ -221235,6 +222446,12 @@
 "title": "v0：Important announcement from the v0 team https://t.co/GLO8pb2z4J",
 "brand": "v0",
 "tier": "备选",
+"note": "19 秒的公告类短片，信息量小，看不出可学之处",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -221277,6 +222494,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 177666.0,
 "media": {
 "poster": "thumbs/launchlab-2014406041912676739.jpg"
@@ -221495,7 +222713,14 @@
 "id": "launchlab-2014090404769976744",
 "title": "Runway：Introducing Image to Video for Gen-4.5, the world's best video model.",
 "brand": "Runway",
-"tier": "备选",
+"tier": "精选",
+"note": "Runway 大型复杂片，69 秒，76 万播放 4129 赞，画面质感与快剪值得拆",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -221539,6 +222764,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 761488.0,
 "media": {
 "poster": "thumbs/launchlab-2014090404769976744.jpg"
@@ -221878,6 +223104,12 @@
 "title": "Mike Futia：This is the AI ad creative workflow every agency and e-comm brand should be running right ",
 "brand": "Mike Futia",
 "tier": "备选",
+"note": "个人账号的工作流演示，偏教程，不是成片",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "低",
 "industry": "AI与软件",
@@ -221920,6 +223152,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 2,
 "hot_score": 41199.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2014010972860825600/img/jbdY6hrMYVn9uMtD.jpg"
@@ -222648,6 +223881,13 @@
 "title": "A.I.Warper：You could build a bespoke influencer right now using only AI.",
 "brand": "A.I.Warper",
 "tier": "备选",
+"note": "讲用 AI 造定制网红，25 万播放 1755 赞，与数字人方向相关，可看开头钩子",
+"product": "大模型与AI助手",
+"learn": [
+"AI制作手法",
+"开头钩子"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -222689,6 +223929,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 258786.0,
 "media": {
 "poster": "thumbs/launchlab-2012213669485007005.jpg"
@@ -223368,6 +224609,13 @@
 "title": "Higgsfield AI 🧩：KLING MOTION CONTROL &amp; ALL KLING MODELS.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "团队标『配乐好』，31 秒高密度剪辑，402 万播放但点赞率低，只学配乐",
+"product": "视频与图像生成工具",
+"learn": [
+"声音与配乐",
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -223412,6 +224660,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 4020675.0,
 "media": {
 "poster": "thumbs/launchlab-2011522252505039279.jpg"
@@ -223967,7 +225216,13 @@
 "id": "launchlab-2011047335892303875",
 "title": "kyutai：We’re excited to introduce Pocket TTS: a 100M-parameter text-to-speech model with high-qua",
 "brand": "kyutai",
-"tier": "备选",
+"tier": "精选",
+"note": "kyutai TTS 模型发布 105 秒，24 万播放 3633 赞（1.5%），点赞率好，可学技术类讲法",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -224009,6 +225264,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 238015.0,
 "media": {
 "poster": "thumbs/launchlab-2011047335892303875.jpg"
@@ -224912,6 +226168,13 @@
 "title": "Higgsfield AI 🧩：Meet AI STYLIST.",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "AI 造型师新品首发 50 秒，6 万播放 1779 赞（2.8%），点赞率高，可学功能演示",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -224954,6 +226217,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 62711.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/2009231823612858377/img/4KXWpQwh6McTLuyx.jpg"
@@ -231224,6 +232488,13 @@
 "title": "Cursor：Cursor can now fix your hardest bugs.",
 "brand": "Cursor",
 "tier": "备选",
+"note": "Cursor 功能演示 111 秒，54 万播放 2199 赞，录屏加讲解，可学功能讲法",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -231266,6 +232537,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 546049.0,
 "media": {
 "poster": "thumbs/launchlab-1998821350333440133.jpg"
@@ -231530,6 +232802,12 @@
 "title": "Higgsfield AI 🧩：MAJOR Holiday SALES are HERE!🎁",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "节日促销素材，没有可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -231571,6 +232849,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 38376.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1998510377148289024/img/7yGICDa0F1P4NzRy.jpg"
@@ -231733,6 +233012,12 @@
 "title": "Higgsfield AI 🧩：Holiday SALES are LIVE!",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "创始人出镜的节日促销，纯配乐，24 秒，偏推广不是发布片",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -231774,6 +233059,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 87468.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1998192003922956288/img/gWyhxRt8J1ITloEm.jpg"
@@ -231834,6 +233120,12 @@
 "title": "Hedra：Hedra Basic Plans are BACK 🔥",
 "brand": "Hedra",
 "tier": "备选",
+"note": "基础套餐促销素材，播放高但只是推广",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -231875,6 +233167,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 473381.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1998138197596131328/img/nD0_LO8b4Algw-24.jpg"
@@ -232241,6 +233534,12 @@
 "title": "Higgsfield AI 🧩：CYBER WEEKEND EXCLUSIVE: ClipCut is LIVE",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "11 秒的促销活动功能展示，没有可学结构",
+"product": "视频与图像生成工具",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -232283,6 +233582,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 113288.0,
 "media": {
 "poster": "thumbs/launchlab-1997394194453893345.jpg"
@@ -232446,6 +233746,13 @@
 "title": "Hedra：Weekly Hedra Recap: we shipped an insane amount of new features + models this week 🔥",
 "brand": "Hedra",
 "tier": "备选",
+"note": "团队标『叙事好』，65 秒周更汇总，114 万播放，可学把多项更新串成一条的叙事",
+"product": "视频与图像生成工具",
+"learn": [
+"故事与情感",
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -232491,6 +233798,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 1141122.0,
 "media": {
 "poster": "thumbs/launchlab-1997089030257676354.jpg"
@@ -235607,6 +236915,13 @@
 "title": "Michael Goldstein：Today I’m launching Kodo v1 - our biggest update yet.",
 "brand": "Michael Goldstein",
 "tier": "备选",
+"note": "创始人出镜的 v1 发布 88 秒，口播加录屏，40 万播放，可学真人口播加演示",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"开头钩子"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -235649,6 +236964,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 404146.0,
 "media": {
 "poster": "thumbs/launchlab-1992654722264928705.jpg"
@@ -237036,6 +238352,12 @@
 "title": "AI at Meta：Meet SAM 3, a unified model that enables detection, segmentation, and tracking of objects ",
 "brand": "AI at Meta",
 "tier": "备选",
+"note": "Meta 的 SAM 3 发布 70 秒，高密度剪辑，18.8 万播放，可看研究类发布",
+"product": "大模型与AI助手",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -237078,6 +238400,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 188000.0,
 "media": {
 "poster": "thumbs/launchlab-1991191525867270158.jpg"
@@ -237087,7 +238410,14 @@
 "id": "launchlab-1991184188402237877",
 "title": "AI at Meta：Introducing SAM 3D, the newest addition to the SAM collection, bringing common sense 3D un",
 "brand": "AI at Meta",
-"tier": "备选",
+"tier": "精选",
+"note": "SAM 3D 发布 50 秒，85 万播放 6442 赞，数据明显好，节奏与演示可拆",
+"product": "大模型与AI助手",
+"learn": [
+"节奏与剪辑",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -237130,6 +238460,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 854591.0,
 "media": {
 "poster": "thumbs/launchlab-1991184188402237877.jpg"
@@ -240453,6 +241784,12 @@
 "title": "Higgsfield AI 🧩：Me running towards UNLIMITED 🏃💨",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "12 秒玩梗的促销短片，没有可学结构",
+"product": "视频与图像生成工具",
+"learn": [
+"幽默与创意"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -240494,6 +241831,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 60985.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1986135883817660416/img/2iDGjiar7cr2bv_Z.jpg"
@@ -240604,6 +241942,12 @@
 "title": "Lovable：Announcing the Lovable, OpenAI, and imagi collaboration.",
 "brand": "Lovable",
 "tier": "备选",
+"note": "合作公告类创始人出镜片，主要是发福利信息，看不出可学之处",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构"
+],
+"form": "真人口播",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -240646,6 +241990,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 54739.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1986101357779238912/img/IHn9oD9lFvSnI86c.jpg"
@@ -244704,6 +246049,13 @@
 "title": "Michelle Lim：Your website should build itself.",
 "brand": "Michelle Lim",
 "tier": "备选",
+"note": "创始人出镜加广告级动效 101 秒，34 万播放，口播加动效的产品发布结构",
+"product": "Agent与办公效率",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -244745,6 +246097,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 341557.0,
 "media": {
 "poster": "thumbs/launchlab-1978115068639293809.jpg"
@@ -245419,6 +246772,13 @@
 "title": "Cursor：Cursor can now write detailed plans before starting complex tasks.",
 "brand": "Cursor",
 "tier": "备选",
+"note": "Cursor 计划模式演示 118 秒，42 万播放 2658 赞，广告级动效，可学讲解结构",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -245461,6 +246821,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 424405.0,
 "media": {
 "poster": "thumbs/launchlab-1975605632096215328.jpg"
@@ -248429,6 +249790,12 @@
 "title": "Higgsfield AI 🧩：Dear Users, we LOVE U!",
 "brand": "Higgsfield AI 🧩",
 "tier": "备选",
+"note": "6 秒无声的用户互动片，没有可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"幽默与创意"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -248470,6 +249837,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 157517.0,
 "media": {
 "poster": "thumbs/launchlab-1969468361462726933.jpg"
@@ -253715,6 +255083,13 @@
 "title": "Perplexity：We are rolling out Comet to all students worldwide.",
 "brand": "Perplexity",
 "tier": "备选",
+"note": "Comet 学生版推广 21 秒，27 万播放，多素材混剪加纯配乐，可学短广告节奏",
+"product": "Agent与办公效率",
+"learn": [
+"节奏与剪辑",
+"声音与配乐"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -253757,6 +255132,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 274539.0,
 "media": {
 "poster": "thumbs/launchlab-1963285255198314951.jpg"
@@ -261591,7 +262967,14 @@
 "id": "launchlab-1953178867016819167",
 "title": "ElevenLabs：Yesterday we launched Eleven Music - the world’s best AI music model.",
 "brand": "ElevenLabs",
-"tier": "备选",
+"tier": "精选",
+"note": "联合创始人出镜讲解 Eleven Music 142 秒，口播加多素材，可学创始人口播结构",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"故事与情感"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -261634,6 +263017,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 38900.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1953178691938172928/img/LDPjRSVAsCXn-liJ.jpg"
@@ -267566,7 +268950,14 @@
 "id": "launchlab-1945189222542880909",
 "title": "Runway：Introducing Act-Two, our next-generation motion capture model with major improvements in g",
 "brand": "Runway",
-"tier": "备选",
+"tier": "精选",
+"note": "Runway Act-Two 动作捕捉发布 72 秒，50 万播放 2220 赞，广告级动效质感",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"画面与运镜"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -267609,6 +269000,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 498727.0,
 "media": {
 "poster": "thumbs/launchlab-1945189222542880909.jpg"
@@ -271227,6 +272619,12 @@
 "title": "Google DeepMind：Introducing AlphaGenome: an AI model to help scientists better understand our DNA – the in",
 "brand": "Google DeepMind",
 "tier": "备选",
+"note": "AlphaGenome 发布 57 秒，79 万播放 2915 赞，高密度剪辑，可学科研类发布",
+"product": "大模型与AI助手",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -271269,6 +272667,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 794707.0,
 "media": {
 "poster": "thumbs/launchlab-1937873589170237738.jpg"
@@ -273669,6 +275068,12 @@
 "title": "ElevenLabs：Announcing the Eleven v3 competition.",
 "brand": "ElevenLabs",
 "tier": "备选",
+"note": "征集活动公告，创始人出镜，偏活动通知，没有可学结构",
+"product": "语音与音乐AI",
+"learn": [
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -273711,6 +275116,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 32825.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1932498732383105024/img/RnUceuqkoddnbb_w.jpg"
@@ -273920,7 +275326,14 @@
 "id": "launchlab-1932123389344485415",
 "title": "Higgsfield AI 🧩：We're in our Rap Icon era.",
 "brand": "Higgsfield AI 🧩",
-"tier": "备选",
+"tier": "精选",
+"note": "玩『说唱偶像』梗的 26 秒创意展示，11.8 万播放，可学幽默创意",
+"product": "语音与音乐AI",
+"learn": [
+"幽默与创意",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -273962,6 +275375,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 117872.0,
 "media": {
 "poster": "thumbs/launchlab-1932123389344485415.jpg"
@@ -274484,7 +275898,14 @@
 "id": "launchlab-1930338779967172672",
 "title": "Bland：Today we’re excited to introduce Bland TTS, the first voice AI to cross the uncanny valley",
 "brand": "Bland",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标『开头好』，150 秒高密度剪辑，4600 万播放 4028 赞，开头钩子范本",
+"product": "语音与音乐AI",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -274530,6 +275951,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 45967953.0,
 "media": {
 "poster": "thumbs/launchlab-1930338779967172672.jpg"
@@ -275049,7 +276471,14 @@
 "id": "launchlab-1929463041290326301",
 "title": "BandLab：What happens when we let the dice decide our beat?",
 "brand": "BandLab",
-"tier": "备选",
+"tier": "精选",
+"note": "团队标『整体好』，52 秒广告级动效的功能演示，播放极低，仅作动效参考",
+"product": "语音与音乐AI",
+"learn": [
+"界面动效",
+"声音与配乐"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -275096,6 +276525,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 600.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1929460653091389440/img/beoG6JQTy7I2T6fV.jpg"
@@ -275360,6 +276790,12 @@
 "title": "KREA AI：Flux Kontext arrived to Krea.",
 "brand": "KREA AI",
 "tier": "备选",
+"note": "模型接入产品的普通演示，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -275400,6 +276836,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 61080.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1928217248076025862/img/KoTXPbIA18N7zjgM.jpg"
@@ -276330,6 +277767,12 @@
 "title": "Google DeepMind：We're thrilled to announce SignGemma, our most capable model for translating sign language",
 "brand": "Google DeepMind",
 "tier": "备选",
+"note": "SignGemma 22 秒，52 万播放 4859 赞（0.9%），公益向手语翻译，可学故事感",
+"product": "大模型与AI助手",
+"learn": [
+"故事与情感"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -276370,6 +277813,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 524281.0,
 "media": {
 "poster": "thumbs/launchlab-1927375853551235160.jpg"
@@ -276786,7 +278230,13 @@
 "id": "launchlab-1925840420187025892",
 "title": "kyutai：Talk to https://t.co/1ZcGtCwvgx 🔊, the most modular voice AI around.",
 "brand": "kyutai",
-"tier": "备选",
+"tier": "精选",
+"note": "kyutai 语音 AI 架构演示 93 秒，创始人出镜，28 万播放，偏技术讲解",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -276828,6 +278278,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 284907.0,
 "media": {
 "poster": "thumbs/launchlab-1925840420187025892.jpg"
@@ -276985,7 +278436,14 @@
 "id": "launchlab-1925323247253692744",
 "title": "Cursor：New Tab model, 1M+ context windows, and a preview of our background agent https://t.co/xEh",
 "brand": "Cursor",
-"tier": "备选",
+"tier": "精选",
+"note": "Cursor 132 秒，36 万播放 4334 赞（1.2%），广告级动效，点赞率好",
+"product": "开发者工具与编程",
+"learn": [
+"界面动效",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -277028,6 +278486,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 4,
 "hot_score": 366664.0,
 "media": {
 "poster": "thumbs/launchlab-1925323247253692744.jpg"
@@ -279926,7 +281385,14 @@
 "id": "launchlab-1917968996910911731",
 "title": "ElevenLabs：We’re launching Sound Effects in Studio today.",
 "brand": "ElevenLabs",
-"tier": "备选",
+"tier": "精选",
+"note": "ElevenLabs 音效功能发布 147 秒，快节奏混剪，可学声音类产品的发布",
+"product": "语音与音乐AI",
+"learn": [
+"节奏与剪辑",
+"声音与配乐"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -279969,6 +281435,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 49871.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1917966947452366848/img/ua6EZvS_spFMvg_T.jpg"
@@ -280435,7 +281902,14 @@
 "id": "launchlab-1917628723903463526",
 "title": "Runway：Today we are releasing Gen-4 References to all paid plans.",
 "brand": "Runway",
-"tier": "备选",
+"tier": "精选",
+"note": "Runway 创始人出镜的 76 秒发布，26 万播放 2263 赞，广告级动效，可学口播加案例",
+"product": "视频与图像生成工具",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "真人口播",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -280477,6 +281951,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 259285.0,
 "media": {
 "poster": "thumbs/launchlab-1917628723903463526.jpg"
@@ -280837,6 +282312,12 @@
 "title": "Cognition：Project DeepWiki",
 "brand": "Cognition",
 "tier": "备选",
+"note": "DeepWiki 演示 29 秒，98 万播放 4026 赞，录屏加讲解，短而清楚",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构"
+],
+"form": "界面录屏与动效",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -280879,6 +282360,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 981747.0,
 "media": {
 "poster": "thumbs/launchlab-1915816544480989288.jpg"
@@ -282677,6 +284159,12 @@
 "title": "Pika：Introducing a groundbreaking new technology that allows you to hyper-realistically manipul",
 "brand": "Pika",
 "tier": "备选",
+"note": "5 秒的简单录屏整理，信息量小",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -282717,6 +284205,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 31265.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1910463305233141760/img/okCjuZkEcbPCYfe5.jpg"
@@ -283744,7 +285233,14 @@
 "id": "launchlab-1909300782673101265",
 "title": "ElevenLabs：Introducing the official ElevenLabs MCP server.",
 "brand": "ElevenLabs",
-"tier": "备选",
+"tier": "精选",
+"note": "MCP 服务发布 114 秒，54 万播放 4322 赞（0.8%），录屏加讲解，可学开发者功能发布",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -283786,6 +285282,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 541222.0,
 "media": {
 "poster": "thumbs/launchlab-1909300782673101265.jpg"
@@ -285109,6 +286606,13 @@
 "title": "Pika：Flashback, anyone??",
 "brand": "Pika",
 "tier": "备选",
+"note": "创始人出镜的 21 秒『遇见年轻的自己』，27 万播放，创意钩子好",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"幽默与创意"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -285151,6 +286655,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 274806.0,
 "media": {
 "poster": "thumbs/launchlab-1905364208167874852.jpg"
@@ -285627,6 +287132,13 @@
 "title": "Ideogram：Meet Ideogram 3.0 — stunning realism, creative designs, and consistent styles, all in one ",
 "brand": "Ideogram",
 "tier": "备选",
+"note": "Ideogram 3.0 发布 115 秒，广告级动效，28 万播放 1453 赞，可看图像模型发布",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -285669,6 +287181,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 287658.0,
 "media": {
 "poster": "thumbs/launchlab-1904927717281456188.jpg"
@@ -290338,6 +291851,12 @@
 "title": "Pika：Introducing Pikaswaps: replace anything in your videos with anything you imagine, using yo",
 "brand": "Pika",
 "tier": "备选",
+"note": "5 秒功能小演示，太短无结构",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -290378,6 +291897,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 50297.0,
 "media": {
 "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1892690319080357889/pu/img/jBCp9bA1hWMa6xu9.jpg"
@@ -293414,6 +294934,12 @@
 "title": "Magnific (formerly Freepik)：Game-changer addition to Retouch, powered by Flux",
 "brand": "Magnific (formerly Freepik)",
 "tier": "备选",
+"note": "普通功能演示，5 万播放点赞一般，看不出可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -293456,6 +294982,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 50574.0,
 "media": {
 "poster": "https://pbs.twimg.com/amplify_video_thumb/1882746334291382273/img/ZquOlZClfyuzucuy.jpg"
@@ -296318,6 +297845,12 @@
 "title": "LiveKit：Today we’re launching our first homegrown AI model: an open source turn detection model fo",
 "brand": "LiveKit",
 "tier": "备选",
+"note": "开源模型发布，偏技术讲解，数据一般，没有突出手法",
+"product": "语音与音乐AI",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -296359,6 +297892,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 126779.0,
 "media": {
 "poster": "thumbs/launchlab-1870194686532694417.jpg"
@@ -298041,7 +299575,14 @@
 "title": "Mickmumpitz：I created a full short film using free open source AI video models.",
 "brand": "Mickmumpitz",
 "tier": "备选",
-"kind": "功能演示",
+"note": "创作者用开源模型做整部短片的过程展示，28 万播放，可学 AI 制作手法",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"故事与情感"
+],
+"form": "混合",
+"kind": "AI制作短片",
 "kind_conf": "中",
 "industry": "AI与软件",
 "ai_made": "不确定",
@@ -298079,9 +299620,11 @@
 "source_name": "AIwatch launch 视频库",
 "platform": "X",
 "uses": [
-"产品发布"
+"艺术动画"
 ],
 "internal": true,
+"keep": 3,
+"kind_by": "模型按片名和文案重新分的（没看片）",
 "hot_score": 282898.0,
 "media": {
 "poster": "thumbs/launchlab-1867212037002334666.jpg"
@@ -301753,6 +303296,12 @@
 "title": "Perplexity：Introducing Perplexity Supply.",
 "brand": "Perplexity",
 "tier": "备选",
+"note": "周边商品上线公告，没有可学之处",
+"product": "其他软件与互联网服务",
+"learn": [
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -301795,6 +303344,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 129069.0,
 "media": {
 "poster": "thumbs/launchlab-1851654487422984413.jpg"
@@ -302615,6 +304165,13 @@
 "title": "Ideogram：Today, we’re introducing Ideogram Canvas, an infinite creative board for organizing, gener",
 "brand": "Ideogram",
 "tier": "备选",
+"note": "Ideogram Canvas 发布，大型复杂片，52 万播放 2576 赞，快剪与画面可参考",
+"product": "视频与图像生成工具",
+"learn": [
+"画面与运镜",
+"节奏与剪辑"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -302657,6 +304214,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 520465.0,
 "media": {
 "poster": "thumbs/launchlab-1848757699606983143.jpg"
@@ -305148,6 +306706,13 @@
 "title": "Eliott | 🇫🇷/acc：Launching @Vocca_ai - an AI receptionist for clinics 🤖🏥",
 "brand": "Eliott | 🇫🇷/acc",
 "tier": "备选",
+"note": "小创业公司的 AI 前台发布 103 秒，口播加混剪，12 万播放，可学创业者口播发布",
+"product": "Agent与办公效率",
+"learn": [
+"文案与结构",
+"开头钩子"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -305191,6 +306756,7 @@
 ],
 "internal": true,
 "kind_by": "模型按片名和文案重新分的（没看片）",
+"keep": 3,
 "hot_score": 121572.0,
 "media": {
 "poster": "thumbs/launchlab-1836334845045154162.jpg"
@@ -306717,6 +308283,12 @@
 "title": "Perplexity：We're thrilled to announce our partnership with @Polymarket.",
 "brand": "Perplexity",
 "tier": "备选",
+"note": "合作公告类短片，没有突出的手法",
+"product": "其他软件与互联网服务",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -306757,6 +308329,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 519175.0,
 "media": {
 "poster": "thumbs/launchlab-1823029449534615705.jpg"
@@ -307479,6 +309052,12 @@
 "title": "Runway：Today we are releasing Gen-3 Alpha Image to Video.",
 "brand": "Runway",
 "tier": "备选",
+"note": "11 秒的功能更新演示，太短没有结构",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -307519,6 +309098,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 415144.0,
 "media": {
 "poster": "thumbs/launchlab-1817963062646722880.jpg"
@@ -310177,6 +311757,12 @@
 "title": "AI at Meta：Today is a good day for open science.",
 "brand": "AI at Meta",
 "tier": "备选",
+"note": "Meta 开源发布 75 秒，创始人出镜，38 万播放 2179 赞，可看大公司口播发布",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -310218,6 +311804,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 3,
 "hot_score": 380611.0,
 "media": {
 "poster": "thumbs/launchlab-1803107817345393136.jpg"
@@ -319522,6 +321109,12 @@
 "title": "Stability AI：Introducing Stable Zero123: Quality 3D object generation from single images.",
 "brand": "Stability AI",
 "tier": "备选",
+"note": "8 秒的模型效果展示，没有可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "混合",
 "kind": "产品发布片",
 "kind_conf": "高",
 "industry": "AI与软件",
@@ -319562,6 +321155,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 327185.0,
 "media": {
 "poster": "thumbs/launchlab-1735009826814513342.jpg"
@@ -319970,6 +321564,12 @@
 "title": "Pika：🌟AI 'Modify Region' Example🌟",
 "brand": "Pika",
 "tier": "备选",
+"note": "5 秒的功能效果展示，没有可学之处",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子"
+],
+"form": "真人口播",
 "kind": "功能演示",
 "kind_conf": "中",
 "industry": "AI与软件",
@@ -320009,6 +321609,7 @@
 "产品发布"
 ],
 "internal": true,
+"keep": 2,
 "hot_score": 372434.0,
 "media": {
 "poster": "thumbs/launchlab-1731886221302137086.jpg"
@@ -512469,43 +514070,60 @@
 }
 },
 {
-"id": "yt-official-uLTIowBF0kE",
+"id": "koubo-ads-0c4e8bddda",
 "title": "Old Spice | Questions",
+"title_cn": "Old Spice「Questions」",
 "brand": "Old Spice",
-"tier": "备选",
-"kind": "电视广告",
+"tier": "精选",
+"note": "Old Spice 经典代言人口播，Isaiah Mustafa 对镜头直接喊话，台词密度高，播放 2748 万、点赞 9.1 万。",
+"product": "美妆个护",
+"learn": [
+"开头钩子",
+"文案与结构",
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
 "kind_conf": "中",
 "industry": "美妆个护",
-"ai_made": "不确定",
+"ai_made": "非AI",
 "heat": "千万以上",
-"why_cn": "（机器写的）Old Spice 官方 YouTube 频道近 600 条里播放第 14 高的短片（27,000,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_cn": "Isaiah Mustafa 对镜头直接喊话女性观众，台词密度极高，现代代言人口播标杆，播放 2700 万。",
 "url": "https://www.youtube.com/watch?v=uLTIowBF0kE",
-"page_url": "https://www.youtube.com/@OldSpice/videos",
-"duration_s": 33,
-"published": "2010-12-08",
-"published_approx": true,
-"stats": {
-"views": 27000000,
-"collected_at": "2026-12-07"
-},
-"cover": "https://i.ytimg.com/vi/uLTIowBF0kE/hqdefault.jpg",
 "tags": [
-"官方频道"
+"口播",
+"幽默",
+"明星代言"
 ],
-"why_auto": true,
 "region": "海外",
 "lang": "en",
-"ext_id": "uLTIowBF0kE",
-"source": "yt-official",
-"source_name": "品牌官方 YouTube 频道",
+"cover": "https://i.ytimg.com/vi/uLTIowBF0kE/hqdefault.jpg",
+"stats": {
+"views": 27482460,
+"likes": 91252,
+"comments": 10000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 32,
+"published": "2010-06-29",
+"platform_title": "Old Spice | Questions",
+"channel": "Old Spice",
+"maker": "Wieden+Kennedy",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
 "platform": "YouTube",
 "uses": [
+"数字人口播",
 "宣传广告"
 ],
-"kind_by": "模型按片名和文案重新分的（没看片）",
-"hot_score": 27000000.0,
+"also_in": [
+"品牌官方 YouTube 频道"
+],
+"keep": 5,
+"hot_score": 27482460.0,
+"picked": true,
 "media": {
-"poster": "thumbs/yt-official-uLTIowBF0kE.jpg"
+"poster": "thumbs/koubo-ads-0c4e8bddda.jpg"
 }
 },
 {
@@ -526085,14 +527703,15 @@
 "tags": [
 "界面录屏",
 "极简",
-"MG动效"
+"MG动效",
+"口播"
 ],
 "region": "海外",
 "lang": "en",
 "cover": "https://i.ytimg.com/vi/YVOw0TAO9ok/hqdefault.jpg",
 "stats": {
-"views": 292907,
-"likes": 1188,
+"views": 293236,
+"likes": 1189,
 "comments": 308,
 "collected_at": "2026-12-08"
 },
@@ -526106,8 +527725,11 @@
 "uses": [
 "产品发布"
 ],
+"also_in": [
+"口播广告补充（经典代言人口播、创始人出镜、数字人样片）"
+],
 "keep": 3,
-"hot_score": 292907.0,
+"hot_score": 293236.0,
 "picked": true,
 "media": {
 "poster": "thumbs/tech-launch-classics-f6d6f8e0dd.jpg"
@@ -536504,6 +538126,1935 @@
 "hot_score": 157609.0,
 "media": {
 "poster": "thumbs/search-ai-ads-CIwNRBVzz9U.jpg"
+}
+},
+{
+"id": "koubo-ads-928c5733b9",
+"title": "DollarShaveClub.com - Our Blades Are F***ing Great",
+"title_cn": "创始人口播原版首支广告",
+"brand": "Dollar Shave Club",
+"tier": "精选",
+"note": "Dollar Shave Club 首支，创始人本人出镜自嘲开场，93 秒讲完价格与订阅，播放 2910 万、赞 16 万，DTC 口播范本。",
+"product": "美妆个护",
+"learn": [
+"开头钩子",
+"文案与结构",
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "美妆个护",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "创始人 Michael Dubin 本人出镜，开口自嘲抓人，不到两分钟讲完价格与订阅，DTC 口播广告的开山范本。",
+"url": "https://www.youtube.com/watch?v=ZUG9qYTJMsI",
+"tags": [
+"口播",
+"幽默",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/ZUG9qYTJMsI/hqdefault.jpg",
+"stats": {
+"views": 29099504,
+"likes": 160169,
+"comments": 9200,
+"collected_at": "2026-12-08"
+},
+"duration_s": 93,
+"published": "2012-03-06",
+"platform_title": "DollarShaveClub.com - Our Blades Are F***ing Great",
+"channel": "Dollar Shave Club",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 5,
+"hot_score": 29099504.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-928c5733b9.jpg"
+}
+},
+{
+"id": "koubo-ads-081470e291",
+"title": "This Unicorn Changed the Way I Poop - #SquattyPotty",
+"brand": "Squatty Potty",
+"tier": "精选",
+"note": "Harmon Brothers 代表作，荒诞童话角色讲清产品原理，播放 4286 万、赞 15 万，适合学如何把冷门卖点讲有趣。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意",
+"文案与结构",
+"故事与情感"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "医疗健康",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "用荒诞童话角色对镜头讲清蹲姿排便原理，Harmon Brothers 代表作，播放超 4000 万。",
+"url": "https://www.youtube.com/watch?v=YbYWhdLO43Q",
+"tags": [
+"口播",
+"幽默",
+"故事片"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/YbYWhdLO43Q/hqdefault.jpg",
+"stats": {
+"views": 42860042,
+"likes": 149467,
+"comments": 8900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 173,
+"published": "2015-10-06",
+"platform_title": "This Unicorn Changed the Way I Poop - #SquattyPotty",
+"channel": "Squatty Potty",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 5,
+"hot_score": 42860042.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-081470e291.jpg"
+}
+},
+{
+"id": "koubo-ads-1e8cc452f0",
+"title": "Slay Your Poo-Stink with the Golden Fart of a Mystic Unicorn",
+"brand": "Squatty Potty",
+"tier": "精选",
+"note": "Harmon Brothers 为 Squatty Potty 做的第二支，沿用荒诞角色加歌舞套路，播放 549 万，可看系列化续作怎么做。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意",
+"节奏与剪辑"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "医疗健康",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Squatty Potty 第二支爆款，沿用荒诞角色口播加歌舞套路，再次靠夸张设定让人记住产品，播放破 500 万。",
+"url": "https://www.youtube.com/watch?v=LqL4DRZ2EkA",
+"tags": [
+"口播",
+"幽默",
+"故事片"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/LqL4DRZ2EkA/hqdefault.jpg",
+"stats": {
+"views": 5494067,
+"likes": 24844,
+"comments": 1500,
+"collected_at": "2026-12-08"
+},
+"duration_s": 205,
+"published": "2016-11-10",
+"platform_title": "Slay Your Poo-Stink with the Golden Fart of a Mystic Unicorn",
+"channel": "Squatty Potty",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 5494067.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-1e8cc452f0.jpg"
+}
+},
+{
+"id": "koubo-ads-742b061e39",
+"title": "Discover the Most Pleasurable Way to Poop.",
+"brand": "Squatty Potty",
+"tier": "精选",
+"note": "Harmon Brothers 第三支，延续荒诞角色加讲解结构，播放 640 万、赞 3.4 万；与前两支手法相近，作系列对照。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "医疗健康",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Harmon Brothers 为 Squatty Potty 做的第三支，延续荒诞角色加讲解的结构，播放 640 万。",
+"url": "https://www.youtube.com/watch?v=qPLbyk7c-KM",
+"tags": [
+"口播",
+"幽默",
+"故事片"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/qPLbyk7c-KM/hqdefault.jpg",
+"stats": {
+"views": 6401537,
+"likes": 33964,
+"comments": 4000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 222,
+"published": "2017-10-18",
+"platform_title": "Discover the Most Pleasurable Way to Poop.",
+"channel": "Squatty Potty",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 6401537.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-742b061e39.jpg"
+}
+},
+{
+"id": "koubo-ads-892590cde3",
+"title": "How to Use a Raw Egg to Determine if Your Mattress is Awful - Purple Mattress #goldilocks",
+"brand": "Purple",
+"tier": "精选",
+"note": "Harmon Brothers 为 Purple 做，用生鸡蛋测床垫把卖点变成看得见的实验，播放超 2 亿，适合学演示式口播。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"文案与结构",
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "用生鸡蛋测试床垫，把卖点变成看得见的实验，Harmon Brothers 为 Purple 制作，播放超 2 亿。",
+"url": "https://www.youtube.com/watch?v=4BvwpjaGZCQ",
+"tags": [
+"口播",
+"幽默",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/4BvwpjaGZCQ/hqdefault.jpg",
+"stats": {
+"views": 206192059,
+"likes": 41796,
+"comments": 8000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 239,
+"published": "2016-04-26",
+"platform_title": "How to Use a Raw Egg to Determine if Your Mattress is Awful - Purple Mattress #goldilocks",
+"channel": "Purple",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 5,
+"hot_score": 206192059.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-892590cde3.jpg"
+}
+},
+{
+"id": "koubo-ads-d2ac9b3fec",
+"title": "How to Poop at a Party - PooPourri.com",
+"brand": "Poo-Pourri",
+"tier": "精选",
+"note": "Poo-Pourri 招牌口播，用优雅口吻讲尴尬话题靠反差出笑点再带产品，播放 1566 万、赞 5.9 万。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"开头钩子",
+"幽默与创意",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "用优雅口吻讲如厕尴尬，反差制造笑点再带出产品，播放超 1500 万，Poo-Pourri 招牌口播。",
+"url": "https://www.youtube.com/watch?v=fkJy0Z2P_1k",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/fkJy0Z2P_1k/hqdefault.jpg",
+"stats": {
+"views": 15661803,
+"likes": 59526,
+"comments": 5300,
+"collected_at": "2026-12-08"
+},
+"duration_s": 270,
+"published": "2016-10-04",
+"platform_title": "How to Poop at a Party - PooPourri.com",
+"channel": "~Pourri",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 15661803.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-d2ac9b3fec.jpg"
+}
+},
+{
+"id": "koubo-ads-0e767e0e9d",
+"title": "Courtesy Flushing? Not Courteous At All. – PooPourri.com",
+"brand": "Poo-Pourri",
+"tier": "精选",
+"note": "30 秒短版，先抛看似常识的问题再推翻，节奏紧，适合参考短口播钩子写法；播放 64 万，数据一般。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"开头钩子",
+"节奏与剪辑"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "30 秒短版，开头直接抛出看似常识的问题再推翻，节奏紧、信息密度高，适合参考短口播的钩子写法。",
+"url": "https://www.youtube.com/watch?v=wxyJZAQf8AM",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/wxyJZAQf8AM/hqdefault.jpg",
+"stats": {
+"views": 639948,
+"likes": 1993,
+"comments": 43,
+"collected_at": "2026-12-08"
+},
+"duration_s": 30,
+"published": "2019-11-27",
+"platform_title": "Courtesy Flushing? Not Courteous At All. – PooPourri.com",
+"channel": "~Pourri",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 639948.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-0e767e0e9d.jpg"
+}
+},
+{
+"id": "koubo-ads-b0f4fe0ebe",
+"title": "Easy Photo Books with Chatbooks",
+"brand": "Chatbooks",
+"tier": "精选",
+"note": "Harmon Brothers 为 Chatbooks 做，从相册拖延痛点切入，播放近 800 万但赞仅 5657，偏中规中矩。",
+"product": "金融与电商零售",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "电商零售",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Harmon Brothers 为 Chatbooks 做的口播广告，从相册拖延痛点切入，播放近 800 万。",
+"url": "https://www.youtube.com/watch?v=mF2eKaOc3wo",
+"tags": [
+"口播",
+"情感",
+"故事片"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/mF2eKaOc3wo/hqdefault.jpg",
+"stats": {
+"views": 7916605,
+"likes": 5657,
+"comments": 709,
+"collected_at": "2026-12-08"
+},
+"duration_s": 231,
+"published": "2019-07-15",
+"platform_title": "Easy Photo Books with Chatbooks",
+"channel": "Chatbooks",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 7916605.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-b0f4fe0ebe.jpg"
+}
+},
+{
+"id": "koubo-ads-01cebd617b",
+"title": "Redneck Drives a Duct Taped Car Off a Cliff!",
+"brand": "FiberFix",
+"tier": "精选",
+"note": "Harmon Brothers 制作，用胶带修的车开下悬崖证明强度，卖点变成夸张演示，播放近 290 万、赞 2.3 万。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意",
+"画面与运镜"
+],
+"form": "实拍",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "用胶带修的车开下悬崖证明强度，卖点变成夸张演示，Harmon Brothers 制作，播放近 290 万。",
+"url": "https://www.youtube.com/watch?v=haPvuhznuyI",
+"tags": [
+"口播",
+"幽默",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/haPvuhznuyI/hqdefault.jpg",
+"stats": {
+"views": 2899695,
+"likes": 23298,
+"comments": 1900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 298,
+"published": "2016-08-16",
+"platform_title": "Redneck Drives a Duct Taped Car Off a Cliff!",
+"channel": "FiberFix",
+"maker": "Harmon Brothers",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 2899695.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-01cebd617b.jpg"
+}
+},
+{
+"id": "koubo-ads-1d98577fbc",
+"title": "Harry's - Meet the Shaving Company That's Fixing Shaving [30 sec]",
+"title_cn": "创始人口播 30 秒版",
+"brand": "Harry's",
+"tier": "精选",
+"note": "Harry's 两位创始人对镜头讲创业动机，语气平实，可作创始人出镜 DTC 广告对照；播放 137 万但赞仅 186。",
+"product": "美妆个护",
+"learn": [
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "美妆个护",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "两位创始人对镜头讲为什么做剃须刀，语气平实，把创业动机作为卖点，是创始人出镜 DTC 广告的对照样本。",
+"url": "https://www.youtube.com/watch?v=XiGWNwUlQYU",
+"tags": [
+"口播",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/XiGWNwUlQYU/hqdefault.jpg",
+"stats": {
+"views": 1366219,
+"likes": 186,
+"comments": 45,
+"collected_at": "2026-12-08"
+},
+"duration_s": 30,
+"published": "2017-01-03",
+"platform_title": "Harry's - Meet the Shaving Company That's Fixing Shaving [30 sec]",
+"channel": "Harry's",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 1366219.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-1d98577fbc.jpg"
+}
+},
+{
+"id": "koubo-ads-1f8797c21f",
+"title": "Jeremy’s Razors: The Greatest Commercial Ever",
+"brand": "Jeremy's Razors",
+"tier": "精选",
+"note": "创始人仿 Dollar Shave Club 口播结构做反讽广告，播放 2410 万、赞 22 万，适合学仿写经典结构做新梗。",
+"product": "美妆个护",
+"learn": [
+"文案与结构",
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "美妆个护",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "创始人对镜头仿 Dollar Shave Club 口播结构做反讽广告，一镜讲完卖点加立场，播放 2400 万。",
+"url": "https://www.youtube.com/watch?v=s92UMJNjPIA",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/s92UMJNjPIA/hqdefault.jpg",
+"stats": {
+"views": 24104708,
+"likes": 221307,
+"comments": 17000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 235,
+"published": "2022-03-22",
+"platform_title": "Jeremy’s Razors: The Greatest Commercial Ever",
+"channel": "The Daily Wire",
+"maker": "The Daily Wire",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 24104708.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-1f8797c21f.jpg"
+}
+},
+{
+"id": "koubo-ads-b4eaddaf51",
+"title": "Jeremy’s Razors: The 2nd Greatest Commercial Ever",
+"brand": "Jeremy's Razors",
+"tier": "精选",
+"note": "Jeremy's Razors 第二支，沿用创始人对镜头加演示结构，播放 1028 万、赞 3.4 万，作系列续作参考。",
+"product": "美妆个护",
+"learn": [
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "美妆个护",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "Jeremy's Razors 第二支，沿用创始人对镜头讲话加一路演示的结构，第二次也做到千万播放。",
+"url": "https://www.youtube.com/watch?v=K_2_qgl_fpA",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/K_2_qgl_fpA/hqdefault.jpg",
+"stats": {
+"views": 10284783,
+"likes": 33586,
+"comments": 1900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 199,
+"published": "2024-05-23",
+"platform_title": "Jeremy’s Razors: The 2nd Greatest Commercial Ever",
+"channel": "The Daily Wire",
+"maker": "The Daily Wire",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 10284783.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-b4eaddaf51.jpg"
+}
+},
+{
+"id": "koubo-ads-b69ee5d79b",
+"title": "Fine. I'll do it. Introducing Jeremy's Chocolate.",
+"brand": "Jeremy's Chocolate",
+"tier": "精选",
+"note": "49 秒短口播，创始人一句 Fine I'll do it 开头切入新品，延续系列梗，播放 1096 万、赞 12.5 万。",
+"product": "食品饮料",
+"learn": [
+"开头钩子",
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "食品饮料",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "49 秒短口播，创始人一句 Fine I'll do it 开头切入新产品，延续系列梗，播放超 1000 万。",
+"url": "https://www.youtube.com/watch?v=ww5Lf97hXQM",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/ww5Lf97hXQM/hqdefault.jpg",
+"stats": {
+"views": 10955601,
+"likes": 125459,
+"comments": 11000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 49,
+"published": "2023-03-03",
+"platform_title": "Fine. I'll do it. Introducing Jeremy's Chocolate.",
+"channel": "The Daily Wire",
+"maker": "The Daily Wire",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 10955601.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-b69ee5d79b.jpg"
+}
+},
+{
+"id": "koubo-ads-c6e9f6e8c2",
+"title": "Will It Blend? - iPhone",
+"brand": "Blendtec",
+"tier": "精选",
+"note": "Will It Blend 系列代表作，创始人一本正经把 iPhone 放进搅拌机，播放 1316 万、赞 3.7 万，低成本演示式创意。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意",
+"画面与运镜"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "创始人 Tom Dickson 把 iPhone 放进搅拌机，Will It Blend 代表作，播放 1300 万。",
+"url": "https://www.youtube.com/watch?v=qg1ckCkm8YI",
+"tags": [
+"口播",
+"实拍",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/qg1ckCkm8YI/hqdefault.jpg",
+"stats": {
+"views": 13156447,
+"likes": 36772,
+"comments": 6900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 97,
+"published": "2007-07-10",
+"platform_title": "Will It Blend? - iPhone",
+"channel": "Blendtec's Will It Blend?",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 13156447.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-c6e9f6e8c2.jpg"
+}
+},
+{
+"id": "koubo-ads-64a9f51f50",
+"title": "Will It Blend? - iPad",
+"brand": "Blendtec",
+"tier": "精选",
+"note": "同系列蹭 iPad 发布的版本，借热点新品做低成本演示，播放近 2000 万、赞 7.3 万，与 iPhone 版手法重合。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "同一系列蹭 iPad 发布的版本，说明借热点新品做低成本口播演示的打法，播放近 2000 万。",
+"url": "https://www.youtube.com/watch?v=lAl28d6tbko",
+"tags": [
+"口播",
+"实拍",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/lAl28d6tbko/hqdefault.jpg",
+"stats": {
+"views": 19912717,
+"likes": 73181,
+"comments": 26000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 100,
+"published": "2010-04-05",
+"platform_title": "Will It Blend? - iPad",
+"channel": "Blendtec's Will It Blend?",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 19912717.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-64a9f51f50.jpg"
+}
+},
+{
+"id": "koubo-ads-39e0cbb77d",
+"title": "ShamWoW Commercial (Original)",
+"brand": "ShamWow",
+"tier": "精选",
+"note": "Vince Offer 本人出镜，边演示边高速口播卖点，电视直销口播经典样本，播放 470 万、赞 5 万。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Vince Offer 本人出镜，边演示边高速口播卖点，电视直销口播的经典样本，播放 470 万。",
+"url": "https://www.youtube.com/watch?v=1Q39yGLPkMY",
+"tags": [
+"口播",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/1Q39yGLPkMY/hqdefault.jpg",
+"stats": {
+"views": 4718334,
+"likes": 49754,
+"comments": 4500,
+"collected_at": "2026-12-08"
+},
+"duration_s": 108,
+"published": "2010-07-07",
+"platform_title": "ShamWoW Commercial (Original)",
+"channel": "The Shamwow Guy",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 4718334.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-39e0cbb77d.jpg"
+}
+},
+{
+"id": "koubo-ads-ca9ad98573",
+"title": "Slap Chop Commercial (Original - Extended)",
+"brand": "Slap Chop",
+"tier": "精选",
+"note": "Vince Offer 的 Slap Chop 加长版，台词成网络名梗，播放 2907 万、赞 37 万，直销口播数据最高之一。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"文案与结构",
+"节奏与剪辑"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "Vince Offer 的 Slap Chop 加长版，台词成为网络名梗，播放超 2900 万，直销口播数据最高之一。",
+"url": "https://www.youtube.com/watch?v=FqWgTM4di4s",
+"tags": [
+"口播",
+"实拍",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/FqWgTM4di4s/hqdefault.jpg",
+"stats": {
+"views": 29072586,
+"likes": 371906,
+"comments": 44000,
+"collected_at": "2026-12-08"
+},
+"duration_s": 191,
+"published": "2010-07-07",
+"platform_title": "Slap Chop Commercial (Original - Extended)",
+"channel": "The Shamwow Guy",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 29072586.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-ca9ad98573.jpg"
+}
+},
+{
+"id": "koubo-ads-4ac81a2d3f",
+"title": "Original Billy Mays OxiClean Ad from October 2000",
+"brand": "OxiClean",
+"tier": "精选",
+"note": "Billy Mays 首支 OxiClean 两分钟直销片，大嗓门加去污演示，播放 185 万、赞 1.3 万，可学直销叫卖节奏。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"节奏与剪辑",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Billy Mays 2000 年首支 OxiClean 两分钟直销片，大嗓门加去污演示，播放 180 万。",
+"url": "https://www.youtube.com/watch?v=ZTpXh33Mbeg",
+"tags": [
+"口播",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/ZTpXh33Mbeg/hqdefault.jpg",
+"stats": {
+"views": 1847399,
+"likes": 12681,
+"comments": 1700,
+"collected_at": "2026-12-08"
+},
+"duration_s": 120,
+"published": "2009-06-29",
+"platform_title": "Original Billy Mays OxiClean Ad from October 2000",
+"channel": "AsSeenOnTvFan",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 1847399.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-4ac81a2d3f.jpg"
+}
+},
+{
+"id": "koubo-ads-e2fd054862",
+"title": "Billy Mays OxiClean™ Versatile Stain Remover Commercial",
+"brand": "OxiClean",
+"tier": "备选",
+"note": "与同系列两分钟版重复，数据一般",
+"product": "公益文旅及其他品牌",
+"learn": [
+"节奏与剪辑"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "OxiClean 官方发的 Billy Mays 一分钟版，大声叫卖加快速去污演示，直销口播的精简标杆。",
+"url": "https://www.youtube.com/watch?v=2PU8ZxQj7eE",
+"tags": [
+"口播",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/2PU8ZxQj7eE/hqdefault.jpg",
+"stats": {
+"views": 1980981,
+"likes": 8989,
+"collected_at": "2026-12-08"
+},
+"duration_s": 60,
+"published": "2012-06-14",
+"platform_title": "Billy Mays OxiClean™ Versatile Stain Remover Commercial",
+"channel": "OxiClean",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 2,
+"hot_score": 1980981.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-e2fd054862.jpg"
+}
+},
+{
+"id": "koubo-ads-03f21ae2af",
+"title": "A $500 ad",
+"brand": "Mint Mobile",
+"tier": "精选",
+"note": "Ryan Reynolds 对镜头自嘲讲价格，30 秒从玩梗到促销，播放 653 万、赞 35 万，点赞率远超同类。",
+"product": "其他软件与互联网服务",
+"learn": [
+"开头钩子",
+"幽默与创意",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "其他",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Ryan Reynolds 对镜头用自嘲口吻讲价格卖点，30 秒内完成开场玩梗到促销信息，播放超 650 万。",
+"url": "https://www.youtube.com/watch?v=6U0hWs8Behw",
+"tags": [
+"口播",
+"幽默",
+"明星代言"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/6U0hWs8Behw/hqdefault.jpg",
+"stats": {
+"views": 6533309,
+"likes": 352578,
+"comments": 6900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 30,
+"published": "2020-11-27",
+"platform_title": "A $500 ad",
+"channel": "Ryan Reynolds",
+"maker": "Maximum Effort",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 5,
+"hot_score": 6533309.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-03f21ae2af.jpg"
+}
+},
+{
+"id": "koubo-ads-a625a836ea",
+"title": "Ryan Reynolds & Julia Stiles Make a List | Mint Mobile",
+"brand": "Mint Mobile",
+"tier": "精选",
+"note": "Reynolds 与 Julia Stiles 对话式 30 秒口播，播放 829 万但赞仅 1940，作系列参考。",
+"product": "其他软件与互联网服务",
+"learn": [
+"幽默与创意",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "其他",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Ryan Reynolds 与 Julia Stiles 对话式口播，30 秒讲清卖点，播放超 800 万。",
+"url": "https://www.youtube.com/watch?v=TN_-oLpQa7s",
+"tags": [
+"口播",
+"幽默",
+"明星代言"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/TN_-oLpQa7s/hqdefault.jpg",
+"stats": {
+"views": 8291371,
+"likes": 1940,
+"comments": 247,
+"collected_at": "2026-12-08"
+},
+"duration_s": 30,
+"published": "2026-10-08",
+"platform_title": "Ryan Reynolds & Julia Stiles Make a List | Mint Mobile",
+"channel": "Ryan Reynolds",
+"maker": "Maximum Effort",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 8291371.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-a625a836ea.jpg"
+}
+},
+{
+"id": "koubo-ads-d9b2f994e3",
+"title": "The Process | Aviation Gin",
+"brand": "Aviation Gin",
+"tier": "精选",
+"note": "Ryan Reynolds 以老板身份对镜头一本正经说反话，把品牌人设做进口播，播放近 500 万、赞 13.8 万。",
+"product": "食品饮料",
+"learn": [
+"幽默与创意",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "食品饮料",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "Ryan Reynolds 以老板身份对镜头讲酒的酿造，一本正经说反话，把品牌人设做进口播，播放近 500 万。",
+"url": "https://www.youtube.com/watch?v=NjDCH6SiMgo",
+"tags": [
+"口播",
+"幽默",
+"明星代言"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/NjDCH6SiMgo/hqdefault.jpg",
+"stats": {
+"views": 4946806,
+"likes": 137703,
+"comments": 3900,
+"collected_at": "2026-12-08"
+},
+"duration_s": 100,
+"published": "2018-12-13",
+"platform_title": "The Process | Aviation Gin",
+"channel": "Ryan Reynolds",
+"maker": "Maximum Effort",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 4946806.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-d9b2f994e3.jpg"
+}
+},
+{
+"id": "koubo-ads-04d9f96f27",
+"title": "Veronica Mars Official Kickstarter Viral Video (2013) - Kristen Bell HD",
+"brand": "Veronica Mars Movie",
+"tier": "精选",
+"note": "Kristen Bell 对镜头发起电影众筹，资料称众筹破纪录速度达标，可学众筹号召型口播；播放 32 万。",
+"product": "游戏娱乐",
+"learn": [
+"故事与情感",
+"结尾引导"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "游戏娱乐",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "Kristen Bell 对镜头发起电影众筹，众筹以破纪录速度达标，Kickstarter 口播样本。",
+"url": "https://www.youtube.com/watch?v=1DTZ-fXU4iE",
+"tags": [
+"口播",
+"明星代言",
+"情感"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/1DTZ-fXU4iE/hqdefault.jpg",
+"stats": {
+"views": 317992,
+"likes": 3374,
+"comments": 238,
+"collected_at": "2026-12-08"
+},
+"duration_s": 293,
+"published": "2013-03-14",
+"platform_title": "Veronica Mars Official Kickstarter Viral Video (2013) - Kristen Bell HD",
+"channel": "Rotten Tomatoes Trailers",
+"maker": "Kickstarter 众筹片",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 317992.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-04d9f96f27.jpg"
+}
+},
+{
+"id": "koubo-ads-a68ef698e9",
+"title": "Exploding Kittens - A new card game on Kickstarter",
+"brand": "Exploding Kittens",
+"tier": "精选",
+"note": "Exploding Kittens 众筹介绍片，约 100 秒，幽默口吻；播放近 50 万、赞 1864，可补众筹类。",
+"product": "游戏娱乐",
+"learn": [
+"幽默与创意",
+"文案与结构"
+],
+"form": "看不出",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "游戏娱乐",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "Exploding Kittens 的 Kickstarter 众筹介绍片，约 100 秒，播放近 50 万。",
+"url": "https://www.youtube.com/watch?v=OtREUajBwIQ",
+"tags": [
+"口播",
+"幽默"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/OtREUajBwIQ/hqdefault.jpg",
+"stats": {
+"views": 490273,
+"likes": 1864,
+"comments": 145,
+"collected_at": "2026-12-08"
+},
+"duration_s": 104,
+"published": "2015-01-20",
+"platform_title": "Exploding Kittens - A new card game on Kickstarter",
+"channel": "Matthew Inman",
+"maker": "Matthew Inman",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 490273.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-a68ef698e9.jpg"
+}
+},
+{
+"id": "koubo-ads-49486aafae",
+"title": "Cluely (Cheating Tool for Literally Everything)",
+"brand": "Cluely",
+"tier": "精选",
+"note": "创始人 Roy Lee 对镜头做的 Cluely 上线片，靠争议性 cheat 概念制造话题，播放近 20 万、赞 2718，AI 创始人出镜样本。",
+"product": "大模型与AI助手",
+"learn": [
+"开头钩子",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "创始人 Roy Lee 对镜头做的上线片，主打争议性的 cheat 概念，用极强的话题性制造传播，播放近 20 万。",
+"url": "https://www.youtube.com/watch?v=Rz3LD7u2KX8",
+"tags": [
+"口播",
+"幽默",
+"实拍"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Rz3LD7u2KX8/hqdefault.jpg",
+"stats": {
+"views": 199696,
+"likes": 2718,
+"comments": 281,
+"collected_at": "2026-12-08"
+},
+"duration_s": 99,
+"published": "2025-04-20",
+"platform_title": "Cluely (Cheating Tool for Literally Everything)",
+"channel": "Cluely",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 199696.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-49486aafae.jpg"
+}
+},
+{
+"id": "koubo-ads-7cf72d663d",
+"title": "I just raised $15M to build a cheating company",
+"brand": "Cluely",
+"tier": "精选",
+"note": "创始人 43 秒竖屏融资公告，标题自带话题，可补创始人出镜短片类；播放仅 2.9 万。",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "一万以上",
+"why_cn": "创始人 Roy Lee 的 43 秒融资公告短片，标题自带话题，播放 2.9 万。",
+"url": "https://www.youtube.com/watch?v=yap8iSeY8vE",
+"tags": [
+"口播",
+"竖屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/yap8iSeY8vE/hqdefault.jpg",
+"stats": {
+"views": 29033,
+"likes": 526,
+"comments": 40,
+"collected_at": "2026-12-08"
+},
+"duration_s": 43,
+"published": "2025-06-20",
+"platform_title": "I just raised $15M to build a cheating company",
+"channel": "Cluely",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 29033.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-7cf72d663d.jpg"
+}
+},
+{
+"id": "koubo-ads-7c51fe8c9b",
+"title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
+"brand": "Lovable",
+"tier": "精选",
+"note": "Lovable 2.0 上线片，80 秒口播加界面录屏讲多人协作，播放超 1000 万但赞仅 2652，可学上线片结构。",
+"product": "开发者工具与编程",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "Lovable 2.0 上线片，80 秒讲清多人协作与更新，播放超 1000 万，AI 软件上线口播高播放样本。",
+"url": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+"tags": [
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/xDwR1_vrIg8/hqdefault.jpg",
+"stats": {
+"views": 10744617,
+"likes": 2652,
+"comments": 559,
+"collected_at": "2026-12-08"
+},
+"duration_s": 80,
+"published": "2025-04-24",
+"platform_title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
+"channel": "Lovable",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 10744617.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-7c51fe8c9b.jpg"
+}
+},
+{
+"id": "koubo-ads-7be7404a0a",
+"title": "The Problem Solvers | Anton Osika at Lovable",
+"brand": "Lovable",
+"tier": "精选",
+"note": "Anthropic 官方频道的客户短片，创始人对镜头讲做软件要又快又对，播放 1128 万但赞仅 205。",
+"product": "开发者工具与编程",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "千万以上",
+"why_cn": "Claude 官方频道的客户短片，创始人 Anton Osika 对镜头讲做软件要又快又对，播放超 1100 万。",
+"url": "https://www.youtube.com/watch?v=rjSvJYrVY2k",
+"tags": [
+"口播",
+"纪录感"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/rjSvJYrVY2k/hqdefault.jpg",
+"stats": {
+"views": 11282211,
+"likes": 205,
+"comments": 12,
+"collected_at": "2026-12-08"
+},
+"duration_s": 160,
+"published": "2026-06-04",
+"platform_title": "The Problem Solvers | Anton Osika at Lovable",
+"channel": "Claude",
+"maker": "Anthropic",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 11282211.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-7be7404a0a.jpg"
+}
+},
+{
+"id": "koubo-ads-cc8249752d",
+"title": "Arc on Windows. Download now.",
+"brand": "Arc",
+"tier": "精选",
+"note": "Arc 登陆 Windows 的 37 秒公告，口播加界面录屏，宣布不再排队，点赞 7573、点赞率约 3.9%，短平快。",
+"product": "其他软件与互联网服务",
+"learn": [
+"开头钩子",
+"文案与结构",
+"结尾引导"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "Arc 登陆 Windows 的 37 秒公告，宣布不再排队，点赞超 7500。",
+"url": "https://www.youtube.com/watch?v=LJQsAOon6og",
+"tags": [
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/LJQsAOon6og/hqdefault.jpg",
+"stats": {
+"views": 193386,
+"likes": 7573,
+"comments": 984,
+"collected_at": "2026-12-08"
+},
+"duration_s": 37,
+"published": "2024-04-30",
+"platform_title": "Arc on Windows. Download now.",
+"channel": "The Browser Company",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 193386.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-cc8249752d.jpg"
+}
+},
+{
+"id": "koubo-ads-51339dc45f",
+"title": "How Get Maine Lobster 3X’d Meta Ad Revenue with Perplexity | Customer Story",
+"brand": "Perplexity",
+"tier": "备选",
+"note": "客户案例访谈式，点赞仅 59，可学处少",
+"product": "大模型与AI助手",
+"learn": [
+"文案与结构"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "Perplexity 客户案例，Get Maine Lobster 创始人亲口讲用 AI 做营销的转变，播放 23 万。",
+"url": "https://www.youtube.com/watch?v=LTrXbH-3Df4",
+"tags": [
+"口播",
+"纪录感"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/LTrXbH-3Df4/hqdefault.jpg",
+"stats": {
+"views": 230039,
+"likes": 59,
+"comments": 4,
+"collected_at": "2026-12-08"
+},
+"duration_s": 111,
+"published": "2026-11-04",
+"platform_title": "How Get Maine Lobster 3X’d Meta Ad Revenue with Perplexity | Customer Story",
+"channel": "Perplexity",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 2,
+"hot_score": 230039.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-51339dc45f.jpg"
+}
+},
+{
+"id": "koubo-ads-5fdf97f96f",
+"title": "NEW: Create AI Avatars That Talk, Walk & Act!",
+"brand": "Synthesia",
+"tier": "精选",
+"note": "Synthesia 官方发布片，展示数字人能说能走能表演，口播加界面演示，播放近 91 万，偏功能展示。",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法",
+"界面动效"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "十万以上",
+"why_cn": "Synthesia 官方发布片，数字人公司自家发布片，展示数字人能说能走能表演，播放近 91 万。",
+"url": "https://www.youtube.com/watch?v=c0U0zENVVgs",
+"tags": [
+"数字人",
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/c0U0zENVVgs/hqdefault.jpg",
+"stats": {
+"views": 908877,
+"likes": 93,
+"comments": 7,
+"collected_at": "2026-12-08"
+},
+"duration_s": 138,
+"published": "2025-11-13",
+"platform_title": "NEW: Create AI Avatars That Talk, Walk & Act!",
+"channel": "Synthesia",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 908877.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-5fdf97f96f.jpg"
+}
+},
+{
+"id": "koubo-ads-2567c42d93",
+"title": "Welcome to Synthesia",
+"brand": "Synthesia",
+"tier": "精选",
+"note": "Synthesia 欢迎片，数字人出镜加界面演示把产品讲成浏览器里的视频工作室，播放 33 万、赞 2414。",
+"product": "视频与图像生成工具",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "部分AI",
+"heat": "十万以上",
+"why_cn": "Synthesia 官方欢迎片，把产品讲成一间浏览器里的视频工作室，用数字人出镜加界面演示，播放 33 万。",
+"url": "https://www.youtube.com/watch?v=UVNUCBUrHL0",
+"tags": [
+"数字人",
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/UVNUCBUrHL0/hqdefault.jpg",
+"stats": {
+"views": 336869,
+"likes": 2414,
+"comments": 180,
+"collected_at": "2026-12-08"
+},
+"duration_s": 97,
+"published": "2022-03-25",
+"platform_title": "Welcome to Synthesia",
+"channel": "Synthesia",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 336869.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-2567c42d93.jpg"
+}
+},
+{
+"id": "koubo-ads-cc0011c631",
+"title": "Arcads AI - ⚡ Create high-performing video ads with AI actors🌍",
+"brand": "Arcads",
+"tier": "精选",
+"note": "Arcads 48 秒竖屏 AI 演员样片，播放超 160 万但赞仅 5，可参考 AI UGC 成片样子，数据存疑。",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "百万以上",
+"why_cn": "Arcads 官方 48 秒片，用 AI 演员展示自家产品，播放超 160 万，AI UGC 工具官方样片里最高。",
+"url": "https://www.youtube.com/watch?v=qF9EwNCH6Lo",
+"tags": [
+"数字人",
+"口播",
+"竖屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/qF9EwNCH6Lo/hqdefault.jpg",
+"stats": {
+"views": 1696597,
+"likes": 5,
+"collected_at": "2026-12-08"
+},
+"duration_s": 48,
+"published": "2025-12-19",
+"platform_title": "Arcads AI - ⚡ Create high-performing video ads with AI actors🌍",
+"channel": "Arcads AI",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 1696597.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-cc0011c631.jpg"
+}
+},
+{
+"id": "koubo-ads-929cfdf1af",
+"title": "Arcads AI - Demo ⚡",
+"brand": "Arcads",
+"tier": "备选",
+"note": "功能演示为主，播放 6.5 万，点赞极少",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "部分AI",
+"heat": "一万以上",
+"why_cn": "Arcads 官方演示片，展示从脚本直接生成 AI 演员广告，播放 6.5 万。",
+"url": "https://www.youtube.com/watch?v=s04cLxDwY_A",
+"tags": [
+"数字人",
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/s04cLxDwY_A/hqdefault.jpg",
+"stats": {
+"views": 65588,
+"likes": 29,
+"comments": 25,
+"collected_at": "2026-12-08"
+},
+"duration_s": 84,
+"published": "2025-12-27",
+"platform_title": "Arcads AI - Demo ⚡",
+"channel": "Arcads AI",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 2,
+"hot_score": 65588.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-929cfdf1af.jpg"
+}
+},
+{
+"id": "koubo-ads-e97a40fe1d",
+"title": "DYOA (Design Your Own Avatar): First. Ever. 100%. AI. Avatar.",
+"brand": "Creatify",
+"tier": "精选",
+"note": "Creatify 官方片，宣布首个纯 AI 从零生成的数字人，用成品说明能力，播放 16 万、赞 135，偏能力展示。",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "十万以上",
+"why_cn": "Creatify 官方片，宣布首个纯 AI 从零生成的数字人，用成品直接说明能力，播放 16 万。",
+"url": "https://www.youtube.com/watch?v=2-0qhsy2nRk",
+"tags": [
+"数字人",
+"口播"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/2-0qhsy2nRk/hqdefault.jpg",
+"stats": {
+"views": 165497,
+"likes": 135,
+"comments": 9,
+"collected_at": "2026-12-08"
+},
+"duration_s": 103,
+"published": "2024-09-27",
+"platform_title": "DYOA (Design Your Own Avatar): First. Ever. 100%. AI. Avatar.",
+"channel": "Creatify AI",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 165497.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-e97a40fe1d.jpg"
+}
+},
+{
+"id": "koubo-ads-66015aab13",
+"title": "48% of People Thought This AI Was a Real Human | Introducing Griffin",
+"brand": "Tavus",
+"tier": "精选",
+"note": "Tavus 发布 Griffin，以 48% 观众误认为真人的实验结果作钩子，播放 12.5 万、赞 1585，钩子可学。",
+"product": "视频与图像生成工具",
+"learn": [
+"开头钩子",
+"AI制作手法"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "十万以上",
+"why_cn": "Tavus 发布 Griffin 的片子，以 48 percent 观众误认为真人的实验结果作钩子，播放 12 万。",
+"url": "https://www.youtube.com/watch?v=lHw6yoyPkpo",
+"tags": [
+"数字人",
+"口播",
+"纪录感"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/lHw6yoyPkpo/hqdefault.jpg",
+"stats": {
+"views": 125189,
+"likes": 1585,
+"comments": 291,
+"collected_at": "2026-12-08"
+},
+"duration_s": 109,
+"published": "2026-10-01",
+"platform_title": "48% of People Thought This AI Was a Real Human | Introducing Griffin",
+"channel": "Tavus",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 4,
+"hot_score": 125189.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-66015aab13.jpg"
+}
+},
+{
+"id": "koubo-ads-20a96594fe",
+"title": "Introducing Mirage Studio",
+"brand": "Mirage (Captions)",
+"tier": "备选",
+"note": "官方样片，播放仅 1.5 万无点赞数据",
+"product": "视频与图像生成工具",
+"learn": [
+"AI制作手法"
+],
+"form": "真人口播",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "一万以上",
+"why_cn": "Captions 旗下 Mirage Studio 发布片，33 秒展示 AI 演员成片，数字人广告官方样片。",
+"url": "https://www.youtube.com/watch?v=SVb44_lLp-o",
+"tags": [
+"数字人",
+"口播",
+"竖屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/SVb44_lLp-o/hqdefault.jpg",
+"stats": {
+"views": 15188,
+"comments": 15,
+"collected_at": "2026-12-08"
+},
+"duration_s": 33,
+"published": "2025-06-03",
+"platform_title": "Introducing Mirage Studio",
+"channel": "Mirage ",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 2,
+"hot_score": 15188.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-20a96594fe.jpg"
+}
+},
+{
+"id": "koubo-ads-9f77b5a85b",
+"title": "HeyGen Avatar 6: Show Up as Your Best Self, Every Time",
+"brand": "HeyGen",
+"tier": "备选",
+"note": "偏功能讲解，播放 2 万、赞 179",
+"product": "视频与图像生成工具",
+"learn": [
+"界面动效"
+],
+"form": "混合",
+"kind": "口播广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "全AI",
+"heat": "一万以上",
+"why_cn": "HeyGen Avatar 6 官方片，70 秒讲清新数字人不再重复手势的卖点，用成品演示说话。",
+"url": "https://www.youtube.com/watch?v=8ZVeOsIFUPg",
+"tags": [
+"数字人",
+"口播",
+"界面录屏"
+],
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/8ZVeOsIFUPg/hqdefault.jpg",
+"stats": {
+"views": 19846,
+"likes": 179,
+"comments": 12,
+"collected_at": "2026-12-08"
+},
+"duration_s": 70,
+"published": "2026-11-17",
+"platform_title": "HeyGen Avatar 6: Show Up as Your Best Self, Every Time",
+"channel": "HeyGen",
+"source": "koubo-ads",
+"source_name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+"platform": "YouTube",
+"uses": [
+"数字人口播",
+"宣传广告"
+],
+"keep": 2,
+"hot_score": 19846.0,
+"picked": true,
+"media": {
+"poster": "thumbs/koubo-ads-9f77b5a85b.jpg"
 }
 }
 ]

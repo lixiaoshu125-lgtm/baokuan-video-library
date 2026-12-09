@@ -1,4 +1,4 @@
-# 片种：AI制作短片（精选 37 条，2026-12-08 生成）
+# 片种：AI制作短片（精选 38 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -38,4 +38,5 @@
 - `ai-platform-showcase-fc05e9ee04`｜BEATRICE | AI Short Film | Runway Gen:48 Grand Prix Winner｜Runway Gen:48｜115秒｜2024-09-20｜1488播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Runway Gen:48 大奖作品 BEATRICE，两分钟讲完整故事；限时赛事叙事节奏参考，数据小。｜https://www.youtube.com/watch?v=8JOcCFmnXu4
 - `search-ai-ads-MI7Tq6sRxE4`｜2024 Chevy Goliath - AI TV ad｜Turbodong2000｜71秒｜2023-09-26｜135万播放｜AI制作短片｜AI生成影像｜学：幽默与创意、AI制作手法｜自称AI制作的雪佛兰概念广告，135万播放4.3万赞(赞率3%)；可看AI概念广告的创意，没人核过｜https://www.youtube.com/watch?v=MI7Tq6sRxE4
 - `opus55lab-2122000027543617844`｜Portal 2 素材 Blender 渲染同人短片｜vogel｜39秒｜2026-11-15｜35万播放｜AI制作短片｜三维渲染｜学：AI制作手法｜Fable用Portal 2素材在Blender渲染的39秒同人短片，34.9万播放赞率0.42%，作者称只完成一半。｜https://x.com/ryanvogel/status/2122000027543617844
+- `launchlab-2115973917529838081`｜Sonilo：Back for another scare.｜Sonilo｜102秒｜2026-10-30｜18万播放｜AI制作短片｜混合｜学：故事与情感、AI制作手法｜Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。｜https://x.com/Sonilo_music/status/2115973917529838081
 - `ai-films-325aba4f7f`｜Tairell Isn't Real | Psychological Thriller | Official Selec｜Dave Clark｜304秒｜2026-04-24｜4111播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Runway AI 电影节官方入围的 5 分钟心理惊悚短片，可看 AI 惊悚叙事与强音效，但无播放数据佐证。｜https://www.youtube.com/watch?v=uZgqOgQWSv0

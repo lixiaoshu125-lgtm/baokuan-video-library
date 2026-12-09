@@ -116,6 +116,13 @@
    "url": "",
    "what": "按「AI commercial」「AI广告片」等关键词搜索，按标题机器筛掉教程，留播放高的。标题自称 AI 制作，没人核过。",
    "how": "python -I -X utf8 tools/adapters/search_ai_ads.py"
+  },
+  {
+   "key": "koubo-ads",
+   "name": "口播广告补充（经典代言人口播、创始人出镜、数字人样片）",
+   "url": "",
+   "what": "",
+   "how": ""
   }
  ],
  "blocked": [

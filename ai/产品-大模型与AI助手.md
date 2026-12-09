@@ -1,4 +1,4 @@
-# 给「大模型与AI助手」做的片（精选 53 条，2026-12-08 生成）
+# 给「大模型与AI助手」做的片（精选 59 条，2026-12-08 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -35,16 +35,21 @@
 - `launchlab-2060722721516872020`｜Nous Research：Step 3.7 Flash is now free for 30 days via Nou｜Nous Research｜14秒｜2026-05-30｜126万播放｜功能演示｜界面录屏与动效｜学：开头钩子、节奏与剪辑｜团队3次标记（开头好2、节奏好）；14秒模型免费开放短片，126万播放1494赞，开头被两人点名。｜https://x.com/NousResearch/status/2060722721516872020
 - `launchlab-2064394155258765783`｜Claude：Releasing a model this capable comes with risks.｜Claude｜113秒｜2026-06-09｜116万播放｜功能演示｜混合｜学：文案与结构、故事与情感｜团队标值得复刻、整体好；113秒真人混剪讲模型安全防护，116万播放；学严肃议题的发布片叙事｜https://x.com/claudeai/status/2064394155258765783
 - `launchlab-bc2ebf9a-0f35-4636-99f6-`｜Engramme：Persistent memory is the Achilles heel of AI.｜Engramme｜62秒｜2026-04-28｜110万播放｜产品发布片｜AI生成影像｜学：文案与结构、节奏与剪辑、AI制作手法｜策展人打4分，全片AI生成仍制作完整；用Google解决搜索类比立论，110万播放，可学高密度剪辑｜https://x.com/EngrammeHQ/status/2049178626185212329?s=20
+- `launchlab-1991184188402237877`｜AI at Meta：Introducing SAM 3D, the newest addition to the SA｜AI at Meta｜50秒｜2025-11-19｜85万播放｜产品发布片｜混合｜学：节奏与剪辑、界面动效｜SAM 3D 发布 50 秒，85 万播放 6442 赞，数据明显好，节奏与演示可拆｜https://x.com/AIatMeta/status/1991184188402237877
 - `opus55lab-2116545733197541787`｜Claude 手机端 7 种动画 skill 合集 22 秒｜prayag sonar｜22秒｜2026-10-31｜83万播放｜动效片｜图形动画｜学：界面动效、AI制作手法｜Claude手机端七种动画技能合集，22秒，82.7万播放、9829赞，公开做法；学纯代码竖屏动效｜https://x.com/prayag_sonar/status/2116545733197541787
 - `ad-awards-0ed90beeba`｜The Cube (Severance)｜Apple TV｜85秒｜2025-01-16｜79万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、界面动效｜字幕好×1，108万播放、3592赞（约0.33%）；学开源模型发布片的字幕与多素材。｜https://www.youtube.com/watch?v=QYVyTvnAsQw
 - `launchlab-1912192384588271771`｜Anthropic：Today we’re launching Research, alongside a new Go｜Anthropic｜59秒｜2025-04-15｜68万播放｜产品发布片｜界面录屏与动效｜学：界面动效、节奏与剪辑｜团队3次标记（整体好2、值得复刻），68万播放4850赞；59秒Research发布片，多素材混剪讲清集成能力。｜https://x.com/AnthropicAI/status/1912192384588271771
+- `launchlab-2047377079352877534`｜OpenAI Developers：GPT-5.5 is here.｜OpenAI Developers｜88秒｜2026-04-23｜59万播放｜产品发布片｜混合｜学：节奏与剪辑、文案与结构｜58.9万播放、5635赞，GPT-5.5发布，每分钟4.8切，可学旗舰模型发布的节奏与文案｜https://x.com/OpenAIDevs/status/2047377079352877534
 - `tech-launch-classics-e19458bbd8`｜Keep thinking with Claude｜Anthropic｜90秒｜2025-09-18｜55万播放｜品牌片｜实拍｜学：故事与情感、文案与结构｜Anthropic Keep thinking 品牌片，54.7 万播放、1.2 万赞，只讲思考理念不讲功能，可学概念片写法。｜https://www.youtube.com/watch?v=FDNkDBNR7AM
 - `launchlab-2066983088035656086`｜Farza 🇵🇰🇺🇸：We built an AI that can draw on your screen.｜Farza 🇵🇰🇺🇸｜140秒｜2026-06-16｜40万播放｜功能演示｜混合｜学：声音与配乐、故事与情感｜用Claude Opus做会在屏幕上画图的AI家教，40万播放4136赞，团队2人标配乐好，学真人加演示的叙事。｜https://x.com/FarzaTV/status/2066983088035656086
 - `opus55lab-2102495989194236158`｜水墨笔触版 Claude 成长史｜✯｜30秒｜2026-09-22｜38万播放｜品牌片｜图形动画｜学：AI制作手法、故事与情感、文案与结构｜30秒用JS画水墨笔触讲Claude成长史，37.7万播放4173赞，点赞率1.1%，可套用到品牌故事片。｜https://x.com/shfred0/status/2102495989194236158
+- `launchlab-2075310019185389913`｜OpenAI：Meet Hiroki (@tomiyasu16).｜OpenAI｜143秒｜2026-07-09｜35万播放｜品牌片｜混合｜学：故事与情感、画面与运镜｜客户故事：西兰花农户用模型管理农场，34.7万播放3073赞，团队标「整体好」，可学用真实人物讲产品价值｜https://x.com/OpenAI/status/2075310019185389913
 - `launchlab-2081788989875589471`｜Fireworks AI：Open models just crossed the intelligence-cost ｜Fireworks AI｜45秒｜2026-07-27｜29万播放｜产品发布片｜界面录屏与动效｜学：界面动效、声音与配乐、节奏与剪辑｜团队标整体好×3、动效好×2、配乐好×2、特效好；29万播放，45秒高密度剪辑；学模型发布的动效与配乐｜https://x.com/FireworksAI_HQ/status/2081788989875589471
 - `launchlab-2082502439597678688`｜Lenny Rachitsky：Fable is really good at launch videos｜Lenny Rachitsky｜33秒｜2026-07-29｜28万播放｜功能演示｜界面录屏与动效｜学：AI制作手法、界面动效｜团队标记动效好、整体好；28万播放、点赞1360，展示Fable一次生成发布视频，与AI做发布片直接相关｜https://x.com/lennysan/status/2082502439597678688
+- `koubo-ads-49486aafae`｜Cluely (Cheating Tool for Literally Everything)｜Cluely｜99秒｜2025-04-20｜20万播放｜口播广告｜真人口播｜学：开头钩子、文案与结构｜创始人 Roy Lee 对镜头做的 Cluely 上线片，靠争议性 cheat 概念制造话题，播放近 20 万、赞 2718，AI 创始人出镜样本。｜https://www.youtube.com/watch?v=Rz3LD7u2KX8
 - `opus55lab-2103703135902740699`｜TypingMind 15 秒网址一键产品发布片｜Tony Dinh｜15秒｜2026-09-26｜20万播放｜产品发布片｜界面录屏与动效｜学：界面动效、AI制作手法｜只给网址由 Opus 抓 logo 截图，30 分钟出 15 秒发布片；19.7 万播放 1038 赞，公开提示词。｜https://x.com/tdinh_me/status/2103703135902740699
 - `tech-launch-classics-7b8f8c2b8e`｜Generations of farming | with ChatGPT | Super Bowl 2026｜OpenAI｜157秒｜2026-02-05｜9万播放｜电视广告｜实拍｜学：故事与情感、文案与结构｜OpenAI 2026 超级碗广告，用农耕世代的人物故事讲 ChatGPT，可学不堆功能、以情感叙事做 AI 品牌广告。｜https://www.youtube.com/watch?v=4rzeW4dbvlQ
+- `launchlab-2112317553762840595`｜Gemini Notebook：Now you can co-create Slide Decks & Video Ov｜Gemini Notebook｜68秒｜2026-10-19｜9万播放｜产品发布片｜混合｜学：文案与结构、界面动效｜Gemini Notebook 68秒，界面录屏加真人讲解，8.5万播放、971赞（1.1%）；功能讲解结构清楚。｜https://x.com/Gemini_Notebook/status/2112317553762840595
 - `launchlab-2112222911218291051`｜Stefano Ermon：1/4 Today, we’re releasing Mercury 3.｜Stefano Ermon｜30秒｜2026-10-19｜4万播放｜产品发布片｜界面录屏与动效｜学：声音与配乐、节奏与剪辑｜团队标配乐好、整体好各 1，3.7 万播放 781 赞；Mercury 3 高密度剪辑模型发布片。｜https://x.com/StefanoErmon/status/2112222911218291051
 - `launchlab-2057161311617008061`｜Google AI：For centuries, the scientific method has been our ｜Google AI｜20秒｜2026-05-20｜3万播放｜产品发布片｜界面录屏与动效｜学：界面动效、声音与配乐、节奏与剪辑｜团队标记 4 项（整体好、动效好、配乐好、节奏好各 1），20 秒科研主题发布片，可学动效、配乐与节奏的综合处理。｜https://x.com/GoogleAI/status/2057161311617008061
 - `launchlab-2062521325076299981`｜NVIDIA AI：Today we're shipping Nemotron 3 Ultra.｜NVIDIA AI｜179秒｜2026-06-04｜3万播放｜产品发布片｜混合｜学：声音与配乐、节奏与剪辑｜配乐好、整体好各1人标；179秒真人出镜高密度剪辑，学大模型发布片的长篇结构。｜https://x.com/NVIDIAAI/status/2062521325076299981
@@ -55,3 +60,4 @@
 - `launchlab-8080183114213410010`｜OpenAI - The Intelligence Age｜OpenAI｜149秒｜2025-02-09｜无热度数据｜品牌片｜图形动画｜学：文案与结构、界面动效、节奏与剪辑｜Builders Club为OpenAI做的品牌片，顶级制作；用界面里的点讲发明史，学概念化叙事。｜https://builders-club.com/3d-motion/openai-the-intelligence-age
 - `launchlab-8905257618375298109`｜Hall of Questions｜Perplexity｜90秒｜2025-01-01｜无热度数据｜品牌片｜混合｜学：故事与情感、文案与结构｜Sandwich联合制作的Perplexity实拍品牌片，以问题为叙事资产，大型复杂制作，可学品牌叙事。｜https://sandwich.co/work/perplexity-questions/
 - `launchlab-8886855500817170969`｜Apple Intelligence - Genius Film 1｜Apple Intelligence｜60秒｜2024-01-01｜无热度数据｜品牌片｜混合｜学：幽默与创意、文案与结构｜Apple Marcom用短喜剧把AI写成用户的帮手，一片只绑一个功能和一个胜利时刻；学功能叙事。｜https://www.oneclub.org/awards/theoneshow/-award/57859/genius-campaign/
+- `koubo-ads-7cf72d663d`｜I just raised $15M to build a cheating company｜Cluely｜43秒｜2025-06-20｜3万播放｜口播广告｜真人口播｜学：文案与结构｜创始人 43 秒竖屏融资公告，标题自带话题，可补创始人出镜短片类；播放仅 2.9 万。｜https://www.youtube.com/watch?v=yap8iSeY8vE
