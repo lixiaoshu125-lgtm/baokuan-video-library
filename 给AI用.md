@@ -13,11 +13,12 @@
    python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py get <卡号>
    python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py facets
    ```
-3. **直接读** `catalog.json`（一个大数组，十来兆，别整份读进上下文：用 python / jq 过滤）。字段见 `tools/adapters/SCHEMA.md`，合成时加的字段见 README「字段」一节。
+3. **直接读** `catalog.json`（精选的完整字段，约 2 MB，用 python / jq 过滤）。字段见 `tools/adapters/SCHEMA.md`，合成时加的字段见 README「字段」一节。
 
 ## 先知道：库分精选和备选池
 - **精选 899 条**（`tier=精选`）：评审过、值得模仿和学习的。检索、看板首页、`ai/` 下的清单默认只给精选。**默认只在精选里挑。**
-- 备选池约 9,300 条：没进精选的，精选里实在没有合适的再去翻（检索加 `--tier 全部`）。
+- 备选池 9,315 条：没进精选的，**不在网站上**，只在本机仓库 `pool/备选池.json`。精选里实在没有合适的再去翻（本机检索加 `--tier 全部`）。
+- 看板详情里能直接看片（YouTube / B站 / X / Meta 广告都嵌了播放器）；给用户看候选时发看板链接（网址加 `#卡号`）。
 - 精选按两条线分：`product`（给什么产品做的）和 `learn`（值得学哪一点）；另有 `form`（画面形式）、`kind`（片种）。取值和各类条数看 `ai/速查.md`。
 - `note` 是「凭什么值得学」，`keep` 是 1–5 分。**这些是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片**；`form` 最容易错。用之前先看原片。
 - `learn` 和别的库对应：画面与运镜 → 运镜库；声音与配乐 → 声音库；界面动效、节奏与剪辑、AI制作手法 → 视频风格图鉴；开头钩子、文案与结构、结尾引导 → 爆款拆解库。

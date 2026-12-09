@@ -143,6 +143,8 @@ def main():
             it["picked"] = True  # 人挑过的：奖项榜单、策展人打分、团队标记、子来源人工整理
         thumb = ROOT / "site" / "thumbs" / f"{i}.jpg"
         it["media"] = {"poster": f"thumbs/{i}.jpg" if thumb.exists() else it.get("cover")}
+        if it["source"] == "mcpads" and str(it.get("cover") or "").endswith("-poster.jpg"):
+            it["media"]["video"] = it["cover"][:-len("-poster.jpg")] + ".mp4"   # MCP 广告拆解站自己存的成片，网页里能直接放
     # 用户 2026-12-08 定：只留发布片 / 广告 / AI 做的宣传片 / 大牌广告；游戏演示、教程、访谈发布会片段这类不进库（raw 里还在）
     n_before = len(order)
     order = [it for it in order if it["kind"] not in ("游戏交互", "教程", "其他") and it.get("keep") != 1]
@@ -150,6 +152,15 @@ def main():
     first = ["id", "title", "title_cn", "brand", "tier", "note", "product", "learn", "form", "kind", "kind_conf", "industry", "ai_made", "heat", "why_cn", "url"]
     cat = [{**{k: it[k] for k in first if it.get(k) is not None}, **{k: v for k, v in it.items() if k not in first and v is not None}}
            for it in order]
+    # 用户 2026-12-09 定：没进精选的不放在网站里（打开慢）。备选池单独存 pool/备选池.json：留在仓库里，不进看板、不发布到网页。
+    pool = [x for x in cat if x["tier"] != "精选"]
+    cat = [x for x in cat if x["tier"] == "精选"]
+    (ROOT / "pool").mkdir(exist_ok=True)
+    (ROOT / "pool" / "备选池.json").write_text(json.dumps(pool, ensure_ascii=False, indent=0), encoding="utf-8")
+    keep_ids = {x["id"] for x in cat}
+    for t in (ROOT / "site" / "thumbs").glob("*.jpg"):   # 网站只带精选的封面
+        if t.stem not in keep_ids:
+            t.unlink()
     (ROOT / "catalog.json").write_text(json.dumps(cat, ensure_ascii=False, indent=0), encoding="utf-8")
     lite_drop = {"text", "ext_id", "handle", "uses", "lang", "platform_title", "cover", "published_approx"}
     lite = []
@@ -161,7 +172,7 @@ def main():
     today = datetime.date.today().isoformat()
     stats = {"生成日期": today, "总条数": len(cat), "来源数": sum(1 for r in report if r["收进"]),
              "人挑过的": sum(1 for x in cat if x.get("picked")),
-             "精选": sum(1 for x in cat if x["tier"] == "精选"),
+             "精选": len(cat), "备选池": len(pool),
              "精选按产品": Counter(x["product"] for x in cat if x["tier"] == "精选").most_common(),
              "精选按学什么": Counter(l for x in cat if x["tier"] == "精选" for l in x["learn"]).most_common(),
              "精选按画面形式": Counter(x["form"] for x in cat if x["tier"] == "精选").most_common(),
@@ -178,6 +189,7 @@ def main():
         "window.CATALOG=" + json.dumps(lite, ensure_ascii=False, separators=(",", ":")) +
         ";\nwindow.CATALOG_META=" + json.dumps({"生成日期": today, "总条数": len(cat), "来源数": stats["来源数"], "精选": stats["精选"]}, ensure_ascii=False) + ";\n",
         encoding="utf-8")
+    print(f"备选池 {len(pool)} 条存 pool/备选池.json（不上网站）")
     print(f"catalog.json：{len(cat)} 条，{stats['来源数']} 个来源，人挑过的 {stats['人挑过的']} 条")
     for r in report:
         print(f"  {r['name']}：读到 {r['读到']}，收进 {r['收进']}，重复 {r['和别的来源重复']}，失效 {r['链接失效']}，缺字段 {r['缺标题或链接']}")

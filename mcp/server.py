@@ -28,6 +28,18 @@ def catalog():
     return _cat
 
 
+_pool = None
+
+
+def pool():
+    """备选池：没进精选的，只在本机仓库的 pool/备选池.json 里，不上网站。"""
+    global _pool
+    if _pool is None:
+        p = ROOT / "pool" / "备选池.json"
+        _pool = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    return _pool
+
+
 def brief(s):
     st = s.get("stats") or {}
     return {k: v for k, v in {
@@ -46,9 +58,7 @@ def hay(s):
 
 def search_videos(query="", product="", learn="", form="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
                   min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
-    items = catalog()
-    if tier in ("精选", "备选"):   # 默认只在精选里找；找不到合适的再用 tier="全部"
-        items = [s for s in items if s.get("tier") == tier]
+    items = catalog() if tier == "精选" else pool() if tier == "备选" else catalog() + pool()   # 默认只在精选里找
     if product:
         items = [s for s in items if s.get("product") == product]
     if learn:
@@ -99,7 +109,7 @@ def search_videos(query="", product="", learn="", form="", tier="精选", kind="
     limit = max(1, min(int(limit or 15), 50))
     out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
     if tier == "精选" and len(items) < 3:
-        note += f" 精选里只有 {len(items)} 条符合，可以加 tier=全部 到备选池里再找（备选没经过评审或评分不高，自己把关）。"
+        note += f" 精选里只有 {len(items)} 条符合，本机仓库里可以加 tier=全部 到备选池（pool/备选池.json，不在网站上）里再找，备选没经过评审或评分不高，自己把关。"
     if note:
         out["说明"] = note.strip()
     out["下一步"] = ("把候选的「看板」或「原片」链接给用户看，让用户拍板，不要只给文字描述。选定后 get_video(id) 取全部信息，"
@@ -109,7 +119,7 @@ def search_videos(query="", product="", learn="", form="", tier="精选", kind="
 
 
 def get_video(id):
-    s = next((x for x in catalog() if x["id"] == id), None)
+    s = next((x for x in catalog() + pool() if x["id"] == id), None)
     if not s:
         cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id.lower() in (x.get("title") or "").lower()]
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}

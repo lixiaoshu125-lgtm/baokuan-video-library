@@ -40,8 +40,7 @@ def row(s):
         "src": s["source"], "url": s["url"]}.items() if v not in (None, [], "")}, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
-with (AI / "全部.jsonl").open("w", encoding="utf-8") as f:
-    f.writelines(row(s) for s in cat)
+(AI / "全部.jsonl").unlink(missing_ok=True)   # 备选池不上网站了，见 pool/备选池.json
 with (AI / "精选.jsonl").open("w", encoding="utf-8") as f:
     f.writelines(row(s) for s in sel)
 
@@ -73,17 +72,17 @@ def tbl(rows):
 flist = "\n".join(f"- `{fn}`（{c} 条）" for fn, c in files)
 (AI / "速查.md").write_text(f"""# 爆款视频库 · 速查（{st['生成日期']} 生成）
 
-**精选 {st['精选']} 条**（值得模仿和学习的，评审过）＋ 备选池 {st['总条数'] - st['精选']} 条（没进精选的，要翻还能翻）。{st['来源数']} 个来源。
+**精选 {st['精选']} 条**（值得模仿和学习的，评审过），{st['来源数']} 个来源。没进精选的 {st['备选池']} 条不在网站上，只在本机仓库的 `pool/备选池.json`。
 这是参考片库：只有链接、数据、标签、看点，没有原片。用法和规矩看仓库根目录的 `给AI用.md`。
 
 **默认只在精选里挑。** 精选按两条线分类：给什么产品做的（product）、值得学哪一点（learn）；另有画面形式（form）和片种（kind）。
 对应的清单文件（一条一行，含原片链接）就在本目录：`产品-*.md`、`学-*.md`、`片种-*.md`；全部精选在 `精选.jsonl`。
-别整份读 catalog.json（十几兆）。在本机仓库（C:/Users/langh/repos/baokuan-video-library）可以用命令行搜：
+`catalog.json` 是精选的完整字段（约 2 MB）。在本机仓库（C:/Users/langh/repos/baokuan-video-library）可以用命令行搜：
 
 ```
 python -I -X utf8 mcp/server.py search --product 视频与图像生成工具 --learn 开头钩子 --limit 8
 python -I -X utf8 mcp/server.py search "口播" --form 真人口播
-python -I -X utf8 mcp/server.py search "关键词" --tier 全部 --kind 产品发布片 --min_views 100000     （精选里不够时，到备选池里找）
+python -I -X utf8 mcp/server.py search "关键词" --tier 全部 --kind 产品发布片 --min_views 100000     （精选里不够时，到本机的备选池里找）
 python -I -X utf8 mcp/server.py get <卡号>
 ```
 
@@ -119,11 +118,7 @@ python -I -X utf8 mcp/server.py get <卡号>
 4. 游戏演示、教程、访谈和发布会片段不在库里（用户定的范围：AI 产品的发布片和广告、用 AI 做的宣传片、传统大牌广告）。
 `keep` 字段是分数；`note` 是那句话。
 
-## 备选池（全库）还有什么
-| 片种 | 条数 |
-|---|---|
-{tbl(st['按片种'])}
-
+## 来源
 | 来源（search 的 --source 填短名） | 收进 |
 |---|---|
 {tbl((f"{r['name']}（{r['key']}）", r['收进']) for r in st['按来源'])}
@@ -131,4 +126,4 @@ python -I -X utf8 mcp/server.py get <卡号>
 片种分类可信度（kind_conf）：高＝人逐条看过或原站标「高」；中＝原站 / 模型整理、只抽查过；低＝按标题猜的，按片种检索默认不含。
 {tbl(st['按分类可信度'])}
 """, encoding="utf-8")
-print("ai/：速查.md、精选.jsonl、全部.jsonl、清单 ×", len(files))
+print("ai/：速查.md、精选.jsonl、清单 ×", len(files))

@@ -52,6 +52,11 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
 .panel{position:relative;background:var(--bg1);border:1px solid var(--line);border-radius:14px;max-width:1140px;width:100%;max-height:92vh;display:grid;grid-template-columns:minmax(300px,480px) 1fr;overflow:hidden}
 .pv{background:var(--bg2);padding:10px;overflow:auto}
 .pv img{width:100%;max-height:56vh;object-fit:contain;border-radius:8px;display:block;background:#111}
+.pv .ply{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:8px;overflow:hidden}
+.pv .ply iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pv .plv{width:100%;max-height:70vh;border-radius:8px;background:#111;display:block}
+.pv .tw{min-height:200px}.pv .tw iframe{max-width:100%!important}
+.pv .twtip{color:var(--t3);font-size:12px;margin:8px 2px;text-align:center}
 .pv .go{display:block;margin:10px 0 4px;text-align:center;background:var(--acc);color:#fff;text-decoration:none;border-radius:9px;padding:9px;font-weight:700}
 .pv .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
 .pv .nums div{background:var(--bg1);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px;color:var(--t3)}
@@ -108,7 +113,7 @@ const SORTS = [["默认","评分高的在前"],["hot","热度最高"],["new","�
 const PRODUCTS = ["视频与图像生成工具","Agent与办公效率","开发者工具与编程","大模型与AI助手","语音与音乐AI","其他软件与互联网服务","硬件与机器人","手机电脑等消费电子","汽车","食品饮料","服饰运动","美妆个护","游戏娱乐","金融与电商零售","公益文旅及其他品牌","非产品（个人作品或短片）"];
 const LEARNS = ["开头钩子","节奏与剪辑","界面动效","文案与结构","画面与运镜","声音与配乐","故事与情感","幽默与创意","AI制作手法","结尾引导"];
 const FORMS = ["界面录屏与动效","真人口播","实拍","三维渲染","图形动画","AI生成影像","混合","看不出"];
-let f = {tier:"精选", product:"全部", learn:"全部", form:"全部", kind:"全部", industry:"全部", ai:"全部", heat:"全部", dur:"全部", region:"全部", source:"全部", conf:"全部", picked:false, award:false}, q = "", shown = 60, sortBy = "默认", list = [];
+let f = {tier:"全库", product:"全部", learn:"全部", form:"全部", kind:"全部", industry:"全部", ai:"全部", heat:"全部", dur:"全部", region:"全部", source:"全部", conf:"全部", picked:false, award:false}, q = "", shown = 60, sortBy = "默认", list = [];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num = n => n == null ? "" : n >= 1e8 ? (n/1e8).toFixed(1)+" 亿" : n >= 1e4 ? (n/1e4).toFixed(n >= 1e6 ? 0 : 1)+" 万" : String(n);
@@ -138,8 +143,7 @@ function group(title, key, vals, get){
 }
 function nav(){
   const bt = C.filter(matchExcept("tier")), nt = t => bt.filter(s => s.tier===t).length;
-  let h = `<div class="grp">范围</div>` + btn("tier","精选","精选（值得模仿学习）",nt("精选")) + btn("tier","备选","备选池（没进精选）",nt("备选")) + btn("tier","全库","全部",bt.length);
-  if (f.tier !== "备选") h += group("给什么产品做的","product",PRODUCTS,s=>s.product) + group("想学哪一点","learn",LEARNS,s=>s.learn) + group("画面形式","form",FORMS,s=>s.form);
+  let h = group("给什么产品做的","product",PRODUCTS,s=>s.product) + group("想学哪一点","learn",LEARNS,s=>s.learn) + group("画面形式","form",FORMS,s=>s.form);
   h += group("片种","kind",KINDS,s=>s.kind) + group("AI 制作","ai",AIS,s=>s.ai_made) + group("热度（采集时的播放）","heat",HEATS,s=>s.heat);
   const base = C.filter(matchExcept("dur"));
   h += `<div class="grp">时长</div>` + btn("dur","全部","全部",base.length);
@@ -174,7 +178,7 @@ function resetAll(){ f = JSON.parse(F0); q = ""; $("#q").value = ""; shown = 60;
 function render(){
   $("#reset").style.display = (JSON.stringify(f)!==F0 || q) ? "block" : "none";
   list = sorted(C.filter(matchExcept("")));
-  $("#count").textContent = `${list.length} 条（精选 ${META["精选"]||""} 条，全库 ${C.length} 条、${META["来源数"]||""} 个来源，${META["生成日期"]||""} 生成）· 点开看看点和数据，详情里 ← → 翻，按 / 搜索`;
+  $("#count").textContent = `${list.length} 条（精选共 ${C.length} 条、${META["来源数"]||""} 个来源，${META["生成日期"]||""} 生成）· 点开直接看片，详情里 ← → 翻，按 / 搜索`;
   $("#sorts").innerHTML = "排序：" + SORTS.map(([k,l]) => `<button data-s="${k}" class="${sortBy===k?'on':''}">${l}</button>`).join("");
   $("#grid").innerHTML = list.slice(0, shown).map(s => `<div class="card" data-id="${esc(s.id)}">${thumb(s)}
     <div class="meta"><h3>${esc(s.title)}</h3><div class="by">${esc(s.brand)}${s.published?" · "+esc(s.published):""} · ${esc(s.source_name)}</div>
@@ -183,6 +187,24 @@ function render(){
   $("#more").style.display = list.length > shown ? "block" : "none";
   nav();
 }
+function player(s){
+  const u = s.url || "", p = (s.media||{}).poster, v = (s.media||{}).video; let m;
+  const fr = src => `<div class="ply"><iframe src="${src}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+  if (v) return `<video class="plv" controls preload="none" playsinline ${p?`poster="${esc(p)}"`:""} src="${esc(v)}"></video>`;
+  if ((m = u.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/))) return fr("https://www.youtube-nocookie.com/embed/"+m[1]+"?rel=0");
+  if ((m = u.match(/bilibili\.com\/video\/(BV\w+)/))) return fr("https://player.bilibili.com/player.html?bvid="+m[1]+"&autoplay=0&high_quality=1");
+  if ((m = u.match(/vimeo\.com\/(\d+)/))) return fr("https://player.vimeo.com/video/"+m[1]);
+  if ((m = u.match(/(?:x|twitter)\.com\/[^/]+\/status\/(\d+)/))) return `<div class="tw" data-tw="${m[1]}">${p?`<img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<div class="twtip">正在载入 X 上的视频…（载不出来说明这台电脑连不上 X，点下面的按钮去原帖看）</div></div>`;
+  return p?`<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()"></a><div class="twtip">这条在品牌官网上，没法嵌进来，点下面的按钮去看。</div>`:"";
+}
+let twLoading;
+function loadTw(){ return twLoading || (twLoading = new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "https://platform.twitter.com/widgets.js"; sc.async = true; sc.onload = () => window.twttr.ready(ok); sc.onerror = no; document.head.appendChild(sc); })); }
+function mountTw(){ const el = document.querySelector("#panel .tw"); if(!el) return; const id = el.dataset.tw;
+  loadTw().then(() => { const box = document.createElement("div"); el.appendChild(box);
+    return window.twttr.widgets.createTweet(id, box, {theme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light", dnt: true, align: "center", conversation: "none"})
+      .then(t => { if (t && el.isConnected) { el.querySelectorAll("img,.twtip").forEach(x => x.remove()); } else if (!t) { el.querySelector(".twtip").textContent = "这条帖子嵌不进来（可能被删或设了限制），点下面的按钮去原帖看。"; } }); })
+    .catch(() => { const t = el.querySelector(".twtip"); if (t) t.textContent = "连不上 X，视频载不出来；点下面的按钮去原帖看。"; });
+}
 function openCard(id){
   const s = C.find(x => x.id===id); if(!s) return;
   const st = s.stats||{}, p = (s.media||{}).poster;
@@ -190,8 +212,8 @@ function openCard(id){
   const row = (t, v) => v ? `<h4>${t}</h4><p>${esc(v)}</p>` : "";
   const bd = s.breakdown ? Object.entries(s.breakdown).filter(([,v])=>v).map(([k,v]) => `<p><b>${esc(k)}：</b>${esc(v)}</p>`).join("") : "";
   $("#panel").innerHTML = `<button class="x" onclick="closeP()">×</button><div class="pv">
-    ${p?`<a href="${esc(s.url)}" target="_blank" rel="noopener"><img src="${esc(p)}" referrerpolicy="no-referrer" onerror="this.remove()"></a>`:""}
-    <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">去看原片（${esc(s.platform)}）↗</a>
+    ${player(s)}
+    <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">在${esc(s.platform)}打开 ↗</a>
     <div class="nums">${cell("播放",st.views!=null?num(st.views):null)}${cell("点赞",st.likes!=null?num(st.likes):null)}${cell("评论",st.comments!=null?num(st.comments):null)}${cell("转发",st.shares!=null?num(st.shares):null)}${cell("收藏",st.saves!=null?num(st.saves):null)}${cell("在投排名",st.ad_rank?st.ad_rank+" / "+st.ad_total:null)}${cell("已投天数",st.days_running)}${cell("时长",dur(s.duration_s))}${cell("每分钟切数",s.cuts_per_minute)}</div>
     <p style="color:var(--t3);font-size:12px;margin:8px 2px">${st.collected_at?`数据采集于 ${esc(st.collected_at)}，之后会变；播放量可能含广告投放。`:"这条没有采到热度数据。"}</p></div>
     <div class="doc"><h2>${esc(s.title)}</h2>
@@ -208,7 +230,7 @@ function openCard(id){
     ${s.page_url?`<p>收录页：<a href="${esc(s.page_url)}" target="_blank" rel="noopener">${esc(s.page_url)}</a>${s.internal?"（公司内部站）":""}</p>`:""}
     <div class="ask">跟 AI 这样说：<b>参考爆款视频库里的 ${esc(s.id)}，先看原片拆结构，再给我的〔产品〕做一条〔时长〕的〔片种〕</b></div>
     <div class="lic">来源：${esc(s.source_name)}${(s.also_in||[]).length?"；也出现在："+esc(s.also_in.join("、")):""}<br>卡号：<code>${esc(s.id)}</code>　片子版权归品牌和制作方，这里只存链接和元数据。</div></div>`;
-  $("#mask").classList.add("on");
+  $("#mask").classList.add("on"); mountTw();
 }
 function closeP(){ if(location.hash) history.replaceState(null,"",location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
 $("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;

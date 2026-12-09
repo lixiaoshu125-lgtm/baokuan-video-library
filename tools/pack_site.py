@@ -17,13 +17,13 @@ lists = sorted(p.name for p in (ROOT / "ai").glob("*-*.md"))
     "# 爆款视频库（baokuan-video-library）\n\n"
     "找可以模仿和学习的参考片用的资源库：AI 产品的发布片和广告、用 AI 做的宣传片、传统大牌广告。精选几百条（评审过），"
     "按「给什么产品做的」和「值得学哪一点」分类，每条有原片链接、数据（注明采集日期）和一句凭什么值得学。只有链接和元数据，没有原片。\n\n"
-    "## AI 怎么读（按这个顺序，别一上来读 catalog.json，它有十几兆）\n"
+    "## AI 怎么读（按这个顺序）\n"
     f"1. 速查（精选怎么分的、各类多少条、精选怎么定的）：{BASE}ai/速查.md\n"
     f"2. 用法和规矩：{BASE}给AI用.md\n"
     "3. 精选清单（一条一行，含原片链接；产品-＝给什么产品做的，学-＝值得学哪一点，片种-＝片种）：\n" +
     "".join(f"   - {BASE}ai/{k}\n" for k in lists) +
     f"4. 全部精选每条一行：{BASE}ai/精选.jsonl\n"
-    f"5. 全库（精选 + 备选池）每条一行，约 6 MB，下载后按行过滤：{BASE}ai/全部.jsonl ；完整目录：{BASE}catalog.json\n\n"
+    f"5. 精选的完整字段：{BASE}catalog.json\n\n"
     f"人看的看板：{BASE}（网址后加 #卡号 直接打开那一条）\n"
     "仓库：https://github.com/lixiaoshu125-lgtm/baokuan-video-library\n\n"
     "注意：默认只用 tier=精选 的；「凭什么值得学」（note）和分类是模型读资料写的、没看片，用之前先看原片；"
