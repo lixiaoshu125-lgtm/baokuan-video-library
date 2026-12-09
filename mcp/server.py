@@ -31,7 +31,7 @@ def catalog():
 def brief(s):
     st = s.get("stats") or {}
     return {k: v for k, v in {
-        "id": s["id"], "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"), "分类可信度": s.get("kind_conf"),
+        "id": s["id"], "范围": s.get("tier"), "凭什么值得学": s.get("note"), "产品": s.get("product"), "值得学": s.get("learn"), "画面形式": s.get("form"), "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"), "分类可信度": s.get("kind_conf"),
         "行业": s.get("industry"), "AI制作": s.get("ai_made"), "时长秒": s.get("duration_s"), "发布": s.get("published"),
         "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
         "标签": s.get("tags"), "奖项": s.get("awards"),
@@ -44,9 +44,17 @@ def hay(s):
                                                    "tags", "awards", "why_cn", "text", "source_name", "channel")).lower()
 
 
-def search_videos(query="", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
+def search_videos(query="", product="", learn="", form="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
                   min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
     items = catalog()
+    if tier in ("精选", "备选"):   # 默认只在精选里找；找不到合适的再用 tier="全部"
+        items = [s for s in items if s.get("tier") == tier]
+    if product:
+        items = [s for s in items if s.get("product") == product]
+    if learn:
+        items = [s for s in items if learn in (s.get("learn") or [])]
+    if form:
+        items = [s for s in items if s.get("form") == form]
     if kind and not include_low_conf:  # 按片种筛时默认不要「低」可信度的（标题关键词猜的）
         items = [s for s in items if s.get("kind_conf") != "低"]
     if kind:
@@ -86,12 +94,14 @@ def search_videos(query="", kind="", industry="", ai_made="", region="", source=
     key = {"views": lambda s: -(s.get("hot_score") or 0),
            "new": lambda s: "".join(chr(255 - ord(c)) for c in str(s.get("published") or "")),
            "likes": lambda s: -((s.get("stats") or {}).get("likes") or 0),
-           "default": lambda s: (0 if s.get("picked") else 1, -(s.get("hot_score") or 0))}.get(sort) or (lambda s: 0)
+           "default": lambda s: (-(s.get("keep") or 0), 0 if s.get("picked") else 1, -(s.get("hot_score") or 0))}.get(sort) or (lambda s: 0)
     items = sorted(items, key=key)
     limit = max(1, min(int(limit or 15), 50))
     out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
+    if tier == "精选" and len(items) < 3:
+        note += f" 精选里只有 {len(items)} 条符合，可以加 tier=全部 到备选池里再找（备选没经过评审或评分不高，自己把关）。"
     if note:
-        out["说明"] = note
+        out["说明"] = note.strip()
     out["下一步"] = ("把候选的「看板」或「原片」链接给用户看，让用户拍板，不要只给文字描述。选定后 get_video(id) 取全部信息，"
                   "再去看原片（交给 neon 技能或便宜模型的子代理看）拆结构；只借结构和手法，不照搬画面、文案和别家品牌。"
                   "播放量是采集那天的数，可能含广告投放；带「机器标签」的看点不是人的评价。")
@@ -117,7 +127,13 @@ def get_video(id):
 
 def list_facets():
     c = catalog()
-    return {"总数": len(c), "人挑过的": sum(1 for s in c if s.get("picked")),
+    sel = [s for s in c if s.get("tier") == "精选"]
+    return {"精选条数": len(sel),
+            "精选·给什么产品做的（product）": Counter(s.get("product") for s in sel).most_common(),
+            "精选·值得学哪一点（learn）": Counter(l for s in sel for l in s.get("learn") or []).most_common(),
+            "精选·画面形式（form）": Counter(s.get("form") for s in sel).most_common(),
+            "精选·片种（kind）": Counter(s.get("kind") for s in sel).most_common(),
+            "总数": len(c), "人挑过的": sum(1 for s in c if s.get("picked")),
             "按片种": Counter(s.get("kind") for s in c).most_common(),
             "按行业": Counter(s.get("industry") for s in c).most_common(),
             "按AI制作": Counter(s.get("ai_made") for s in c).most_common(),
@@ -134,6 +150,10 @@ TOOLS = [
      "description": "在爆款视频库里搜参考片：产品发布片、功能演示、品牌片、电视广告、信息流广告、口播广告、AI 制作的宣传片和短片。每条有原片链接、品牌、行业、时长、发布时间、播放点赞（注明采集日期）、风格手法标签和一句话看点。做片前用它挑 3–5 条同类参考片给用户看，再去看原片拆结构。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "关键词，中英文都行，空格分开要同时命中：品牌、片名、标签、赛道，如『Runway 口播』『三维渲染 耳机』『视频生成 快剪』"},
+         "product": {"type": "string", "description": "给什么产品做的：视频与图像生成工具 / Agent与办公效率 / 开发者工具与编程 / 大模型与AI助手 / 语音与音乐AI / 其他软件与互联网服务 / 硬件与机器人 / 手机电脑等消费电子 / 汽车 / 食品饮料 / 服饰运动 / 美妆个护 / 游戏娱乐 / 金融与电商零售 / 公益文旅及其他品牌 / 非产品（个人作品或短片）"},
+         "learn": {"type": "string", "description": "想学哪一点：开头钩子 / 节奏与剪辑 / 界面动效 / 文案与结构 / 画面与运镜 / 声音与配乐 / 故事与情感 / 幽默与创意 / AI制作手法 / 结尾引导"},
+         "form": {"type": "string", "description": "画面形式：界面录屏与动效 / 真人口播 / 实拍 / 三维渲染 / 图形动画 / AI生成影像 / 混合"},
+         "tier": {"type": "string", "enum": ["精选", "备选", "全部"], "description": "默认 精选（评审过、值得模仿学习的几百条）；精选里不够再填 全部。product / learn / form 只有评审过的条目才有"},
          "kind": {"type": "string", "enum": KINDS, "description": "片种"},
          "industry": {"type": "string", "description": "行业：" + " / ".join(INDUSTRIES) + "；AI与软件 下面还能填细分赛道词，如『视频生成』『开发者工具』"},
          "ai_made": {"type": "string", "enum": ["AI", "全AI", "部分AI", "非AI", "不确定"], "description": "是不是 AI 制作的；填 AI = 全AI 或 部分AI"},
@@ -204,6 +224,9 @@ def cli(argv):
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("search")
     s.add_argument("query", nargs="?", default="")
+    for a in ("product", "learn", "form"):
+        s.add_argument("--" + a, default="")
+    s.add_argument("--tier", default="精选")
     for a in ("kind", "industry", "ai_made", "region", "source", "since", "sort"):
         s.add_argument("--" + a, default="")
     for a in ("min_views", "limit"):

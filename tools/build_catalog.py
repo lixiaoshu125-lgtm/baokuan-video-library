@@ -112,6 +112,8 @@ def main():
                        "和别的来源重复": n_dup, "链接失效": n_dead, "缺标题或链接": n_bad})
     ovp = ROOT / "tools" / "kind_overrides.json"   # 模型按片名 / 文案重新分过的片种，见 reclass/说明.md
     ov = json.loads(ovp.read_text(encoding="utf-8")) if ovp.exists() else {}
+    cup = ROOT / "tools" / "curation.json"   # 精选评审：模型逐条读资料打的分和两组标签，见 curate/说明.md
+    cur = json.loads(cup.read_text(encoding="utf-8")) if cup.exists() else {}
     used = set()
     for it in order:
         base = it.get("ext_id") or hashlib.md5(canon(it["url"]).encode()).hexdigest()[:10]
@@ -125,6 +127,14 @@ def main():
             it["kind"], it["uses"] = o["kind"], USES[o["kind"]]
             it["kind_conf"] = "中" if o.get("sure") else "低"
             it["kind_by"] = "模型按片名和文案重新分的（没看片）"
+        c = cur.get(i)
+        it["tier"] = "备选"
+        if c:
+            it["tier"], it["keep"] = c["tier"], c["keep"]
+            it["product"], it["form"], it["learn"], it["note"] = c["product"], c["form"], c["learn"], c["note"]
+            if c["kind"] in KIND and c["kind"] != it["kind"]:
+                it["kind"], it["uses"], it["kind_conf"] = c["kind"], USES[c["kind"]], "中"
+                it["kind_by"] = "模型按片名和文案重新分的（没看片）"
         it["heat"], it["hot_score"] = heat_of(it)
         if not it.get("awards"):
             it.pop("awards", None)
@@ -133,7 +143,11 @@ def main():
             it["picked"] = True  # 人挑过的：奖项榜单、策展人打分、团队标记、子来源人工整理
         thumb = ROOT / "site" / "thumbs" / f"{i}.jpg"
         it["media"] = {"poster": f"thumbs/{i}.jpg" if thumb.exists() else it.get("cover")}
-    first = ["id", "title", "title_cn", "brand", "kind", "kind_conf", "industry", "ai_made", "heat", "why_cn", "url"]
+    # 用户 2026-12-08 定：只留发布片 / 广告 / AI 做的宣传片 / 大牌广告；游戏演示、教程、访谈发布会片段这类不进库（raw 里还在）
+    n_before = len(order)
+    order = [it for it in order if it["kind"] not in ("游戏交互", "教程", "其他") and it.get("keep") != 1]
+    warn.append(f"按用户定的范围拿掉 {n_before - len(order)} 条（游戏演示、教程、其他、评审判为不是成片的）")
+    first = ["id", "title", "title_cn", "brand", "tier", "note", "product", "learn", "form", "kind", "kind_conf", "industry", "ai_made", "heat", "why_cn", "url"]
     cat = [{**{k: it[k] for k in first if it.get(k) is not None}, **{k: v for k, v in it.items() if k not in first and v is not None}}
            for it in order]
     (ROOT / "catalog.json").write_text(json.dumps(cat, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -147,6 +161,11 @@ def main():
     today = datetime.date.today().isoformat()
     stats = {"生成日期": today, "总条数": len(cat), "来源数": sum(1 for r in report if r["收进"]),
              "人挑过的": sum(1 for x in cat if x.get("picked")),
+             "精选": sum(1 for x in cat if x["tier"] == "精选"),
+             "精选按产品": Counter(x["product"] for x in cat if x["tier"] == "精选").most_common(),
+             "精选按学什么": Counter(l for x in cat if x["tier"] == "精选" for l in x["learn"]).most_common(),
+             "精选按画面形式": Counter(x["form"] for x in cat if x["tier"] == "精选").most_common(),
+             "精选按片种": Counter(x["kind"] for x in cat if x["tier"] == "精选").most_common(),
              "按来源": report, "按片种": Counter(x["kind"] for x in cat).most_common(),
              "按行业": Counter(x["industry"] for x in cat).most_common(),
              "按AI制作": Counter(x["ai_made"] for x in cat).most_common(),
@@ -157,7 +176,7 @@ def main():
     (ROOT / "site").mkdir(exist_ok=True)
     (ROOT / "site" / "catalog.js").write_text(
         "window.CATALOG=" + json.dumps(lite, ensure_ascii=False, separators=(",", ":")) +
-        ";\nwindow.CATALOG_META=" + json.dumps({"生成日期": today, "总条数": len(cat), "来源数": stats["来源数"]}, ensure_ascii=False) + ";\n",
+        ";\nwindow.CATALOG_META=" + json.dumps({"生成日期": today, "总条数": len(cat), "来源数": stats["来源数"], "精选": stats["精选"]}, ensure_ascii=False) + ";\n",
         encoding="utf-8")
     print(f"catalog.json：{len(cat)} 条，{stats['来源数']} 个来源，人挑过的 {stats['人挑过的']} 条")
     for r in report:

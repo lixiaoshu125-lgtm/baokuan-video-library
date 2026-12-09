@@ -1,0 +1,2747 @@
+[
+{
+"id": "launchlab-1945904743148323285",
+"title": "OpenAI：ChatGPT can now do work for you using its own computer.",
+"brand": "OpenAI",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "数据分析",
+"sec": 47,
+"date": "2025-07-17",
+"views": 3791373,
+"likes": 13761,
+"tags": [
+"界面录屏",
+"多素材混剪",
+"模型/核心能力"
+],
+"why": "（机器标签，没人写过评语）X 上 3,791,373 次观看，剪辑难度 Lv5「多素材混剪」，每分钟 2.6 切，模型/核心能力",
+"why_is_machine": true,
+"text": "ChatGPT can now do work for you using its own computer.\n\nIntroducing ChatGPT agent—a unified agentic system combining Operator’s action-taking remote",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "superbowl-cc431b5dc6",
+"title": "The ULTRA Hustle",
+"brand": "Michelob Ultra",
+"kind": "电视广告",
+"ind": "食品饮料",
+"sec": 60,
+"date": "2025-02-12",
+"views": 41576,
+"likes": 263,
+"tags": [
+"实拍",
+"明星代言",
+"幽默"
+],
+"why": "威廉·达福和凯瑟琳·奥哈拉出演，把匹克球等运动做成喜剧场面，名人阵容是看点，W+K 出品。",
+"awards": [
+"USA Today Ad Meter 2025 超级碗广告第 3 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "launchlab-2042287056756326769",
+"title": "Nicolas Sharp：We built Attio to be the context layer at the center of your GTM stack, and now that conte",
+"brand": "Nicolas Sharp",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "营销 Agent",
+"sec": 15,
+"date": "2026-04-09",
+"views": 14410,
+"likes": 105,
+"tags": [
+"界面录屏",
+"纯配乐",
+"简单录屏整理",
+"集成/生态连接"
+],
+"why": "公司团队标记：整体好×3、值得复刻×2",
+"team": {
+"整体好": 3,
+"值得复刻": 2
+},
+"text": "We built Attio to be the context layer at the center of your GTM stack, and now that context becomes available everywhere you work.\n\nToday we're launc",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2014730193647128965",
+"title": "Wonderful：Agent Builder is live.",
+"brand": "Wonderful",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "Coco 竞品 / 客服AI",
+"sec": 68,
+"date": "2026-01-23",
+"views": 8725,
+"likes": 35,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"开放访问/平台上线"
+],
+"why": "公司团队标记：整体好×2、动效好×1",
+"team": {
+"整体好": 2,
+"动效好": 1
+},
+"text": "Agent Builder is live.\n\nAn AI agent that builds, tests, and improves other AI agents for the enterprise.\n\nPowered by @claudeai from @AnthropicAI . htt",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2108627923888754862",
+"title": "Satya Nadella：Introducing Microsoft-Decision-1, our new model for fast decision-making.",
+"brand": "Satya Nadella",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 10,
+"date": "2026-10-09",
+"views": 1660116,
+"likes": 11414,
+"tags": [
+"界面录屏",
+"无声",
+"简单录屏整理",
+"模型/核心能力"
+],
+"why": "（机器标签，没人写过评语）X 上 1,660,116 次观看，剪辑难度 Lv2「简单录屏整理」，模型/核心能力",
+"why_is_machine": true,
+"text": "Introducing Microsoft-Decision-1, our new model for fast decision-making.\n\nIt delivers top performance on structured decision tasks, outperforming bot",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "tech-launch-classics-7b8f8c2b8e",
+"title": "Generations of farming | with ChatGPT | Super Bowl 2026",
+"brand": "OpenAI",
+"kind": "电视广告",
+"ind": "AI与软件",
+"sec": 157,
+"date": "2026-02-05",
+"views": 94152,
+"likes": 1963,
+"tags": [
+"实拍",
+"字卡快剪",
+"极简"
+],
+"why": "OpenAI 2026 年超级碗广告，以农耕世代传承为题讲 ChatGPT，用人物故事而不是功能说话。",
+"src": "科技发布片名作"
+},
+{
+"id": "opus55lab-2111582260818239777",
+"title": "零素材 three.js 古希腊城邦 4K 漫游",
+"brand": "Leon Lin",
+"kind": "动效片",
+"ind": "其他",
+"sub": "3D场景",
+"sec": 54,
+"date": "2026-10-17",
+"views": 249053,
+"likes": 3426,
+"tags": [
+"3D 渲染",
+"纯代码",
+"长提示词",
+"公开源码",
+"3D",
+"Opus 5.5"
+],
+"why": "Opus 5.5 用 three.js 从零生成整座古希腊城邦：神庙、雅典娜像、瀑布、城区全是代码，离线逐帧渲成 4K 一分钟漫游。（作者公开了做法：公开提示词、github源码与渲染细节）",
+"text": "I asked Opus 5.5 to build an ancient Greek world as detailed as possible\n\nno assets were used! everything you see here is made with code https://t.co/vOgMgRHOYt",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "opus55lab-2102707412704919910",
+"title": "IK 骨骼驱动的像素奔马循环动画",
+"brand": "Victor M",
+"kind": "动效片",
+"ind": "其他",
+"sub": "动态图形",
+"sec": 10,
+"date": "2026-09-23",
+"views": 190055,
+"likes": 1116,
+"tags": [
+"像素风",
+"纯代码",
+"Opus 5.5",
+"Canvas"
+],
+"why": "不用一张图：单个 HTML 用 Canvas 逐像素画出奔马，128×96 像素，IK 驱动四腿，12 姿势步态循环。（作者公开了做法：逆运动学、12姿态等实现细节）",
+"text": "Opus 5.5 made this galloping horse (entirely in code every pixel drawn procedurally).\n\nOne self-contained HTML file. Vanilla JS + Canvas 2D. No images or libraries.\n\n128×96 pixels, articulated legs driven by inverse kine",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "ai-films-325aba4f7f",
+"title": "Tairell Isn't Real | Psychological Thriller | Official Selection | Runway AI Film Festival",
+"brand": "Dave Clark",
+"kind": "AI制作短片",
+"ind": "游戏娱乐",
+"sec": 304,
+"date": "2026-04-24",
+"views": 4111,
+"likes": 143,
+"tags": [
+"电影感",
+"故事片",
+"强音效"
+],
+"why": "Dave Clark的《Tairell Isn’t Real》，约5分钟心理惊悚短片，入围Runway AI电影节官方选片，可看AI惊悚叙事。",
+"awards": [
+"Runway AI Film Festival 官方入围"
+],
+"src": "AI 影像比赛与工作室作品"
+},
+{
+"id": "yt-ads-leaderboard-d592801d38",
+"title": "Meeting the family is complicated. Planning the trip doesn't have to be.",
+"brand": "Kayak",
+"kind": "电视广告",
+"ind": "文旅地产",
+"sec": 30,
+"date": "2026-10-19",
+"views": 42092260,
+"likes": 18,
+"tags": [
+"实拍",
+"幽默"
+],
+"why": "Kayak 以“见家人很复杂，规划行程不必复杂”的对比句切入，把行程规划功能放进家庭出游的场景。",
+"awards": [
+"YouTube 官方「best in ads」精选页（美国站，2026-12-07 采集）"
+],
+"src": "YouTube Ads Leaderboard"
+},
+{
+"id": "opus55lab-2120383964686729410",
+"title": "Fable 5.2 写交响乐：训练过程式 MV",
+"brand": "imjustnewatai",
+"kind": "MV与创意短片",
+"ind": "其他",
+"sub": "音乐MV",
+"sec": 129,
+"date": "2026-11-11",
+"views": 547613,
+"likes": 6976,
+"tags": [
+"界面动效",
+"纯代码",
+"一句话提示词",
+"音乐同步",
+"极简排版",
+"Fable 5.2"
+],
+"why": "作者让 Fable 5.2 发明新曲式，成片是随机噪声逐步学会调性、节奏、和声再演奏新曲的 129 秒视频。",
+"text": "I asked fable 5.2 to invent a new musical form.\n\nFable 5.2 wrote a symphony that’s shaped like a training run.\n\nThe orchestra starts as random noise, learns the key, pulse, harmony and the melody, then plays music it was",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2090136227617952145",
+"title": "ElevenLabs：Eleven v3 Conversational, our most expressive model for realtime speech, is now generally ",
+"brand": "ElevenLabs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 82,
+"date": "2026-08-19",
+"views": 120254,
+"likes": 877,
+"tags": [
+"界面录屏",
+"有人声",
+"基础节奏 Demo"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "Eleven v3 Conversational, our most expressive model for realtime speech, is now generally available.\n\nFor developers building voice experiences that r",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-trXPfpV5iRQ",
+"title": "Introducing Gen-2: Text to Video | Runway",
+"brand": "Runway",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 75,
+"date": "2023-12-08",
+"views": 414000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Runway 官方 YouTube 频道近 600 条里播放第 7 高的短片（414,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2092255786785214733",
+"title": "Pablo Omeñaca：Text-only agents are dead.",
+"brand": "Pablo Omeñaca",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 41,
+"date": "2026-08-25",
+"views": 4063,
+"likes": 19,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"新产品首发"
+],
+"why": "公司团队标记：整体好×3、故事感好×2、叙事好×1",
+"team": {
+"整体好": 3,
+"叙事好": 1,
+"故事感好": 2
+},
+"text": "Text-only agents are dead.\n\nWe’re launching a multimedia AI agent that can show videos, screenshots, and product flows, always up to date.\n\nIt solves",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-films-e59c370545",
+"title": "5分钟看完不结婚的一生，到底是什么样子？—自制AI短片",
+"brand": "（B站 AI 短片）",
+"kind": "AI制作短片",
+"ind": "游戏娱乐",
+"sec": 306,
+"date": "2026-04-18",
+"views": 5543834,
+"likes": 203100,
+"tags": [
+"故事片",
+"情感",
+"纪录感"
+],
+"why": "自制AI短片，用5分钟快进讲述不结婚的一生，554万播放，靠社会话题吸引大量观众。",
+"src": "AI 影像比赛与工作室作品"
+},
+{
+"id": "superbowl-6bee3475ba",
+"title": "The ULTRA Instructor",
+"brand": "Michelob Ultra",
+"kind": "电视广告",
+"ind": "食品饮料",
+"sec": 60,
+"date": "2026-02-19",
+"views": 1561,
+"likes": 6,
+"tags": [
+"实拍",
+"幽默",
+"明星代言"
+],
+"why": "库尔特·拉塞尔、刘易斯·普尔曼、克洛伊·金等名人出演，美乐低卡啤酒延续运动加明星的路线。",
+"awards": [
+"USA Today Ad Meter 2026 超级碗广告第 5 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "tech-launch-classics-b1cf38883e",
+"title": "Headphone (1): Control your sound",
+"brand": "Nothing",
+"kind": "产品发布片",
+"ind": "消费电子",
+"sec": 54,
+"date": "2025-07-01",
+"views": 1569342,
+"likes": 7107,
+"tags": [
+"实拍",
+"极简",
+"微距特写"
+],
+"why": "Nothing 头戴耳机 Headphone (1) 的官方片，副标题聚焦声音控制。",
+"src": "科技发布片名作"
+},
+{
+"id": "opus55lab-2112166940081004693",
+"title": "橙色方块吉祥物的 After Effects 风动效 12 秒",
+"brand": "rari🈀",
+"kind": "动效片",
+"ind": "其他",
+"sub": "动态图形",
+"sec": 12,
+"date": "2026-10-19",
+"views": 539402,
+"likes": 6539,
+"tags": [
+"3D 渲染",
+"纯代码",
+"长提示词",
+"3D",
+"Opus 5.5",
+"Blender"
+],
+"why": "橙色方块吉祥物在 AE 界面上飞行，落到 MADE WITH CLAUDE 标题，附 PDF 提示词与文章。",
+"text": "Holy f*ck, Opus 5.5 replaced After Effects\n\nIt's f*cking insane…\n\nDrop the PDF below into Opus 5.5 and see what it makes\n\nThen read the full guide on motion design in the article below ↓ https://t.co/XUR0QuKvmb",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "yt-official-u2FLSmVsFs0",
+"title": "Football Anthem Film | adidas",
+"brand": "adidas",
+"kind": "品牌片",
+"ind": "服饰运动",
+"sec": 90,
+"date": "2024-12-08",
+"views": 1200000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）adidas 官方 YouTube 频道近 600 条里播放第 6 高的短片（1,200,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2057161311617008061",
+"title": "Google AI：For centuries, the scientific method has been our best tool for progress.",
+"brand": "Google AI",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 20,
+"date": "2026-05-20",
+"views": 31209,
+"likes": 389,
+"tags": [
+"界面录屏",
+"纯配乐",
+"基础节奏 Demo",
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×1、动效好×1、配乐好×1、节奏好×1",
+"team": {
+"整体好": 1,
+"动效好": 1,
+"配乐好": 1,
+"节奏好": 1
+},
+"text": "For centuries, the scientific method has been our best tool for progress. But today, there’s so much data out there that it’s impossible for any one r",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "tech-launch-classics-e19458bbd8",
+"title": "Keep thinking with Claude",
+"brand": "Anthropic",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sec": 90,
+"date": "2025-09-18",
+"views": 547120,
+"likes": 12257,
+"tags": [
+"实拍",
+"极简",
+"情感"
+],
+"why": "Anthropic 的 Keep thinking 品牌 campaign 片，主打思考的品牌理念，而不是功能清单。",
+"src": "科技发布片名作"
+},
+{
+"id": "yt-official-fTqgWkHiN0k",
+"title": "Gen-1: The Next Step Forward for Generative AI",
+"brand": "Runway",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 114,
+"date": "2023-12-08",
+"views": 446000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Runway 官方 YouTube 频道近 600 条里播放第 6 高的短片（446,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "opus55lab-2116963310277202003",
+"title": "Karpathy 第二大脑知识图谱 21 秒",
+"brand": "mojesko",
+"kind": "动效片",
+"ind": "其他",
+"sub": "动态图形",
+"sec": 21,
+"date": "2026-11-01",
+"views": 464028,
+"likes": 3940,
+"tags": [
+"赛博朋克 HUD",
+"纯代码",
+"教学科普",
+"Opus 5.5",
+"Canvas"
+],
+"why": "金色粒子组成知识网络，配终端面板；正文是用 Claude Code 搭 Obsidian 知识库的教程。",
+"text": "this is f*cking insane. andrej karpathy: \"the biggest regret of every engineer in my field right now is every AI conversation they never saved, and in 10 years the ones who started saving in 2024 will be running circles ",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "opus55lab-2119884452054937656",
+"title": "Higgsfield MCP 接入 Fable 5.2 发布广告片",
+"brand": "Higgsfield AI 🧩",
+"kind": "信息流广告",
+"ind": "AI与软件",
+"sub": "产品发布/广告",
+"sec": 90,
+"date": "2026-11-09",
+"views": 782854,
+"likes": 2999,
+"tags": [
+"AI 生成影像",
+"生成模型+代码",
+"多代理",
+"Fable 5.2",
+"Higgsfield",
+"模型/核心能力"
+],
+"why": "90 秒发布片：输入提示、骨骼重建、生成资产，再用恐龙游戏镜头展示成果，结尾推 3 天试用。",
+"text": "Claude Fable 5.2 is LIVE on Higgsfield.\n\n3 days of FREE & UNLIMITED access to all top video and image models in Higgsfield MCP.\n\nAnthropic’s new model excels at 3D modeling, visual reasoning, computer use and coding.\n\nSt",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "tech-launch-classics-00aaa2bb50",
+"title": "Why Phone (3) took so long?",
+"brand": "Nothing",
+"kind": "产品发布片",
+"ind": "消费电子",
+"sec": 651,
+"date": "2025-07-01",
+"views": 317512,
+"likes": 10479,
+"tags": [
+"实拍",
+"极简",
+"赛博"
+],
+"why": "以“为什么花了这么久”的自问切入 Phone (3)，用制作过程讲新品理念，是品牌内容式的发布。",
+"src": "科技发布片名作"
+},
+{
+"id": "launchlab-2072772845478769058",
+"title": "Runway：Introducing Agent Skills.",
+"brand": "Runway",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 44,
+"date": "2026-07-02",
+"views": 16003,
+"likes": 128,
+"tags": [
+"界面录屏",
+"纯配乐",
+"多素材混剪",
+"新产品首发"
+],
+"why": "公司团队标记：整体好×2、动效好×1",
+"team": {
+"整体好": 2,
+"动效好": 1
+},
+"text": "Introducing Agent Skills. Build an ad campaign, create a commercial, localize your ads and more with a simple command. Type /, choose a Skill and Agen",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2074541450386382893",
+"title": "HeyGen：Making your launch video is too hard?",
+"brand": "HeyGen",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 36,
+"date": "2026-07-07",
+"views": 696291,
+"likes": 833,
+"tags": [
+"界面录屏",
+"有人声",
+"多素材混剪",
+"功能/版本更新"
+],
+"why": "公司团队标记：整体好×2、值得复刻×1、动效好×1",
+"team": {
+"整体好": 2,
+"值得复刻": 1,
+"动效好": 1
+},
+"text": "Making your launch video is too hard?\n\nPaste your website and we'll turn it into video\n\nFirst try is free\n\nhttps://t.co/xUt6qaQaIQ\n\nOur agent captures",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2103469807375208546",
+"title": "一句话做 Distilbook 40 秒产品片",
+"brand": "Ajith",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "产品发布/广告",
+"sec": 40,
+"date": "2026-09-25",
+"views": 109854,
+"likes": 640,
+"tags": [
+"界面动效",
+"纯代码",
+"一句话提示词",
+"教程",
+"Opus 5.5",
+"Remotion"
+],
+"why": "在 showreel 句式前加一句“先调研产品”，Claude Code 自选 Remotion/HyperFrames，约 1 小时出完整产品宣传片。（作者公开了做法：公开完整提示词）",
+"text": "So sad. Motion designers are cooked. :(\n\nMade an entire product video with a single prompt using Opus 5.5.\n\nPrompt:\n\n“Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook that shows what an in",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "opus55lab-2120204711790023128",
+"title": "Claude 逆向 32 年旧 Jeep 的讲解视频",
+"brand": "Muhammad",
+"kind": "科普解说",
+"ind": "其他",
+"sub": "科普讲解",
+"sec": 587,
+"date": "2026-11-10",
+"views": 1682867,
+"likes": 18544,
+"tags": [
+"3D 渲染",
+"纯代码",
+"教学科普",
+"公开源码",
+"Fable 5.2"
+],
+"why": "作者讲述让 Claude 逆向一辆 32 年旧 Jeep 的电脑并控制它，穿插 Claude 做的 3D 与推导动画。",
+"text": "Claude reverse engineered my 32-year-old Jeep. Then it started controlling it.\n\nEdited with Fable 5.2 https://t.co/1udt6hVI3w",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2052662756843667841",
+"title": "Dan：Today we're releasing a Full-Stack AI SEO agent.",
+"brand": "Dan",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 103,
+"date": "2026-05-08",
+"views": 236969,
+"likes": 23,
+"tags": [
+"界面录屏",
+"有人声",
+"真人出镜",
+"多素材混剪",
+"集成/生态连接"
+],
+"why": "公司团队标记：整体好×2、值得复刻×1、动效好×1",
+"team": {
+"整体好": 2,
+"值得复刻": 1,
+"动效好": 1
+},
+"text": "Today we're releasing a Full-Stack AI SEO agent.\n\nIt researches keywords, tracks your competitors, writes 2,000+ word articles, and publishes them to",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-8730339464840653926",
+"title": "Autodesk Forma - One Simple Idea",
+"brand": "Autodesk Forma",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "品牌/概念片",
+"sec": 77,
+"date": "2025-09-17",
+"tags": [
+"无剪/单镜头"
+],
+"why": "工作室 Sandwich 给 Autodesk Forma 做的片：A product story for Autodesk Forma's AI-assisted planning workflow.",
+"text": "Product demo for Autodesk Forma: Autodesk Forma - One Simple Idea. Film by Sandwich.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2103707054108299437",
+"title": "专业级产品动效片六步工作流",
+"brand": "Rexan Wong",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "产品发布/广告",
+"sec": 11,
+"date": "2026-09-26",
+"views": 646887,
+"likes": 6886,
+"tags": [
+"界面动效",
+"纯代码",
+"Opus 5.5",
+"Remotion",
+"HyperFrames"
+],
+"why": "作者拆解多条爆款后总结的六步法：参考片、渲染框架、组件库、品牌素材、三版分镜和导演式修改。（作者公开了做法：给出分步工作流）",
+"text": "everyone's sharing motion graphic videos that Opus 5.5 made, and it's genuinely insane\n\neveryone says they created it with \"one prompt\", but my one prompt video looked mid\n\nso i went through a bunch of these videos to se",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-8556424998464937762",
+"title": "Descript - It's a Real Movie, Rhonda",
+"brand": "Descript",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "品牌/概念片",
+"sec": 53,
+"date": "2022-11-15",
+"tags": [
+"无剪/单镜头"
+],
+"why": "工作室 Sandwich 给 Descript 做的片：A narrative demonstration of Descript's video and documentary editing workflow.",
+"text": "Product demo for Descript: Descript - It's a Real Movie, Rhonda. Film by Sandwich.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2127178787620307256",
+"title": "Godot 十万棵树森林：板片到 8 条带的渲染优化讲解",
+"brand": "KANA｜東京AI映像",
+"kind": "科普解说",
+"ind": "其他",
+"sub": "科普讲解",
+"sec": 52,
+"date": "2026-11-29",
+"views": 398355,
+"likes": 3126,
+"tags": [
+"3D 渲染",
+"纯代码",
+"长提示词",
+"教学科普",
+"公开源码",
+"未注明型号"
+],
+"why": "用 Godot 做十万棵树的森林，逐步讲解 impostor 板片改成 8 条带，帧率从 19.5 到 29.6，播放近 40 万。（作者公开了做法：Godot里半八面体144视角烘焙、条带渲染，写明参数和帧率提升）",
+"text": "GTA 6で使われている技術に触発されて、\nGodotで日本の里山（杉と桜、10万本）を作って試してみました。\n板1枚 19.5fps → 8ストリップ 29.6fps。\n無駄に描いていた透明ピクセルがほぼ半分になりました🥳\n\nこのポストをそのままAIエージェント（Claude Code / Codex など）に渡せば、同じものが作れるはずです。以下、エージェント向けの技術メモです👇\n\n【環境】Godot 4.7、手元のMac、1920",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "yt-official-S92KX8-Hmlc",
+"title": "Introducing the new Notion AI",
+"brand": "Notion",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 57,
+"date": "2024-12-08",
+"views": 8100000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Notion 官方 YouTube 频道近 600 条里播放第 6 高的短片（8,100,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "opus55lab-2109314007899259255",
+"title": "I'M YOUR SLOP：Berlin rave 歌剧 MV",
+"brand": "javier fan 🐧",
+"kind": "MV与创意短片",
+"ind": "其他",
+"sub": "音乐MV",
+"sec": 247,
+"date": "2026-10-11",
+"views": 751530,
+"likes": 4876,
+"tags": [
+"AI 生成影像",
+"生成模型+代码",
+"音乐同步",
+"未注明型号"
+],
+"why": "4 天和 Claude 对话，生成 282 个片段选 99 个，5.5 万行代码编排，成为 slopcore 代表作。（Marc Andreessen 转发过）",
+"text": "i was talking 4 days with Claude for this song\nBerlin rave meets opera.\nHuman-made Slopcore.\nUnpromptable.\n55,000 lines of code \n282 clips generated. \n99 chosen.\n\nMusic? Art? A cultural movement?\nWe wil find out eventual",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2085770109889737213",
+"title": "Higgsfield AI 🧩：33 Days of Unlimited Seedance 2.5",
+"brand": "Higgsfield AI 🧩",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 68,
+"date": "2026-08-07",
+"views": 1439560,
+"likes": 2937,
+"tags": [
+"混剪",
+"有人声",
+"真人出镜",
+"广告级动效/质感",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×1、叙事好×1",
+"team": {
+"配乐好": 1,
+"叙事好": 1
+},
+"text": "33 Days of Unlimited Seedance 2.5\n\nSeedance 2.5 is LIVE on Higgsfield today.\n\nThe most capable video model yet, with 30-second scenes in a single pass",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-bOC3DisEOfg",
+"title": "Introducing GPT-6 Astra for developers",
+"brand": "OpenAI",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 204,
+"date": "2026-09-08",
+"views": 1200000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）OpenAI 官方 YouTube 频道近 600 条里播放第 10 高的短片（1,200,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2064377081773891666",
+"title": "Xavier Pladevall：After chat and code, analytics is the biggest opportunity in AI and it's still completely ",
+"brand": "Xavier Pladevall",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 89,
+"date": "2026-06-09",
+"views": 884929,
+"likes": 500,
+"tags": [
+"混剪",
+"有人声",
+"高密度剪辑",
+"功能/版本更新"
+],
+"why": "公司团队标记：整体好×3、开头好×2、节奏好×1、动效好×1",
+"team": {
+"开头好": 2,
+"整体好": 3,
+"节奏好": 1,
+"动效好": 1
+},
+"text": "After chat and code, analytics is the biggest opportunity in AI and it's still completely untapped with our current tools.\n\nAs founders, data scientis",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "mcpads-3588855004597133",
+"title": "Runway：Peça ao seu dot à noite, acorde com o anúncio.",
+"brand": "Runway",
+"kind": "信息流广告",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 5,
+"date": "2026-10-21",
+"tags": [
+"竖屏",
+"官方宣告",
+"界面录屏",
+"AI成片展示"
+],
+"why": "Runway 1215 条在投广告里排第 50（官方宣告：一张产品图出整条广告片）。拍法：一张 3D 卡通静帧加一句标题和合作标志，没有录屏，没有口播（素材目录里没有 asr.json，画面里也没有字幕以外的话）",
+"ad_rank": 50,
+"text": "Peça ao seu dot à noite, acorde com o anúncio. A Runway chegou ao OpenAI Dots: adicione a Runway ao ChatGPT e seu dot já pode usar.",
+"src": "Vivago MCP 广告拆解站"
+},
+{
+"id": "yt-ads-leaderboard-a825d23e4a",
+"title": "The Feasts They Deserve | Petco Holiday 2026",
+"brand": "Petco",
+"kind": "电视广告",
+"ind": "电商零售",
+"sec": 15,
+"date": "2026-11-23",
+"views": 14721067,
+"likes": 6,
+"tags": [
+"实拍",
+"情感",
+"幽默"
+],
+"why": "Petco 的 2026 年节日广告，以给宠物准备盛宴为主题，上榜 YouTube 官方美国站精选页。",
+"awards": [
+"YouTube 官方「best in ads」精选页（美国站，2026-12-07 采集）"
+],
+"src": "YouTube Ads Leaderboard"
+},
+{
+"id": "cannes-lions-02ff19ad69",
+"title": "Relax, It's iPhone – R.I.P. Leon",
+"brand": "Apple",
+"kind": "品牌片",
+"ind": "消费电子",
+"sec": 30,
+"date": "2023-06-23",
+"views": 36186,
+"likes": 206,
+"tags": [
+"实拍",
+"幽默",
+"故事片"
+],
+"why": "用一场荒诞的葬礼强调手机的碰撞检测和紧急求救功能，先笑后点出卖点，导演 Andreas Nilsson。",
+"awards": [
+"戛纳国际创意节 2023 影片类全场大奖"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "cannes-lions-2b7002e93f",
+"title": "Can I Get a Six Pack Quickly?",
+"brand": "Claude (Anthropic)",
+"kind": "电视广告",
+"ind": "AI与软件",
+"sec": 30,
+"date": "2026-02-16",
+"views": 5433,
+"likes": 8,
+"tags": [
+"实拍",
+"幽默",
+"极简"
+],
+"why": "超级碗期间的 AI 助手广告，拿一个人人会问的小问题做反转，用幽默拍出对话式 AI 的差异化。",
+"awards": [
+"戛纳国际创意节 2026 影片类全场大奖"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "launchlab-2082626446640459790",
+"title": "Motion：Lenny's Newsletter has a million readers and no proper launch video.",
+"brand": "Motion",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 35,
+"date": "2026-07-30",
+"views": 6222,
+"likes": 17,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"模型/核心能力"
+],
+"why": "公司团队标记：动效好×4、特效好×1",
+"team": {
+"特效好": 1,
+"动效好": 4
+},
+"text": "Lenny's Newsletter has a million readers and no proper launch video.\n\nSo we made one.\n\nOne prompt is all it took! 🪄 https://t.co/rlGTxRrAwi",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2099547227223908568",
+"title": "ElevenLabs：Introducing voice, music, image, and video generation in the ElevenLabs MCP.",
+"brand": "ElevenLabs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 44,
+"date": "2026-09-14",
+"views": 2017832,
+"likes": 2164,
+"tags": [
+"混剪",
+"有人声",
+"高密度剪辑",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×4、值得复刻×2",
+"team": {
+"整体好": 4,
+"值得复刻": 2
+},
+"text": "Introducing voice, music, image, and video generation in the ElevenLabs MCP.\n\nGenerate speech, transcripts, dubs, music, sound effects, images, and vi",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-ads-leaderboard-7053d4d5a3",
+"title": "Nicolas Ghesquière: Shaping Fashion | Episode 1: Emma Stone | Louis Vuitton",
+"brand": "Louis Vuitton",
+"kind": "品牌片",
+"ind": "服饰运动",
+"sec": 686,
+"date": "2024-02-13",
+"views": 885113,
+"likes": 2479,
+"tags": [
+"实拍",
+"纪录感",
+"明星代言"
+],
+"why": "路易威登新系列首集，艾玛·斯通与女装艺术总监尼古拉·盖斯基埃尔回顾他十年历程，长对话形式留住观众。",
+"awards": [
+"YouTube 2024 年度广告案例（Think with Google）"
+],
+"src": "YouTube Ads Leaderboard"
+},
+{
+"id": "launchlab-2087555397829918918",
+"title": "Matt Dailey：Today, we're announcing @ref_tools open beta.",
+"brand": "Matt Dailey",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 60,
+"date": "2026-08-12",
+"views": 14876,
+"likes": 89,
+"tags": [
+"混剪",
+"纯配乐",
+"顶级制作/Campaign",
+"新产品首发",
+"快剪"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "Today, we're announcing @ref_tools open beta. Ref is your team’s shared space to decide what agents build before any code gets written. \n\nWe’ve raised",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-platform-showcase-2c0094c7ab",
+"title": "LET US EXPLORE | AI Short Film | Runway Gen:48 Winner \"Best Character\"",
+"brand": "Runway Gen:48",
+"kind": "AI制作短片",
+"ind": "AI与软件",
+"sec": 85,
+"date": "2023-10-22",
+"views": 45116,
+"likes": 1091,
+"tags": [
+"故事片",
+"幽默",
+"Runway"
+],
+"why": "Gabe Michael的《LET US EXPLORE》，获Gen:48“最佳角色”奖，约1.5分钟，4.5万播放，可看AI短片如何塑造角色。",
+"awards": [
+"Runway Gen:48 最佳角色"
+],
+"src": "AI 视频平台官方案例"
+},
+{
+"id": "launchlab-2074218166033781048",
+"title": "Nikita Bier：Today we're launching a brand new Video Editor and Recorder in the iOS app.",
+"brand": "Nikita Bier",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 65,
+"date": "2026-07-06",
+"views": 1009925,
+"likes": 7243,
+"tags": [
+"混剪",
+"有人声",
+"多素材混剪",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×1",
+"team": {
+"配乐好": 1
+},
+"text": "Today we're launching a brand new Video Editor and Recorder in the iOS app.\n\nThis includes some long-awaited features:\n\n• Overlay captions in multiple",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2091255809896497382",
+"title": "CoArena (YC S26)：Today we are launching Coarena - The biggest crowdsourced benchmark for Computer-Use",
+"brand": "CoArena (YC S26)",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 36,
+"date": "2026-08-22",
+"views": 8944,
+"likes": 74,
+"tags": [
+"混剪",
+"有人声",
+"广告级动效/质感",
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×3",
+"team": {
+"整体好": 3
+},
+"text": "Today we are launching Coarena - The biggest crowdsourced benchmark for Computer-Use  \n\nComputer-use benchmarks are saturating. Static suites get publ",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2073059851261956124",
+"title": "Biemjo：Today we're introducing Claude Fable for Marketing.",
+"brand": "Biemjo",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "营销 Agent",
+"sec": 44,
+"date": "2026-07-03",
+"views": 11721,
+"likes": 45,
+"tags": [
+"界面录屏",
+"纯配乐",
+"多素材混剪",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×4、动效好×1",
+"team": {
+"整体好": 4,
+"动效好": 1
+},
+"text": "Today we're introducing Claude Fable for Marketing.\n\nWe built an MCP that ranks your brand in AI search.\n\nJust talk to it. It finds where you're invis",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2089834536280694937",
+"title": "Ashank Shah：Your team is spending more on AI than you can explain.",
+"brand": "Ashank Shah",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 53,
+"date": "2026-08-18",
+"views": 17157,
+"likes": 187,
+"tags": [
+"界面录屏",
+"有人声",
+"高密度剪辑",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×3、节奏好×1",
+"team": {
+"整体好": 3,
+"节奏好": 1
+},
+"text": "Your team is spending more on AI than you can explain.\n\nToday, we’re launching @Mentlio (YC S26).\n\nWe turn AI coding spend into a measurable unit: cos",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2120592641809420433",
+"title": "Invideo：Seedream 5.5 is live on invideo.",
+"brand": "Invideo",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 36,
+"date": "2026-11-11",
+"views": 1310,
+"likes": 32,
+"tags": [
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "Seedream 5.5 is live on invideo. ByteDance’s newest image model, built for brand and agency work. \n\nEdit round after round and everything you didn’t t",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2120095684737347726",
+"title": "Fable 5.2 + Blender 建站产品品牌片 60 秒",
+"brand": "Enter Pro by Converge.AI",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "产品发布/广告",
+"sec": 60,
+"date": "2026-11-10",
+"views": 2256418,
+"likes": 3564,
+"tags": [
+"3D 渲染",
+"纯代码",
+"3D",
+"Fable 5.2",
+"Blender"
+],
+"why": "Enter 建站产品用 Fable 5.2 加 Blender 做的写实桌面场景发布片，显示器里演示从需求到网站。",
+"text": "Fable 5.2 is amazing!\n\nWe made this brand film in with Fable 5.2 + Blender, and it’s honestly insane. The workspace is so lifelike that gives our product the kind of presence you’d expect from a big-budget commercial.\n\nY",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "yt-official-7ZwCzKMqPrY",
+"title": "India Cricket World Cup: 3 Ka Dream | adidas",
+"brand": "adidas",
+"kind": "品牌片",
+"ind": "服饰运动",
+"sec": 142,
+"date": "2023-12-08",
+"views": 22000000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）adidas 官方 YouTube 频道近 600 条里播放第 1 高的短片（22,000,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2090471298422170022",
+"title": "shubham：Stop using your agent logs just for debugging.",
+"brand": "shubham",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 44,
+"date": "2026-08-20",
+"views": 2738,
+"likes": 63,
+"tags": [
+"混剪",
+"有人声",
+"广告级动效/质感",
+"API/开发者/开源"
+],
+"why": "公司团队标记：动效好×1、整体好×1",
+"team": {
+"动效好": 1,
+"整体好": 1
+},
+"text": "Stop using your agent logs just for debugging.\nUse them to train your own model.\n\nToday we're launching Agnost AI (YC S26)'s first model: agnost-*****",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2106220703716655174",
+"title": "Encyclopedia Cosmologica 科幻星图（Grok 作品）",
+"brand": "Rui Huang",
+"kind": "动效片",
+"ind": "其他",
+"sub": "3D场景",
+"sec": 53,
+"date": "2026-10-03",
+"views": 153097,
+"likes": 1682,
+"tags": [
+"3D 渲染",
+"纯代码",
+"模型对比",
+"3D",
+"未注明型号"
+],
+"why": "用 Grok 做的交互艺术录屏：5000 多件科幻艺术连成 3D 星空网络。帖子没提 Claude，作为模型对照案例保留。",
+"text": "Encyclopedia Cosmologica is an interactive artwork I’m building with @bot .  It'll launch to Alpha Centauri with  \n@FermiExplorer in 2029, contains 5000+ piece of scifi art about advance civilization. Inspired by Jon Lom",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "cannes-lions-64e098f79f",
+"title": "Based on a True Story",
+"brand": "Missing People",
+"kind": "品牌片",
+"ind": "公益政府",
+"sec": 265,
+"date": "2026-06-25",
+"views": 326,
+"likes": 2,
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why": "寻人慈善机构的短片，以电影海报式的口吻切入真实事件，增强观众代入。",
+"awards": [
+"戛纳国际创意节 2026 影片类金狮"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "superbowl-a2ea8ba3e9",
+"title": "Saving Sawyer",
+"brand": "Amazon",
+"kind": "电视广告",
+"ind": "消费电子",
+"sec": 90,
+"date": "2023-08-18",
+"views": 7162,
+"likes": 26,
+"tags": [
+"实拍",
+"情感",
+"幽默"
+],
+"why": "亚马逊 2023 年超级碗广告，故事围绕 Sawyer 展开，位列当年第三，细节需看片。",
+"awards": [
+"USA Today Ad Meter 2023 超级碗广告第 3 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "launchlab-8221201273704542104",
+"title": "ServiceNow - We Have a Satellite?",
+"brand": "ServiceNow",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "品牌/概念片",
+"sec": 172,
+"date": "2025-07-30",
+"tags": [
+"无剪/单镜头"
+],
+"why": "工作室 Sandwich 给 ServiceNow 做的片：A narrative customer-service workflow film demonstrating ServiceNow's AI capabilities.",
+"text": "Product demo for ServiceNow: ServiceNow - We Have a Satellite?. Film by Sandwich.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2012203124383961391",
+"title": "Invideo：Introducing invideo Camera Controls.",
+"brand": "Invideo",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 37,
+"date": "2026-01-16",
+"views": 490095,
+"likes": 325,
+"tags": [
+"界面录屏",
+"有人声",
+"快节奏混剪",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×1、节奏好×1",
+"team": {
+"配乐好": 1,
+"节奏好": 1
+},
+"text": "Introducing invideo Camera Controls.\n\nCamera control is creative control, bring pro-level filmmaking decisions into your workflow.\n\nTry it on invideo.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-platform-showcase-6b8ede02da",
+"title": "Seedance2.0第二弹，没错，这些都是AI视频",
+"brand": "即梦 / Seedance 2.0",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sec": 76,
+"date": "2026-02-06",
+"views": 835273,
+"likes": 14335,
+"tags": [
+"电影感",
+"强音效",
+"混剪"
+],
+"why": "AIwood爱屋发布的Seedance 2.0第二弹样片集，1分16秒，83.5万播放，用多段高写实镜头说明“这些都是AI视频”，在B站传播很广。",
+"src": "AI 视频平台官方案例"
+},
+{
+"id": "launchlab-2090530141026107474",
+"title": "Saroosh：Today we're launching the first AI-native mental health medical group.",
+"brand": "Saroosh",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 111,
+"date": "2026-08-20",
+"views": 19529,
+"likes": 91,
+"tags": [
+"混剪",
+"有人声",
+"真人出镜",
+"广告级动效/质感",
+"新产品首发"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "Today we're launching the first AI-native mental health medical group.\n\n600 clinicians. 70 locations. Live in all 50 states.\n\nBuilt on the platform 1",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2125226204764733481",
+"title": "Opus 5.6 纯代码狐狸图书馆短片",
+"brand": "Chetaslua",
+"kind": "AI制作短片",
+"ind": "其他",
+"sub": "叙事短片",
+"sec": 62,
+"date": "2026-11-24",
+"views": 353070,
+"likes": 3694,
+"tags": [
+"逐帧手绘",
+"纯代码",
+"公开源码",
+"Opus 5.6"
+],
+"why": "作者称灰度路由到的 Opus 5.6 纯代码做出狐狸在图书馆、云海、书写 Opus 字样的 62 秒动画短片。",
+"text": "Opus 5.6 made this in pure code \n\nNow tell me is this not anime worthy or video gen worthy https://t.co/cwmwwgJK28",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "tech-launch-classics-83d116438c",
+"title": "iOS 26: Introducing Liquid Glass",
+"brand": "Apple",
+"kind": "产品发布片",
+"ind": "消费电子",
+"sec": 274,
+"date": "2025-06-09",
+"views": 4421113,
+"likes": 79086,
+"tags": [
+"界面录屏",
+"MG动效"
+],
+"why": "苹果介绍 iOS 26 液态玻璃设计语言的官方片，约四分半，系统设计发布片的参考。",
+"src": "科技发布片名作"
+},
+{
+"id": "yt-ads-leaderboard-aac57eaf5d",
+"title": "For Those Who Make the Holidays Possible",
+"brand": "Carhartt",
+"kind": "品牌片",
+"ind": "服饰运动",
+"sec": 30,
+"date": "2025-12-05",
+"views": 59849702,
+"likes": 191,
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why": "片子不拍树和彩灯，而拍铲雪、伐木等让节日成为可能的无名劳动者，立场与工装品牌调性一致。",
+"awards": [
+"YouTube 官方「best in ads」精选页（美国站，2026-12-07 采集）"
+],
+"src": "YouTube Ads Leaderboard"
+},
+{
+"id": "launchlab-2115467192276025500",
+"title": "Claude：New in Claude for Legal: a gallery of ready-made artifacts for contract review, regulatory",
+"brand": "Claude",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 73,
+"date": "2026-10-28",
+"views": 8081099,
+"likes": 31789,
+"tags": [
+"功能/版本更新"
+],
+"why": "（机器标签，没人写过评语）X 上 8,081,099 次观看，功能/版本更新",
+"why_is_machine": true,
+"text": "New in Claude for Legal: a gallery of ready-made artifacts for contract review, regulatory horizon scans, cite checks, and more.\n\nStart from the built",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2072750374436675904",
+"title": "Arlan：We're giving away up to $500,000 to interns so they can order DoorDash through @try_folk.",
+"brand": "Arlan",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 34,
+"date": "2026-07-02",
+"views": 67682,
+"likes": 223,
+"tags": [
+"界面录屏",
+"有人声",
+"真人出镜",
+"多素材混剪",
+"新产品首发"
+],
+"why": "公司团队标记：动效好×2、值得复刻×1",
+"team": {
+"动效好": 2,
+"值得复刻": 1
+},
+"text": "We're giving away up to $500,000 to interns so they can order DoorDash through @try_folk.\n\nFolk is the best personal AI agent: it remembers everything",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-1924893528062140417",
+"title": "Google DeepMind：Video, meet audio.",
+"brand": "Google DeepMind",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "大语言模型",
+"sec": 8,
+"date": "2025-05-20",
+"views": 1561779,
+"likes": 8124,
+"tags": [
+"界面录屏",
+"有人声",
+"真人出镜",
+"基础节奏 Demo",
+"模型/核心能力"
+],
+"why": "（机器标签，没人写过评语）X 上 1,561,779 次观看，剪辑难度 Lv3「基础节奏 Demo」，模型/核心能力",
+"why_is_machine": true,
+"text": "Video, meet audio. 🎥🤝🔊\n\nWith Veo 3, our new state-of-the-art generative video model, you can add soundtracks to clips you make.\n\nCreate talking charac",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2024578806208745637",
+"title": "Replit ⠕：Introducing Replit Animation",
+"brand": "Replit ⠕",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 35,
+"date": "2026-02-19",
+"views": 8569396,
+"likes": 11998,
+"tags": [
+"界面录屏",
+"纯配乐",
+"基础节奏 Demo",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×3、整体好×1、动效好×1",
+"team": {
+"整体好": 1,
+"动效好": 1,
+"配乐好": 3
+},
+"text": "Introducing Replit Animation\n\nVibecode your next viral video in minutes, powered by Gemini 3.1 Pro.\n\n(This video was 100% made in Replit Animation)",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2060024691444617418",
+"title": "ElevenLabs：Introducing Dubbing v2, our revolutionary new dubbing model.",
+"brand": "ElevenLabs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 113,
+"date": "2026-05-28",
+"views": 46683,
+"likes": 610,
+"tags": [
+"混剪",
+"有人声",
+"广告级动效/质感",
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×2、特效好×1、节奏好×1、字幕好×1、动效好×1",
+"team": {
+"整体好": 2,
+"特效好": 1,
+"节奏好": 1,
+"字幕好": 1,
+"动效好": 1
+},
+"text": "Introducing Dubbing v2, our revolutionary new dubbing model. \n\nFor the first time, the emotion and performance of the original content is carried over",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2075229382830870605",
+"title": "MOONBERG：While we weren't posting, six engineers shipped on 60 days, over 300 commits.",
+"brand": "MOONBERG",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 8,
+"date": "2026-07-09",
+"views": 69864,
+"likes": 87,
+"tags": [
+"界面录屏",
+"纯配乐",
+"基础节奏 Demo",
+"开放访问/平台上线"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "While we weren't posting, six engineers shipped on 60 days, over 300 commits. Even the founder is in the code, not in the deck.\n\nWhat we were building",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "superbowl-94baeaafd7",
+"title": "Dina & Mita",
+"brand": "Doritos",
+"kind": "电视广告",
+"ind": "食品饮料",
+"sec": 60,
+"date": "2024-02-12",
+"views": 14244,
+"likes": 116,
+"tags": [
+"实拍",
+"幽默"
+],
+"why": "詹娜·奥尔特加出演的多力多滋 Dinamita 新品广告，靠明星带货，名次进入当年前十。",
+"awards": [
+"USA Today Ad Meter 2024 超级碗广告第 10 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "launchlab-2074852061166903783",
+"title": "leo 🐾：🚨 BREAKING: ByteDance have announced Seedream 5.0 Pro, seemingly the first model from any ",
+"brand": "leo 🐾",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 63,
+"date": "2026-07-08",
+"views": 134186,
+"likes": 1324,
+"tags": [
+"界面录屏",
+"纯配乐",
+"高密度剪辑",
+"模型/核心能力"
+],
+"why": "公司团队标记：节奏好×1、整体好×1",
+"team": {
+"节奏好": 1,
+"整体好": 1
+},
+"text": "🚨 BREAKING: ByteDance have announced Seedream 5.0 Pro, seemingly the first model from any lab that aims to compete with GPT-Image 2\n\nhttps://t.co/mRpF",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-WInPBmCK3l4",
+"title": "Introducing Plan Mode",
+"brand": "Cursor",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 119,
+"date": "2025-12-08",
+"views": 106000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Cursor 官方 YouTube 频道近 600 条里播放第 6 高的短片（106,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-e90fb838-9703-4bbc-80b2-",
+"title": "Reducto：Today, we’re setting the new standard for complex document extraction.",
+"brand": "Reducto",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "通用 Agent",
+"sec": 59,
+"date": "2026-04-06",
+"views": 100899,
+"likes": 425,
+"tags": [
+"混剪",
+"有人声",
+"真人出镜",
+"高密度剪辑",
+"新产品首发"
+],
+"why": "launchvideo.com 策展人打 4 分（满分 5）：Great video.",
+"rating": 4,
+"text": "Today, we’re setting the new standard for complex document extraction.\n\nIntroducing Deep Extract. It utilizes an agent harness approach that repeatedly iterates and verifies outputs until they are at human-level accuracy",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2103082510607610023",
+"title": "照 donald 流程做的 PC-98 像素风 MV",
+"brand": "Pleometric",
+"kind": "MV与创意短片",
+"ind": "其他",
+"sub": "音乐MV",
+"sec": 157,
+"date": "2026-09-24",
+"views": 750252,
+"likes": 5082,
+"tags": [
+"像素风",
+"生成模型+代码",
+"长提示词",
+"复古",
+"Opus 5.5",
+"fal"
+],
+"why": "复现 donald 的“生成模型+代码”混合流程并接入自己的 PC-98 图库，4 小时多一次跑完，可对比纯代码与混合流程的差异。（作者公开了做法：沿用Donald工作流并说明改动）（Marc Andreessen 转发过）",
+"text": "This video inspired me to really push Opus 5.5 and test its limits. \n\nI followed the general workflow Donald described here and the results are great https://t.co/rlyxHeKVfl",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2089353435397116280",
+"title": "ElevenLabs：Introducing the ElevenLabs MCP, now available in Claude.",
+"brand": "ElevenLabs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 46,
+"date": "2026-08-17",
+"views": 78100,
+"likes": 825,
+"tags": [
+"界面录屏",
+"有人声",
+"基础节奏 Demo",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×4、动效好×1",
+"team": {
+"整体好": 4,
+"动效好": 1
+},
+"text": "Introducing the ElevenLabs MCP, now available in Claude.\n\nYour team can manage your voice and chat agents where you already work - review recent perfo",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-platform-showcase-17d1bf2171",
+"title": "Luma AI - Introducing Ray3 Modify",
+"brand": "Luma Ray3 Modify",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sec": 44,
+"date": "2025-12-18",
+"views": 42076,
+"likes": 447,
+"tags": [
+"实拍",
+"混剪",
+"Luma"
+],
+"why": "Luma Ray3 Modify演示，44秒，用真人表演素材改风格、改场景，是视频到视频编辑的功能片。",
+"src": "AI 视频平台官方案例"
+},
+{
+"id": "yt-official-ipgBg9_zr08",
+"title": "Mom Song :15: The End of Adolescents | Old Spice",
+"brand": "Old Spice",
+"kind": "电视广告",
+"ind": "美妆个护",
+"sec": 16,
+"date": "2026-03-08",
+"views": 294000000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Old Spice 官方 YouTube 频道近 600 条里播放第 1 高的短片（294,000,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-8743099278931312722",
+"title": "Wysp - Road Navigation",
+"brand": "Wysp",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "品牌/概念片",
+"sec": 43,
+"date": "2026-01-01",
+"tags": [
+"无剪/单镜头",
+"新产品首发"
+],
+"why": "工作室 Bakken & Baeck 给 Wysp 做的片：A brand and product system for screen-free, landmark-based voice navigation, including a soft-launch site and documentat",
+"text": "Product demo for Wysp: Wysp - Road Navigation. Film by Bakken & Baeck.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2073116662602342734",
+"title": "Jerry Liu：We've been thinking about the best way to use screen data for a while now.",
+"brand": "Jerry Liu",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 42,
+"date": "2026-07-03",
+"views": 358611,
+"likes": 1807,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×3、动效好×3、配乐好×2、开头好×1、节奏好×1",
+"team": {
+"整体好": 3,
+"开头好": 1,
+"配乐好": 2,
+"动效好": 3,
+"节奏好": 1
+},
+"text": "We've been thinking about the best way to use screen data for a while now. \n\nAfter 500k hours of beta use, we're launching Dayflow: the open source au",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2120905625852936318",
+"title": "Fable 5.2 学乐理自动写 72 小节浩室曲",
+"brand": "Deedy",
+"kind": "科普解说",
+"ind": "其他",
+"sub": "科普讲解",
+"sec": 351,
+"date": "2026-11-12",
+"views": 1003856,
+"likes": 3948,
+"tags": [
+"纯代码",
+"教学科普",
+"音乐同步",
+"Fable 5.2",
+"Web Audio"
+],
+"why": "模型为每种乐器随机尝试上千种图案并挑最优，编排成 72 小节浩室曲，浏览器里实时合成并可视化。",
+"text": "I asked Fable 5.2 to study all of music theory and generate the best house bangers.\n\nIt tries 1000s of random patterns for each instrument and chooses the optimal one and arranges it into a 72 bar track.\n\nI thought it di",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2079258477151834420",
+"title": "Tavus：Introducing Tavus Presentation Mode.",
+"brand": "Tavus",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 52,
+"date": "2026-07-20",
+"views": 76880,
+"likes": 174,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"新产品首发"
+],
+"why": "公司团队标记：整体好×2、配乐好×2",
+"team": {
+"整体好": 2,
+"配乐好": 2
+},
+"text": "Introducing Tavus Presentation Mode.\n\nNow a PAL can take you through a live presentation, walking your material from start to finish or going straight",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2090133810306572433",
+"title": "sarah li：hot take: you shouldn’t have to know whether an idea is worth building before you get to t",
+"brand": "sarah li",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 111,
+"date": "2026-08-19",
+"views": 5033,
+"likes": 59,
+"tags": [
+"混剪",
+"有人声",
+"广告级动效/质感",
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×4",
+"team": {
+"整体好": 4
+},
+"text": "hot take: you shouldn’t have to know whether an idea is worth building before you get to try it 😅\n\nI find that when every build has a cost, you start",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2099687640388002207",
+"title": "Hypit 开源 harness：一行命令克隆爆款视频",
+"brand": "超级个体｜柿子",
+"kind": "科普解说",
+"ind": "其他",
+"sub": "产品发布/广告",
+"sec": 188,
+"date": "2026-09-15",
+"views": 307213,
+"likes": 1391,
+"tags": [
+"界面动效",
+"生成模型+代码",
+"公开源码",
+"未注明型号",
+"Codex"
+],
+"why": "红人介绍帖：Claude Code 加开源 Hypit，把爆款广告片拆成可换壳的组件再批量出片。（作者公开了做法：开源项目，教Agent做视频）",
+"text": "卧槽，这不就是 AI 时代的合法印钞机吗？？？\n\n几分钟复刻任何！！任何！！爆款广告片，视频，街头采访……等等\n\n换个脸换个话题，批量出 100 条同类爆款视频？？你这让苦苦研究选题脚本的编导还活不活了？\n\n项目竟然还开源了，这是什么赛博活佛啊😭\n\n先说这玩意儿到底干了什么——\n\n它让你的 Coding Agent（Claude Code、Codex …）真正意义上的学会了做视频\n\n不是那种“输入一句话生成一段模糊的 AI 视频”，是真",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "superbowl-f410aac777",
+"title": "Somebody",
+"brand": "NFL",
+"kind": "电视广告",
+"ind": "游戏娱乐",
+"sec": 60,
+"date": "2025-02-03",
+"views": 189085,
+"likes": 2016,
+"tags": [
+"实拍",
+"混剪",
+"情感"
+],
+"why": "三位球员带新奥尔良的孩子，讲每个孩子都需要有人带路，联盟公益型品牌广告，情感路线。",
+"awards": [
+"USA Today Ad Meter 2025 超级碗广告第 5 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "superbowl-114ab4024d",
+"title": "The Joneses",
+"brand": "Toyota",
+"kind": "电视广告",
+"ind": "汽车出行",
+"sec": 60,
+"date": "2022-02-21",
+"views": 13743,
+"likes": 100,
+"tags": [
+"实拍",
+"幽默",
+"明星代言"
+],
+"why": "丰田坦途皮卡的 The Joneses 广告，以爱兜风的 Joneses 家为主角，位列 2022 年第九。",
+"awards": [
+"USA Today Ad Meter 2022 超级碗广告第 9 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "launchlab-2107642051244466650",
+"title": "Sri Ram：Today we launch dots for search traffic.",
+"brand": "Sri Ram",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 120,
+"date": "2026-10-07",
+"views": 188606,
+"likes": 46,
+"tags": [
+"界面录屏",
+"有人声",
+"广告级动效/质感",
+"开放访问/平台上线"
+],
+"why": "公司团队标记：动效好×1、值得复刻×1",
+"team": {
+"动效好": 1,
+"值得复刻": 1
+},
+"text": "Today we launch dots for search traffic.\n\n→ Find what your buyers search\n→ Write the articles in your voice\n→ Get them live on your site\n→ Pitch other",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2024907535145468326",
+"title": "Claude：Introducing Claude Code Security, now in limited research preview.",
+"brand": "Claude",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "数据分析",
+"sec": 50,
+"date": "2026-02-20",
+"views": 26170938,
+"likes": 49607,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"模型/核心能力"
+],
+"why": "公司团队标记：整体好×4、值得复刻×1",
+"team": {
+"整体好": 4,
+"值得复刻": 1
+},
+"text": "Introducing Claude Code Security, now in limited research preview.\n\nIt scans codebases for vulnerabilities and suggests targeted software patches for",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-1729510078959497562",
+"title": "Pika：Introducing Pika 1.0, the idea-to-video platform that brings your creativity to life.",
+"brand": "Pika",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "视频生成",
+"sec": 54,
+"date": "2023-11-28",
+"views": 20696831,
+"likes": 24385,
+"tags": [
+"界面录屏",
+"纯配乐",
+"广告级动效/质感",
+"活动/预热/预约",
+"快剪"
+],
+"why": "公司团队标记：节奏好×2、字幕好×1、整体好×1、配乐好×1、开头好×1、叙事好×1、动效好×1",
+"team": {
+"字幕好": 1,
+"节奏好": 2,
+"整体好": 1,
+"配乐好": 1,
+"开头好": 1,
+"叙事好": 1,
+"动效好": 1
+},
+"text": "Introducing Pika 1.0, the idea-to-video platform that brings your creativity to life.\n\nCreate and edit your videos with AI.\n\nRolling out to new users",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "cannes-lions-cf4f30b4f4",
+"title": "We Cry Together – A Short Film",
+"brand": "pgLANG / Kendrick Lamar",
+"kind": "MV与创意短片",
+"ind": "游戏娱乐",
+"sec": 343,
+"date": "2022-09-01",
+"views": 13959170,
+"likes": 535244,
+"tags": [
+"实拍",
+"电影感",
+"纪录感"
+],
+"why": "两位演员在一间厨房里的激烈争吵，一镜到底式调度，表演和摄影驱动，工艺类全场大奖。",
+"awards": [
+"戛纳国际创意节 2023 影片工艺类全场大奖"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "launchlab-2060009448685416645",
+"title": "Krea：introducing Moodboard Gallery.",
+"brand": "Krea",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 24,
+"date": "2026-05-28",
+"views": 5081,
+"likes": 112,
+"tags": [
+"界面录屏",
+"纯配乐",
+"广告级动效/质感",
+"新产品首发",
+"快剪"
+],
+"why": "公司团队标记：开头好×1、整体好×1",
+"team": {
+"开头好": 1,
+"整体好": 1
+},
+"text": "introducing Moodboard Gallery. \n\nwe added thousands of new moodboards in our gallery for you to explore and generate using Krea 2.\n\nwe're also preview",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-films-4f2cf93a8e",
+"title": "What Remains | Short Film |  🏆  Award Winner - AI INTERNATIONAL FILM FESTIVAL (KCAIF)",
+"brand": "KCAIF AI电影节",
+"kind": "AI制作短片",
+"ind": "游戏娱乐",
+"sec": 1221,
+"date": "2026-05-24",
+"views": 994319,
+"likes": 18279,
+"tags": [
+"故事片",
+"情感",
+"电影感"
+],
+"why": "《What Remains》，获AI国际电影节（KCAIF）奖项的短片，约20分钟，99万播放，是长篇AI叙事短片在YouTube上的高播放案例。",
+"awards": [
+"KCAIF AI国际电影节获奖"
+],
+"src": "AI 影像比赛与工作室作品"
+},
+{
+"id": "yt-ads-leaderboard-93cc51de52",
+"title": "The Internet of Things presents – #LikeABosch",
+"brand": "Bosch",
+"kind": "品牌片",
+"ind": "家居家电",
+"sec": 84,
+"date": "2019-01-07",
+"views": 27302191,
+"likes": 24667,
+"tags": [
+"实拍",
+"幽默",
+"混剪"
+],
+"why": "博世用一系列夸张的物联网场景短片做病毒传播，口号 #LikeABosch，位列 2019 年榜单第九。",
+"awards": [
+"YouTube Cannes 广告榜 2019（2018.6–2019.5）Top 10 第 9 名"
+],
+"src": "YouTube Ads Leaderboard"
+},
+{
+"id": "yt-official-3s2a-9hYKbQ",
+"title": "The Govandes | That’s Why We Airbnb | Airbnb",
+"brand": "Airbnb",
+"kind": "品牌片",
+"ind": "文旅地产",
+"sec": 66,
+"date": "2019-12-08",
+"views": 7900000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Airbnb 官方 YouTube 频道近 600 条里播放第 14 高的短片（7,900,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2090540270219567575",
+"title": "ClaudeDevs：Computer use, the browser tool, the Skills API, and the Files API are now generally availa",
+"brand": "ClaudeDevs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 59,
+"date": "2026-08-20",
+"views": 1322991,
+"likes": 3132,
+"tags": [
+"界面录屏",
+"无声",
+"基础节奏 Demo",
+"API/开发者/开源"
+],
+"why": "公司团队标记：整体好×2、动效好×1",
+"team": {
+"动效好": 1,
+"整体好": 2
+},
+"text": "Computer use, the browser tool, the Skills API, and the Files API are now generally available on the Claude Platform.\n\nAutomate work in applications t",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-sdaUnjn1Da0",
+"title": "Powering Adventure | Adventurous Forever | Rivian",
+"brand": "Rivian",
+"kind": "品牌片",
+"ind": "汽车出行",
+"sec": 240,
+"date": "2020-12-08",
+"views": 175000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Rivian 官方 YouTube 频道近 600 条里播放第 9 高的短片（175,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "opus55lab-2112830689053663313",
+"title": "claudiaMCP 做的 KEEP UP 时尚 MV 186 秒",
+"brand": "Sohrab",
+"kind": "MV与创意短片",
+"ind": "其他",
+"sub": "音乐MV",
+"sec": 186,
+"date": "2026-10-21",
+"views": 88639,
+"likes": 650,
+"tags": [
+"AI 生成影像",
+"生成模型+代码",
+"音乐同步",
+"对口型",
+"Opus 5.5"
+],
+"why": "同一位黑发模特在多个场景行走跳舞，作者称是目前最好的对口型成片，角色承接 anabology 的 Claudia。（Marc Andreessen 转发过）",
+"text": "She's already where you're going.\n\n🎙️ KEEP UP — made with claudiaMCP https://t.co/hQslUtZArz",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-be7cce01-4565-4e5e-ba87-",
+"title": "1X：Building Your NEO https://t.co/hGmk7ARqT7",
+"brand": "1X",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "机器人",
+"sec": 170,
+"date": "2026-04-30",
+"views": 588216,
+"likes": 2174,
+"tags": [
+"混剪",
+"纯配乐",
+"大型复杂片",
+"模型/核心能力"
+],
+"why": "launchvideo.com 策展人打 5 分（满分 5）：Super cool video.",
+"rating": 5,
+"text": "Building Your NEO https://t.co/hGmk7ARqT7",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "cannes-lions-80945c50a2",
+"title": "Never Just A Period",
+"brand": "Bodyform / Libresse",
+"kind": "品牌片",
+"ind": "美妆个护",
+"sec": 146,
+"date": "2024-09-16",
+"views": 14319,
+"likes": 299,
+"tags": [
+"实拍",
+"情感",
+"纪录感"
+],
+"why": "讲述经期之外的子宫内膜异位等被忽视的症状，用真人经历开场，延续品牌系列坦率风格。",
+"awards": [
+"戛纳国际创意节 2025 影片类金狮"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "launchlab-2095622892189106629",
+"title": "OpusClip：Introducing AI Expand.",
+"brand": "OpusClip",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI 视频剪辑",
+"sec": 35,
+"date": "2026-09-03",
+"views": 13585,
+"likes": 53,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"新产品首发"
+],
+"why": "公司团队标记：整体好×2",
+"team": {
+"整体好": 2
+},
+"text": "Introducing AI Expand.\n\nEvery aspect ratio, every platform, one video. Zero cropping involved.\n\nTry now in Opus Labs. https://t.co/4NQXwFinli",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-gzVG2M7szrc",
+"title": "How Duolingo changed my life | Real learner stories",
+"brand": "Duolingo",
+"kind": "品牌片",
+"ind": "教育",
+"sec": 61,
+"date": "2022-12-08",
+"views": 22000000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Duolingo 官方 YouTube 频道近 600 条里播放第 2 高的短片（22,000,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "launchlab-2016476554671583358",
+"title": "Speakly：Speakly: Your voice, 4x faster than typing",
+"brand": "Speakly",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "教育",
+"sec": 34,
+"date": "2026-01-28",
+"views": 18150,
+"likes": 52,
+"tags": [
+"界面录屏",
+"有人声",
+"中等产品 Demo",
+"开放访问/平台上线"
+],
+"why": "公司团队标记：配乐好×3、整体好×2",
+"team": {
+"配乐好": 3,
+"整体好": 2
+},
+"text": "Speakly: Your voice, 4x faster than typing\n\nToday we're launching Speakly - an AI voice dictation app for Mac &amp; PC that works across every app you",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2074960249749192718",
+"title": "Bernt Bornich：Tomorrow we’re unveiling the most advanced robotic hand in human history https://t.co/9t28",
+"brand": "Bernt Bornich",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 5,
+"date": "2026-07-08",
+"views": 1688087,
+"likes": 12216,
+"tags": [
+"界面录屏",
+"纯配乐",
+"简单录屏整理",
+"新产品首发"
+],
+"why": "（机器标签，没人写过评语）X 上 1,688,087 次观看，剪辑难度 Lv2「简单录屏整理」，新产品首发",
+"why_is_machine": true,
+"text": "Tomorrow we’re unveiling the most advanced robotic hand in human history https://t.co/9t28A9yapM",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-8139035268440701009",
+"title": "The Scent Sommelier",
+"brand": "Kaorium",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "品牌/概念片",
+"sec": 34,
+"date": "2025-01-01",
+"tags": [
+"界面录屏",
+"纯配乐",
+"高密度剪辑"
+],
+"why": "工作室 How&How 给 Kaorium 做的片：把 AI 香氛推荐产品定位成 Scent Sommelier，并延展到网站、3D 插画和动态图标。",
+"text": "Official product film for Kaorium: The Scent Sommelier. Film by How&How.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "ai-brand-ads-b198731a18",
+"title": "华为问界M6广告片，实拍+AIGC还能这么玩？",
+"brand": "华为问界 M6",
+"kind": "电视广告",
+"ind": "汽车出行",
+"sec": 93,
+"date": "2026-07-03",
+"views": 29313,
+"likes": 227,
+"tags": [
+"实拍",
+"电影感"
+],
+"why": "实拍加AIGC混合制作的汽车广告片，用AI补足实拍难做的场景；展示汽车广告里“实拍打底、AI增强”的做法。",
+"src": "品牌 AI 广告案例"
+},
+{
+"id": "launchlab-2087571639605289355",
+"title": "Eigen Labs：Introducing @YukonResearch",
+"brand": "Eigen Labs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 38,
+"date": "2026-08-12",
+"views": 30188,
+"likes": 87,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×2、整体好×1",
+"team": {
+"配乐好": 2,
+"整体好": 1
+},
+"text": "Introducing @YukonResearch\n\nA platform for open frontier research.\n\nOver the past 2 months, an open network of humans + AI has already:\n\n- Beat Google",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2034337527293944228",
+"title": "Google Labs：Introducing the new @stitchbygoogle, Google’s vibe design platform that transforms natural",
+"brand": "Google Labs",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "大语言模型",
+"sec": 92,
+"date": "2026-03-18",
+"views": 6480244,
+"likes": 16211,
+"tags": [
+"界面录屏",
+"有人声",
+"快节奏混剪",
+"模型/核心能力"
+],
+"why": "公司团队标记：配乐好×2、节奏好×2",
+"team": {
+"配乐好": 2,
+"节奏好": 2
+},
+"text": "Introducing the new @stitchbygoogle, Google’s vibe design platform that transforms natural language into high-fidelity designs in one seamless flow.",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2120995946372985144",
+"title": "“一行提示词做不快视频”多米诺微距 69 秒",
+"brand": "またべえ＠AIで作ってみる人",
+"kind": "动效片",
+"ind": "其他",
+"sub": "动态图形",
+"sec": 69,
+"date": "2026-11-12",
+"views": 1004865,
+"likes": 4696,
+"tags": [
+"3D 渲染",
+"纯代码",
+"一句话提示词",
+"配音",
+"3D",
+"Fable 5.2"
+],
+"why": "一句日文提示词让 Fable 5.2 用全部能力做“令人不快”的视频，微距 3D 多米诺加声音，百万播放。",
+"text": "Fable5.2にたった1行で作らせた\n「今持っている力を全て使って不快な動画を作って」\n\nどんな感じに不快なのか？\nぜひ怖いもの見たさで鑑賞してみてください！\n人によってはめっちゃイラつくかも知れませんがw\n\n（音はオンにしてみてくださいね） https://t.co/Tp5hdGoRQC",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "superbowl-896025deea",
+"title": "Be A Hero In Your Neighborhood",
+"brand": "Ring",
+"kind": "电视广告",
+"ind": "消费电子",
+"sec": 30,
+"date": "2026-02-02",
+"views": 4469001,
+"likes": 2062,
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why": "介绍 Ring 的 Search Party 功能：邻里用户靠户外摄像头帮走失的狗找回家，用情感故事讲功能。",
+"awards": [
+"USA Today Ad Meter 2026 超级碗广告第 10 名"
+],
+"src": "超级碗广告（USA Today Ad Meter）"
+},
+{
+"id": "launchlab-1816536290822881780",
+"title": "OpenAI：We’re testing SearchGPT, a temporary prototype of new AI search features that give you fas",
+"brand": "OpenAI",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "通用 Agent",
+"sec": 17,
+"date": "2024-07-25",
+"views": 3472107,
+"likes": 12796,
+"tags": [
+"界面录屏",
+"多素材混剪",
+"集成/生态连接"
+],
+"why": "（机器标签，没人写过评语）X 上 3,472,107 次观看，剪辑难度 Lv5「多素材混剪」，每分钟 10.6 切，集成/生态连接",
+"why_is_machine": true,
+"text": "We’re testing SearchGPT, a temporary prototype of new AI search features that give you fast and timely answers with clear and relevant sources. \n\nWe’r",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "cannes-lions-08f0ed1d9a",
+"title": "I Think of You Dying",
+"brand": "Life360",
+"kind": "品牌片",
+"ind": "AI与软件",
+"tags": [
+"实拍",
+"情感",
+"幽默"
+],
+"why": "家庭定位应用的广告，借父母的焦虑切入，标题就足以抓人，再用反转落到产品价值。",
+"awards": [
+"戛纳国际创意节 2026 影片类金狮"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "ai-platform-showcase-f92930c9e4",
+"title": "Luma AI - Introducing Ray2",
+"brand": "Luma Ray2",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 69,
+"date": "2025-01-15",
+"views": 93385,
+"likes": 1664,
+"tags": [
+"电影感",
+"超现实",
+"Luma"
+],
+"why": "Luma Ray2官方介绍片，70秒，强调更自然的运动和物理，是Luma第二代模型的主打展示。",
+"src": "AI 视频平台官方案例"
+},
+{
+"id": "launchlab-2100960005289807961",
+"title": "Peter Yared：Introducing AgentCloak: Use any AI without sharing your real data.",
+"brand": "Peter Yared",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 118,
+"date": "2026-09-18",
+"views": 2256903,
+"likes": 7122,
+"tags": [
+"混剪",
+"有人声",
+"真人出镜",
+"大型复杂片",
+"模型/核心能力"
+],
+"why": "（机器标签，没人写过评语）X 上 2,256,903 次观看，剪辑难度 Lv9「大型复杂片」，每分钟 24.5 切，模型/核心能力",
+"why_is_machine": true,
+"text": "Introducing AgentCloak: Use any AI without sharing your real data.\n\nChinese AI services, ChatGPT, Claude, doesn't matter.\n\nYou probably try to hide de",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-2039768512894505086",
+"title": "Cursor：We’re introducing Cursor 3.",
+"brand": "Cursor",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "Coco 竞品 / 多Agent软件开发",
+"sec": 90,
+"date": "2026-04-02",
+"views": 2438493,
+"likes": 8968,
+"tags": [
+"界面录屏",
+"有人声",
+"真人出镜",
+"广告级动效/质感",
+"品牌愿景/里程碑"
+],
+"why": "（机器标签，没人写过评语）X 上 2,438,493 次观看，剪辑难度 Lv8「广告级动效/质感」，每分钟 15.9 切，品牌愿景/里程碑",
+"why_is_machine": true,
+"text": "We’re introducing Cursor 3. It is simpler, more powerful, and built for a world where all code is written by agents, while keeping the depth of a deve",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "tech-launch-classics-a7654fa90f",
+"title": "Welcome to the new era of email: Notion Mail",
+"brand": "Notion",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 146,
+"date": "2025-04-15",
+"views": 90497,
+"likes": 1625,
+"tags": [
+"界面录屏",
+"极简"
+],
+"why": "Notion Mail 的发布片，以新时代邮件为主题，界面录屏讲清产品思路。",
+"src": "科技发布片名作"
+},
+{
+"id": "opus55lab-2103129343253778767",
+"title": "复古拼贴无限缩放穿越循环动画",
+"brand": "Koldo Huici",
+"kind": "动效片",
+"ind": "其他",
+"sub": "动态图形",
+"sec": 20,
+"date": "2026-09-24",
+"views": 73877,
+"likes": 709,
+"tags": [
+"拼贴剪贴",
+"生成模型+代码",
+"长提示词",
+"复古",
+"教程",
+"Opus 5.5"
+],
+"why": "镜头穿过怀表、镜头、放大镜等复古物件在风景间无限缩放；Magnific MCP 调生成模型出素材，Opus 负责合成。（作者公开了做法：公开提示词并让其解释过程）",
+"text": "I need a minute to process the result of this animation made with Opus 5.5 \n\nAnd I asked it to explain how it pulled it off, and my mind got blown all over again.\n\nI'll leave you the prompt too 👇 https://t.co/tFyEf30J4z",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "cannes-lions-77591ca5d3",
+"title": "This Is Not a Game",
+"brand": "Movistar",
+"kind": "品牌片",
+"ind": "游戏娱乐",
+"sec": 421,
+"date": "2024-04-10",
+"views": 11603,
+"likes": 150,
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why": "关于游戏玩家的情感故事，用真实感较强的叙事把品牌嵌入网络游戏场景。",
+"awards": [
+"戛纳国际创意节 2024 影片类金狮"
+],
+"src": "戛纳国际创意节"
+},
+{
+"id": "bilibili-b86aa52a9c",
+"title": "华为海外宣传片-Dream It Possible",
+"brand": "华为",
+"kind": "品牌片",
+"ind": "消费电子",
+"sec": 238,
+"date": "2016-10-02",
+"views": 681936,
+"likes": 8700,
+"tags": [
+"实拍",
+"情感",
+"故事片"
+],
+"why": "华为海外宣传片Dream It Possible，用多个人物追梦的小故事连成情感片，旁白克制，海外传播很广。",
+"src": "B站高播放广告 / 发布片"
+},
+{
+"id": "launchlab-2118822925445050435",
+"title": "Nous Research：Introducing Arete-27B: Qwen3.8-27B, post-trained to reinforce Western values.",
+"brand": "Nous Research",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "AI agent 平台",
+"sec": 27,
+"date": "2026-11-06",
+"views": 2630571,
+"likes": 15067,
+"tags": [
+"模型/核心能力"
+],
+"why": "（机器标签，没人写过评语）X 上 2,630,571 次观看，模型/核心能力",
+"why_is_machine": true,
+"text": "Introducing Arete-27B: Qwen3.8-27B, post-trained to reinforce Western values.\n\nChinese open models are currently the strongest available, but they shi",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "launchlab-8c0d20ba-48f6-4ee1-b2da-",
+"title": "editframe：Today, @editframe emerges from stealth.",
+"brand": "editframe",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sub": "编程助手",
+"sec": 81,
+"date": "2026-04-30",
+"views": 302128,
+"likes": 1302,
+"tags": [
+"界面录屏",
+"纯配乐",
+"多素材混剪",
+"API/开发者/开源"
+],
+"why": "launchvideo.com 策展人打 4 分（满分 5）：The video was done very well, but it could have been a bit better on the production side.",
+"rating": 4,
+"text": "Today, @editframe emerges from stealth. Agents need video.\n\nEditframe Agent Skills:\n\nnpm create @editframe@latest\n\nJust prompt Claude Code, Cursor, or Codex and get a working video or a full interactive GUI.\n\nThis video ",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "yt-official-6dIwFoQ0eVg",
+"title": "Introducing Linear Releases",
+"brand": "Linear",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 30,
+"date": "2026-05-08",
+"views": 13000,
+"tags": [
+"官方频道"
+],
+"why": "（机器写的）Linear 官方 YouTube 频道近 600 条里播放第 11 高的短片（13,000 次）。播放高可能含广告投放，不等于自然爆款。",
+"why_is_machine": true,
+"src": "品牌官方 YouTube 频道"
+},
+{
+"id": "opus55lab-2126350107927007542",
+"title": "Opus 5.6 纯代码写出的 114 秒动漫短片",
+"brand": "BPT",
+"kind": "AI制作短片",
+"ind": "其他",
+"sub": "叙事短片",
+"sec": 114,
+"date": "2026-11-27",
+"views": 307924,
+"likes": 2678,
+"tags": [
+"逐帧手绘",
+"纯代码",
+"音乐同步",
+"Opus 5.6"
+],
+"why": "bpthaber 称灰度 Opus 5.6 只写代码，不用任何外部图片或音频，做出含音乐与歌曲的动漫。",
+"text": "Claude Opus 5.6, hiçbir harici görsel veya ses dosyası kullanmadan yalnızca kod yazarak bir anime videosu oluşturdu.\n\n— Müzik, şarkı ve animasyonların tamamı kodla üretildi. https://t.co/tyEm0kr8VF",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "launchlab-2095180014257930633",
+"title": "Lovable：You can now tag @Lovable in Slack.",
+"brand": "Lovable",
+"kind": "功能演示",
+"ind": "AI与软件",
+"sub": "开发者工具",
+"sec": 30,
+"date": "2026-09-02",
+"views": 417227,
+"likes": 162,
+"tags": [
+"界面录屏",
+"纯配乐",
+"中等产品 Demo",
+"集成/生态连接"
+],
+"why": "公司团队标记：整体好×2、节奏好×1",
+"team": {
+"节奏好": 1,
+"整体好": 2
+},
+"text": "You can now tag @Lovable in Slack.\n\nIn a thread or DM, ask Lovable to build a new app, ship a change, or get quick answers about about your projects a",
+"src": "AIwatch launch 视频库"
+},
+{
+"id": "opus55lab-2103407771102421285",
+"title": "结合个人记忆的动效宣传片",
+"brand": "テツメモ｜AI図解×検証｜Newsletter",
+"kind": "品牌片",
+"ind": "AI与软件",
+"sub": "动态图形",
+"sec": 15,
+"date": "2026-09-25",
+"views": 322563,
+"likes": 307,
+"tags": [
+"动态排版",
+"纯代码",
+"一句话提示词",
+"Opus 5.5"
+],
+"why": "在热门 showreel 提示词里加一句「参考我的记忆」，High effort 下生成像个人宣传片的 15 秒视频。（作者公开了做法：提示词放在回复中）",
+"text": "📝おおっ！流行ってるからやってみたけど、これをポン出しするOpus 5.5の表現力本当に素晴らしい\n\nプロンプトに「私のメモリを参考に」と追加すると、自分のプロモっぽい仕上がりになる\n\nプロンプトはリプ欄へ🚪 https://t.co/9Yz5vKSWSH",
+"src": "Opus 5.5 客户视频库"
+},
+{
+"id": "tech-launch-classics-5eaa109f95",
+"title": "Veo 3.1 - Designed to empower creatives",
+"brand": "Google",
+"kind": "产品发布片",
+"ind": "AI与软件",
+"sec": 90,
+"date": "2025-10-15",
+"views": 122194,
+"likes": 1734,
+"tags": [
+"界面录屏",
+"超现实",
+"电影感",
+"口播",
+"Veo"
+],
+"why": "Google DeepMind 的 Veo 3.1 官方片，面向创作者展示视频生成能力。",
+"src": "科技发布片名作"
+}
+]

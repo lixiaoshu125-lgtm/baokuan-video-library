@@ -12,21 +12,21 @@ shutil.copytree(ROOT / "site", OUT)
 shutil.copytree(ROOT / "ai", OUT / "ai")
 for f in ("catalog.json", "给AI用.md", "统计.json", "README.md"):
     shutil.copy(ROOT / f, OUT / f)
-kinds = sorted(p.name for p in (ROOT / "ai").glob("精选-*.md"))
+lists = sorted(p.name for p in (ROOT / "ai").glob("*-*.md"))
 (OUT / "llms.txt").write_text(
     "# 爆款视频库（baokuan-video-library）\n\n"
-    "给拆解找参考片用的资源库：产品发布片、广告、品牌片、AI 制作的宣传片等，每条有原片链接、品牌、片种、行业、时长、"
-    "发布时间、播放点赞（注明采集日期）、风格手法标签、一句话看点。只有链接和元数据，没有原片。\n\n"
+    "找可以模仿和学习的参考片用的资源库：AI 产品的发布片和广告、用 AI 做的宣传片、传统大牌广告。精选几百条（评审过），"
+    "按「给什么产品做的」和「值得学哪一点」分类，每条有原片链接、数据（注明采集日期）和一句凭什么值得学。只有链接和元数据，没有原片。\n\n"
     "## AI 怎么读（按这个顺序，别一上来读 catalog.json，它有十几兆）\n"
-    f"1. 速查（有什么、各分类多少条、字段含义）：{BASE}ai/速查.md\n"
+    f"1. 速查（精选怎么分的、各类多少条、精选怎么定的）：{BASE}ai/速查.md\n"
     f"2. 用法和规矩：{BASE}给AI用.md\n"
-    "3. 每个片种的精选清单（一条一行，含原片链接）：\n" +
-    "".join(f"   - {BASE}ai/{k}\n" for k in kinds) +
-    f"4. 每条一行的精简全表（约 6 MB，适合下载后按行过滤）：{BASE}ai/全部.jsonl\n"
-    f"5. 完整目录：{BASE}catalog.json\n\n"
+    "3. 精选清单（一条一行，含原片链接；产品-＝给什么产品做的，学-＝值得学哪一点，片种-＝片种）：\n" +
+    "".join(f"   - {BASE}ai/{k}\n" for k in lists) +
+    f"4. 全部精选每条一行：{BASE}ai/精选.jsonl\n"
+    f"5. 全库（精选 + 备选池）每条一行，约 6 MB，下载后按行过滤：{BASE}ai/全部.jsonl ；完整目录：{BASE}catalog.json\n\n"
     f"人看的看板：{BASE}（网址后加 #卡号 直接打开那一条）\n"
     "仓库：https://github.com/lixiaoshu125-lgtm/baokuan-video-library\n\n"
-    "注意：kind_conf（片种分类可信度）为「低」的是按标题猜的，按片种挑片时默认别用；why_auto=true 的看点是机器标签；"
+    "注意：默认只用 tier=精选 的；「凭什么值得学」（note）和分类是模型读资料写的、没看片，用之前先看原片；"
     "播放量是 collected_at 那天的数，可能含广告投放。\n", encoding="utf-8")
 (OUT / ".nojekyll").write_text("", encoding="utf-8")
 print("打包好：", OUT)
