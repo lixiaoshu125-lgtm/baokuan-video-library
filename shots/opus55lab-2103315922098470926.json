@@ -1,0 +1,191 @@
+{
+ "id": "opus55lab-2103315922098470926",
+ "video_duration": 15.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-13",
+ "secs": 112,
+ "checked": "已核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底白色取景框HUD，居中同心圆红点旋转展开为橙红星形标志与环形英文文字",
+   "text": "CLAUDE MOTION REEL — 2026 01 — IDENTITY CLAUDE · MOTION DESIGN · SHOWREEL 2026 · 120 BPM BAR 1/8",
+   "audio": "轻快120BPM电子合成器节拍起势，带清脆节奏脉冲音效",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.9,
+   "end": 3.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "高饱和橙红底色，居中巨大黑色粗体英文品牌名弹入，上方配极细黑线与编号角标",
+   "text": "CLAUDE MOTION REEL — 2026 01 — IDENTITY N° 01 SHOWREEL — 2026 CLAUDE 120 BPM BAR 2/8",
+   "audio": "电子鼓点与低音贝斯卡点落拍，节奏变得动感明快",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 3.5,
+   "end": 5.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "斜切转场入米白底，展示六条不同缓动曲线与彩色圆点竞速，末尾收拢为居中蓝圆",
+   "text": "02 — EASING Six ways to get from A to B. SAME DISTANCE SAME DURATION (0.85S) 01 linear 02 ease-in-out 03 expo-out 04 back-out 05 elastic 06 bounce",
+   "audio": "120BPM轻快电子律动持续推进，节拍与圆点弹跳同步",
+   "transition": "变形",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.6,
+   "end": 7.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "饱和克莱因蓝底，居中米白几何体由圆变三角再变方旋转，伴橙红线框残影与参数HUD",
+   "text": "03 — MORPHING MORPH CIRCLE → TRIANGLE 270° 90° T 0.56 ROT 091.8° SPRING f=2.8 ζ=0.38",
+   "audio": "电子合成器主旋律与稳定四四拍鼓点推进，节奏利落",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.5,
+   "end": 10.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底铺满米白特鲁谢弧线迷宫网格，橙红波纹沿画面横向与中心扩散流动",
+   "text": "04 — SYSTEMS TRUCHET × 192 · 3 WAVES · GRID 8×24",
+   "audio": "电子舞曲律动延续，合成器音色起伏配合网格波纹流动",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.0,
+   "end": 11.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底居中三维白点线框球体自转变形，球面点缀橙红发光节点，下方显示实时参数",
+   "text": "05 — DEPTH VERTICES 576 · FOCAL 1400 · ROT.Y 085.3°",
+   "audio": "鼓点短暂抽离转为空间感合成器铺底，营造停顿蓄力感",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.2,
+   "end": 12.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "每约0.23秒闪切一张大字卡：橙底黑字EASE、黑底白字IN、米白底蓝字EASE、蓝底白字OUT",
+   "text": "EASE IN. EASE OUT. 06 — KINETIC TYPE ACCELERATE + DECELERATE",
+   "audio": "电子节奏迅速回升加速，合成器短促切分音推动情绪",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.2,
+   "end": 13.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "高饱和荧光黄底，五行巨型黑色描边与实心英文词条沿相反方向极速横向滚动",
+   "text": "06 — KINETIC TYPE NEVER",
+   "audio": "强劲电子鼓点与高频合成器密集卡点，达到全片速度高潮",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.1,
+   "end": 15.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "回归橙红底，黑色星形标志伴彩色粒子炸开后左移，定格品牌名与底部代码宣言",
+   "text": "07 — FIN CLAUDE motion designer SHOWREEL 2026 15 SECONDS EVERY FRAME WRITTEN IN CODE AVAILABLE FOR NEW PROJECTS",
+   "audio": "清脆电子和弦落音收尾，余韵干净利落",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 3.2,
+   "part": "品牌亮相",
+   "what": "极简黑底HUD启动标志，卡点硬切橙红大字亮出片名"
+  },
+  {
+   "start": 3.2,
+   "end": 10.0,
+   "part": "核心技法展示",
+   "what": "依次用缓动曲线、几何变形与生成网格秀出动效功底"
+  },
+  {
+   "start": 10.0,
+   "end": 11.2,
+   "part": "节奏蓄力",
+   "what": "三维点云球体配合鼓点抽离，制造短暂停顿与空间纵深"
+  },
+  {
+   "start": 11.2,
+   "end": 13.3,
+   "part": "高潮提速",
+   "what": "黑白转荧光黄高速动态排版，密集卡点拉满视觉冲击"
+  },
+  {
+   "start": 13.3,
+   "end": 15.1,
+   "part": "品牌收尾",
+   "what": "回归橙红底星标炸裂定格，亮明代码生成身份与接单状态"
+  }
+ ],
+ "rhythm": "全片紧扣120BPM电子节拍，按约每2秒一小节切换视觉章节；10秒处短暂降速蓄力，11.2秒起通过动态字体急剧提速至高潮，13.3秒和弦落音利落定格。",
+ "audio_overall": {
+  "voice": "无旁白与口播，纯音乐驱动",
+  "music": "120BPM明快极简电子合成器舞曲，含中段短停与收尾和弦",
+  "sfx": "轻微电子脉冲与节拍融合的转场律动感，无独立写实音效"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 3.2,
+   "tag": "开头钩子",
+   "what": "统一相机取景框HUD配BPM小节计数器，2秒卡点反差切橙红大字立住专业调性",
+   "how": "全片四角固定极细参数HUD，前2秒黑底蓄势，在音乐第一重拍硬切高饱和纯色底加满屏粗体品牌名"
+  },
+  {
+   "start": 3.2,
+   "end": 8.0,
+   "tag": "界面动效",
+   "what": "把枯燥缓动与变形参数可视化成彩色图形表演，一眼看懂技术实力与设计审美",
+   "how": "每2秒切换纯色底，居中只演一种核心动效并配等宽字体实时参数，用主体圆点缩放衔接下一蓝底章节"
+  },
+  {
+   "start": 10.0,
+   "end": 13.3,
+   "tag": "节奏与剪辑",
+   "what": "先用三维线框与音乐抽离做1秒慢呼吸，再急切荧光黄高速排版制造极强反差高潮",
+   "how": "在全片三分之二处放慢节奏并抽掉鼓点1秒，随后硬切高反差荧光黄底，叠加多层反向滚动大字卡强拍"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "AI视频生图难保矢量线条、实时参数HUD与高速排版精准，适合用代码或AE制作"
+ },
+ "form": "图形动画",
+ "form_why": "全片为代码驱动的二维矢量图形、动态排版与线框几何动画",
+ "learn": [
+  "节奏与剪辑",
+  "界面动效",
+  "开头钩子"
+ ],
+ "note": "15秒代码生成动态作品集典范，适合学用统一HUD框架、强撞色章节切分与先抑后扬的BPM卡点节奏做极简技术宣传片。",
+ "search_text": "15秒作品集 图形动画 动态排版 HUD取景框 120BPM卡点 撞色切镜 缓动曲线可视化 几何变形 荧光黄快切 代码生成宣传片",
+ "cut_check": {
+  "neon_cuts": 8,
+  "snapped": 7,
+  "machine_cuts": 14,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "截帧逐格核对：第7镜原写黑底飞字，实际是4张大字卡约0.23秒一张闪切，已改；第8镜起点对齐到12.2秒"
+}

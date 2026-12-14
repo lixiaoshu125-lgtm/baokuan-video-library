@@ -1,9 +1,9 @@
-# 给「Agent与办公效率」做的片（精选 142 条，2026-12-08 生成）
+# 给「Agent与办公效率」做的片（精选 142 条，2026-12-13 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
 - `launchlab-2036195789601374705`｜Claude：You can now enable Claude to use your computer to com｜Claude｜73秒｜2026-03-23｜7783万播放｜功能演示｜界面录屏与动效｜学：节奏与剪辑、界面动效、文案与结构｜团队标记整体好×3、值得复刻、节奏好；7782万播放、点赞14万，多素材混剪讲电脑操控，应拆解｜https://x.com/claudeai/status/2036195789601374705
-- `launchlab-2010805682434666759`｜Claude：Introducing Cowork: Claude Code for the rest of your ｜Claude｜69秒｜2026-01-12｜4968万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、界面动效、节奏与剪辑｜团队标整体好×3、字幕好、动效好；4968万播放、8.7万赞；Agent产品发布片的标杆，学文案结构与动效｜https://x.com/claudeai/status/2010805682434666759
+- `launchlab-2010805682434666759`｜Claude：Introducing Cowork: Claude Code for the rest of your ｜Claude｜69秒｜2026-01-12｜4968万播放｜产品发布片｜界面录屏与动效｜学：界面动效、节奏与剪辑、幽默与创意｜全程无旁白却极易看懂的标杆AI产品发布片，适合学习如何用局部特写微交互、多任务加单剧情和鼓点卡点把枯燥软件拍出爽感。｜https://x.com/claudeai/status/2010805682434666759
 - `launchlab-2026695550771540489`｜Perplexity：Introducing Perplexity Computer.｜Perplexity｜94秒｜2026-02-25｜3816万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、节奏与剪辑、声音与配乐｜11人标记（整体好4、值得复刻3等），3816万播放4.7万赞，94秒多素材混剪，Agent发布片首选标杆。｜https://x.com/perplexity_ai/status/2026695550771540489
 - `launchlab-2052445786651168849`｜Claude：Claude for Excel, PowerPoint, and Word are now genera｜Claude｜87秒｜2026-05-07｜2174万播放｜产品发布片｜界面录屏与动效｜学：节奏与剪辑、文案与结构、界面动效｜团队标整体好5人、节奏好2人、特效好；2170万播放、4.3万赞，办公Agent发布片标杆｜https://x.com/claudeai/status/2052445786651168849
 - `launchlab-2069468693017268244`｜Claude：Introducing Claude Tag, a new way for teams to work w｜Claude｜145秒｜2026-06-23｜1584万播放｜产品发布片｜界面录屏与动效｜学：开头钩子、界面动效、节奏与剪辑｜团队5次标记（开头好3、动效好2），1584万播放2.6万赞；145秒Slack协作发布片，高密度剪辑，开头最受认可。｜https://x.com/claudeai/status/2069468693017268244

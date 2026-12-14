@@ -64,6 +64,12 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
 .doc{padding:24px 28px;overflow:auto}
 .doc h2{margin:0;font-size:20px;line-height:1.4;padding-right:30px}.doc .en{color:var(--t3);font-size:13px;margin-top:3px}
 .doc h4{color:var(--acc);margin:16px 0 4px;font-size:14px}
+.shots{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
+.shots td,.shots th{border-top:1px solid var(--line);padding:4px 5px;vertical-align:top;text-align:left}
+.shots th{color:var(--t3);font-weight:500;white-space:nowrap}
+.shots td.t{white-space:nowrap;color:var(--t3);font-variant-numeric:tabular-nums}
+.shots .tx{color:var(--acc)}
+.lp{border-left:3px solid var(--acc);padding:2px 8px;margin:6px 0}
 .doc p{color:var(--t2);margin:4px 0;word-break:break-word}
 .doc code{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12px;color:#2b5d50;word-break:break-all}
 .ask{margin-top:18px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 13px;font-size:13px;color:var(--t2)}
@@ -359,8 +365,9 @@ function openCard(id){
     <div class="doc"><h2>${esc(s.title)}</h2>
     <div class="en">${s.title_cn?esc(s.title_cn)+" · ":""}${esc(s.brand)}${s.maker?" · 制作 "+esc(s.maker):""}${s.published?" · "+esc(s.published)+(s.published_approx?"（约）":""):""}</div>
     <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}（分类可信度${esc(s.kind_conf)}）</span><span class="tag">${esc(s.industry)}${s.sub_industry?" · "+esc(s.sub_industry):""}</span><span class="tag">AI 制作：${esc(s.ai_made)}</span><span class="tag">${esc(s.region)}</span><span class="tag hot">${esc(s.heat)}</span></div>
-    ${s.note?`<h4>${s.tier==="精选"?"凭什么值得学":"评审意见（没进精选）"}（模型读资料写的，没看片）</h4><p>${esc(s.note)}</p><div class="tags"><span class="tag">产品：${esc(s.product)}</span><span class="tag">画面：${esc(s.form)}</span>${(s.learn||[]).map(u=>`<span class="tag">学：${esc(u)}</span>`).join("")}</div>`:""}
+    ${s.note?`<h4>${s.tier==="精选"?"凭什么值得学":"评审意见（没进精选）"}${s.form_by==="看过片"?"（看过片改准的）":"（模型读资料写的，没看片）"}</h4><p>${esc(s.note)}</p><div class="tags"><span class="tag">产品：${esc(s.product)}</span><span class="tag">画面：${esc(s.form)}</span>${(s.learn||[]).map(u=>`<span class="tag">学：${esc(u)}</span>`).join("")}</div>`:""}
     <h4>看点${s.why_auto?"（机器标签，没人写过评语）":""}</h4><p>${esc(s.why_cn)}</p>
+    ${s.shots_n?`<div id="shotbox"><h4>镜头表（看过片的）</h4><p style="color:var(--t3)">载入中…</p></div>`:""}
     ${(s.awards||[]).length?`<h4>奖项 / 上榜</h4><p>${esc(s.awards.join("；"))}</p>`:""}
     ${(s.tags||[]).length?`<h4>风格和手法</h4><div class="tags">${s.tags.map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div>`:""}
     ${s.team_marks?`<h4>公司团队标记（人数）</h4><p>${esc(Object.entries(s.team_marks).map(([k,n])=>k+" × "+n).join("、"))}${s.team_dislike?"；不喜欢 × "+s.team_dislike:""}</p>`:""}
@@ -371,6 +378,28 @@ function openCard(id){
     <div class="ask">跟 AI 这样说：<b>参考爆款视频库里的 ${esc(s.id)}，先看原片拆结构，再给我的〔产品〕做一条〔时长〕的〔片种〕</b></div>
     <div class="lic">来源：${esc(s.source_name)}${(s.also_in||[]).length?"；也出现在："+esc(s.also_in.join("、")):""}<br>卡号：<code>${esc(s.id)}</code>　片子版权归品牌和制作方，这里只存链接和元数据。</div></div>`;
   $("#mask").classList.add("on"); mountTw();
+  if (s.shots_n) loadShots(s.id);
+}
+// 看过片的镜头级描述：shots/<卡号>.json（Neon 看原片写的，tools/shots_neon.py）。在线版在 shots/，本机看板在 ../shots/
+async function loadShots(id){
+  let d = null;
+  for (const u of ["shots/", "../shots/"]) { try { const r = await fetch(u + encodeURIComponent(id) + ".json"); if (r.ok) { d = await r.json(); break; } } catch(e){} }
+  const box = $("#shotbox"); if (!box || decodeURIComponent(location.hash.slice(1)) !== id) return;
+  if (!d) { box.innerHTML = "<h4>镜头表</h4><p>没读到镜头描述。</p>"; return; }
+  const t = x => (+x).toFixed(1);
+  const lp = (d.learn_points||[]).map(p => `<div class="lp"><b>${t(p.start)}–${t(p.end)} 秒 · ${esc(p.tag)}</b>：${esc(p.what)}<br><span style="color:var(--t2)">怎么照做：${esc(p.how)}</span></div>`).join("");
+  const rows = (d.shots||[]).map((x,i) => `<tr><td class="t">${i+1}<br>${t(x.start)}–${t(x.end)}</td><td>${esc(x.scale)}<br><span style="color:var(--t3)">${esc(x.camera)}</span></td><td>${esc(x.visual)}${x.text?`<br><span class="tx">字：${esc(x.text)}</span>`:""}</td><td>${esc(x.audio)}</td></tr>`).join("");
+  const st = (d.structure||[]).map(p => `${t(p.start)}–${t(p.end)} ${esc(p.part)}：${esc(p.what)}`).join("<br>");
+  const rm = d.remake||{}, au = d.audio_overall||{};
+  box.innerHTML = `<h4>看过片的描述（${esc(d.by||"")} 看原片写的，${d.checked==="已核对"?"截帧核对过":"还没核对，可能有小错"}）</h4>
+    <p>${esc(d.note||"")}</p>${(C.find(x=>x.id===id)||{}).note_guess?`<p style="color:var(--t3);font-size:12px">评审时读资料写的：${esc(C.find(x=>x.id===id).note_guess)}</p>`:""}
+    <div class="tags"><span class="tag">画面：${esc(d.form||"")}</span>${(d.learn||[]).map(u=>`<span class="tag">学：${esc(u)}</span>`).join("")}<span class="tag">AI 复刻难度：${esc(rm.level||"?")}</span></div>
+    <p style="color:var(--t2);font-size:12px">${esc(d.form_why||"")}；复刻：${esc(rm.why||"")}</p>
+    <h4>最值得学的几处</h4>${lp}
+    <h4>结构和节奏</h4><p>${st}</p><p>${esc(d.rhythm||"")}</p>
+    <p style="font-size:12px;color:var(--t2)">人声：${esc(au.voice||"")}　配乐：${esc(au.music||"")}　音效：${esc(au.sfx||"")}</p>
+    <h4>镜头表（${(d.shots||[]).length} 个镜头）</h4>
+    <table class="shots"><tr><th>镜/秒</th><th>景别 运镜</th><th>画面 · 字</th><th>声音</th></tr>${rows}</table>`;
 }
 function closeP(){ if(location.hash && !isMode(location.hash.slice(1))) history.replaceState(null,"",modeHash ? "#"+modeHash : location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
 $("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;

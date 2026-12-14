@@ -1,0 +1,329 @@
+{
+ "id": "launchlab-2010805682434666759",
+ "video_duration": 68.6,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-13",
+ "secs": 112,
+ "checked": "已核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯色背景，黑色衬线体大字居中逐词淡入浮现。",
+   "text": "Now available as a research preview",
+   "audio": "无旁白，轻快打击乐鼓点起奏，伴随轻微铺垫音效。",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 2.2,
+   "end": 5.7,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "浅米白底Chat按钮展开为双选项，鼠标移至Cowork并点击切换高亮。",
+   "text": "Chat Cowork",
+   "audio": "无旁白，打击乐鼓点渐强，配合按钮展开与清脆点击音效。",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.7,
+   "end": 6.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅米白纯色底居中浮现橙红色闪电节点图标，随即缩小上移。",
+   "text": "",
+   "audio": "无旁白，明快鼓点延续，伴随图标缩放过渡音效。",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.6,
+   "end": 14.5,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "淡网格主界面展开标题与六张任务卡，输入会议总结指令后点击选文件夹。",
+   "text": "Let's knock something off your list Create a file Crunch data Make a prototype Prep for the day Organize files Send a message Summarize my meetings from this week and find action items. Where do you think I can be more efficient? Work in a folder Let's go",
+   "audio": "无旁白，鼓点配合卡片展开、连续打字及鼠标点击音效。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 14.5,
+   "end": 15.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "背景压暗，弹出系统文件选择器，手型光标选中Meeting Transcripts文件夹。",
+   "text": "Documents Projects Competitive Analysis Meeting Transcripts Q4 planning Contracts Expenses Cancel Open",
+   "audio": "无旁白，紧凑鼓点延续，伴随弹窗浮现与点选音效。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.8,
+   "end": 17.7,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "输入框左下角特写，文件夹按钮切换显示为Meeting Transcripts。",
+   "text": "Work in a folder Meeting Transcripts",
+   "audio": "无旁白，鼓点平稳推进，伴随按钮状态切换清脆音效。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.7,
+   "end": 19.6,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "输入框右下角特写，手型光标移至橙色Let's go按钮并点击提交。",
+   "text": "Let's go",
+   "audio": "无旁白，伴随清脆鼠标点击提交音效，鼓点衔接紧密。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 19.6,
+   "end": 22.7,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "淡网格浅米底上，Claude逐行输出英文回复，下方橙色星芒持续转动。",
+   "text": "I'll take a look through these now. One quick question—",
+   "audio": "无旁白，轻快打击乐持续，伴随轻微文字浮现音效。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.7,
+   "end": 27.6,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "问题条逐字输入后展开为四项选择卡，光标依次划过并选中Detailed notes。",
+   "text": "How detailed do you want this? Quick summary Detailed notes Just the action items Type something else... Skip",
+   "audio": "无旁白，鼓点搭配打字声、卡片展开及光标点选音效。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 27.6,
+   "end": 30.6,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "淡网格底居中显示橙色星芒与斜体字，伴随星芒脉冲与文字扫光加载动效。",
+   "text": "Building plan...",
+   "audio": "无旁白，鼓点节奏加快并加入低频铺垫，配合加载动画。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 30.6,
+   "end": 34.6,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "Progress折叠条展开为四步清单，首项打勾完成后次项进入蓝色加载环。",
+   "text": "Progress 1 Read meeting recordings 2 Pull out key points 3 Find action items 4 Write summary",
+   "audio": "无旁白，明快鼓点搭配步骤展开音效及完成提示音。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 34.6,
+   "end": 37.6,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "淡网格底居中出现浅米色用户气泡，随英文追问逐字输入横向拉宽。",
+   "text": "actually one more thing",
+   "audio": "无旁白，密集清脆的键盘打字声与鼓点节拍同步。",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 37.6,
+   "end": 43.5,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "右侧连弹三条用户追加需求气泡，左侧Claude即时回应并同步承接任务。",
+   "text": "actually one more thing can you check my calendar for what's urgent tomorrow? oh and prep the deck for tmrw's team standup On it - I'll check your calendar and prep the standup deck while I finish up the meeting analysis.",
+   "audio": "无旁白，消息气泡弹出音效与鼓点交织，节奏紧凑。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 43.5,
+   "end": 45.6,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "进度列表特写，动态插入查日历与做演示文稿任务，多步骤同步加载。",
+   "text": "3 Find action items 4 Check Google Calendar 5 Build standup deck",
+   "audio": "无旁白，清脆任务插入与勾选音效叠加明快打击乐。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 45.6,
+   "end": 47.4,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "浏览器局部特写，标签栏带Claude橙色标识并打开Google Calendar。",
+   "text": "Claude Calendar https://calendar.google.com/calendar/u/0/r/ + Create Today SUN 4",
+   "audio": "无旁白，紧凑鼓点配合快速画面切换音效。",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 47.4,
+   "end": 49.6,
+   "scale": "界面局部",
+   "camera": "拉",
+   "visual": "镜头逐步拉远，依次展开会议文件夹、技能文档、样式文件及浏览器插件。",
+   "text": "Meeting Transcripts SKILL.md pptx-patterns.md css.md claude in chrome",
+   "audio": "无旁白，列表逐项弹出的清脆音效卡在密集鼓点上。",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 49.6,
+   "end": 53.5,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "产物卡片动态新增Team standup deck项，光标移上高亮并点击。",
+   "text": "Artifacts Meeting summaries Action items Team standup deck",
+   "audio": "无旁白，产物生成与鼠标点击声紧密衔接加速鼓点。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 53.5,
+   "end": 56.6,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "三栏完整工作台全屏展示：左侧总结对话、中间立会PPT预览、右侧完成列表。",
+   "text": "All done! Here's your standup prep package: Product Team Standup WEEK OF OCTOBER 5–9 This week at a glance... 4 17 40% Progress Artifacts Context",
+   "audio": "无旁白，欢快鼓点达高潮段落，伴随界面展开轻盈音效。",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 56.6,
+   "end": 62.2,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "回复框特写，先敲claude...停顿片刻，再打出you cooked发送。",
+   "text": "Reply... claude... you cooked",
+   "audio": "无旁白，清脆打字声配合停顿节奏，末尾点击卡点切出。",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 62.2,
+   "end": 64.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯色背景，上方呈现烧瓶研究预览标签，下方黑色衬线大字逐词浮现。",
+   "text": "RESEARCH PREVIEW What will you try next?",
+   "audio": "无旁白，打击乐鼓点进入收尾变奏，节奏干脆利落。",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 64.6,
+   "end": 68.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色背景居中先现橙色星芒，随后左移展开黑色Claude品牌字样定格。",
+   "text": "Claude",
+   "audio": "无旁白，打击乐以干脆鼓点重音收尾，余韵自然渐弱。",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 6.6,
+   "part": "产品亮相",
+   "what": "字卡预告研究预览版，从Chat切换至Cowork并亮出图标。"
+  },
+  {
+   "start": 6.6,
+   "end": 19.6,
+   "part": "任务发起",
+   "what": "展开主界面，输入会议总结指令并挂载本地文件夹启动任务。"
+  },
+  {
+   "start": 19.6,
+   "end": 34.6,
+   "part": "澄清与规划",
+   "what": "AI主动追问详略需求，生成计划并分步执行任务清单。"
+  },
+  {
+   "start": 34.6,
+   "end": 53.5,
+   "part": "动态加单执行",
+   "what": "用户中途追加查日历和做PPT需求，AI跨应用并行产出文件。"
+  },
+  {
+   "start": 53.5,
+   "end": 61.6,
+   "part": "成果展示与赞叹",
+   "what": "全屏呈现三栏工作台与成品PPT，用户回复you cooked。"
+  },
+  {
+   "start": 61.6,
+   "end": 68.6,
+   "part": "品牌收尾",
+   "what": "暖米色字卡发问引导尝试，最终展开Claude星芒与品牌标识。"
+  }
+ ],
+ "rhythm": "全程由轻快爵士打击乐驱动，剪辑随鼓点精准卡点；前半段通过局部特写与展开动效稳步推进，43秒后快切提速展现并行能力，末尾打字停顿制造趣味反差后干脆收尾。",
+ "audio_overall": {
+  "voice": "无旁白、无口播人声，全靠画面文字与界面交互叙事。",
+  "music": "轻快律动的纯打击乐与爵士鼓点风格，后段逐渐提速升温。",
+  "sfx": "丰富的键盘打字、鼠标点击、卡片展开、气泡弹出及完成提示音。"
+ },
+ "learn_points": [
+  {
+   "start": 1.9,
+   "end": 5.7,
+   "tag": "开头钩子",
+   "what": "用Chat按钮展开切换至Cowork的极简微交互，3秒内讲清产品定位与入口。",
+   "how": "用界面局部特写居中放单按钮，配清脆点击音效，靠组件展开与滑块切换替代长篇口播说明。"
+  },
+  {
+   "start": 34.6,
+   "end": 46.8,
+   "tag": "节奏与剪辑",
+   "what": "用中途插话加需求和快切浏览器、进度条，具象化呈现AI多任务并行与跨应用能力。",
+   "how": "先用局部聊天气泡连发加单，再以1至2秒快切穿插进度列表与浏览器特写，卡鼓点加快节奏。"
+  },
+  {
+   "start": 56.6,
+   "end": 61.6,
+   "tag": "幽默与创意",
+   "what": "成果亮相后切回输入框，用打字停顿敲出you cooked，制造网感幽默收束。",
+   "how": "全屏展示成品后硬切回输入框局部，先输入称呼停顿约1秒再打出赞叹热词，卡点击音效切结尾字卡。"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "无需实拍，主要依赖高保真UI设计与AE精细动效制作，并需精准配乐卡点。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全片均为精修UI界面动态演示，辅以少量同风格纯色文字卡片。",
+ "learn": [
+  "界面动效",
+  "节奏与剪辑",
+  "幽默与创意"
+ ],
+ "note": "全程无旁白却极易看懂的标杆AI产品发布片，适合学习如何用局部特写微交互、多任务加单剧情和鼓点卡点把枯燥软件拍出爽感。",
+ "search_text": "无旁白AI产品发布片 界面微交互动效 按钮切换开场 局部特写放大 多任务加单演示 爵士鼓点卡点 打字音效 结尾网感彩蛋 暖米色高级感UI",
+ "cut_check": {
+  "neon_cuts": 20,
+  "snapped": 5,
+  "machine_cuts": 6,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "截帧逐格核对：没有大错"
+}

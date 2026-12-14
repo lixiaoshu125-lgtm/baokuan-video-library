@@ -1,0 +1,285 @@
+{
+ "id": "mcpads-2170625820220408",
+ "video_duration": 55.6,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-13",
+ "secs": 121,
+ "checked": "已核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅白橙蓝渐变底，两品牌标志依次弹出并以加号拼接",
+   "text": "Claude Motion + invideo mcp",
+   "audio": "轻快电子嘻哈配乐起，带人声切片节奏",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.8,
+   "end": 3.6,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "Claude Motion浅色输入界面挂链接，输入生成品牌片指令并点击发送",
+   "text": "Claude Motion | invideo.io Website · Link | Create a brand film for invideo using invideo MCP for AI generations. | Opus 5.5",
+   "audio": "电子嘻哈配乐持续推进，带节奏推进感",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 3.6,
+   "end": 5.6,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "对话界面返回生成的品牌片卡片，鼠标点击播放按钮后视频窗口黑屏放大",
+   "text": "Create a brand film for invideo using invideo MCP for AI generations. | Here's your brand film, made with invideo MCP. | invideo-brand-film.mp4",
+   "audio": "电子配乐鼓点加速蓄力，准备切入正片",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 5.6,
+   "end": 8.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深黑背景，光标依次点亮发光胶囊词块，随后涌出导演编剧等十余个剧组岗位标签",
+   "text": "Great video takes a whole crew | Director Writer DP Producer Sound Casting VFX Editor Colorist Gaffer Grip Makeup",
+   "audio": "旁白：英文说好视频需整个团队；轻快电子鼓点落拍",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 8.6,
+   "end": 11.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅白黄紫柔光底配细轨道圆环，中央现主标，四周浮现四款产品白色胶囊标签",
+   "text": "Meet invideo creative suite. | invideo editor | invideo Agent two | invideo enterprise | invideo mcp",
+   "audio": "旁白：英文介绍invideo创意套件；电子节拍轻快稳定",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.6,
+   "end": 13.8,
+   "scale": "图形字卡",
+   "camera": "推",
+   "visual": "浅白极简画布上多张视频镜头卡片飞入，随后推近聚焦成带时间轴的墨西哥卷饼成片",
+   "text": "FIRST SHOT | SHOT_01 | FINAL CUT | CUT_v12 00:00:50:00 GRADED",
+   "audio": "旁白：英文说从第一镜到终剪；轻快电子配乐伴转场音效",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 13.8,
+   "end": 17.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底画布中心放样片，四周四个彩色AI智能体连线协作，随后弹出黑色弯月黑卡",
+   "text": "EXPERT AGENTS. WORKING TOGETHER | Director | Editor | Colorist | Sound | LA Taco Club - Launch film | While you sleep.",
+   "audio": "旁白：英文说专家智能体在你睡觉时协同工作；配乐轻快",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.6,
+   "end": 25.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底右侧彩色AI模型卡片如丝带扇形铺开并浮出模型名，左侧大字轮播模型类别",
+   "text": "250+ AI models | Image models | Music models | 3D models | Seedance 2.5 | Nano Banana 2.1 | Kling 4.0 | GPT Image Sunburst | Minimax H3 | Seedream 5.0 | Omni Flash",
+   "audio": "旁白：英文列举250+视频图像语音音乐3D模型；配乐稳步推进",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 25.0,
+   "end": 26.6,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "深色模式剪辑软件界面微斜呈现，左下素材库载入餐饮片段，右上亮出黄色标签",
+   "text": "invideo editor | AGENTIC TIMELINE | Source Footage",
+   "audio": "旁白：英文衔接「in invideo editor」；电子配乐持续",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.6,
+   "end": 30.6,
+   "scale": "界面局部",
+   "camera": "移",
+   "visual": "深色时间轴特写，AI与用户双光标拖动剪辑、铺音轨并逐一加上特效转场和标记",
+   "text": "BASE EDIT | Agent Two Cutting | SOUNDBED · 150 BPM | You | Pause | Hook | FX · GOLDEN GRADE | TRANSITION · WHIP | Silence | Retake",
+   "audio": "旁白：英文介绍基础剪辑、音轨与自定义特效转场；配乐动感",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 30.6,
+   "end": 34.0,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "深黑底右侧显示完整剪辑界面，用户与AI双光标实时共剪，左侧逐字现白黄标题",
+   "text": "You + AI agents, one timeline. | LIVE · 2 EDITORS ON MAIN TIMELINE | You | Agent Two",
+   "audio": "旁白：英文说你与AI智能体协同工作；电子节拍持续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 34.0,
+   "end": 38.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底架构图，Claude与ChatGPT连线接入MCP服务并延展出自定义智能体",
+   "text": "invideo mcp | MODEL CONTEXT PROTOCOL · BRING YOUR OWN AI | CUSTOM AGENTS · THAT FOLLOW YOUR RULES | Claude CONNECTED | ChatGPT CONNECTED | invideo MCP SERVER | Custom agent | BRAND KIT | TONE OF VOICE",
+   "audio": "旁白：英文说接入自有AI或打造定制智能体；配乐连贯",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.5,
+   "end": 39.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅白柔光圆环背景，中央黑字呈现企业版标识，四周散布安全与权限等小标签",
+   "text": "invideo for Enterprise | SSO | ADMIN CONTROLS | API ACCESS | BRAND KIT | GDPR | SOC 2 | UNLIMITED SEATS | PRIVATE WORKSPACE",
+   "audio": "旁白：英文说「invideo for Enterprise」；配乐轻快",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 39.6,
+   "end": 45.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底四格卡片依次弹出：满屏彩色头像、隐私锁头，以及变黄高亮的合规标",
+   "text": "invideo for Enterprise | Unlimited seats. | Your data stays yours. | SOC 2 COMPLIANT | GDPR COMPLIANT",
+   "audio": "旁白：英文说无限席位、数据私有及双合规认证；配乐明快",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 45.5,
+   "end": 49.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底网格四宫格依次点亮谷歌、英伟达、Meta与网飞标志，展示企业客户背书",
+   "text": "PROOF · ENTERPRISE CUSTOMERS | Trusted by teams at | Google | NVIDIA | Meta | NETFLIX",
+   "audio": "旁白：英文读出四大企业客户名；配乐节奏稳健",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 49.5,
+   "end": 52.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底悬浮Ae、Ps、Pr、剪映等六款工具图标，下方升起金色无限手套做响指动作",
+   "text": "Don't juggle tools.",
+   "audio": "旁白：英文说别在多工具间切换；配乐渐收伴响指蓄力感",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 52.8,
+   "end": 55.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "六款图标化作粒子灰尘消散，白底中央浮现黄条高亮品牌标语与圆角网址按钮",
+   "text": "Use invideo creative suite. | invideo.io",
+   "audio": "旁白：英文说使用invideo创意套件；伴消散音效与收尾重拍",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.5,
+   "part": "片中片钩子",
+   "what": "用Claude Motion发指令生成品牌片，直接点开引入正片"
+  },
+  {
+   "start": 5.5,
+   "end": 11.6,
+   "part": "痛点与亮相",
+   "what": "指出拍片需庞大剧组，引出invideo创意套件四大模块"
+  },
+  {
+   "start": 11.6,
+   "end": 24.5,
+   "part": "智能体与模型",
+   "what": "演示四类专家智能体全天候协作，并展示250+多模态AI模型"
+  },
+  {
+   "start": 24.5,
+   "end": 38.0,
+   "part": "核心功能演示",
+   "what": "切入深色剪辑器展示人机共剪时间轴，再说明MCP开放生态"
+  },
+  {
+   "start": 38.0,
+   "end": 49.5,
+   "part": "企业背书",
+   "what": "罗列企业版无限席位、数据隐私、双合规及四大科技巨头背书"
+  },
+  {
+   "start": 49.5,
+   "end": 55.6,
+   "part": "幽默收尾",
+   "what": "用无限手套打响指让六款传统软件化灰，落版品牌标语与网址"
+  }
+ ],
+ "rhythm": "整体明快紧凑，平均2至4秒切景。前5.5秒借鼓点蓄力完成片中片入戏，中段随女声卡拍推进模块，白底与深色界面交替提神，结尾借响指短暂停顿后利落收束。",
+ "audio_overall": {
+  "voice": "5.5秒后全程英文女声旁白，语速轻快清晰、富有现代科技感",
+  "music": "轻快动感电子嘻哈风，开头带人声切片蓄力，中段鼓点持续卡拍",
+  "sfx": "轻微点击、卡片弹出、转场过渡及结尾响指粒子消散音效"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 5.5,
+   "tag": "开头钩子",
+   "what": "用片中片手法展示在Claude里一句指令生成本片，5秒内自证产品能力",
+   "how": "用界面全屏录屏动效，前2秒亮联名字卡，随后输入指令点击发送，借鼓点蓄力放大视频卡切入正片"
+  },
+  {
+   "start": 24.5,
+   "end": 33.6,
+   "tag": "界面动效",
+   "what": "白底切深色界面制造视觉反差，并用双光标同屏直观呈现人机协同剪辑",
+   "how": "先斜角全屏展示深色编辑器，再推近到时间轴特写，给用户和AI配黄蓝双色光标与状态气泡同步操作"
+  },
+  {
+   "start": 49.5,
+   "end": 55.6,
+   "tag": "幽默与创意",
+   "what": "借灭霸无限手套打响指让六款竞品软件化灰，极具网感地收束一站式卖点",
+   "how": "白底环绕摆放常见竞品图标配短句，下方升起手套并做半拍停顿，配合响指音效让图标粒子化消散出品牌"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "含大量高精度动态UI、矢量图标动效与精细卡片排版，需AE等后期精修，AI难直出"
+ },
+ "form": "混合",
+ "form_why": "图形动画约占七成，穿插约三成界面动效与少量样片画面",
+ "learn": [
+  "开头钩子",
+  "界面动效",
+  "幽默与创意"
+ ],
+ "note": "用「AI生成本片」片中片破冰，高质感动态UI清晰拆解产品卖点，结尾响指消散竞品极有记忆点，适合学AI产品发布片。",
+ "search_text": "片中片开场 AI指令生成界面 轻快电子卡点 多智能体协作图示 丝带模型墙 深浅色界面切换 双光标协同剪辑 便当盒卡片 企业背书墙 无限手套响指竞品化灰",
+ "cut_check": {
+  "neon_cuts": 16,
+  "snapped": 6,
+  "machine_cuts": 22,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "截帧逐格核对：没有大错"
+}

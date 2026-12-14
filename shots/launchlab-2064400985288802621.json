@@ -1,0 +1,351 @@
+{
+ "id": "launchlab-2064400985288802621",
+ "video_duration": 56.4,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-13",
+ "secs": 116,
+ "checked": "已核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深紫黑背景，多张历代广告卡片弧形快速滑过，随后居中浮现发光白色年份数字。",
+   "text": "1962",
+   "audio": "旁白：For a century；快速翻页与机械音效",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.2,
+   "end": 2.4,
+   "scale": "图形字卡",
+   "camera": "拉",
+   "visual": "暗黑背景居中展示复古香烟广告卡片，右侧飞入紫色光标与「Me」胶囊标签。",
+   "text": "LUCKY STRIKE CIGARETTES 「It's toasted」 Me",
+   "audio": "旁白：great ads were made by teams；轻快音效",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 2.4,
+   "end": 6.2,
+   "scale": "全景",
+   "camera": "移",
+   "visual": "暗紫背景广告墙向右平移，多张经典海报与蓝色「Sam」光标掠过，定格骑白马广告。",
+   "text": "We Can Do It! Sam I ♥ NY Start",
+   "audio": "旁白：Now, that changes.；掌声与飞掠音效",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.2,
+   "end": 7.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "骑白马画面浮现虚线框与黄光标，随后被右侧滑入的半透明渐变圆角横条遮挡。",
+   "text": "Pick a",
+   "audio": "旁白：The old way took tools；滑动音效",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.5,
+   "end": 11.1,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "暗紫光晕背景，居中日历选择条上的日期数字高速向左滚动，营造耗时感。",
+   "text": "Pick a date: Mon 01 Tue 02 Wed 03 Thu 04 Fri 05 Sat 06 Sun 07 Mon 08",
+   "audio": "旁白：calendars, and weeks.；急促拨轮声",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.1,
+   "end": 13.5,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "暗紫背景产品输入框打字输入指令，光标拖入饮料罐图片并选中生成产品标签。",
+   "text": "Hey There What do you want to create? Help me create a cinematic ad for my product Liquid Death... Pro",
+   "audio": "旁白：With Creatify Agent；打字声，Funk起",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.5,
+   "end": 15.6,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "深灰黑底Agent界面顶部流式输出策划文本，下方发光彩球提示正在制作。",
+   "text": "Creating a cinematic Liquid Death 「Aliens Built the Pyramids」 ad — loading the cinematic style guide and fetching the product page in parallel. Crafting...",
+   "audio": "旁白：the brief is the ad.；轻快Funk鼓点",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.6,
+   "end": 18.6,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "深色界面快速下滚，依次展示音频条、7张古埃及分镜卡片及完整广告脚本表格。",
+   "text": "Running 6 director scenes... 7 scenes The ad is done. 「The Real Secret Behind the Pyramids」 — Watch the Ad 41 seconds · 9:16 · Cinematic deadpan",
+   "audio": "轻快Funk配乐持续，伴清脆提示音与点击声",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 18.6,
+   "end": 20.6,
+   "scale": "中景",
+   "camera": "环绕",
+   "visual": "深灰底居中悬浮3D竖屏卡片，烈日下古埃及赤膊肌肉男举着白色饮料罐大口喝水。",
+   "text": "",
+   "audio": "台词：Really think aliens...；Funk配乐",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 20.6,
+   "end": 22.4,
+   "scale": "全景",
+   "camera": "环绕",
+   "visual": "3D竖屏卡片微转，展示埃及工人在金字塔前拉巨石的AI广告画面，随后翻转退出。",
+   "text": "",
+   "audio": "台词：Murder your thirst.；翻转音效与配乐",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.4,
+   "end": 26.0,
+   "scale": "界面局部",
+   "camera": "移",
+   "visual": "倾斜视角的输入框打字输入游戏广告需求，光标拖入动漫角色图并点击紫色发送键。",
+   "text": "Now help me make an animated ad for my game Product Genshin... Pro",
+   "audio": "快速敲键盘声与点击音效，Funk配乐持续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 26.0,
+   "end": 27.6,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "深色界面展示4张二次元分镜预览图，随后下滚显示15秒TikTok广告脚本表。",
+   "text": "4 scenes 「Enter Teyvat」 — 15s Cinematic TikTok Ad",
+   "audio": "Funk配乐持续，伴清脆界面提示音",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.6,
+   "end": 29.5,
+   "scale": "中景",
+   "camera": "推",
+   "visual": "深灰底居中悬浮竖屏卡片，紫色雷电环绕的二次元女性角色释放技能特写。",
+   "text": "",
+   "audio": "台词：A world of wonder awaits.；配乐",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.5,
+   "end": 32.6,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "暗紫光晕背景悬浮技能列表卡片，紫色光标点击其中一项后界面收缩成发光彩球。",
+   "text": "UGC Confessional v14 UGC Fit Check v4 UGC Unwrap v5 UGC Showcase v4 UGC Walkthrough v4 Add",
+   "audio": "旁白：Skills for every task.；点击收缩音",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 32.6,
+   "end": 35.3,
+   "scale": "图形字卡",
+   "camera": "推",
+   "visual": "暗紫底「Connect」按钮分出三条发光线连接三大平台图标，镜头推进G图标。",
+   "text": "Connect G",
+   "audio": "旁白：Connectors to your stack.；电流音",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 35.3,
+   "end": 37.4,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "白底Google文档界面快速向下滚动，展示CHILL PILL产品的英文广告简报。",
+   "text": "Ad Brief CHILL PILL ANGLE A — SCIENCE HOOK ANGLE B — PAIN/RELATE HOOK ANGLE C — SOCIAL PROOF / TRANSFORMATION",
+   "audio": "旁白：从Google文档到发布成片（英）；配乐",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 37.4,
+   "end": 39.8,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "深色Agent界面快速滚动，展示脚本规划、人物锁定信息及3张男主手持产品图。",
+   "text": "Visual Description Lock persona:marco Generated 3 images 3 images CHILL PILL",
+   "audio": "Funk配乐持续，伴轻快界面滚动音效",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 39.8,
+   "end": 42.6,
+   "scale": "近景",
+   "camera": "图形动画",
+   "visual": "暗紫底悬浮竖屏卡片，居家书架前灰T恤络腮胡男子举着黑瓶口播，随后卡片上滑。",
+   "text": "CHILL PILL",
+   "audio": "台词：I'm not exaggerating...；配乐持续",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 42.6,
+   "end": 46.0,
+   "scale": "图形字卡",
+   "camera": "拉",
+   "visual": "暗紫底发光球展开为品牌记忆同心圆图谱，外圈弹出多条偏好、决策与反馈节点。",
+   "text": "Your memory. FILLING UP AS WE WORK PREFERENCE 6 DECISION 28 FEEDBACK 14 ASSET REF 1",
+   "audio": "旁白：And a memory of your brand.；扩散音",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 46.0,
+   "end": 49.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深黑紫背景上发光渐变英文字卡依次放大切换，突出核心产品定位短语。",
+   "text": "This is what an Autonomous Agent Creative Agent",
+   "audio": "旁白：展示自主创意Agent的样子（英）；配乐推进",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 49.0,
+   "end": 51.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暗紫背景居中橙色发光字母C放大并点阵粒子化变形，向品牌图形标志过渡。",
+   "text": "C",
+   "audio": "轻快Funk配乐与粒子变形音效",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 51.2,
+   "end": 52.8,
+   "scale": "图形字卡",
+   "camera": "推",
+   "visual": "紫蓝暖色虚化光斑背景前，居中渐显带播放键与点阵图形的白色发光品牌标志。",
+   "text": "creatify",
+   "audio": "旁白：Creatify Agent.；配乐持续",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 52.8,
+   "end": 56.4,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "柔和紫蓝虚化背景前，品牌标志切换为居中白色网址大字，定格至片尾。",
+   "text": "creatify.ai",
+   "audio": "旁白：Try it now at creatify.ai.；配乐渐弱",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 10.5,
+   "part": "开头痛点",
+   "what": "回顾百年团队做广告历史，以高速日历滚轮呈现传统流程耗时痛点。"
+  },
+  {
+   "start": 10.5,
+   "end": 22.4,
+   "part": "案例一演示",
+   "what": "输入简报并拖入饮料图，自动生成脚本与古埃及风格实拍感AI广告。"
+  },
+  {
+   "start": 22.4,
+   "end": 29.5,
+   "part": "案例二演示",
+   "what": "输入游戏广告指令并拖入立绘，快速生成二次元动漫风游戏宣传片。"
+  },
+  {
+   "start": 29.5,
+   "end": 42.6,
+   "part": "生态与案例三",
+   "what": "展示技能库与平台连接器，从Google文档直出真人口播UGC广告。"
+  },
+  {
+   "start": 42.6,
+   "end": 49.0,
+   "part": "核心壁垒升华",
+   "what": "以同心圆图谱呈现品牌记忆功能，用大字卡定调自主创意Agent。"
+  },
+  {
+   "start": 49.0,
+   "end": 56.4,
+   "part": "品牌收尾",
+   "what": "字母C粒子化变形为品牌Logo，切换网址大字引导立即试用。"
+  }
+ ],
+ "rhythm": "前10秒以历史卡片和日历滚轮快速铺垫痛点，10.5秒欢快Funk鼓点切入后节奏提速，按「输入—滚动生成—3D成片弹出」三拍循环推进，结尾大字卡与Logo变稳收束。",
+ "audio_overall": {
+  "voice": "英文女声清晰旁白贯穿，广告成片内嵌不同风格英文男声台词",
+  "music": "10.5秒切入轻快律动的Funk/Nu-disco电子贝斯鼓点",
+  "sfx": "翻页、机械日历拨轮、打字、点击、界面收缩与电流连线音效丰富"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 10.5,
+   "tag": "开头钩子",
+   "what": "用百年广告墙加协作光标和高速日历，10秒内把「人多耗时」的痛点可视化。",
+   "how": "先放经典案例卡片横移并叠加多人光标，再切入居中放大的日期选择条高速滚动，配急促拨轮音效强化焦虑。"
+  },
+  {
+   "start": 10.5,
+   "end": 29.5,
+   "tag": "界面动效",
+   "what": "用「拖图输入—界面快滚—3D成片」闭环连演两类风格，直观证明生成力。",
+   "how": "界面局部微倾斜推近做打字拖图，生成页快滚仅留2秒扫过分镜，紧接深灰底3D悬浮竖屏放2-4秒成片。"
+  },
+  {
+   "start": 32.3,
+   "end": 42.6,
+   "tag": "文案与结构",
+   "what": "通过连接器直接从Google文档转场到UGC成片，将抽象工作流集成具象化。",
+   "how": "用发光连线图标推进做遮挡转场切入真实文档界面，快速下滚后硬切Agent生成页，再弹出真人口播成片。"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "AI广告成片可直接生成，但高精度UI动效、3D卡片运镜与密集音效卡点需AE精剪。"
+ },
+ "form": "混合",
+ "form_why": "界面动效约55%、图形动画约30%、AI生成影像约15%。",
+ "learn": [
+  "开头钩子",
+  "界面动效",
+  "节奏与剪辑"
+ ],
+ "note": "极具标杆性的AI产品发布片模板，用「痛点可视化+三套异风格成片闭环+品牌记忆图谱」把复杂Agent讲得极爽快。",
+ "search_text": "AI产品发布片 暗紫科技风 界面录屏动效 日历滚轮痛点 三段式案例演示 3D竖屏悬浮卡片 发光连线转场 品牌记忆同心圆 Funk鼓点卡点",
+ "cut_check": {
+  "neon_cuts": 22,
+  "snapped": 5,
+  "machine_cuts": 14,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "截帧逐格核对：第2镜描述（香烟广告卡片）这一帧上只看到粉色「1925」年份字，疑似，未改"
+}

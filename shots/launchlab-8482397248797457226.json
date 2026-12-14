@@ -1,0 +1,338 @@
+{
+ "id": "launchlab-8482397248797457226",
+ "video_duration": 30.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-13",
+ "secs": 239,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.3,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "阴天山脚下的复古修车厂正面外景，橘猫从「Pete's AUTO」招牌门前走过",
+   "text": "Pete's AUTO",
+   "audio": "轻快吉他与鼓点响起，伴随户外环境音",
+   "role": "交代场景",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.3,
+   "end": 3.5,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "暗暖车库内，白胡子修车工Pete修剪盆景时听声转头望向窗外，伸手关唱片机",
+   "text": "Pete",
+   "audio": "旁白：Pete隔着车场就能听出坏发电机；配乐与异响",
+   "role": "交代人物",
+   "link": "由外景切入店内",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 3.5,
+   "end": 4.7,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑胶唱片机特写，旋转白唱片上方，Pete伸手抬起唱针暂停音乐",
+   "text": "",
+   "audio": "旁白：...隔着车场听出故障；唱针抬起音效，配乐骤停显汽车异响",
+   "role": "停顿立人设",
+   "link": "伸手动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 4.7,
+   "end": 5.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "工作台前的Pete手扶唱片机，转头盯着窗外驶入的浅青色敞篷老爷车",
+   "text": "",
+   "audio": "旁白：只要车开进来；汽车引擎运转声",
+   "role": "视线引出顾客",
+   "link": "动作回接同一人物",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.7,
+   "end": 7.0,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "修车厂外景，浅青色敞篷老爷车驶入「Pete's AUTO」车库",
+   "text": "Pete's AUTO / TUNE-UP LUBE-OIL BRAKES BATTERIES / SHOP HOURS MON.-FRI. 8 to 5 24 HR. TOWING",
+   "audio": "放克风贝斯鼓点重新响起，节奏明快",
+   "role": "展现业务日常",
+   "link": "视线承接车入厂",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.0,
+   "end": 8.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "车库内低角度，暖灯下Pete在举升机底专注修车，右侧墙上有顾客提示牌",
+   "text": "CUSTOMERS PLEASE WAIT OUTSI",
+   "audio": "旁白：就能修好开出去；放克配乐与修车声",
+   "role": "展现专业手艺",
+   "link": "因果衔接修车过程",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 8.2,
+   "end": 9.3,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "车库门口，修好的浅青色敞篷车停着，Pete微笑弯腰拍车门向司机道别",
+   "text": "TUNE-UP LUBE-OIL BRAKES BATTERIES / SHOP HOURS MON.-FRI. 8 to 5 24 HR. TOWING",
+   "audio": "旁白：完好无损；引擎顺畅启动声，配乐欢快",
+   "role": "手艺回报",
+   "link": "因果完成修车交付",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 9.3,
+   "end": 10.4,
+   "scale": "全景",
+   "camera": "推",
+   "visual": "透过玻璃窗看昏暗办公室，Pete坐在桌前缓缓打开笔记本电脑",
+   "text": "ELECTRON TUNE-UP / 299",
+   "audio": "旁白：但Pete修不好的是上涨的成本；配乐转轻缓",
+   "role": "难处出现",
+   "link": "场景硬转至办公间",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.4,
+   "end": 11.5,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "笔记本屏幕显示Excel账本表格及右侧Copilot面板提示利润不可持续",
+   "text": "2023-2026 JOBS LOG / Pete's AUTO / My Recommendation / You're being too fair, Pete. Now it's eating into your net profit. That's not sustainable. / Screens simulated. Sequences shortened.",
+   "audio": "旁白：上涨的成本；配乐节奏放缓带悬念",
+   "role": "难处具象化",
+   "link": "开电脑动作切入屏幕",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.5,
+   "end": 12.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "办公室正面，Pete在暖色台灯下皱眉看电脑，随后转头望向左侧墙面",
+   "text": "KY9-G 299 / Pete / Screens simulated. Sequences shortened.",
+   "audio": "俏皮轻快的拨弦节奏响起",
+   "role": "人物犯难反应",
+   "link": "正反打回接同一人物",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.7,
+   "end": 13.9,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "墙上泛黄旧价目表，印着「Pete's AUTO」与「$95/HR」等旧定价",
+   "text": "Pete's AUTO / LABOR RATE: $ 95 / HR. / Screens simulated. Sequences shortened.",
+   "audio": "轻快拨弦与鼓点衔接",
+   "role": "交代旧定价痛点",
+   "link": "视线承接墙面价牌",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.9,
+   "end": 15.3,
+   "scale": "近景",
+   "camera": "推",
+   "visual": "办公室近景，Pete收回视线重新看向电脑屏幕，神情专注准备操作",
+   "text": "KY9-G 299",
+   "audio": "旁白：于是Pete让Excel里的Copilot帮忙；节奏提速",
+   "role": "产品出场",
+   "link": "视线回接同一人物",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.3,
+   "end": 16.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "斜侧面特写Pete粗糙的双手在笔记本键盘上快速打字输入",
+   "text": "",
+   "audio": "旁白：查看账本并帮他更新定价；键盘敲击声与轻快节拍",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 16.5,
+   "end": 18.0,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "Excel Copilot输入框局部，逐字打出查看账本更新定价的英文提示词",
+   "text": "u're being too fair, Pete. Now it's eating into your net profit. That's not sustainable. / ok at my books and help me update my r",
+   "audio": "旁白：更新定价；清晰打字音效，节奏明快",
+   "role": "产品操作演示",
+   "link": "打字动作接屏幕输入",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.0,
+   "end": 19.1,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "Pete脸部近景，暖灯映照下认真盯着屏幕阅读生成结果",
+   "text": "",
+   "audio": "轻快放克鼓点持续推进",
+   "role": "人物查看结果",
+   "link": "正反打回接同一人物",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 19.1,
+   "end": 22.2,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "Excel表格局部自动下滚，展示市场基准、成本测算并高亮新定价$120",
+   "text": "2. MARKET BENCHMARK - WHAT OTHER SHOPS CHARGE / 3. THE MATH - WHAT RATE DO YOU ACTUALLY NEED? / 5. RECOMMENDATION + WHY IT'S FAIR TO YOUR CUSTOMERS / Recommended new flat rate $120.00 / Increase per hour $25.00 / Why this rate is FAIR to your customers:",
+   "audio": "旁白：Copilot给出对他和顾客都公平的价格；配乐上扬",
+   "role": "产品给出方案",
+   "link": "视线切入屏幕结果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.2,
+   "end": 23.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "办公室墙边背影，Pete摘下旧价目表，露出下方新的$120/hr价目表",
+   "text": "Pete's AUTO / AUTO LABOR RATE: $120/hr",
+   "audio": "旁白：也对顾客公平；配乐活力十足",
+   "role": "落地执行回报",
+   "link": "因果衔接采纳建议",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.7,
+   "end": 25.2,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "办公室正面近景，Pete在暖灯下望着笔记本电脑露出欣慰微笑",
+   "text": "KY9-G 299",
+   "audio": "欢快的放克音乐与吉他扫弦",
+   "role": "情绪高潮",
+   "link": "同一人物情绪收束",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 25.2,
+   "end": 30.1,
+   "scale": "全景",
+   "camera": "升摇",
+   "visual": "修车厂外Pete合上黄车盖，旁有橘猫；镜头升摇叠出产品名与按钮定格天空",
+   "text": "Pete's AUTO / Microsoft Excel with Copilot / Learn more",
+   "audio": "旁白：Pete干活，Copilot帮他算清价值；放克乐干净收尾",
+   "role": "品牌署名",
+   "link": "由室内切回室外日常",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 9.3,
+   "part": "人物与手艺",
+   "what": "交代修车老师傅Pete听声辨故障、修车麻利的好手艺"
+  },
+  {
+   "start": 9.3,
+   "end": 13.9,
+   "part": "痛点出现",
+   "what": "转入办公室查账，面对成本上涨与旧价目表犯难"
+  },
+  {
+   "start": 13.9,
+   "end": 19.1,
+   "part": "求助产品",
+   "what": "Pete在Excel中向Copilot提问，协助查账并更新定价"
+  },
+  {
+   "start": 19.1,
+   "end": 25.2,
+   "part": "方案与回报",
+   "what": "Copilot算清成本给出公平新价，Pete换下旧价牌露笑"
+  },
+  {
+   "start": 25.2,
+   "end": 30.1,
+   "part": "品牌收尾",
+   "what": "Pete回归修车日常，镜头升摇叠出产品名与行动按钮"
+  }
+ ],
+ "rhythm": "整体节奏明快紧凑，平均每镜约1.5秒。3.5秒抬起唱针让配乐骤停制造听觉钩子；入办公间后放缓铺垫焦虑，打字提问与表格滚动提速，结尾长镜头升摇留白收束。",
+ "audio_overall": {
+  "voice": "全程英文男声旁白，沉稳带讲述感，人物无对白",
+  "music": "轻快复古放克风，贝斯鼓点鲜明，随剧情停顿与推进",
+  "sfx": "唱针抬起、汽车引擎异响与启动、键盘敲击声"
+ },
+ "learn_points": [
+  {
+   "start": 1.3,
+   "end": 5.7,
+   "tag": "声音与配乐",
+   "what": "用抬起黑胶唱针令配乐戛然而止，放大窗外引擎异响，瞬间立住老师傅人设",
+   "how": "中景人物警觉接特写抬唱针，同步切断BGM只留环境音效，2秒后再以鼓点切入主线动作"
+  },
+  {
+   "start": 11.5,
+   "end": 23.7,
+   "tag": "故事与情感",
+   "what": "用墙上旧价牌和换新价牌形成道具前后呼应，把AI算账具象为看得见的改变",
+   "how": "先用视线切旧价牌特写立痛点，AI给出$120建议后，用摘掉旧牌露新牌的动作完成闭环"
+  },
+  {
+   "start": 16.5,
+   "end": 22.2,
+   "tag": "界面动效",
+   "what": "屏幕展示采用局部近拍加自动滚动，高亮核心数字与公平理由，避免表格枯燥",
+   "how": "对准输入框拍逐字打字特写，切入表格后快速滚动停在加粗的$120数字行，配合旁白解读"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "需高度一致的真实人物表演、实景修车厂道具互动及精细Excel界面实拍融合"
+ },
+ "form": "混合",
+ "form_why": "实拍约75%，Excel界面展示约20%，结尾字卡约5%",
+ "learn": [
+  "声音与配乐",
+  "故事与情感",
+  "界面动效"
+ ],
+ "note": "30秒微电影讲透AI办公软件价值，借唱针骤停立人设、旧新价牌道具闭环和局部滚动表格，把枯燥算账拍得有温度且易懂。",
+ "search_text": "30秒微电影 实拍加界面 声音骤停钩子 道具前后呼应 局部屏幕特写 表格滚动高亮 小微商户故事 放克配乐 结尾升摇字卡",
+ "cut_check": {
+  "neon_cuts": 18,
+  "snapped": 18,
+  "machine_cuts": 18,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

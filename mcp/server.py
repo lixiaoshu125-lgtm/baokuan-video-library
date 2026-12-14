@@ -26,6 +26,9 @@ _cat = None
 _spec = importlib.util.spec_from_file_location("similar", ROOT / "tools" / "similar.py")  # 挑片墙 / 找相似 / 挑选记录，和看板共用
 sim = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(sim)
+_sspec = importlib.util.spec_from_file_location("shots", ROOT / "mcp" / "shots.py")   # 按片段搜（看过片的镜头描述）
+shots = importlib.util.module_from_spec(_sspec)
+_sspec.loader.exec_module(shots)
 _ix = {}
 
 
@@ -133,6 +136,9 @@ def get_video(id):
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
     out = {k: v for k, v in s.items() if k not in ("media", "hot_score")}
     out["看板"] = f"{BOARD}#{s['id']}"
+    sh = shots.get_shots(s["id"])
+    if sh:
+        out["看过片的镜头描述"] = sh
     thumb = ROOT / "site" / "thumbs" / f"{s['id']}.jpg"
     if thumb.exists():
         out["本地封面"] = str(thumb)
@@ -267,6 +273,17 @@ TOOLS = [
     {"name": "get_video",
      "description": "按卡号取一条参考片的全部信息：链接、数据、标签、看点、发布文案节选；MCP 广告还有逐条拆解（开头 3 秒、卖点、录屏和成片出现时间、结尾）。",
      "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "string", "description": "卡号，如 mcpads-2547591879060004"}}}},
+    {"name": "search_shots",
+     "description": "按片段找参考：在看过片的镜头级描述里搜（Neon 看原片写的：逐镜头起止秒、景别、运镜、画面、字卡、声音，和每条最值得学的几处）。用户说『想要开头 3 秒产品特写加大字卡』『结尾 logo 落版配音效』『鼓点卡点快切』这种具体某一段的样子时用它，返回带秒数的片段和能跳到那一秒的原片链接。只覆盖已经拆过镜头的精选（条数见返回的「有镜头描述的片」）；按整条找用 search_videos。",
+     "inputSchema": {"type": "object", "properties": {
+         "query": {"type": "string", "description": "这一段长什么样，中文短语，空格分开更准，如『开头 产品特写 大字卡』『界面录屏 光标点击 放大』『结尾 logo 音效』。含『开头』『结尾』会优先前 3 秒 / 最后几秒"},
+         "tag": {"type": "string", "description": "只看某类值得学的片段：开头钩子 / 节奏与剪辑 / 界面动效 / 文案与结构 / 画面与运镜 / 声音与配乐 / 故事与情感 / 幽默与创意 / AI制作手法 / 结尾引导"},
+         "scale": {"type": "string", "description": "只看某种景别的镜头：大远景 远景 全景 中景 近景 特写 大特写 界面全屏 界面局部 图形字卡"},
+         "part": {"type": "string", "description": "只看某类段落，如 开头钩子 / 产品亮相 / 功能演示 / 行动号召"},
+         "near": {"type": "string", "enum": ["开头", "结尾"], "description": "片段位置"},
+         "kind": {"type": "string", "enum": KINDS, "description": "片种"},
+         "product": {"type": "string", "description": "给什么产品做的，取值同 search_videos"},
+         "limit": {"type": "integer", "default": 10}}}},
     {"name": "list_facets",
      "description": "列出库里有哪些片种、行业、热度档、来源、常见标签，各多少条，以及看板地址。",
      "inputSchema": {"type": "object", "properties": {}}},
@@ -296,7 +313,7 @@ TOOLS = [
      "description": "看以前的挑选记录：某个项目选过哪些、团队最常选哪些。",
      "inputSchema": {"type": "object", "properties": {"project": {"type": "string"}, "limit": {"type": "integer", "default": 20}}}},
 ]
-FUNCS = {"search_videos": search_videos, "get_video": get_video, "list_facets": list_facets,
+FUNCS = {"search_videos": search_videos, "get_video": get_video, "list_facets": list_facets, "search_shots": shots.search_shots,
          "pick_wall": pick_wall, "similar_videos": similar_videos, "record_pick": record_pick, "pick_history": pick_history}
 
 
@@ -318,7 +335,7 @@ def handle(req):
         ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
         reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
                     "serverInfo": {"name": "baokuan-video-library", "version": "1.1.0"},
-                    "instructions": "爆款视频库：做广告片、发布片、宣传片前给用户找参考片。用户说不清要什么时，先 pick_wall 铺一面差别拉开的墙让他看着挑，挑中一条用 similar_videos 往下收窄；知道要什么就 search_videos。用户拍板后 record_pick 记下项目名、候选、选了哪条和原话。选定后 get_video 取全部信息，再看原片拆结构。只借结构和手法，不照搬。"})
+                    "instructions": "爆款视频库：做广告片、发布片、宣传片前给用户找参考片。用户说不清要什么时，先 pick_wall 铺一面差别拉开的墙让他看着挑，挑中一条用 similar_videos 往下收窄；知道要什么就 search_videos；要找某一段的样子（开头怎么开、某种镜头、结尾落版）用 search_shots 按片段搜，返回带秒数的片段。用户拍板后 record_pick 记下项目名、候选、选了哪条和原话。选定后 get_video 取全部信息，再看原片拆结构。只借结构和手法，不照搬。"})
     elif m == "ping":
         reply(id_, {})
     elif m == "tools/list":
@@ -361,6 +378,11 @@ def cli(argv):
     g = sub.add_parser("get")
     g.add_argument("id")
     sub.add_parser("facets")
+    sp = sub.add_parser("shots", help="按片段搜（看过片的镜头描述）")
+    sp.add_argument("query", nargs="?", default="")
+    for a_ in ("tag", "scale", "part", "near", "kind", "product"):
+        sp.add_argument("--" + a_, default="")
+    sp.add_argument("--limit", type=int, default=10)
     w = sub.add_parser("wall")
     w.add_argument("direction", nargs="?", default="产品发布片")
     w.add_argument("--n", type=int, default=12)
@@ -393,6 +415,8 @@ def cli(argv):
         return print(json.dumps(record_pick(a["project"], split(a["chosen"]), split(a["candidates"]), a["words"], rj, a["direction"], a["note"]), ensure_ascii=False, indent=1))
     if cmd == "picks":
         return print(json.dumps(pick_history(a["project"], a["limit"]), ensure_ascii=False, indent=1))
+    if cmd == "shots":
+        return print(json.dumps(shots.search_shots(**a), ensure_ascii=False, indent=1))
     if cmd == "search":
         a["sort"] = a["sort"] or "default"
         a["limit"] = a["limit"] or 15

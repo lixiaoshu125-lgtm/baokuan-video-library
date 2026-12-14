@@ -1,0 +1,12 @@
+{
+ "bilibili-3aafedb80b": {
+  "platform": "B站",
+  "url": "https://www.bilibili.com/video/BV1Lt42177kG",
+  "why": "yt-dlp：ERROR: unable to download video data: HTTP Error 403: Forbidden"
+ },
+ "xinpianchang-editor-13598463": {
+  "platform": "新片场",
+  "url": "https://www.xinpianchang.com/a13598463",
+  "why": "平台 新片场 没有可下载的成片"
+ }
+}

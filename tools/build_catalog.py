@@ -135,6 +135,17 @@ def main():
             if c["kind"] in KIND and c["kind"] != it["kind"]:
                 it["kind"], it["uses"], it["kind_conf"] = c["kind"], USES[c["kind"]], "中"
                 it["kind_by"] = "模型按片名和文案重新分的（没看片）"
+        shp = ROOT / "shots" / f"{i}.json"   # 看过片的镜头级描述（Neon 看原片写的，tools/shots_neon.py）
+        if c and shp.exists():
+            sh = json.loads(shp.read_text(encoding="utf-8"))
+            if sh.get("checked") == "已核对":   # 截帧核对过的才拿来改准 form / learn / note；原来读资料推的留在 *_guess
+                for k in ("form", "learn", "note"):
+                    if sh.get(k):
+                        it[k + "_guess"], it[k] = it.get(k), sh[k]
+                it["form_by"] = "看过片"
+            it["shots_n"] = len(sh.get("shots") or [])
+            if (sh.get("remake") or {}).get("level"):
+                it["remake_ai"] = sh["remake"]
         it["heat"], it["hot_score"] = heat_of(it)
         if not it.get("awards"):
             it.pop("awards", None)
