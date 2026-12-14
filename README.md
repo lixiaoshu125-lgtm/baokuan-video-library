@@ -82,7 +82,14 @@ python -I -X utf8 mcp/server.py get mcpads-2547591879060004
 python -I -X utf8 mcp/server.py facets
 ```
 
-插件的三个工具和命令行一一对应：`search_videos`、`get_video`、`list_facets`。
+插件的工具和命令行一一对应：`search_videos`、`get_video`、`list_facets`，以及看着挑用的 `pick_wall`（wall）、`similar_videos`（similar）、`record_pick`（pick）、`pick_history`（picks）。
+
+### 看着挑（2026-12-13）：挑片墙 → 找相似 → 记挑选
+用户能判断合不合适、说不清想要什么，所以找参考先铺一批让他挑，挑中一条再找像的，一步步收窄，不靠打字搜。
+- **挑片墙**：看板左上「🧱 挑片墙：看着挑」，选一个片种或产品，铺 12 条画面形式、节奏、时长、风格差得最开的，封面带编号，点开直接播；「换一批」每个方向最多 4 批。网址 `#wall:片种:产品发布片`、`#wall:产品:汽车`。
+- **找相似**：每张卡和详情里都有「找像这条的」，按片种、产品、画面形式、值得学、标签、节奏、时长的重合度排 9 条，每条写为什么像；第一格是原来那条，方便对照。有镜头级描述（`shots/<卡号>.json`）的两条之间还比描述文字。网址 `#like:<卡号>`。
+- **记挑选**：每次在项目里给用户挑参考、用户拍板后，记项目名、候选、选了哪条、没选哪条、用户原话，存 `picks/挑选记录.jsonl`（**不进 git、不上网站**）。AI 用 `record_pick`；本机看板（`tools/serve.py` 开的）里点「选这条」再点「记下」也行，在线版不能记。`pick_wall` / `similar_videos` 会把团队选过的往前提、端上来没选的往后放；看板上不参考记录（只在本机显示「团队选过 N 次」）。
+- 算法在 `tools/similar.py`（看板和插件共用）；看板是静态网页，结果由 `tools/build_similar.py` 预先算进 `site/similar.js`（`rebuild.py`、`pack_site.py` 都会跑）。
 
 跟 AI 说话的例子：
 - 「去爆款视频库挑 5 条 AI 视频工具的 30 秒发布片当参考，要差别拉开的。」
@@ -97,7 +104,8 @@ python -I -X utf8 mcp/server.py facets
 | 总目录（AI 和检索工具读） | `catalog.json`（`tools/build_catalog.py` 生成） |
 | 给 AI 读的小索引 | `ai/速查.md`、`ai/精选-<片种>.md`、`ai/全部.jsonl`（`tools/build_ai_index.py` 生成） |
 | 统计 | `统计.json` |
-| 看板 | `site/index.html`，数据 `site/catalog.js`，封面 `site/thumbs/` |
+| 看板 | `site/index.html`，数据 `site/catalog.js`，找相似和挑片墙 `site/similar.js`，封面 `site/thumbs/` |
+| 挑选记录（本机，不进 git） | `picks/挑选记录.jsonl`，一行一次：time、project、direction、candidates、chosen、rejected、user_words、note、by |
 | 插件 + 命令行检索 | `mcp/server.py`（只用标准库） |
 | 采集进度、下一批做什么 | `进度.md` |
 
@@ -105,7 +113,8 @@ python -I -X utf8 mcp/server.py facets
 
 | 脚本 | 干什么 |
 |---|---|
-| `tools/rebuild.py` | 一条命令重建全部（补数据 → 合目录 → 下封面 → 索引）。加完条目跑它 |
+| `tools/rebuild.py` | 一条命令重建全部（补数据 → 合目录 → 下封面 → 索引 → 找相似）。加完条目跑它 |
+| `tools/build_similar.py` | 重算看板的找相似和挑片墙（`site/similar.js`）；改了 `tools/similar.py` 的打分后跑 |
 | `tools/adapters/internal_sites.py [--fetch]` | 公司 launch 视频库、MCP 广告拆解站 → `raw/launchlab`、`raw/mcpads` |
 | `tools/adapters/opus55lab.py [--fetch]` | 老板的 Opus 5.5 客户视频库 → `raw/opus55lab` |
 | `tools/adapters/youtube_channels.py` | 品牌官方 YouTube 频道播放最高的短片 → `raw/yt-official`（频道清单 `youtube_channels.json`） |

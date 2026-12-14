@@ -11,3 +11,6 @@ raw/opus55lab/*.json
 !raw/opus55lab/items.json
 raw/opus55lab/app.js
 raw/opus55lab/index.html
+
+# 挑选记录：团队在项目里选过哪条、用户原话，只留本机，不进公开仓库和网站
+picks/

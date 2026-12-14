@@ -75,6 +75,37 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
 .sorts button.on{border-color:var(--acc);color:var(--acc)}
 .navp{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(255,255,255,.95);border:1px solid var(--line);color:var(--t1);width:38px;height:56px;border-radius:9px;font-size:22px;cursor:pointer}
 .navp.prev{left:-4px}.navp.next{right:-4px}
+.wallbtn{width:100%;margin:0 0 10px;background:var(--t1);color:#fff;border:0;border-radius:8px;padding:8px;cursor:pointer;font:inherit;font-weight:700}
+.wallbtn.on{background:var(--acc)}
+#mode{display:none}
+#mode.on{display:block}
+.mh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0 10px}
+.mh h2{margin:0;font-size:20px}.mh .s{color:var(--t3);font-size:13px}
+.dirs{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px;font-size:12.5px;align-items:center}
+.dirs .l{color:var(--t3);width:34px;flex:none}
+.dirs button{background:var(--bg1);border:1px solid var(--line);color:var(--t2);border-radius:20px;padding:2px 11px;cursor:pointer;font:inherit}
+.dirs button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.dirs button .n{color:var(--t3);font-size:11px;margin-left:3px}.dirs button.on .n{color:#fde5d6}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin-top:12px}
+.no{position:absolute;top:7px;left:7px;min-width:34px;height:34px;padding:0 6px;border-radius:17px;background:var(--acc);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.3);z-index:1}
+.numbered .badge{left:48px;top:13px}
+.seed{outline:3px solid var(--acc2);outline-offset:-1px}.seed .no{background:var(--acc2);font-size:13px}
+.diff{margin-top:6px;font-size:12px;color:var(--t2);line-height:1.55}.diff b{color:var(--t1);font-weight:600}
+.why{margin-top:6px;display:flex;gap:4px;flex-wrap:wrap}.why span{font-size:11px;background:rgba(13,106,122,.09);color:var(--acc2);border-radius:5px;padding:0 6px}
+.why span.team{background:rgba(242,176,30,.25);color:#7a5200}
+.cbtns{display:flex;gap:6px;margin-top:8px}
+.cbtns button{flex:1;background:var(--bg);border:1px solid var(--line);color:var(--t2);border-radius:8px;padding:3px 6px;cursor:pointer;font:inherit;font-size:12px}
+.cbtns button:hover{border-color:var(--acc);color:var(--acc)}
+.cbtns button.picked{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.likeb{display:block;width:100%;margin:8px 0 0;background:var(--bg1);border:1.5px solid var(--acc2);color:var(--acc2);border-radius:9px;padding:8px;font:inherit;font-weight:700;cursor:pointer}
+.mbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.mbar button{background:var(--bg1);border:1px solid var(--line);color:var(--t1);border-radius:9px;padding:6px 16px;cursor:pointer;font:inherit}
+.mbar button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.pickbar{position:sticky;bottom:0;margin-top:18px;background:var(--bg1);border:1px solid var(--acc);border-radius:12px;padding:10px 14px;display:none;gap:8px;align-items:center;flex-wrap:wrap;box-shadow:0 -2px 12px rgba(0,0,0,.08);font-size:13px}
+.pickbar.on{display:flex}
+.pickbar input{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font:inherit;font-size:13px}
+.pickbar .ok{color:var(--acc2);font-weight:700}
+.teamtag{position:absolute;bottom:7px;right:62px;font-size:11px;padding:1px 8px;border-radius:20px;background:rgba(242,176,30,.95);color:#111;font-weight:700}
 @media (max-width:860px){.app{grid-template-columns:1fr}aside{position:static;height:auto}.panel{grid-template-columns:1fr}}
 </style>
 </head>
@@ -84,6 +115,7 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
     <div class="logo">爆款<b>视频库</b></div>
     <div class="sub">发布片 / 广告 / 品牌片 / AI 宣传片 · 挑参考片用</div>
     <button id="reset" style="width:100%;margin:0 0 6px;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:7px;cursor:pointer;font:inherit;font-weight:700;display:none">← 回到全部视频</button>
+    <button class="wallbtn" id="wallb">🧱 挑片墙：看着挑</button>
     <div class="nav" id="nav"></div>
   </aside>
   <main>
@@ -97,12 +129,14 @@ h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
       <div><b>③ 看清数据来历</b>播放量是采集那天的数，可能含广告投放；灰字的看点是机器标签，黑字的是人写的评语或整理。</div>
       <div><b>④ 只存链接</b>库里不放原片，点「去看原片」到 X / YouTube / B站 / 广告库看。</div>
     </div>
+    <div id="mode"></div>
     <div class="grid" id="grid"></div>
     <button class="more" id="more">再显示 60 条</button>
   </main>
 </div>
 <div class="mask" id="mask"><div class="wrap"><button class="navp prev" id="prevb" title="上一条（←）">‹</button><div class="panel" id="panel"></div><button class="navp next" id="nextb" title="下一条（→）">›</button></div></div>
 <script src="catalog.js"></script>
+<script src="similar.js"></script>
 <script>
 const C = window.CATALOG || [], META = window.CATALOG_META || {};
 const KINDS = ["产品发布片","功能演示","品牌片","电视广告","信息流广告","口播广告","AI制作短片","MV与创意短片","科普解说","动效片"];
@@ -175,16 +209,119 @@ function heatTag(s){ const st = s.stats||{};
   if (st.ad_rank) return `<span class="tag hot">在投第 ${st.ad_rank} / ${st.ad_total}</span>`;
   return (s.awards||[]).length ? `<span class="tag hot">获奖 / 上榜</span>` : ""; }
 const F0 = JSON.stringify(f);
-function resetAll(){ f = JSON.parse(F0); q = ""; $("#q").value = ""; shown = 60; sortBy = "new"; render(); window.scrollTo(0,0); }
+// ---------- 挑片墙 / 找相似 / 记挑选 ----------
+// 结果由 tools/build_similar.py 预先算好（site/similar.js），算法在 tools/similar.py；这里只负责摆出来。
+const SIM = window.SIMILAR || {}, SF = window.SIMFEAT || {}, WALLS = window.WALLS || {};
+const byId = new Map(C.map(s => [s.id, s]));
+const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);   // 只有本机看板能记挑选（写 picks/，不上网站）
+let mode = null, modeHash = "", chosen = new Set(), teamPicks = new Map(), lastSaved = "";
+const isMode = h => /^(wall|like):/.test(h);
+const team = id => teamPicks.get(id);
+function leaveMode(){ if (mode){ mode = null; modeHash = ""; if (location.hash) history.replaceState(null,"",location.pathname); } }
+function setMode(h){
+  const [type, ...rest] = h.split(":");
+  const key = type==="like" ? rest.join(":") : rest.slice(0,2).join(":");
+  const prev = mode ? mode.type + ":" + mode.key : "";
+  if (prev !== type + ":" + key){ chosen = new Set(); lastSaved = ""; }
+  mode = type==="wall" ? {type, key: WALLS[key] ? key : (mode && mode.type==="wall" ? mode.key : "片种:产品发布片"), batch: +(rest[2]||0) || 0} : {type, key};
+  modeHash = h; render(); window.scrollTo(0,0);
+}
+const fdiff = s => { const x = SF[s.id] || []; return `<b>画面</b> ${esc(s.form)}　<b>节奏</b> ${esc(x[0]||"不详")}　<b>时长</b> ${esc(x[1]||"不详")}${x[2]?`<br><b>风格</b> ${esc(x[2])}`:""}`; };
+function whyLike(a, b, shot){
+  const w = [], fa = SF[a.id] || [], fb = SF[b.id] || [];
+  if (a.kind===b.kind) w.push("同片种·"+a.kind);
+  if (a.product===b.product) w.push("同产品·"+a.product);
+  if (a.form===b.form && a.form!=="看不出") w.push("同画面·"+a.form);
+  const L = (a.learn||[]).filter(x => (b.learn||[]).includes(x)); if (L.length) w.push("都值得学·"+L.join("、"));
+  const T = (a.tags||[]).filter(x => (b.tags||[]).includes(x) && !/^(Opus|Fable|Sonnet|Haiku|Claude|GPT|Veo|Runway|Kling|Sora|Pika|Seedance|Higgsfield|未注明型号)/i.test(x)); if (T.length) w.push("共同标签·"+T.slice(0,3).join("、"));
+  if (fa[0] && fa[0]!=="不详" && fa[0]===fb[0]) w.push("节奏都"+fa[0]);
+  if (fa[1] && fa[1]!=="不详" && fa[1]===fb[1]) w.push("时长都在"+fa[1]);
+  if (shot!=null && shot>=0.15) w.push("镜头描述相近");
+  const tm = team(b.id); if (tm) w.push(`团队选过 ${tm.c} 次`);
+  return w;
+}
+function dirButtons(){
+  const row = (label, group, names) => `<div class="dirs"><span class="l">${label}</span>${names.filter(n => WALLS[group+":"+n]).map(n => `<button data-dir="${esc(group+":"+n)}" class="${mode.key===group+":"+n?"on":""}">${esc(n)}<span class="n">${WALLS[group+":"+n].n}</span></button>`).join("")}</div>`;
+  return row("片种","片种",KINDS) + row("产品","产品",PRODUCTS);
+}
+function pickBar(ids){
+  if (!LOCAL) return `<p class="hint" style="margin-top:14px">在本机看板（仓库里跑 <code>python -I -X utf8 tools/serve.py</code>）里能直接点「选这条」记下挑选；在线版只能看。</p>`;
+  return `<div class="pickbar on" id="pickbar" data-ids="${esc(ids.join(","))}"><b>记下这次挑选</b>
+    <input id="pproj" placeholder="项目名，如 某某发布片" size="16" value="${esc(localStorage.getItem("bk_proj")||"")}">
+    <input id="pwords" placeholder="你的原话：为什么选 / 为什么不要" size="34">
+    <span>已选 ${chosen.size} 条</span><button class="pri" id="psave" ${chosen.size?"":"disabled"}>记下</button>
+    <span class="ok">${esc(lastSaved)}</span></div>`;
+}
+function renderMode(){
+  let h = "", ids = [];
+  if (mode.type==="wall"){
+    const W = WALLS[mode.key]; const bi = W ? mode.batch % W.batches.length : 0;
+    ids = W ? W.batches[bi] : [];
+    const [g, d] = mode.key.split(":");
+    h = `<div class="mh"><h2>挑片墙 · ${esc(d)}</h2><span class="s">这一类共 ${W?W.n:0} 条，每批挑 ${ids.length} 条画面、节奏、时长、风格差得最开的；第 ${bi+1} / ${W?W.batches.length:0} 批。点开直接看片，看中哪条点「找像这条的」往下收窄。</span></div>`
+      + dirButtons()
+      + `<div class="mgrid">${ids.map((id,i) => byId.get(id) ? cardHTML(byId.get(id), {no:i+1, diff:fdiff(byId.get(id)), pick:true}) : "").join("")}</div>`
+      + `<div class="mbar">${W && W.batches.length>1?`<button class="pri" id="nextbatch">换一批 →</button>`:""}<button id="leave">← 回到全部视频</button></div>`;
+  } else {
+    const s = byId.get(mode.key);
+    if (!s){ h = `<div class="mh"><h2>找不到卡号 ${esc(mode.key)}</h2></div>`; }
+    else {
+      const rows = (SIM[s.id] || []).filter(r => byId.has(r[0]));
+      ids = rows.map(r => r[0]);
+      h = `<div class="mh"><h2>像这条的 ${rows.length} 条</h2><span class="s">按片种、产品、画面形式、值得学、标签、节奏、时长的重合度排${(window.SIM_META||{})["有镜头描述"]?"，有镜头描述的也比了描述":""}；第一格是你点的那条，拿来对照。</span></div>`
+        + `<div class="mgrid">${cardHTML(s, {no:0, seed:true, diff:fdiff(s)})}${rows.map((r,i) => cardHTML(byId.get(r[0]), {no:i+1, why:whyLike(s, byId.get(r[0]), r[2]), pick:true})).join("")}</div>`
+        + (rows.length ? "" : `<p class="hint">这条还没算相似结果：在仓库里跑 <code>python -I -X utf8 tools/build_similar.py</code>。</p>`)
+        + `<div class="mbar">${modeHash && history.length>1?`<button id="back">← 返回上一步</button>`:""}<button id="leave">回到全部视频</button></div>`;
+    }
+  }
+  $("#mode").innerHTML = h + pickBar(ids);
+  list = ids.map(id => byId.get(id)).filter(Boolean);   // 详情里 ← → 只在这一屏里翻
+  const nb = $("#nextbatch"); if (nb) nb.onclick = () => { const [g,d] = mode.key.split(":"); location.hash = `wall:${g}:${d}:${mode.batch+1}`; };
+  const lv = $("#leave"); if (lv) lv.onclick = resetAll;
+  const bk = $("#back"); if (bk) bk.onclick = () => history.back();
+  const sv = $("#psave"); if (sv) sv.onclick = savePick;
+  document.querySelectorAll("#mode [data-dir]").forEach(b => b.onclick = () => { location.hash = "wall:" + b.dataset.dir; });
+}
+async function savePick(){
+  const ids = ($("#pickbar").dataset.ids || "").split(",").filter(Boolean), proj = $("#pproj").value.trim();
+  if (!proj){ $("#pproj").focus(); $("#pproj").style.borderColor = "var(--acc)"; return; }
+  localStorage.setItem("bk_proj", proj);
+  const ch = ids.filter(i => chosen.has(i));
+  const body = {project: proj, direction: mode.type==="wall" ? mode.key : "像 " + mode.key, candidates: ids, chosen: ch,
+    rejected: ids.filter(i => !chosen.has(i)), user_words: $("#pwords").value.trim(), by: "看板"};
+  try { const r = await fetch("/api/pick", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
+    if (!r.ok) throw new Error(r.status); lastSaved = `记下了：选 ${ch.length} 条、没选 ${body.rejected.length} 条`; chosen = new Set(); await loadTeam(); }
+  catch(e){ lastSaved = "没记上（看板要用 tools/serve.py 开）"; }
+  renderMode();
+}
+async function loadTeam(){
+  if (!LOCAL) return;
+  try { const t = await (await fetch("/picks/挑选记录.jsonl", {cache:"no-store"})).text(); const m = new Map();
+    for (const line of t.split("\n")) { if (!line.trim()) continue; let r; try { r = JSON.parse(line); } catch(e){ continue; }
+      for (const id of r.chosen||[]) { const x = m.get(id) || {c:0}; x.c++; m.set(id, x); } }
+    teamPicks = m; } catch(e){}
+}
+$("#wallb").onclick = () => { location.hash = "wall:" + (mode && mode.type==="wall" ? mode.key : "片种:产品发布片"); };
+function resetAll(){ f = JSON.parse(F0); q = ""; $("#q").value = ""; shown = 60; sortBy = "new"; mode = null; modeHash = ""; if(location.hash) history.replaceState(null,"",location.pathname); render(); window.scrollTo(0,0); }
+function cardHTML(s, x = {}){
+  const tm = team(s.id);
+  return `<div class="card${x.no!=null?" numbered":""}${x.seed?" seed":""}" data-id="${esc(s.id)}">${thumb(s).replace('<div class="thumb">', `<div class="thumb">${x.no!=null?`<span class="no">${x.seed?"这条":x.no}</span>`:""}${tm?`<span class="teamtag">团队选过 ${tm.c} 次</span>`:""}`)}
+    <div class="meta"><h3>${esc(s.title)}</h3><div class="by">${esc(s.brand)}${s.published?" · "+esc(s.published):""} · ${esc(s.source_name)}</div>
+    ${x.diff ? `<div class="diff">${x.diff}</div>` : `<p class="${s.note?"":s.why_auto?"auto":""}">${esc(s.note || s.why_cn)}</p>`}
+    ${x.why ? `<div class="why">${x.why.map(w => `<span class="${/^团队/.test(w)?"team":""}">${esc(w)}</span>`).join("")}</div>` : ""}
+    <div class="tags">${heatTag(s)}<span class="tag kd">${esc(s.kind)}</span>${(s.learn||[]).map(u=>`<span class="tag" style="border-color:var(--acc)">学：${esc(u)}</span>`).join("")}${x.diff?"":(s.tags||[]).slice(0,s.learn?1:3).map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div>
+    <div class="cbtns"><button data-like="${esc(s.id)}">找像这条的</button>${x.pick && LOCAL ? `<button data-pick="${esc(s.id)}" class="${chosen.has(s.id)?"picked":""}">${chosen.has(s.id)?"✓ 选了":"选这条"}</button>` : ""}</div></div></div>`;
+}
 function render(){
+  $("#wallb").classList.toggle("on", !!mode && mode.type==="wall");
+  ["#grid","#sorts",".how","#count"].forEach(k => $(k).style.display = mode ? "none" : "");
+  $("#mode").classList.toggle("on", !!mode);
+  if (mode){ $("#more").style.display = "none"; $("#reset").style.display = "block"; nav(); return renderMode(); }
   $("#reset").style.display = (JSON.stringify(f)!==F0 || q) ? "block" : "none";
   list = sorted(C.filter(matchExcept("")));
   $("#count").textContent = `${list.length} 条（精选共 ${C.length} 条、${META["来源数"]||""} 个来源，${META["生成日期"]||""} 生成）· 点开直接看片，详情里 ← → 翻，按 / 搜索`;
   $("#sorts").innerHTML = "排序：" + SORTS.map(([k,l]) => `<button data-s="${k}" class="${sortBy===k?'on':''}">${l}</button>`).join("");
-  $("#grid").innerHTML = list.slice(0, shown).map(s => `<div class="card" data-id="${esc(s.id)}">${thumb(s)}
-    <div class="meta"><h3>${esc(s.title)}</h3><div class="by">${esc(s.brand)}${s.published?" · "+esc(s.published):""} · ${esc(s.source_name)}</div>
-    <p class="${s.note?"":s.why_auto?"auto":""}">${esc(s.note || s.why_cn)}</p>
-    <div class="tags">${heatTag(s)}<span class="tag kd">${esc(s.kind)}</span>${(s.learn||[]).map(u=>`<span class="tag" style="border-color:var(--acc)">学：${esc(u)}</span>`).join("")}${(s.tags||[]).slice(0,s.learn?1:3).map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div></div></div>`).join("");
+  $("#grid").innerHTML = list.slice(0, shown).map(s => cardHTML(s)).join("");
   $("#more").style.display = list.length > shown ? "block" : "none";
   nav();
 }
@@ -216,6 +353,7 @@ function openCard(id){
   $("#panel").innerHTML = `<button class="x" onclick="closeP()">×</button><div class="pv">
     ${player(s)}
     <a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">在${esc(s.platform)}打开 ↗</a>
+    <button class="likeb" onclick="location.hash='like:'+encodeURIComponent('${esc(s.id)}')">找像这条的 →</button>
     <div class="nums">${cell("播放",st.views!=null?num(st.views):null)}${cell("点赞",st.likes!=null?num(st.likes):null)}${cell("评论",st.comments!=null?num(st.comments):null)}${cell("转发",st.shares!=null?num(st.shares):null)}${cell("收藏",st.saves!=null?num(st.saves):null)}${cell("在投排名",st.ad_rank?st.ad_rank+" / "+st.ad_total:null)}${cell("已投天数",st.days_running)}${cell("时长",dur(s.duration_s))}${cell("每分钟切数",s.cuts_per_minute)}</div>
     <p style="color:var(--t3);font-size:12px;margin:8px 2px">${st.collected_at?`数据采集于 ${esc(st.collected_at)}，之后会变；播放量可能含广告投放。`:"这条没有采到热度数据。"}</p></div>
     <div class="doc"><h2>${esc(s.title)}</h2>
@@ -234,17 +372,22 @@ function openCard(id){
     <div class="lic">来源：${esc(s.source_name)}${(s.also_in||[]).length?"；也出现在："+esc(s.also_in.join("、")):""}<br>卡号：<code>${esc(s.id)}</code>　片子版权归品牌和制作方，这里只存链接和元数据。</div></div>`;
   $("#mask").classList.add("on"); mountTw();
 }
-function closeP(){ if(location.hash) history.replaceState(null,"",location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
+function closeP(){ if(location.hash && !isMode(location.hash.slice(1))) history.replaceState(null,"",modeHash ? "#"+modeHash : location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
 $("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
-  const k = b.dataset.k; if (k==="picked" || k==="award") f[k] = !f[k]; else f[k] = b.dataset.v; shown = 60; render(); });
-let tq; $("#q").addEventListener("input", e => { clearTimeout(tq); tq = setTimeout(() => { q = e.target.value.trim(); shown = 60; render(); }, 180); });
+  const k = b.dataset.k; if (k==="picked" || k==="award") f[k] = !f[k]; else f[k] = b.dataset.v; shown = 60; leaveMode(); render(); });
+let tq; $("#q").addEventListener("input", e => { clearTimeout(tq); tq = setTimeout(() => { q = e.target.value.trim(); shown = 60; leaveMode(); render(); }, 180); });
 $("#reset").onclick = resetAll; document.querySelector(".logo").style.cursor="pointer"; document.querySelector(".logo").onclick = resetAll;
 $("#more").onclick = () => { shown += 60; render(); };
 $("#sorts").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; sortBy = b.dataset.s; shown = 60; render(); });
 function step(d){ const id = decodeURIComponent(location.hash.slice(1)); const L = list.length ? list : C;
   const i = L.findIndex(x => x.id===id); if(i<0) return; const n = L[(i + d + L.length) % L.length]; history.replaceState(null,"","#"+n.id); openCard(n.id); }
 $("#prevb").onclick = () => step(-1); $("#nextb").onclick = () => step(1);
-$("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if(c) location.hash = c.dataset.id; });
+function cardClick(e){
+  const lb = e.target.closest("[data-like]"); if (lb){ e.stopPropagation(); location.hash = "like:" + lb.dataset.like; return; }
+  const pb = e.target.closest("[data-pick]"); if (pb){ e.stopPropagation(); const id = pb.dataset.pick; chosen.has(id) ? chosen.delete(id) : chosen.add(id); renderMode(); return; }
+  const c = e.target.closest(".card"); if(c) location.hash = c.dataset.id;
+}
+$("#grid").addEventListener("click", cardClick); $("#mode").addEventListener("click", cardClick);
 $("#mask").addEventListener("click", e => { if(e.target.id==="mask" || e.target.classList.contains("wrap")) closeP(); });
 document.addEventListener("keydown", e => {
   if (e.key==="Escape") closeP();
@@ -253,8 +396,11 @@ document.addEventListener("keydown", e => {
   if (open && e.key==="ArrowRight") step(1);
   if (!open && e.key==="/" && document.activeElement!==$("#q")){ e.preventDefault(); $("#q").focus(); }
 });
-const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); if(h) openCard(h); else closeP(); };
+const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1));
+  if (isMode(h)) { setMode(h); closeP(); return; }
+  if (h) openCard(h); else { if (mode){ mode = null; modeHash = ""; render(); } closeP(); } };
 window.addEventListener("hashchange", fromHash); render(); fromHash();
+loadTeam().then(() => { if (teamPicks.size) mode ? renderMode() : render(); });
 </script>
 </body>
 </html>

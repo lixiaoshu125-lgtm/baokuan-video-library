@@ -1,10 +1,12 @@
 """打包在线版到 dist/site：看板放根目录，再带上给 AI 读的文件（llms.txt、ai/、catalog.json、给AI用.md、统计.json）。
 用法：python -I -X utf8 tools/pack_site.py     （.github/workflows/pages.yml 每次推送 main 自动跑，发布到 GitHub Pages）
 """
-import shutil
+import shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# 先按最新的 catalog.json 重算找相似和挑片墙（site/similar.js），免得网站上的是旧的
+subprocess.run([sys.executable, "-I", "-X", "utf8", str(ROOT / "tools" / "build_similar.py")], check=True)
 OUT = ROOT / "dist" / "site"
 BASE = "https://lixiaoshu125-lgtm.github.io/baokuan-video-library/"
 shutil.rmtree(OUT, ignore_errors=True)

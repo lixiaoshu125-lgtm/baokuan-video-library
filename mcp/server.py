@@ -7,8 +7,12 @@
   python -I -X utf8 mcp/server.py search "Runway 口播" --kind 口播广告 --limit 5
   python -I -X utf8 mcp/server.py get mcpads-2547591879060004
   python -I -X utf8 mcp/server.py facets
+  python -I -X utf8 mcp/server.py wall 产品发布片 --n 12            （挑片墙：一个方向铺 12 条差别拉开的）
+  python -I -X utf8 mcp/server.py similar <卡号> --limit 9          （找像这条的）
+  python -I -X utf8 mcp/server.py pick --project 某某发布片 --candidates 卡号1,卡号2,卡号3 --chosen 卡号2 --words "用户原话"
+  python -I -X utf8 mcp/server.py picks [--project 某某发布片]       （看以前的挑选记录）
 """
-import io, json, re, sys
+import importlib.util, io, json, re, sys
 from collections import Counter
 from pathlib import Path
 
@@ -19,6 +23,10 @@ KINDS = ["产品发布片", "功能演示", "品牌片", "电视广告", "信息
 INDUSTRIES = ["AI与软件", "消费电子", "汽车出行", "美妆个护", "食品饮料", "服饰运动", "游戏娱乐", "金融", "电商零售",
               "文旅地产", "公益政府", "医疗健康", "教育", "家居家电", "其他"]
 _cat = None
+_spec = importlib.util.spec_from_file_location("similar", ROOT / "tools" / "similar.py")  # 挑片墙 / 找相似 / 挑选记录，和看板共用
+sim = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(sim)
+_ix = {}
 
 
 def catalog():
@@ -155,6 +163,84 @@ def list_facets():
             "看板": BOARD + "（先在仓库里跑 python -I -X utf8 tools/serve.py）"}
 
 
+def _index(tier):
+    if tier not in _ix:
+        _ix[tier] = sim.Index(catalog() if tier == "精选" else catalog() + pool())
+    return _ix[tier]
+
+
+def _wall_link(key, batch=0):
+    return f"{ONLINE}#wall:{key}" + (f":{batch}" if batch else "")
+
+
+def pick_wall(direction="产品发布片", n=12, exclude=None, tier="精选"):
+    ix, picks = _index(tier), sim.Picks()
+    label, cands = sim.direction_pool(ix.items, direction)
+    n = max(6, min(int(n or 12), 16))
+    wall = ix.wall(cands, n, exclude=exclude or [], picks=picks)
+    rows = []
+    for i, s in enumerate(wall, 1):
+        b = brief(s)
+        row = {"编号": i, "id": s["id"], "片名": s.get("title"), "品牌": s.get("brand"), "差在哪": ix.facets_of(s),
+               "凭什么值得学": s.get("note"), "原片": s.get("url"), "看板": b["看板"]}
+        tb = picks.boost(s["id"])[1]
+        if tb:
+            row["团队记录"] = tb
+        rows.append(row)
+    key = next((f"{g}:{direction}" for g, names in (("片种", sim.KINDS), ("产品", sim.PRODUCTS)) if direction in names), "")
+    out = {"方向": label, "这一类共": len(cands), "挑片墙": rows}
+    if key:
+        out["看板上的同一面墙"] = _wall_link(key) + "（看板上的墙不参考挑选记录，所以顺序可能和这里略有不同）"
+    if picks.rows:
+        out["参考了挑选记录"] = f"{len(picks.rows)} 次挑选：团队以前选过的往前提，端上来没选的往后放"
+    out["下一步"] = ("把编号和看板链接一起给用户（一条消息里放全），让他点开看片挑；不要替他描述感觉。"
+                  "他挑中某条后用 similar_videos(那条的 id) 往下收窄；要换一批，把这批的 id 放进 exclude 再调一次。"
+                  "用户拍板后用 record_pick 记下项目名、候选、选了哪条、用户原话。")
+    return out
+
+
+def similar_videos(id, limit=9, tier="精选"):
+    ix, picks = _index(tier), sim.Picks()
+    if id not in ix.by_id:
+        s = next((x for x in catalog() + pool() if x["id"] == id), None)
+        if not s:
+            return {"错误": f"没有卡号 {id}"}
+        ix = _index("全部")
+    rows = ix.similar(id, max(1, min(int(limit or 9), 30)), picks=picks)
+    seed = ix.by_id[id]
+    return {"这条": {"id": id, "片名": seed.get("title"), "差在哪": ix.facets_of(seed), "看板": f"{ONLINE}#{id}"},
+            "像这条的": [{"编号": i, "id": o["id"], "相似分": sc, "为什么像": why, "片名": o.get("title"), "品牌": o.get("brand"),
+                       "凭什么值得学": o.get("note"), "原片": o.get("url"), "看板": f"{ONLINE}#{o['id']}"}
+                      for i, (sc, o, why) in enumerate(rows, 1)],
+            "看板上一起看": f"{ONLINE}#like:{id}",
+            "镜头描述": f"库里有镜头级描述的 {ix.n_shots} 条，" + ("两条都有时已算进相似分。" if ix.n_shots else "现在还没有，只按字段算。"),
+            "下一步": "把「看板上一起看」链接发给用户（第一格是原来那条，方便对照），让他挑；拍板后 record_pick 记下。"}
+
+
+def record_pick(project, chosen, candidates=None, user_words="", rejected=None, direction="", note=""):
+    if isinstance(chosen, str):
+        chosen = [x for x in re.split(r"[\s,，]+", chosen) if x]
+    if isinstance(candidates, str):
+        candidates = [x for x in re.split(r"[\s,，]+", candidates) if x]
+    known = {s["id"] for s in catalog() + pool()}
+    unknown = [x for x in (chosen or []) + (candidates or []) if x not in known]
+    row = sim.record_pick(project, candidates or [], chosen, user_words=user_words, rejected=rejected,
+                          direction=direction, note=note, by="AI")
+    out = {"记下了": row, "存在": str(sim.PICKS)}
+    if unknown:
+        out["提醒"] = f"这些卡号库里没有，检查一下：{unknown}"
+    return out
+
+
+def pick_history(project="", limit=20):
+    p = sim.Picks()
+    rows = [r for r in p.rows if not project or project in (r.get("project") or "")]
+    cat = {s["id"]: s for s in catalog()}
+    t = lambda i: (cat.get(i) or {}).get("title") or i
+    return {"共": len(rows), "最近的": [{**r, "选了": [t(i) for i in r.get("chosen") or []]} for r in rows[-int(limit or 20):][::-1]],
+            "最常被选": [{"id": i, "片名": t(i), "次数": n} for i, n in p.chosen.most_common(10)]}
+
+
 TOOLS = [
     {"name": "search_videos",
      "description": "在爆款视频库里搜参考片：产品发布片、功能演示、品牌片、电视广告、信息流广告、口播广告、AI 制作的宣传片和短片。每条有原片链接、品牌、行业、时长、发布时间、播放点赞（注明采集日期）、风格手法标签和一句话看点。做片前用它挑 3–5 条同类参考片给用户看，再去看原片拆结构。",
@@ -184,8 +270,34 @@ TOOLS = [
     {"name": "list_facets",
      "description": "列出库里有哪些片种、行业、热度档、来源、常见标签，各多少条，以及看板地址。",
      "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "pick_wall",
+     "description": "挑片墙：给一个大方向（片种或产品，也能填关键词），一次铺 9–12 条画面形式、节奏、时长、风格差得最开的参考片，带编号和看板链接（看板里点开直接播）。用户说不清想要什么时先用它让他看着挑，挑中一条再用 similar_videos 往下收窄，不要让用户描述感觉。会参考团队以前的挑选记录。",
+     "inputSchema": {"type": "object", "properties": {
+         "direction": {"type": "string", "description": "片种（" + " / ".join(sim.KINDS) + "）或产品（" + " / ".join(sim.PRODUCTS) + "），也能填关键词如『数字人』"},
+         "n": {"type": "integer", "default": 12, "description": "铺几条，6–16"},
+         "exclude": {"type": "array", "items": {"type": "string"}, "description": "换一批时把已经给用户看过的卡号放这里"},
+         "tier": {"type": "string", "enum": ["精选", "全部"], "default": "精选"}}}},
+    {"name": "similar_videos",
+     "description": "找像这条的：给一个卡号，按片种、产品、画面形式、值得学、标签、节奏、时长的重合度（有镜头级描述时也比描述）排出最像的 6–9 条，每条说明为什么像。用户在挑片墙里挑中一条后用它收窄。",
+     "inputSchema": {"type": "object", "required": ["id"], "properties": {
+         "id": {"type": "string", "description": "卡号"}, "limit": {"type": "integer", "default": 9},
+         "tier": {"type": "string", "enum": ["精选", "全部"], "default": "精选"}}}},
+    {"name": "record_pick",
+     "description": "记下一次挑选：在项目里给用户端上候选、用户拍板后调用。存本机 picks/挑选记录.jsonl（不进 git、不上网站），以后挑片墙和找相似会把团队选过的往前提。",
+     "inputSchema": {"type": "object", "required": ["project", "chosen"], "properties": {
+         "project": {"type": "string", "description": "项目名"},
+         "chosen": {"type": "array", "items": {"type": "string"}, "description": "用户选了哪几条（卡号）"},
+         "candidates": {"type": "array", "items": {"type": "string"}, "description": "这次端给用户的全部候选卡号"},
+         "rejected": {"type": "array", "items": {"type": "string"}, "description": "明确不要的；不填 = 候选里没选的"},
+         "user_words": {"type": "string", "description": "用户原话（为什么选、为什么不要），照抄不改写"},
+         "direction": {"type": "string", "description": "这次是按什么方向挑的，如『片种:产品发布片』或『像 某卡号』"},
+         "note": {"type": "string", "description": "补充"}}}},
+    {"name": "pick_history",
+     "description": "看以前的挑选记录：某个项目选过哪些、团队最常选哪些。",
+     "inputSchema": {"type": "object", "properties": {"project": {"type": "string"}, "limit": {"type": "integer", "default": 20}}}},
 ]
-FUNCS = {"search_videos": search_videos, "get_video": get_video, "list_facets": list_facets}
+FUNCS = {"search_videos": search_videos, "get_video": get_video, "list_facets": list_facets,
+         "pick_wall": pick_wall, "similar_videos": similar_videos, "record_pick": record_pick, "pick_history": pick_history}
 
 
 def reply(id_, result=None, error=None):
@@ -205,8 +317,8 @@ def handle(req):
     if m == "initialize":
         ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
         reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "baokuan-video-library", "version": "1.0.0"},
-                    "instructions": "爆款视频库：做广告片、发布片、宣传片前，先 search_videos 挑几条同类参考片给用户看原片，选定后 get_video 取全部信息，再看原片拆结构。只借结构和手法，不照搬。"})
+                    "serverInfo": {"name": "baokuan-video-library", "version": "1.1.0"},
+                    "instructions": "爆款视频库：做广告片、发布片、宣传片前给用户找参考片。用户说不清要什么时，先 pick_wall 铺一面差别拉开的墙让他看着挑，挑中一条用 similar_videos 往下收窄；知道要什么就 search_videos。用户拍板后 record_pick 记下项目名、候选、选了哪条和原话。选定后 get_video 取全部信息，再看原片拆结构。只借结构和手法，不照搬。"})
     elif m == "ping":
         reply(id_, {})
     elif m == "tools/list":
@@ -249,8 +361,38 @@ def cli(argv):
     g = sub.add_parser("get")
     g.add_argument("id")
     sub.add_parser("facets")
+    w = sub.add_parser("wall")
+    w.add_argument("direction", nargs="?", default="产品发布片")
+    w.add_argument("--n", type=int, default=12)
+    w.add_argument("--exclude", default="")
+    w.add_argument("--tier", default="精选")
+    m = sub.add_parser("similar")
+    m.add_argument("id")
+    m.add_argument("--limit", type=int, default=9)
+    m.add_argument("--tier", default="精选")
+    pk = sub.add_parser("pick")
+    pk.add_argument("--project", required=True)
+    pk.add_argument("--chosen", required=True, help="逗号分开")
+    pk.add_argument("--candidates", default="", help="逗号分开")
+    pk.add_argument("--rejected", default=None, help="逗号分开；不填 = 候选里没选的")
+    pk.add_argument("--words", default="", help="用户原话")
+    pk.add_argument("--direction", default="")
+    pk.add_argument("--note", default="")
+    ph = sub.add_parser("picks")
+    ph.add_argument("--project", default="")
+    ph.add_argument("--limit", type=int, default=20)
     a = vars(ap.parse_args(argv))
     cmd = a.pop("cmd")
+    split = lambda x: [i for i in re.split(r"[\s,，]+", x or "") if i]
+    if cmd == "wall":
+        return print(json.dumps(pick_wall(a["direction"], a["n"], split(a["exclude"]), a["tier"]), ensure_ascii=False, indent=1))
+    if cmd == "similar":
+        return print(json.dumps(similar_videos(a["id"], a["limit"], a["tier"]), ensure_ascii=False, indent=1))
+    if cmd == "pick":
+        rj = split(a["rejected"]) if a["rejected"] is not None else None
+        return print(json.dumps(record_pick(a["project"], split(a["chosen"]), split(a["candidates"]), a["words"], rj, a["direction"], a["note"]), ensure_ascii=False, indent=1))
+    if cmd == "picks":
+        return print(json.dumps(pick_history(a["project"], a["limit"]), ensure_ascii=False, indent=1))
     if cmd == "search":
         a["sort"] = a["sort"] or "default"
         a["limit"] = a["limit"] or 15

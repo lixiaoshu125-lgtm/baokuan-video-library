@@ -6,7 +6,7 @@
 在线版（不在这台电脑上也能用）：看板 https://lixiaoshu125-lgtm.github.io/baokuan-video-library/ ；AI 入口 https://lixiaoshu125-lgtm.github.io/baokuan-video-library/llms.txt 。
 
 ## 三种查法（任选）
-1. **插件**（装过的话工具名是 `mcp__baokuan-video-library__*`）：`search_videos`、`get_video`、`list_facets`。
+1. **插件**（装过的话工具名是 `mcp__baokuan-video-library__*`）：`search_videos`、`get_video`、`list_facets`；看着挑用 `pick_wall`、`similar_videos`、`record_pick`、`pick_history`（见下面「看着挑」一节）。
 2. **命令行**（没装插件就用这个，输出 JSON）：
    ```
    python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py search "视频生成 快剪" --kind 产品发布片 --min_views 1000000 --max_duration 60 --limit 8
@@ -27,6 +27,13 @@
 ```
 python -I -X utf8 C:\Users\langh\repos\baokuan-video-library\mcp\server.py search --product Agent与办公效率 --learn 开头钩子 --limit 8
 ```
+
+## 用户说不清要什么：铺墙让他看着挑（优先用这个）
+用户能判断合不合适、说不清想要什么。别让他描述感觉，按这三步：
+1. **铺墙**：`pick_wall(direction)`（命令行 `server.py wall 产品发布片`），direction 填片种或产品（也能填关键词）。一次 12 条，画面形式、节奏、时长、风格差得最开。把编号、片名和看板链接放在同一条消息里给用户，或直接发看板的墙：`https://lixiaoshu125-lgtm.github.io/baokuan-video-library/#wall:片种:产品发布片`。都不要 → 把这批 id 放进 `exclude` 再铺一批。
+2. **收窄**：用户挑中某条 → `similar_videos(卡号)`（命令行 `server.py similar <卡号>`），排出最像的 9 条，每条带「为什么像」。发看板链接 `…/#like:<卡号>`（第一格是原来那条，方便对照）。可以连着收窄几轮。
+3. **记下**：用户拍板后 `record_pick(project, chosen, candidates, user_words)`（命令行 `server.py pick --project … --candidates … --chosen … --words "原话"`）。user_words 照抄用户原话。记录存本机 `picks/挑选记录.jsonl`，不进 git、不上网站；以后铺墙和找相似会把团队选过的往前提。`pick_history` 看以前选过什么。
+- 「为什么像」和「差在哪」是按字段算的（片种、产品、画面形式、值得学、标签、节奏、时长），`form` 和标签是模型读资料写的、没看片；有 `shots/<卡号>.json`（看过片的镜头描述）的会多比一项「镜头描述相近」。节奏「不详」= 没有切点数据。
 
 ## 用户给了主题让你挑参考片
 0. 先按上一节用 `product` / `learn` 在精选里搜；下面几步是精选里不够、要到备选池里找时用的。
