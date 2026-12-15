@@ -1,0 +1,430 @@
+{
+ "id": "tech-launch-classics-3c9f53cad0",
+ "video_duration": 49.9,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-15",
+ "secs": 134,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 5.9,
+   "scale": "中景",
+   "camera": "缓慢旋转",
+   "visual": "纯黑中亮起银色全键盘手机轮廓，随后正面居中呈现黑底极简界面并微幅偏转。",
+   "text": "12:25 5G thursday, january 29 sunny, 68° team meeting · 1:00 pm 3 renew my passport 17 Note Event Timer To Do Call Message Camera Memo",
+   "audio": "低沉电子氛围铺底渐入，随后出现轻快电子合成器弹拨节拍。",
+   "role": "产品出场",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 5.9,
+   "end": 6.0,
+   "scale": "近景",
+   "camera": "快速切角",
+   "visual": "手机迅速斜转切入底部与侧边角度的极短过渡帧（不确定）。",
+   "text": "",
+   "audio": "电子弹拨节拍持续。",
+   "role": "节奏过渡",
+   "link": "同一样东西动作接着做",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.0,
+   "end": 6.6,
+   "scale": "近景",
+   "camera": "缓慢推近",
+   "visual": "深灰渐变底上手机大幅斜倾，露出底部接口、银色全键盘与完整黑底主屏。",
+   "text": "12:25 5G thursday, january 29 sunny, 68° team meeting · 1:00 pm 3 renew my passport 17 Note Event Timer To Do Call Message Camera Memo",
+   "audio": "清脆电子弹拨音加快推进。",
+   "role": "展现机身立体感",
+   "link": "同一样东西角度切换",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.6,
+   "end": 9.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "斜角特写银色实体键盘与屏幕底栏，逐字键入待办文字后弹出橙色完成勾选提示。",
+   "text": "add to todo list -buy milk added to todos",
+   "audio": "清脆实体按键敲击声配轻快电子鼓点，完成时响起轻柔提示音。",
+   "role": "操作步骤",
+   "link": "同一样东西推近细节",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 9.5,
+   "end": 9.6,
+   "scale": "近景",
+   "camera": "快速拉远",
+   "visual": "从键盘特写瞬切拉回手机正面的极短过渡帧（不确定）。",
+   "text": "",
+   "audio": "电子鼓点持续。",
+   "role": "节奏过渡",
+   "link": "同一样东西迅速切回",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 9.6,
+   "end": 10.0,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "暗底居中展示手机正面，主屏待办列表已新增刚输入的条目，数字变为24。",
+   "text": "12:25 5G thursday, january 29 sunny, 68° team meeting · 1:00 pm 3 buy milk 24 Note Event Timer To Do Call Message Camera Memo",
+   "audio": "明快电子节拍衔接。",
+   "role": "回报",
+   "link": "因果呼应上镜输入",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 10.0,
+   "end": 11.3,
+   "scale": "大特写",
+   "camera": "环绕推进",
+   "visual": "微距扫过银色圆润顶框与背部凸起镜头模组侧面，浅灰渐变光凸显金属倒角。",
+   "text": "",
+   "audio": "轻快电子鼓点与低音律动增强。",
+   "role": "展示工业设计",
+   "link": "同一样东西切微距",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.3,
+   "end": 14.0,
+   "scale": "大特写",
+   "camera": "缓慢环绕",
+   "visual": "镜头环绕背部单摄与闪光灯大特写，紫调镜片反光与磨砂银背板质感清晰。",
+   "text": "",
+   "audio": "规律电子鼓点与合成器节拍平稳推进。",
+   "role": "展示镜头细节",
+   "link": "同一样东西视角续转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.0,
+   "end": 16.2,
+   "scale": "特写",
+   "camera": "斜向平推",
+   "visual": "斜角特写机身左侧银色金属中框与实体按键，同时带出倾斜的黑底主屏与键盘。",
+   "text": "12:25 thursday, january 29 sunny, 68° team meeting · 1:00 pm renew my passport Note Event Timer To Do Call Message Camera Memo",
+   "audio": "电子节拍稳定律动。",
+   "role": "展示侧面中框",
+   "link": "同一样东西转至侧面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 16.2,
+   "end": 17.6,
+   "scale": "特写",
+   "camera": "缓慢上摇",
+   "visual": "正面特写黑底主屏日程与功能图标，镜头上移露出银色窄边框与顶部状态栏。",
+   "text": "12:25 5G thursday, january 29 sunny, 68° team meeting · 1:00 pm 3 renew my passport 17 Note Event Timer To Do",
+   "audio": "电子鼓点持续推进。",
+   "role": "展示极简界面",
+   "link": "同一样东西切正面屏幕",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.6,
+   "end": 17.7,
+   "scale": "大特写",
+   "camera": "瞬切",
+   "visual": "屏幕顶栏切向实体键盘微距的极短单帧过渡（不确定）。",
+   "text": "",
+   "audio": "电子鼓点卡点。",
+   "role": "卡点过渡",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.7,
+   "end": 18.6,
+   "scale": "大特写",
+   "camera": "缓慢横移",
+   "visual": "微距特写银色实体按键中央区域，清晰展现键帽立体弧度与深灰丝印字符。",
+   "text": "",
+   "audio": "电子节拍紧凑卡点。",
+   "role": "展示键盘做工",
+   "link": "同一样东西切键盘微距",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 18.6,
+   "end": 20.0,
+   "scale": "大特写",
+   "camera": "缓慢横移",
+   "visual": "换角微距扫过银色键盘中右侧按键，突出J键触觉盲点与冷调金属光泽。",
+   "text": "",
+   "audio": "电子鼓点持续快切节奏。",
+   "role": "延续键盘细节",
+   "link": "同一样东西换角度",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 20.0,
+   "end": 21.2,
+   "scale": "特写",
+   "camera": "缓慢平移",
+   "visual": "特写机身左下圆角金属中框与左下角功能按键，暗灰渐变背光照出边缘高光。",
+   "text": "",
+   "audio": "电子节拍保持紧凑。",
+   "role": "展示边角工艺",
+   "link": "同一样东西移至左下角",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 21.2,
+   "end": 22.3,
+   "scale": "特写",
+   "camera": "缓慢平移",
+   "visual": "纯黑底上特写银色背板左上角，展示圆润转角、单摄镜头、纹理闪光灯与顶键。",
+   "text": "",
+   "audio": "电子鼓点持续推进。",
+   "role": "展示背部布局",
+   "link": "同一样东西切背面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.3,
+   "end": 23.6,
+   "scale": "大特写",
+   "camera": "跟随旋转",
+   "visual": "微距特写圆形银色物理开关，滑块在凹槽内拨动遮住红点，展现专注模式切换。",
+   "text": "",
+   "audio": "配乐短暂留白，突出一声干脆的物理开关拨动咔哒音效。",
+   "role": "停顿",
+   "link": "同一样东西切功能键",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.6,
+   "end": 25.9,
+   "scale": "大特写",
+   "camera": "缓慢下移",
+   "visual": "微距沿右侧金属按键滑向银色背板右下角，渐露五点排列的极简品牌暗纹标志。",
+   "text": "",
+   "audio": "低频电子氛围回升，衔接下一段高潮节拍。",
+   "role": "展示品牌暗纹",
+   "link": "声音带过去并沿机身滑下",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 25.9,
+   "end": 26.3,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "多台黑白灰配色手机背板叠成扇形，从画面左上角快速切入暗灰径向光背景。",
+   "text": "",
+   "audio": "电子鼓点重新爆发进入高潮。",
+   "role": "引出多配色",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.3,
+   "end": 30.4,
+   "scale": "中景",
+   "camera": "图形动画",
+   "visual": "六台黑、灰、银色手机背面在暗底聚光下呈风车状旋转展开，随后重新收拢。",
+   "text": "",
+   "audio": "轻快饱满的电子鼓点与合成器旋律流畅推进。",
+   "role": "情绪高潮",
+   "link": "动作接着做",
+   "transition": "变形",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.4,
+   "end": 33.5,
+   "scale": "中景",
+   "camera": "缓慢微动",
+   "visual": "暗灰光晕底上并排展示磨砂黑机身背面与半露的正面屏幕及黑色实体键盘。",
+   "text": "5G 29 meeting · 1:00 pm my passport Event Timer To Do Message Camera Memo",
+   "audio": "电子节拍保持稳定律动。",
+   "role": "展示黑色版本",
+   "link": "收拢动作衔接双机",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 33.5,
+   "end": 36.6,
+   "scale": "中景",
+   "camera": "缓慢旋转",
+   "visual": "切换为银色机身正反双机并排，左侧正面亮屏、右侧银背微转展示镜头与中框。",
+   "text": "12:25 5G thursday, january 29 sunny, 68° team meeting · 1:00 pm 3 renew my passport 17 Note Event Timer To Do Call Message Camera Memo",
+   "audio": "电子节拍继续推进并略带渐收感。",
+   "role": "展示银色版本",
+   "link": "同一样东西同一位置换色",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 36.6,
+   "end": 38.5,
+   "scale": "中景",
+   "camera": "图形动画",
+   "visual": "黑色双机化作漩涡状灰白粒子向四周消散，纯黑画面中心留下一抹微弱红晕。",
+   "text": "",
+   "audio": "电子鼓点渐弱，转为带颗粒感的轻柔合成器音效。",
+   "role": "转场收束",
+   "link": "同一样东西同一位置消散",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.5,
+   "end": 40.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底微红光晕中浮现白色日期字卡与橙红短下划线，停顿后渐隐。",
+   "text": "august 10",
+   "audio": "轻柔电子脉冲声配合字卡出现。",
+   "role": "公布发售日期",
+   "link": "声音带过去",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 40.5,
+   "end": 43.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底居中依次显现白色众筹平台字卡，随后淡出至短暂停顿黑屏。",
+   "text": "only on KICKSTARTER",
+   "audio": "清脆节奏轻响伴随文字浮现。",
+   "role": "交代发售平台",
+   "link": "同一风格字卡衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 43.5,
+   "end": 46.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底居中浮现橙红色五点图标与品牌名，微红光晕映衬后淡出。",
+   "text": "minimal",
+   "audio": "短促柔和的电子音符轻响。",
+   "role": "品牌署名",
+   "link": "同一风格字卡衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 46.0,
+   "end": 49.9,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "全程纯黑画面留白收尾。",
+   "text": "",
+   "audio": "微弱电子余韵与轻柔提示音渐弱至无声。",
+   "role": "留白收尾",
+   "link": "淡出承接",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 6.6,
+   "part": "产品亮相",
+   "what": "暗场渐亮露出银色全键盘手机外观与极简黑底界面。"
+  },
+  {
+   "start": 6.6,
+   "end": 10.0,
+   "part": "核心交互",
+   "what": "实体键盘键入待办并同步至主屏，展示专注输入体验。"
+  },
+  {
+   "start": 10.0,
+   "end": 25.9,
+   "part": "工业细节",
+   "what": "快切多角度微距展示镜头、中框、屏幕、键盘与静音开关。"
+  },
+  {
+   "start": 25.9,
+   "end": 38.5,
+   "part": "多色展示",
+   "what": "多台黑白灰机身扇形展开，随后双机展示配色并粒子消散。"
+  },
+  {
+   "start": 38.5,
+   "end": 49.9,
+   "part": "发售收尾",
+   "what": "依次呈现发售日期、众筹平台与品牌标志，黑屏留白收束。"
+  }
+ ],
+ "rhythm": "前6秒慢速暗场亮相，6.6秒起随电子鼓点提速；10至26秒以1至2秒快切密集展示硬件细节，22秒拨动开关制造听觉停顿；后半段回归舒缓，以字卡留白收尾。",
+ "audio_overall": {
+  "voice": "全程无旁白、无口播人声",
+  "music": "暗场低音铺底转极简电子节拍与清脆合成器弹拨，结尾渐弱",
+  "sfx": "实体按键敲击声、待办提示音、静音开关拨动咔哒声与电子轻响"
+ },
+ "learn_points": [
+  {
+   "start": 6.6,
+   "end": 10.0,
+   "tag": "界面动效",
+   "what": "实体键盘输入与屏幕待办实时联动，3秒内讲清全键盘极简手机的核心卖点。",
+   "how": "用斜角特写同框拍键盘与底栏，逐字打字配清脆机械按键音效，回车出勾选提示后切回主屏显示新增条目。"
+  },
+  {
+   "start": 17.7,
+   "end": 23.6,
+   "tag": "节奏与剪辑",
+   "what": "用约1秒快切串联键盘与镜头微距，最后落到静音开关拨动声制造节奏停顿。",
+   "how": "按鼓点每1至1.4秒切一次大特写展示材质，在密集快切后放慢动作并用干脆开关咔哒声做情绪断点。"
+  },
+  {
+   "start": 26.3,
+   "end": 36.5,
+   "tag": "画面与运镜",
+   "what": "多台机身扇形旋转展开再收拢，自然过渡到黑白双色正反面同框展示。",
+   "how": "三维渲染多配色机身叠加成扇面，绕中心旋转展开露全貌，收拢后衔接正反并排中景，暗灰渐变底凸显金属质感。"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "全程高精度三维硬表面渲染、精确文字UI联动与物理开关动画，AI直出难保细节一致。"
+ },
+ "form": "三维渲染",
+ "form_why": "全程高精度三维产品渲染配UI动态，结尾接纯黑图形字卡。",
+ "learn": [
+  "界面动效",
+  "节奏与剪辑",
+  "画面与运镜"
+ ],
+ "note": "无旁白纯靠三维微距与声画卡点讲清硬件卖点，适合学实体按键与UI联动演示、1秒微距快切和静音开关听觉断点手法。",
+ "search_text": "三维产品渲染 无旁白 暗场亮相 实体键盘打字联动UI 微距大特写快切 静音开关音效断点 多配色扇形展开 极简字卡收尾",
+ "cut_check": {
+  "neon_cuts": 25,
+  "snapped": 14,
+  "machine_cuts": 44,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "2026-12-15 截帧拼图核对（Sonnet 子代理，1 次），描述没改，checked 仍是未核对：3 处对不上——第 7 镜拼图上还是手机正面待办列表（第 6 镜的画面）；第 11 镜（0.1 秒）里有切点、先后和表里相反；第 18 镜拼图上是银色背板带品牌暗纹（第 17 镜结尾），扇形手机堆到第 19 镜才出现。其余对得上。"
+}

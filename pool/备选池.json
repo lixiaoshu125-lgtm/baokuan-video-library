@@ -479438,6 +479438,108 @@
 }
 },
 {
+"id": "tech-launch-classics-c762aa799f",
+"title": "Excited on the Inside 30\" | Google Pixel 10 Pro",
+"title_cn": "Pixel 10 Pro 澳洲 30 秒：内心很激动",
+"brand": "Google Pixel",
+"tier": "备选",
+"note": "30 秒一个冷面人物小品，产品只在包袱处出现一次；4 万播放 796 赞，没有硬证据，留作短故事结构对照。",
+"product": "手机电脑等消费电子",
+"learn": [
+"幽默与创意"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "一万以上",
+"why_cn": "【Neon 看片草稿】30 秒一个人物小品：男子面无表情自述夺冠很兴奋，16 秒掏出手机让 AI 写夺冠感言抖包袱，产品只出现在包袱那一下。",
+"url": "https://www.youtube.com/watch?v=Zw1PxKHpYng",
+"tags": [
+"实拍",
+"幽默",
+"口播"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Zw1PxKHpYng/hqdefault.jpg",
+"stats": {
+"views": 40375,
+"likes": 796,
+"collected_at": "2026-12-15"
+},
+"duration_s": 30,
+"published": "2026-01-15",
+"platform_title": "Excited on the Inside 30\" | Google Pixel 10 Pro",
+"channel": "Google Australia",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"宣传广告"
+],
+"keep": 3,
+"hot_score": 40375.0,
+"picked": true,
+"media": {
+"poster": "https://i.ytimg.com/vi/Zw1PxKHpYng/hqdefault.jpg"
+}
+},
+{
+"id": "tech-launch-classics-2f00de5f00",
+"title": "BOOX Palma 2: Pure Living, Focused Mind",
+"title_cn": "BOOX Palma 2 墨水屏小设备 33 秒",
+"brand": "BOOX",
+"tier": "备选",
+"note": "33 秒无旁白小屏墨水屏设备片，一句短字幕讲一个卖点；493 万播放只有 536 赞，像投放量。",
+"product": "手机电脑等消费电子",
+"learn": [
+"节奏与剪辑",
+"画面与运镜"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "【Neon 看片草稿】33 秒无旁白：开场手持亮相加品名大字，灰白空间和暗光来回切，每段一句短字幕讲一个卖点，手写标志收尾。",
+"url": "https://www.youtube.com/watch?v=mJHrVLj-coU",
+"tags": [
+"实拍",
+"字卡快剪",
+"无对白",
+"极简"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/mJHrVLj-coU/hqdefault.jpg",
+"stats": {
+"views": 4931336,
+"likes": 536,
+"collected_at": "2026-12-15"
+},
+"duration_s": 33,
+"published": "2024-10-23",
+"platform_title": "BOOX Palma 2: Pure Living, Focused Mind",
+"channel": "BOOX",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 4931336.0,
+"picked": true,
+"media": {
+"poster": "https://i.ytimg.com/vi/mJHrVLj-coU/hqdefault.jpg"
+}
+},
+{
 "id": "ai-brand-ads-e9b3436cba",
 "title": "Coca-Cola - Secret Santa (AI-Generated Christmas Ad 2024)",
 "title_cn": "可口可乐 秘密圣诞老人（AI圣诞广告）",

@@ -1923,5 +1923,492 @@
 "published": "2026-08-25",
 "platform_title": "The new Mac mini with M6",
 "channel": "Apple"
+},
+{
+"title": "Introducing The Minimal Phone 2",
+"title_cn": "Minimal Phone 2 发布片：先讲手机干扰生活，再亮出键盘手机",
+"brand": "The Minimal Company",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"口播",
+"故事片",
+"极简"
+],
+"why_cn": "【Neon 看片草稿】先讲问题再出硬件：前半分钟用约会、居家场景配旁白讲手机喧宾夺主（手机只顺带入画），约 36 秒才给键盘手机正式的产品特写，结尾回到生活场景。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=BwtLALItaMo",
+"cover": "https://i.ytimg.com/vi/BwtLALItaMo/hqdefault.jpg",
+"stats": {
+"views": 193026,
+"likes": 3077,
+"collected_at": "2026-12-15"
+},
+"duration_s": 101,
+"published": "2026-08-09",
+"platform_title": "Introducing The Minimal Phone 2",
+"channel": "The Minimal Company"
+},
+{
+"title": "A radically different phone.",
+"title_cn": "Light Phone：一台完全不同的手机",
+"brand": "Light Phone",
+"industry": "消费电子",
+"kind": "品牌片",
+"ai_made": "非AI",
+"tags": [
+"手绘动画",
+"口播",
+"极简"
+],
+"why_cn": "【Neon 看片草稿】先讲问题再出硬件：黑底手写字发问，4–44 秒用手绘讽刺动画（黑白为主、点几处彩色）讲手机同质化、浪费和刷屏成瘾，45 秒才出现手机，全片不用实拍。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=JBKEuPmu3jI",
+"cover": "https://i.ytimg.com/vi/JBKEuPmu3jI/hqdefault.jpg",
+"stats": {
+"views": 144789,
+"likes": 5386,
+"collected_at": "2026-12-15"
+},
+"duration_s": 120,
+"published": "2024-11-13",
+"platform_title": "A radically different phone.",
+"channel": "the light phone"
+},
+{
+"title": "PLAUD NotePin - Your wearable AI memory capsule",
+"title_cn": "Plaud NotePin 发布片：可穿戴 AI 录音胶囊",
+"brand": "Plaud",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"MG动效",
+"口播"
+],
+"why_cn": "【Neon 看片草稿】产品先亮相 6 秒，再用灯泡熄灭的扁平动画和旁白点出「容易忘」的痛点（7–18 秒），之后演示佩戴、转写、总结，首尾呼应。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=LVm3YG7hdQQ",
+"cover": "https://i.ytimg.com/vi/LVm3YG7hdQQ/hqdefault.jpg",
+"stats": {
+"views": 185864,
+"likes": 329,
+"collected_at": "2026-12-15"
+},
+"duration_s": 117,
+"published": "2024-08-28",
+"platform_title": "PLAUD NotePin - Your wearable AI memory capsule",
+"channel": "Plaud"
+},
+{
+"title": "Introducing the Daylight Computer  🍃",
+"title_cn": "Daylight Computer 发布片：类纸屏平板",
+"brand": "Daylight",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"口播",
+"纪录感"
+],
+"why_cn": "【Neon 看片草稿】户外自然光里展示类纸屏，39–47 秒快切传统屏幕的弹窗和蓝光做反面对比，再和 iPad 同框，把「少干扰」讲成卖点。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=ovF3w8neDUw",
+"cover": "https://i.ytimg.com/vi/ovF3w8neDUw/hqdefault.jpg",
+"stats": {
+"views": 80005,
+"likes": 2483,
+"collected_at": "2026-12-15"
+},
+"duration_s": 111,
+"published": "2024-05-23",
+"platform_title": "Introducing the Daylight Computer  🍃",
+"channel": "Daylight"
+},
+{
+"title": "Security Standoff | With Ring, You Can",
+"title_cn": "Ring 安防灯摄像头 30 秒：外出房主隔空喝退闯入者",
+"brand": "Ring",
+"industry": "家居家电",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_cn": "【Neon 看片草稿】30 秒人物故事：0–7 秒三个可疑男人逼近车库（问题），房主在外排队收到警报，用西部片对峙的拍法演远程喊话吓跑人，25 秒才出产品和标语。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=FKoXhIV32R0",
+"cover": "https://i.ytimg.com/vi/FKoXhIV32R0/hqdefault.jpg",
+"stats": {
+"views": 1540943,
+"likes": 118,
+"collected_at": "2026-12-15"
+},
+"duration_s": 30,
+"published": "2025-05-19",
+"platform_title": "Security Standoff | With Ring, You Can",
+"channel": "Ring"
+},
+{
+"title": "Mr. India meets Google Pixel | The Rental",
+"title_cn": "Pixel 8 印度 36 秒：看不见海的海景房",
+"brand": "Google Pixel",
+"industry": "消费电子",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_cn": "【Neon 看片草稿】36 秒人物故事：看房女子质疑海景房看不见海（约 9 秒望向窗外抛出问题），中介掏出手机一路变焦拍到远处的海，功能演示就是笑点，最后 4 秒落版。",
+"why_auto": true,
+"region": "海外",
+"lang": "hi",
+"url": "https://www.youtube.com/watch?v=jqyFJhCmwRc",
+"cover": "https://i.ytimg.com/vi/jqyFJhCmwRc/hqdefault.jpg",
+"stats": {
+"views": 39810,
+"likes": 441,
+"collected_at": "2026-12-15"
+},
+"duration_s": 36,
+"published": "2023-11-08",
+"platform_title": "Mr. India meets Google Pixel | The Rental",
+"channel": "Google India"
+},
+{
+"title": "Excited on the Inside 30\" | Google Pixel 10 Pro",
+"title_cn": "Pixel 10 Pro 澳洲 30 秒：内心很激动",
+"brand": "Google Pixel",
+"industry": "消费电子",
+"kind": "电视广告",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"幽默",
+"口播"
+],
+"why_cn": "【Neon 看片草稿】30 秒一个人物小品：男子面无表情自述夺冠很兴奋，16 秒掏出手机让 AI 写夺冠感言抖包袱，产品只出现在包袱那一下。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=Zw1PxKHpYng",
+"cover": "https://i.ytimg.com/vi/Zw1PxKHpYng/hqdefault.jpg",
+"stats": {
+"views": 40375,
+"likes": 796,
+"collected_at": "2026-12-15"
+},
+"duration_s": 30,
+"published": "2026-01-15",
+"platform_title": "Excited on the Inside 30\" | Google Pixel 10 Pro",
+"channel": "Google Australia"
+},
+{
+"title": "Minimal Phone 2 — Designed for Focus",
+"title_cn": "Minimal Phone 2 产品片：为专注而设计（无旁白）",
+"brand": "The Minimal Company",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"微距特写",
+"无对白",
+"极简",
+"强音效"
+],
+"why_cn": "【Neon 看片草稿】50 秒零旁白硬件片：黑底轮廓光亮相、键盘输入特写、按键和机身细节、多机旋转展示配色，最后才出上线日期和品牌字。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=Y9LeCTcK5PY",
+"cover": "https://i.ytimg.com/vi/Y9LeCTcK5PY/hqdefault.jpg",
+"stats": {
+"views": 191159,
+"likes": 3139,
+"collected_at": "2026-12-15"
+},
+"duration_s": 50,
+"published": "2026-08-03",
+"platform_title": "Minimal Phone 2 — Designed for Focus",
+"channel": "The Minimal Company"
+},
+{
+"title": "Meet Bee, your new wearable personal AI",
+"title_cn": "Bee 可穿戴个人 AI 发布片",
+"brand": "Bee",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"字卡快剪",
+"界面录屏",
+"卡点音乐",
+"无对白"
+],
+"why_cn": "【Neon 看片草稿】48 秒只用字卡不用旁白：黑底白字引出、黄黑撞色手环亮相，卡鼓点依次讲续航、降噪、表带、App 界面，最后直接报价 49.99 美元。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=WpMJv_5-VIo",
+"cover": "https://i.ytimg.com/vi/WpMJv_5-VIo/hqdefault.jpg",
+"stats": {
+"views": 81286,
+"likes": 516,
+"collected_at": "2026-12-15"
+},
+"duration_s": 48,
+"published": "2025-04-30",
+"platform_title": "Meet Bee, your new wearable personal AI",
+"channel": "Bee"
+},
+{
+"title": "Introducing the Limitless Pendant",
+"title_cn": "Limitless Pendant 发布片（无旁白）",
+"brand": "Limitless",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"微距特写",
+"无对白",
+"极简",
+"卡点音乐"
+],
+"why_cn": "【Neon 看片草稿】42 秒零旁白零字幕：黑底轮廓光勾出吊坠外形，再依次给磁吸开合、八种配色、细节特写、两种佩戴方式，最后品名加网址。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=GBuwUj1UV90",
+"cover": "https://i.ytimg.com/vi/GBuwUj1UV90/hqdefault.jpg",
+"stats": {
+"views": 107363,
+"likes": 449,
+"collected_at": "2026-12-15"
+},
+"duration_s": 42,
+"published": "2024-04-15",
+"platform_title": "Introducing the Limitless Pendant",
+"channel": "Limitless"
+},
+{
+"title": "Brick Product Demo – How to Take Back Control of Your Phone",
+"title_cn": "Brick 演示片：一碰锁住手机里的干扰应用",
+"brand": "Brick",
+"industry": "消费电子",
+"kind": "功能演示",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"口播",
+"界面录屏",
+"极简"
+],
+"why_cn": "【Neon 看片草稿】白桌面俯拍加四步编号字卡，用「手机碰一下方块就锁、再碰才解」的实体动作把防沉迷这个抽象卖点演出来，56 秒。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=kdVShJs1wbI",
+"cover": "https://i.ytimg.com/vi/kdVShJs1wbI/hqdefault.jpg",
+"stats": {
+"views": 18500,
+"likes": 73,
+"collected_at": "2026-12-15"
+},
+"duration_s": 56,
+"published": "2025-08-12",
+"platform_title": "Brick Product Demo – How to Take Back Control of Your Phone",
+"channel": "Brick"
+},
+{
+"title": "This keyboard isn't just for typing | Clicks Keyboard for iPhone",
+"title_cn": "Clicks 键盘手机壳：这块键盘不只是打字",
+"brand": "Clicks",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"口播",
+"故事片"
+],
+"why_cn": "【Neon 看片草稿】用一个人从早到晚的一天串七个快捷操作（放音乐、导航、专注、识曲、关灯），每个场景只按一下键，75 秒把配件拍成生活节奏片。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=x5dg5B_zyxk",
+"cover": "https://i.ytimg.com/vi/x5dg5B_zyxk/hqdefault.jpg",
+"stats": {
+"views": 173195,
+"likes": 1490,
+"collected_at": "2026-12-15"
+},
+"duration_s": 75,
+"published": "2024-10-23",
+"platform_title": "This keyboard isn't just for typing | Clicks Keyboard for iPhone",
+"channel": "Clicks"
+},
+{
+"title": "Omi Launch Video",
+"title_cn": "Omi 可穿戴 AI 发布片",
+"brand": "Omi",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_cn": "【Neon 看片草稿】四个不同人群的微型剧情（学生、职场、老人、约会）各 15–30 秒，产品能力只用手机锁屏弹窗表现，最后 5 秒黑底报价和网址。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=MZLzvN3vmtI",
+"cover": "https://i.ytimg.com/vi/MZLzvN3vmtI/hqdefault.jpg",
+"stats": {
+"views": 213152,
+"likes": 2133,
+"collected_at": "2026-12-15"
+},
+"duration_s": 97,
+"published": "2025-01-08",
+"platform_title": "Omi Launch Video",
+"channel": "Omi"
+},
+{
+"title": "BOOX Palma 2: Pure Living, Focused Mind",
+"title_cn": "BOOX Palma 2 墨水屏小设备 33 秒",
+"brand": "BOOX",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"字卡快剪",
+"无对白",
+"极简"
+],
+"why_cn": "【Neon 看片草稿】33 秒无旁白：开场手持亮相加品名大字，灰白空间和暗光来回切，每段一句短字幕讲一个卖点，手写标志收尾。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=mJHrVLj-coU",
+"cover": "https://i.ytimg.com/vi/mJHrVLj-coU/hqdefault.jpg",
+"stats": {
+"views": 4931336,
+"likes": 536,
+"collected_at": "2026-12-15"
+},
+"duration_s": 33,
+"published": "2024-10-23",
+"platform_title": "BOOX Palma 2: Pure Living, Focused Mind",
+"channel": "BOOX"
+},
+{
+"title": "Plaud Note Pro | The Unveil",
+"title_cn": "Plaud Note Pro 发布片",
+"brand": "Plaud",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"微距特写",
+"口播",
+"界面录屏"
+],
+"why_cn": "【Neon 看片草稿】全三维渲染：金属机身特写和拆解开场，用没有脸的白模小人演多人会议收音，再接 App 界面，不拍真人也把硬件和 AI 功能讲清。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=1HTJuq-Ug6E",
+"cover": "https://i.ytimg.com/vi/1HTJuq-Ug6E/hqdefault.jpg",
+"stats": {
+"views": 570209,
+"likes": 635,
+"collected_at": "2026-12-15"
+},
+"duration_s": 68,
+"published": "2025-08-27",
+"platform_title": "Plaud Note Pro | The Unveil",
+"channel": "Plaud"
+},
+{
+"title": "Friend Reveal Trailer",
+"title_cn": "Friend AI 吊坠发布预告",
+"brand": "Friend",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "非AI",
+"tags": [
+"实拍",
+"故事片",
+"纪录感"
+],
+"why_cn": "【Neon 看片草稿】四段日常切片（徒步、打游戏、独自吃饭、天台聊天），吊坠的回话只用手机弹窗消息出现，没有旁白讲功能，最后黑底报价。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=O_Q1hoEhfk4",
+"cover": "https://i.ytimg.com/vi/O_Q1hoEhfk4/hqdefault.jpg",
+"stats": {
+"views": 704274,
+"likes": 4293,
+"collected_at": "2026-12-15"
+},
+"duration_s": 104,
+"published": "2024-07-30",
+"platform_title": "Friend Reveal Trailer",
+"channel": "@friend"
+},
+{
+"title": "Introducing Meta Ray-Ban Display AI Glasses",
+"title_cn": "Meta Ray-Ban Display 智能眼镜发布片",
+"brand": "Meta",
+"industry": "消费电子",
+"kind": "产品发布片",
+"ai_made": "不确定",
+"tags": [
+"三维渲染",
+"界面录屏",
+"字卡快剪",
+"无对白"
+],
+"why_cn": "【Neon 看片草稿】开头黑底一句「放下手机再看」当钩子，之后反复用第一视角透过镜片叠界面，演示拍照、导航、消息，全程只有字幕。",
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"url": "https://www.youtube.com/watch?v=hrj4NQuE93M",
+"cover": "https://i.ytimg.com/vi/hrj4NQuE93M/hqdefault.jpg",
+"stats": {
+"views": 351477,
+"likes": 2064,
+"collected_at": "2026-12-15"
+},
+"duration_s": 57,
+"published": "2025-09-19",
+"platform_title": "Introducing Meta Ray-Ban Display AI Glasses",
+"channel": "Ray-Ban | Meta"
 }
 ]

@@ -15671,6 +15671,11 @@
 ],
 "internal": true,
 "keep": 4,
+"shots_n": 19,
+"remake_ai": {
+"level": "高",
+"why": "需高度一致的真实人物表演、实景修车厂道具互动及精细Excel界面实拍融合"
+},
 "hot_score": 0.0,
 "media": {
 "poster": "thumbs/launchlab-8482397248797457226.jpg"
@@ -32998,6 +33003,11 @@
 ],
 "internal": true,
 "keep": 3,
+"shots_n": 9,
+"remake_ai": {
+"level": "中",
+"why": "实拍人物与漫游镜头可用AI视频模型生成，但需后期精修半透明UI叠层与甩镜转场"
+},
 "hot_score": 1733333.3333333335,
 "media": {
 "poster": "thumbs/mcpads-1293527296190541.jpg",
@@ -34488,6 +34498,11 @@
 ],
 "internal": true,
 "keep": 4,
+"shots_n": 7,
+"remake_ai": {
+"level": "高",
+"why": "需多镜头保持人物长相、光影与油画质感高度一致，且微表情与俄语口型表演细腻。"
+},
 "hot_score": 7637506.0,
 "media": {
 "poster": "thumbs/opus55lab-2105027077548429557.jpg"
@@ -42506,6 +42521,11 @@
 "品牌片"
 ],
 "keep": 4,
+"shots_n": 19,
+"remake_ai": {
+"level": "中",
+"why": "暗夜雪景与逆光雪雾AI易生成，但多角色服装一致与亮灯瞬间因果联动需精细控图。"
+},
 "hot_score": 59849702.0,
 "picked": true,
 "media": {
@@ -43453,6 +43473,11 @@
 "品牌片"
 ],
 "keep": 5,
+"shots_n": 8,
+"remake_ai": {
+"level": "中",
+"why": "实拍人物微表情与蜥蜴自然翻身动作对AI生成连贯性要求较高，但机位精简、仅8镜。"
+},
 "hot_score": 36186.0,
 "picked": true,
 "media": {
@@ -45085,6 +45110,11 @@
 "品牌片"
 ],
 "keep": 4,
+"shots_n": 1,
+"remake_ai": {
+"level": "中",
+"why": "需超20秒连续平稳横移并保持桌面物件空间一致，AI长镜头易漂移变形，需多段拼接。"
+},
 "hot_score": 3819.0,
 "picked": true,
 "media": {
@@ -46685,6 +46715,11 @@
 "宣传广告"
 ],
 "keep": 3,
+"shots_n": 13,
+"remake_ai": {
+"level": "中",
+"why": "实拍更衣室微表情与真实UGC摔倒动作难靠AI自然生成，字卡与剪辑结构易复刻"
+},
 "hot_score": 508117.0,
 "picked": true,
 "media": {
@@ -47544,6 +47579,11 @@
 "宣传广告"
 ],
 "keep": 4,
+"shots_n": 26,
+"remake_ai": {
+"level": "高",
+"why": "涉及真人与幼犬互动、多场景实拍、社区航拍加三维蓝光特效及创始人出镜。"
+},
 "hot_score": 4469001.0,
 "picked": true,
 "media": {
@@ -48677,6 +48717,11 @@
 "产品发布"
 ],
 "keep": 4,
+"shots_n": 34,
+"remake_ai": {
+"level": "高",
+"why": "需精密三维结构拆解与金属质感渲染，外加实拍多焦段人像和界面动效合成"
+},
 "hot_score": 798372.0,
 "picked": true,
 "media": {
@@ -49479,6 +49524,803 @@
 "picked": true,
 "media": {
 "poster": "thumbs/tech-launch-classics-6eb67a65f7.jpg"
+}
+},
+{
+"id": "tech-launch-classics-8dfe641f20",
+"title": "Introducing The Minimal Phone 2",
+"title_cn": "Minimal Phone 2 发布片：先讲手机干扰生活，再亮出键盘手机",
+"brand": "The Minimal Company",
+"tier": "精选",
+"note": "补「先讲问题再出硬件」的手机片：前半分钟生活场景讲手机干扰，约 36 秒才给产品特写；19 万播放 3077 赞。Neon 看过整片。",
+"product": "手机电脑等消费电子",
+"learn": [
+"文案与结构",
+"故事与情感"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】先讲问题再出硬件：前半分钟用约会、居家场景配旁白讲手机喧宾夺主（手机只顺带入画），约 36 秒才给键盘手机正式的产品特写，结尾回到生活场景。",
+"url": "https://www.youtube.com/watch?v=BwtLALItaMo",
+"tags": [
+"实拍",
+"口播",
+"故事片",
+"极简"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/BwtLALItaMo/hqdefault.jpg",
+"stats": {
+"views": 193026,
+"likes": 3077,
+"collected_at": "2026-12-15"
+},
+"duration_s": 101,
+"published": "2026-08-09",
+"platform_title": "Introducing The Minimal Phone 2",
+"channel": "The Minimal Company",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 4,
+"hot_score": 193026.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-8dfe641f20.jpg"
+}
+},
+{
+"id": "tech-launch-classics-4583811ac0",
+"title": "A radically different phone.",
+"title_cn": "Light Phone：一台完全不同的手机",
+"brand": "Light Phone",
+"tier": "精选",
+"note": "补「先讲问题再出硬件」：45 秒前全是手绘讽刺动画讲行业毛病，之后才出手机；14 万播放 5386 赞，点赞率约 3.7%。",
+"product": "手机电脑等消费电子",
+"learn": [
+"文案与结构",
+"幽默与创意"
+],
+"form": "图形动画",
+"kind": "品牌片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】先讲问题再出硬件：黑底手写字发问，4–44 秒用手绘讽刺动画（黑白为主、点几处彩色）讲手机同质化、浪费和刷屏成瘾，45 秒才出现手机，全片不用实拍。",
+"url": "https://www.youtube.com/watch?v=JBKEuPmu3jI",
+"tags": [
+"手绘动画",
+"口播",
+"极简"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/JBKEuPmu3jI/hqdefault.jpg",
+"stats": {
+"views": 144789,
+"likes": 5386,
+"collected_at": "2026-12-15"
+},
+"duration_s": 120,
+"published": "2024-11-13",
+"platform_title": "A radically different phone.",
+"channel": "the light phone",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"品牌片"
+],
+"keep": 4,
+"hot_score": 144789.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-4583811ac0.jpg"
+}
+},
+{
+"id": "tech-launch-classics-1e0af2d22c",
+"title": "PLAUD NotePin - Your wearable AI memory capsule",
+"title_cn": "Plaud NotePin 发布片：可穿戴 AI 录音胶囊",
+"brand": "Plaud",
+"tier": "精选",
+"note": "可穿戴录音胶囊：产品先亮相再用灯泡动画点痛点，扁平动效把 AI 整理讲明白；18.6 万播放但只有 329 赞。",
+"product": "硬件与机器人",
+"learn": [
+"文案与结构",
+"界面动效"
+],
+"form": "混合",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】产品先亮相 6 秒，再用灯泡熄灭的扁平动画和旁白点出「容易忘」的痛点（7–18 秒），之后演示佩戴、转写、总结，首尾呼应。",
+"url": "https://www.youtube.com/watch?v=LVm3YG7hdQQ",
+"tags": [
+"三维渲染",
+"MG动效",
+"口播"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/LVm3YG7hdQQ/hqdefault.jpg",
+"stats": {
+"views": 185864,
+"likes": 329,
+"collected_at": "2026-12-15"
+},
+"duration_s": 117,
+"published": "2024-08-28",
+"platform_title": "PLAUD NotePin - Your wearable AI memory capsule",
+"channel": "Plaud",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 185864.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-1e0af2d22c.jpg"
+}
+},
+{
+"id": "tech-launch-classics-9173708241",
+"title": "Introducing the Daylight Computer  🍃",
+"title_cn": "Daylight Computer 发布片：类纸屏平板",
+"brand": "Daylight",
+"tier": "精选",
+"note": "类纸屏平板发布片，中段快切刺眼弹窗蓝光、再和 iPad 同框做反面对比；8 万播放 2483 赞，点赞率约 3.1%。",
+"product": "手机电脑等消费电子",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "一万以上",
+"why_cn": "【Neon 看片草稿】户外自然光里展示类纸屏，39–47 秒快切传统屏幕的弹窗和蓝光做反面对比，再和 iPad 同框，把「少干扰」讲成卖点。",
+"url": "https://www.youtube.com/watch?v=ovF3w8neDUw",
+"tags": [
+"实拍",
+"口播",
+"纪录感"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/ovF3w8neDUw/hqdefault.jpg",
+"stats": {
+"views": 80005,
+"likes": 2483,
+"collected_at": "2026-12-15"
+},
+"duration_s": 111,
+"published": "2024-05-23",
+"platform_title": "Introducing the Daylight Computer  🍃",
+"channel": "Daylight",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 4,
+"hot_score": 80005.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-9173708241.jpg"
+}
+},
+{
+"id": "tech-launch-classics-9085f4f5ee",
+"title": "Security Standoff | With Ring, You Can",
+"title_cn": "Ring 安防灯摄像头 30 秒：外出房主隔空喝退闯入者",
+"brand": "Ring",
+"tier": "精选",
+"note": "30 秒人物故事：闯入者逼近是问题，房主隔空喊话拍成西部片对峙，25 秒才出产品。154 万播放只有 118 赞，像投放量。",
+"product": "硬件与机器人",
+"learn": [
+"故事与情感",
+"幽默与创意"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "家居家电",
+"ai_made": "非AI",
+"heat": "百万以上",
+"why_cn": "【Neon 看片草稿】30 秒人物故事：0–7 秒三个可疑男人逼近车库（问题），房主在外排队收到警报，用西部片对峙的拍法演远程喊话吓跑人，25 秒才出产品和标语。",
+"url": "https://www.youtube.com/watch?v=FKoXhIV32R0",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/FKoXhIV32R0/hqdefault.jpg",
+"stats": {
+"views": 1540943,
+"likes": 118,
+"collected_at": "2026-12-15"
+},
+"duration_s": 30,
+"published": "2025-05-19",
+"platform_title": "Security Standoff | With Ring, You Can",
+"channel": "Ring",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"宣传广告"
+],
+"keep": 3,
+"shots_n": 25,
+"remake_ai": {
+"level": "中",
+"why": "多角色跨场景对峙、微表情演戏与真实手机交互较多，AI直接生成易出现一致性穿帮。"
+},
+"hot_score": 1540943.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-9085f4f5ee.jpg"
+}
+},
+{
+"id": "tech-launch-classics-bc341225b1",
+"title": "Mr. India meets Google Pixel | The Rental",
+"title_cn": "Pixel 8 印度 36 秒：看不见海的海景房",
+"brand": "Google Pixel",
+"tier": "精选",
+"note": "补 35 秒人物故事片：海景房看不见海，中介用手机变焦拍到海，功能就是包袱。数据一般（4 万播放），按补缺口给 4。",
+"product": "手机电脑等消费电子",
+"learn": [
+"故事与情感",
+"幽默与创意",
+"文案与结构"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "一万以上",
+"why_cn": "【Neon 看片草稿】36 秒人物故事：看房女子质疑海景房看不见海（约 9 秒望向窗外抛出问题），中介掏出手机一路变焦拍到远处的海，功能演示就是笑点，最后 4 秒落版。",
+"url": "https://www.youtube.com/watch?v=jqyFJhCmwRc",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "hi",
+"cover": "https://i.ytimg.com/vi/jqyFJhCmwRc/hqdefault.jpg",
+"stats": {
+"views": 39810,
+"likes": 441,
+"collected_at": "2026-12-15"
+},
+"duration_s": 36,
+"published": "2023-11-08",
+"platform_title": "Mr. India meets Google Pixel | The Rental",
+"channel": "Google India",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"宣传广告"
+],
+"keep": 4,
+"shots_n": 21,
+"remake_ai": {
+"level": "高",
+"why": "多人喜剧表演、精准口型对白与隐身特效，纯AI生成难保角色和演技一致。"
+},
+"hot_score": 39810.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-bc341225b1.jpg"
+}
+},
+{
+"id": "tech-launch-classics-3c9f53cad0",
+"title": "Minimal Phone 2 — Designed for Focus",
+"title_cn": "Minimal Phone 2 产品片：为专注而设计（无旁白）",
+"brand": "The Minimal Company",
+"tier": "精选",
+"note": "50 秒零旁白小手机产品片：轮廓光亮相、键盘特写、多机旋转配色，靠按键音效撑节奏；19 万播放 3139 赞。",
+"product": "手机电脑等消费电子",
+"learn": [
+"画面与运镜",
+"声音与配乐"
+],
+"form": "三维渲染",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】50 秒零旁白硬件片：黑底轮廓光亮相、键盘输入特写、按键和机身细节、多机旋转展示配色，最后才出上线日期和品牌字。",
+"url": "https://www.youtube.com/watch?v=Y9LeCTcK5PY",
+"tags": [
+"三维渲染",
+"微距特写",
+"无对白",
+"极简",
+"强音效"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/Y9LeCTcK5PY/hqdefault.jpg",
+"stats": {
+"views": 191159,
+"likes": 3139,
+"collected_at": "2026-12-15"
+},
+"duration_s": 50,
+"published": "2026-08-03",
+"platform_title": "Minimal Phone 2 — Designed for Focus",
+"channel": "The Minimal Company",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 4,
+"shots_n": 26,
+"remake_ai": {
+"level": "高",
+"why": "全程高精度三维硬表面渲染、精确文字UI联动与物理开关动画，AI直出难保细节一致。"
+},
+"hot_score": 191159.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-3c9f53cad0.jpg"
+}
+},
+{
+"id": "tech-launch-classics-8e809ee331",
+"title": "Meet Bee, your new wearable personal AI",
+"title_cn": "Bee 可穿戴个人 AI 发布片",
+"brand": "Bee",
+"tier": "精选",
+"note": "48 秒只用字卡不用旁白讲完小硬件卖点、App 和价格，黄黑撞色卡鼓点；8 万播放 516 赞。",
+"product": "硬件与机器人",
+"learn": [
+"节奏与剪辑",
+"文案与结构",
+"结尾引导"
+],
+"form": "三维渲染",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "一万以上",
+"why_cn": "【Neon 看片草稿】48 秒只用字卡不用旁白：黑底白字引出、黄黑撞色手环亮相，卡鼓点依次讲续航、降噪、表带、App 界面，最后直接报价 49.99 美元。",
+"url": "https://www.youtube.com/watch?v=WpMJv_5-VIo",
+"tags": [
+"三维渲染",
+"字卡快剪",
+"界面录屏",
+"卡点音乐",
+"无对白"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/WpMJv_5-VIo/hqdefault.jpg",
+"stats": {
+"views": 81286,
+"likes": 516,
+"collected_at": "2026-12-15"
+},
+"duration_s": 48,
+"published": "2025-04-30",
+"platform_title": "Meet Bee, your new wearable personal AI",
+"channel": "Bee",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"shots_n": 24,
+"remake_ai": {
+"level": "中",
+"why": "实拍很少，主要是3D产品渲染、2D动效与UI录屏，但严丝合缝卡点耗时"
+},
+"hot_score": 81286.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-8e809ee331.jpg"
+}
+},
+{
+"id": "tech-launch-classics-d04386d1ae",
+"title": "Introducing the Limitless Pendant",
+"title_cn": "Limitless Pendant 发布片（无旁白）",
+"brand": "Limitless",
+"tier": "精选",
+"note": "42 秒零旁白零字幕的小硬件片：轮廓光、开合结构、八色排开、佩戴方式；10.7 万播放 449 赞。",
+"product": "硬件与机器人",
+"learn": [
+"画面与运镜",
+"节奏与剪辑"
+],
+"form": "三维渲染",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】42 秒零旁白零字幕：黑底轮廓光勾出吊坠外形，再依次给磁吸开合、八种配色、细节特写、两种佩戴方式，最后品名加网址。",
+"url": "https://www.youtube.com/watch?v=GBuwUj1UV90",
+"tags": [
+"三维渲染",
+"微距特写",
+"无对白",
+"极简",
+"卡点音乐"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/GBuwUj1UV90/hqdefault.jpg",
+"stats": {
+"views": 107363,
+"likes": 449,
+"collected_at": "2026-12-15"
+},
+"duration_s": 42,
+"published": "2024-04-15",
+"platform_title": "Introducing the Limitless Pendant",
+"channel": "Limitless",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 107363.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-d04386d1ae.jpg"
+}
+},
+{
+"id": "tech-launch-classics-492f806845",
+"title": "Brick Product Demo – How to Take Back Control of Your Phone",
+"title_cn": "Brick 演示片：一碰锁住手机里的干扰应用",
+"brand": "Brick",
+"tier": "精选",
+"note": "白桌面俯拍加四步编号，用碰一下锁机的实体动作演防沉迷；1.85 万播放 73 赞，数据弱，留作演示结构参考。",
+"product": "硬件与机器人",
+"learn": [
+"文案与结构"
+],
+"form": "实拍",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "一万以上",
+"why_cn": "【Neon 看片草稿】白桌面俯拍加四步编号字卡，用「手机碰一下方块就锁、再碰才解」的实体动作把防沉迷这个抽象卖点演出来，56 秒。",
+"url": "https://www.youtube.com/watch?v=kdVShJs1wbI",
+"tags": [
+"实拍",
+"口播",
+"界面录屏",
+"极简"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/kdVShJs1wbI/hqdefault.jpg",
+"stats": {
+"views": 18500,
+"likes": 73,
+"collected_at": "2026-12-15"
+},
+"duration_s": 56,
+"published": "2025-08-12",
+"platform_title": "Brick Product Demo – How to Take Back Control of Your Phone",
+"channel": "Brick",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 18500.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-492f806845.jpg"
+}
+},
+{
+"id": "tech-launch-classics-09b714800b",
+"title": "This keyboard isn't just for typing | Clicks Keyboard for iPhone",
+"title_cn": "Clicks 键盘手机壳：这块键盘不只是打字",
+"brand": "Clicks",
+"tier": "精选",
+"note": "用一个人的一天串七个一键操作，把手机配件拍成生活节奏片；17 万播放 1490 赞。",
+"product": "硬件与机器人",
+"learn": [
+"文案与结构",
+"故事与情感"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】用一个人从早到晚的一天串七个快捷操作（放音乐、导航、专注、识曲、关灯），每个场景只按一下键，75 秒把配件拍成生活节奏片。",
+"url": "https://www.youtube.com/watch?v=x5dg5B_zyxk",
+"tags": [
+"实拍",
+"口播",
+"故事片"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/x5dg5B_zyxk/hqdefault.jpg",
+"stats": {
+"views": 173195,
+"likes": 1490,
+"collected_at": "2026-12-15"
+},
+"duration_s": 75,
+"published": "2024-10-23",
+"platform_title": "This keyboard isn't just for typing | Clicks Keyboard for iPhone",
+"channel": "Clicks",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 173195.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-09b714800b.jpg"
+}
+},
+{
+"id": "tech-launch-classics-5c2a2022d9",
+"title": "Omi Launch Video",
+"title_cn": "Omi 可穿戴 AI 发布片",
+"brand": "Omi",
+"tier": "精选",
+"note": "四个人群各一段微型剧情，产品能力只用锁屏弹窗表现，结尾报价；21 万播放 2133 赞。",
+"product": "硬件与机器人",
+"learn": [
+"故事与情感",
+"文案与结构",
+"结尾引导"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】四个不同人群的微型剧情（学生、职场、老人、约会）各 15–30 秒，产品能力只用手机锁屏弹窗表现，最后 5 秒黑底报价和网址。",
+"url": "https://www.youtube.com/watch?v=MZLzvN3vmtI",
+"tags": [
+"实拍",
+"故事片",
+"幽默"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/MZLzvN3vmtI/hqdefault.jpg",
+"stats": {
+"views": 213152,
+"likes": 2133,
+"collected_at": "2026-12-15"
+},
+"duration_s": 97,
+"published": "2025-01-08",
+"platform_title": "Omi Launch Video",
+"channel": "Omi",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 213152.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-5c2a2022d9.jpg"
+}
+},
+{
+"id": "tech-launch-classics-5fa024b869",
+"title": "Plaud Note Pro | The Unveil",
+"title_cn": "Plaud Note Pro 发布片",
+"brand": "Plaud",
+"tier": "精选",
+"note": "全三维渲染的录音硬件片，用无脸白模小人演会议场景，不拍真人；57 万播放 635 赞。",
+"product": "硬件与机器人",
+"learn": [
+"画面与运镜",
+"界面动效"
+],
+"form": "三维渲染",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】全三维渲染：金属机身特写和拆解开场，用没有脸的白模小人演多人会议收音，再接 App 界面，不拍真人也把硬件和 AI 功能讲清。",
+"url": "https://www.youtube.com/watch?v=1HTJuq-Ug6E",
+"tags": [
+"三维渲染",
+"微距特写",
+"口播",
+"界面录屏"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/1HTJuq-Ug6E/hqdefault.jpg",
+"stats": {
+"views": 570209,
+"likes": 635,
+"collected_at": "2026-12-15"
+},
+"duration_s": 68,
+"published": "2025-08-27",
+"platform_title": "Plaud Note Pro | The Unveil",
+"channel": "Plaud",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 570209.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-5fa024b869.jpg"
+}
+},
+{
+"id": "tech-launch-classics-43dd34fd6e",
+"title": "Friend Reveal Trailer",
+"title_cn": "Friend AI 吊坠发布预告",
+"brand": "Friend",
+"tier": "精选",
+"note": "四段日常切片，吊坠的回话只用手机弹窗出现，不讲功能；70 万播放 4293 赞。",
+"product": "硬件与机器人",
+"learn": [
+"故事与情感",
+"文案与结构"
+],
+"form": "实拍",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】四段日常切片（徒步、打游戏、独自吃饭、天台聊天），吊坠的回话只用手机弹窗消息出现，没有旁白讲功能，最后黑底报价。",
+"url": "https://www.youtube.com/watch?v=O_Q1hoEhfk4",
+"tags": [
+"实拍",
+"故事片",
+"纪录感"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/O_Q1hoEhfk4/hqdefault.jpg",
+"stats": {
+"views": 704274,
+"likes": 4293,
+"collected_at": "2026-12-15"
+},
+"duration_s": 104,
+"published": "2024-07-30",
+"platform_title": "Friend Reveal Trailer",
+"channel": "@friend",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 704274.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-43dd34fd6e.jpg"
+}
+},
+{
+"id": "tech-launch-classics-c0a16aa40b",
+"title": "Introducing Meta Ray-Ban Display AI Glasses",
+"title_cn": "Meta Ray-Ban Display 智能眼镜发布片",
+"brand": "Meta",
+"tier": "精选",
+"note": "开头黑底一句「放下手机再看」当钩子，第一视角透过镜片叠界面演示；35 万播放 2064 赞。",
+"product": "硬件与机器人",
+"learn": [
+"开头钩子",
+"界面动效"
+],
+"form": "混合",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "不确定",
+"heat": "十万以上",
+"why_cn": "【Neon 看片草稿】开头黑底一句「放下手机再看」当钩子，之后反复用第一视角透过镜片叠界面，演示拍照、导航、消息，全程只有字幕。",
+"url": "https://www.youtube.com/watch?v=hrj4NQuE93M",
+"tags": [
+"三维渲染",
+"界面录屏",
+"字卡快剪",
+"无对白"
+],
+"why_auto": true,
+"region": "海外",
+"lang": "en",
+"cover": "https://i.ytimg.com/vi/hrj4NQuE93M/hqdefault.jpg",
+"stats": {
+"views": 351477,
+"likes": 2064,
+"collected_at": "2026-12-15"
+},
+"duration_s": 57,
+"published": "2025-09-19",
+"platform_title": "Introducing Meta Ray-Ban Display AI Glasses",
+"channel": "Ray-Ban | Meta",
+"source": "tech-launch-classics",
+"source_name": "科技发布片名作",
+"platform": "YouTube",
+"uses": [
+"产品发布"
+],
+"keep": 3,
+"hot_score": 351477.0,
+"picked": true,
+"media": {
+"poster": "thumbs/tech-launch-classics-c0a16aa40b.jpg"
 }
 },
 {

@@ -1,0 +1,430 @@
+{
+ "id": "superbowl-896025deea",
+ "video_duration": 30.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-14",
+ "secs": 107,
+ "checked": "部分核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.9,
+   "scale": "中景",
+   "camera": "手持晃动",
+   "visual": "竖屏暖调家庭录像，父亲抱浅黄拉布拉多幼犬递给捂眼女孩，女孩惊喜抚摸。",
+   "text": "ring",
+   "audio": "台词：「This is Milo.」旁白：「Pets are family.」配轻柔吉他。",
+   "role": "先给甜头",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.9,
+   "end": 2.9,
+   "scale": "近景",
+   "camera": "手持晃动",
+   "visual": "竖屏暖调家庭录像，女孩怀抱浅黄幼犬，幼犬亲吻她脸颊，女孩开心大笑。",
+   "text": "ring",
+   "audio": "女孩轻快笑声与温馨吉他配乐持续。",
+   "role": "交代人物",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 2.9,
+   "end": 4.0,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "转横屏冷暗阴天色调，女孩戴紫毛线帽穿碎花外套，在户外神情悲伤望向前方。",
+   "text": "ring",
+   "audio": "旁白：「But every year,」配乐转为低沉忧伤钢琴声。",
+   "role": "难处出现",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 4.0,
+   "end": 5.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "阴天冷调郊区街道，父亲在电线杆上钉寻狗启事，女孩捧一叠启事递给他。",
+   "text": "ring LOST DOG",
+   "audio": "旁白：「10 million go missing.」伴订书机钉纸声与低沉钢琴。",
+   "role": "难处升级",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.5,
+   "end": 6.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "阴天商业街店铺前，深色外套男人背对镜头，在画面正中的电线杆上贴寻宠启事，路人经过。",
+   "text": "ring（启事上的字看不清）",
+   "audio": "旁白：「And the way we look for them」低沉配乐伴贴纸声。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 6.2,
+   "end": 6.8,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "下雪的住宅街，灰白头发的人背对镜头，在画面正中电线杆上贴小狗寻宠启事。",
+   "text": "ring MISSING 4/17",
+   "audio": "旁白：「hasn't changed」低沉配乐节奏开始加快。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 6.8,
+   "end": 7.3,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "雨夜，路灯和积水路面，居中电线杆上贴着棕色狗的寻狗启事，没有人。",
+   "text": "ring LOST DOG",
+   "audio": "旁白延续，低沉鼓点与快切节奏音效加速。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.3,
+   "end": 7.5,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "雾蒙蒙的清晨，草坪与住宅背景，居中电线杆贴着棕色卷毛狗寻宠启事。",
+   "text": "ring I'M MISSING BRYAN",
+   "audio": "快速剪辑重音配合紧张上扬音效。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.5,
+   "end": 7.7,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "秋天橙黄落叶树的路边，居中电线杆贴着戴红项圈花色狗的启事（约 0.2 秒闪切）。",
+   "text": "ring LOST DOG REWARD IF FOUND PLEASE CONTACT",
+   "audio": "快速剪辑重音配合紧张上扬音效。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.7,
+   "end": 7.9,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "夜晚路灯下的湿街和排屋，居中电线杆贴着棕黄色狗的启事（约 0.2 秒闪切）。",
+   "text": "ring MISSING（下面小字看不清）",
+   "audio": "快速剪辑重音配合紧张上扬音效。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.9,
+   "end": 8.0,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "阴天带残雪的草坪，居中电线杆贴着白色卷毛狗的启事（约 0.1 秒闪切）。",
+   "text": "ring LOST DOG SUBSTANTIAL REWARD",
+   "audio": "音效密集攀升至高点。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.0,
+   "end": 8.1,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "有棕榈树的街上，居中电线杆贴着黑白印的黑棕短毛狗启事（约 0.1 秒闪切）。",
+   "text": "ring MISSING NAME: LADY",
+   "audio": "音效密集攀升至高点。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.1,
+   "end": 9.2,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "阴天街区背景，居中电线杆特写浅黄拉布拉多 Milo 的寻狗启事海报。",
+   "text": "ring LOST DOG PLEASE HELP FIND OUR MILO",
+   "audio": "旁白：「in years.」紧张音效拉满后骤然收束。",
+   "role": "难处升级",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 9.2,
+   "end": 9.6,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "全黑画面，短暂停顿制造情绪反差与节奏转折。",
+   "text": "",
+   "audio": "音乐戛然而止，短暂静音停顿。",
+   "role": "停顿",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 9.6,
+   "end": 11.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "阳光林荫道，穿蓝衬衫的男子正面口播，右手举起手机展示 Milo 寻狗页面。",
+   "text": "ring",
+   "audio": "台词：「Until now.」欢快振奋的流行摇滚配乐骤然响起。",
+   "role": "产品出场",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.1,
+   "end": 12.3,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "双手持手机在 Ring 寻宠页打字输入，顶部为 Milo 照片，右下出现蓝色胶囊标。",
+   "text": "ring Missing Pet Pet Name Milo Description Milo our PREVIEW POST Introducing Search Party",
+   "audio": "旁白：「One post of a dog's photo」伴提示音与欢快配乐。",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.3,
+   "end": 14.0,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "白底表单界面特写，输入宠物名与描述后向上滚动，露出黑色启动搜索按钮。",
+   "text": "Pet Name Milo Description Milo our yellow Sharing Options START SEARCH PARTY ring Introducing Search Party",
+   "audio": "旁白：「in the Ring app starts outdoor」伴按键音与明快配乐。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.0,
+   "end": 14.9,
+   "scale": "远景",
+   "camera": "升",
+   "visual": "晴朗住宅航拍，车库上方室外摄像头射出蓝色锥形扫描光束覆盖门前车道。",
+   "text": "ring Introducing Search Party",
+   "audio": "旁白：「cameras looking for a match.」伴科技扫描音效与配乐。",
+   "role": "功能演示",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.9,
+   "end": 16.1,
+   "scale": "大远景",
+   "camera": "升",
+   "visual": "整片社区航拍大远景，数十栋住宅室外摄像头齐亮蓝色扫描光圈连成网络。",
+   "text": "ring Introducing Search Party",
+   "audio": "旁白：「Search Party from Ring uses」伴连续激活音效与配乐。",
+   "role": "功能演示",
+   "link": "形状相似",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 16.1,
+   "end": 17.8,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "Ring 4K 监控视角，暖阳庭院小道上 Milo 现身，识别框变绿并弹出匹配标签。",
+   "text": "ring 4K Milo Match Introducing Search Party",
+   "audio": "旁白：「AI to help families find lost dogs.」伴AI匹配提示音。",
+   "role": "回报",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.8,
+   "end": 18.7,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "暖调室内楼梯口，女孩穿酒红开衫听到门口动静，惊喜地张大嘴巴望向门外。",
+   "text": "ring Introducing Search Party",
+   "audio": "女孩惊喜呼喊，旁白：「Since launch,」配乐温暖上扬。",
+   "role": "旁人反应",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.7,
+   "end": 20.6,
+   "scale": "全景",
+   "camera": "跟",
+   "visual": "门廊台阶外向敞开大门跟拍，黑衣邻居牵 Milo 奔上台阶，门口女孩张臂迎接。",
+   "text": "ring Introducing Search Party",
+   "audio": "旁白：「more than a dog a day has been」伴欢呼声与激昂配乐。",
+   "role": "情绪高潮",
+   "link": "视线",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 20.6,
+   "end": 22.4,
+   "scale": "近景",
+   "camera": "手持晃动",
+   "visual": "温暖逆光门廊，女孩紧紧抱住失而复得的 Milo，父亲在一旁开怀大笑。",
+   "text": "ring Introducing Search Party",
+   "audio": "旁白：「reunited with their family.」伴家人笑声与饱满配乐。",
+   "role": "情绪高潮",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.4,
+   "end": 24.2,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "门廊暖光逆光，送回小狗的年轻黑人男邻居低头看着重聚一家，露出欣慰笑容。",
+   "text": "ring Introducing Search Party",
+   "audio": "旁白：「Be a hero in your neighborhood」配乐温暖昂扬。",
+   "role": "旁人反应",
+   "link": "视线",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 24.2,
+   "end": 27.8,
+   "scale": "全景",
+   "camera": "拉",
+   "visual": "秋日暖阳林荫大道，创始人穿蓝衬衫牵棕色大狗沿路迎面走来口播，右下现名条。",
+   "text": "ring Jamie Siminoff Founder",
+   "audio": "台词：「with Search Party. Available to everyone, for free, right now.」",
+   "role": "行动号召",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.8,
+   "end": 30.1,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "仰拍傍晚蓝调天空与温馨独栋住宅屋顶，画面中央叠印白色品牌标与口号。",
+   "text": "ring Find your dog with Search Party",
+   "audio": "旁白：「Join the neighborhood at ring.com.」配乐收尾落音。",
+   "role": "品牌署名",
+   "link": "声音带过去",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 2.9,
+   "part": "温馨建立",
+   "what": "竖屏家庭录像呈现女孩获赠幼犬 Milo 的亲密瞬间。"
+  },
+  {
+   "start": 2.9,
+   "end": 9.6,
+   "part": "痛点升级",
+   "what": "画风转冷，电线杆寻狗启事加速快切，黑场停顿引出痛点。"
+  },
+  {
+   "start": 9.6,
+   "end": 17.8,
+   "part": "功能演示",
+   "what": "创始人出镜转折，演示发帖、社区蓝光扫描与 AI 识别。"
+  },
+  {
+   "start": 17.8,
+   "end": 24.2,
+   "part": "情绪高潮",
+   "what": "邻居送回爱犬，女孩与家人喜极重聚，邻居欣慰微笑。"
+  },
+  {
+   "start": 24.2,
+   "end": 30.1,
+   "part": "行动号召",
+   "what": "创始人牵犬宣告免费开放，屋顶远景加品牌口号收尾。"
+  }
+ ],
+ "rhythm": "前3秒慢切建温情，随后转冷并用6.2–8.1秒居中匹配快切逐级提速，9.2秒黑场骤停强转折；后半段随欢快摇滚乐匀速推进，演示、重聚到收尾层层上扬。",
+ "audio_overall": {
+  "voice": "英文男声旁白兼创始人真人口播，穿插少量家人台词与笑声。",
+  "music": "前段轻柔吉他转低沉钢琴，9.6秒后切为轻快振奋流行摇滚。",
+  "sfx": "订书机钉纸、按键声、蓝光扫描与AI匹配提示音贴合画面。"
+ },
+ "learn_points": [
+  {
+   "start": 5.6,
+   "end": 9.6,
+   "tag": "节奏与剪辑",
+   "what": "电线杆居中匹配快切不断提速，紧接0.4秒黑场骤停，把痛点焦虑推到顶点后利落转折。",
+   "how": "同一构图居中拍多张痛点画面，按0.6到0.1秒逐级提速快切，配音效上扬后切黑场静音再进产品。"
+  },
+  {
+   "start": 11.1,
+   "end": 17.8,
+   "tag": "界面动效",
+   "what": "用6.7秒串起手机发帖、航拍蓝光扫描到监控绿框识别，把AI寻犬原理拍得一目了然。",
+   "how": "手拍界面切白底特写滚屏点按钮，接航拍加蓝色光束特效，最后落到实拍监控画面加识别框与绿标。"
+  },
+  {
+   "start": 0.0,
+   "end": 4.1,
+   "tag": "故事与情感",
+   "what": "前3秒用竖屏家庭录像建亲情，随后切横屏冷调特写，仅靠画幅色调反差就交代走失悲伤。",
+   "how": "先用暖色调竖屏手持实拍建立人物羁绊，再用冷色调横屏近景与沉重钢琴声切入痛点，无需多言即有代入感。"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "涉及真人与幼犬互动、多场景实拍、社区航拍加三维蓝光特效及创始人出镜。"
+ },
+ "form": "混合",
+ "form_why": "实拍故事与口播占约八成，穿插手机界面动效与航拍特效包装。",
+ "learn": [
+  "节奏与剪辑",
+  "界面动效",
+  "故事与情感"
+ ],
+ "note": "适合学叙事型产品片如何用画幅色调反差建情感、借同构图快切加黑场停顿引出产品，并在数秒内可视化讲清AI功能。",
+ "search_text": "竖屏转横屏 色调反差 居中匹配快切 黑场停顿转折 创始人真人口播 界面滚动特写 航拍蓝光扫描特效 AI识别框 温情叙事产品片",
+ "cut_check": {
+  "neon_cuts": 25,
+  "snapped": 20,
+  "machine_cuts": 30,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "2026-12-14 截帧拼图核对（Sonnet 子代理，1 次）查出第 5–7 镜描述错一格、第 9–12 镜是闪切没写内容。2026-12-15 改：5.3–8.2 秒每 0.1 秒截一帧拼图，Sonnet 子代理逐格看，第 5–12 镜的景别、画面、字照截帧重写（店铺前贴启事 → 雪街 MISSING 4/17 → 雨夜 LOST DOG → 清晨 BRYAN → 秋天 → 夜晚 → 残雪白卷毛 → 黑白 LADY → 第 13 镜 MILO）；启事小字只写看得清的。起止时间没动（截帧看切点在 5.5、6.2、6.8、7.3、7.5、7.7、7.9、8.0、8.1，和原表一致）。这几镜的声音栏没重听。第 1–4 镜、第 13 镜以后 12-14 那次对得上。"
+}

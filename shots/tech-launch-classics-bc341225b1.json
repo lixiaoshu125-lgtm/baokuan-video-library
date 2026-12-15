@@ -1,0 +1,365 @@
+{
+ "id": "tech-launch-classics-bc341225b1",
+ "video_duration": 36.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-15",
+ "secs": 113,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.7,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "复古工业风客厅，一群年轻人在楼梯旁，绿西装女子环顾，画面中央有白色大字。",
+   "text": "Google Pixel 8",
+   "audio": "台词（画外男声）：印地语介绍豪华住宅；轻快神秘的电影配乐响起。",
+   "role": "交代人物与场景",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 2.7,
+   "end": 6.1,
+   "scale": "全景",
+   "camera": "固定接甩镜",
+   "visual": "客厅楼梯旁，绿西装女子与众人疑惑望向右侧，随后镜头快速向右甩出转场。",
+   "text": "",
+   "audio": "台词（画外男声）：印地语引出下一处；女子轻哼回应，悬疑弦乐渐强接甩镜声。",
+   "role": "引出悬念",
+   "link": "同场景推近景别",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 6.1,
+   "end": 9.5,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "墨绿色卧室门口，绿西装女子步入房内，身后年轻人挤在门边探头张望，暖光色调。",
+   "text": "",
+   "audio": "台词（画外男声）：印地语介绍「海景房」；重音关门声配戏剧化弦乐。",
+   "role": "场景转换",
+   "link": "甩镜接人物入室",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 9.5,
+   "end": 10.9,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "绿西装女子背影站在卧室，正对敞开的白色阳台门，门外可见绿植阳台与远处高楼。",
+   "text": "",
+   "audio": "台词（女声）：轻声疑惑「Sea-facing?」；轻柔神秘配乐。",
+   "role": "交代环境",
+   "link": "视线接背影环境",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.9,
+   "end": 11.6,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "卧室门口，绿西装女子摊手皱眉露出不解神情，身后年轻人纷纷探头观望。",
+   "text": "",
+   "audio": "台词（女声）：印地语反问海在哪里；配乐保持悬疑轻快感。",
+   "role": "难处出现",
+   "link": "同一人正反打",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.6,
+   "end": 14.0,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "绿西装女子皱眉质疑，一部浅蓝色手机突然凭空悬浮在她眼前，她惊讶停住。",
+   "text": "",
+   "audio": "台词（画外男声）：印地语让她仔细看；配手机凭空浮现音效。",
+   "role": "产品出场",
+   "link": "同一人推近景别",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.0,
+   "end": 15.1,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "浅蓝色手机横屏悬浮画面中央，相机取景界面正对阳台门，底部出现英文小字。",
+   "text": "Photo Portrait Night Sight Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（画外男声）：印地语说这是房间；悬疑节奏配乐持续。",
+   "role": "操作步骤",
+   "link": "视线接手机界面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.1,
+   "end": 15.9,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "绿西装女子凑近悬浮的浅蓝色手机背面，半信半疑盯着屏幕，底部有英文小字。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（女声）：轻哼回应；悬疑配乐推进。",
+   "role": "人物反应",
+   "link": "视线正反打",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.9,
+   "end": 17.3,
+   "scale": "界面全屏",
+   "camera": "变焦",
+   "visual": "相机取景全屏从阳台门向阳台绿植变焦放大，右侧变焦条升至1.6x，底有小字。",
+   "text": "1.6x Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（画外男声）：印地语说房间前面是阳台；配变焦音效与节奏配乐。",
+   "role": "功能演示",
+   "link": "视线接取景画面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.3,
+   "end": 18.0,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "绿西装女子盯着悬浮的浅蓝色手机微微点头，神情仍带怀疑，底部有英文小字。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（女声）：连哼两声回应；配乐节奏加快。",
+   "role": "人物反应",
+   "link": "视线正反打",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.0,
+   "end": 19.7,
+   "scale": "界面全屏",
+   "camera": "变焦",
+   "visual": "相机取景全屏越过绿植向远处高楼继续变焦，右侧变焦条从3.8x升至5x。",
+   "text": "3.8x 5x Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（画外男声）：印地语说阳台前面是花园；鼓点与配乐情绪渐涨。",
+   "role": "功能演示",
+   "link": "动作接着变焦",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 19.7,
+   "end": 20.6,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "绿西装女子微微皱眉，眼神更专注地盯着眼前悬浮手机，底部有英文小字。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（女声）：拖长音轻哼；配乐紧张蓄力。",
+   "role": "悬念升级",
+   "link": "视线正反打",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 20.6,
+   "end": 23.4,
+   "scale": "界面全屏",
+   "camera": "变焦",
+   "visual": "相机取景全屏穿过高楼缝隙大幅变焦，清晰露出蓝色海面与跨海大桥，升至15x。",
+   "text": "11.3x 15x Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（画外男声）：印地语拖长音说花园前面是；音乐蓄力后节拍爆发。",
+   "role": "回报揭示",
+   "link": "动作接着变焦",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.4,
+   "end": 24.6,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "绿西装女子露出惊喜神情，伸出手指轻点悬浮的浅蓝色手机机身。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（女声）：惊喜喊出「Sea!」；动感电子节拍响起。",
+   "role": "人物惊喜",
+   "link": "因果接人物反应",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 24.6,
+   "end": 26.0,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "戴礼帽穿西装的小胡子男子凭空现身，手戴手环高举海景照手机，摊手得意微笑。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（男声）：得意拉长音说「See!」；配现身音效与动感节拍。",
+   "role": "反转揭晓",
+   "link": "触碰触发人物现身",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.0,
+   "end": 27.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "卧室内男子举着手机，绿西装女子指着他互动，门口一群年轻人欢呼起哄。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（众人）：齐声欢呼「See!」；动感欢快电子节拍持续。",
+   "role": "旁人反应",
+   "link": "同场景切双人关系",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.2,
+   "end": 28.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "戴礼帽男子正面举着显示海景照片的手机，对着镜头露出得意大笑。",
+   "text": "Features simulated and sequences shortened throughout Ad.",
+   "audio": "台词（男声）：欢快笑声「Hehe」；动感电子节拍持续。",
+   "role": "情绪高潮",
+   "link": "同一人切回正面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 28.1,
+   "end": 30.9,
+   "scale": "界面全屏",
+   "camera": "变焦",
+   "visual": "相机取景全屏快速连续变焦至跨海大桥，中央叠加白色搜索框功能名，右侧变焦条攀升。",
+   "text": "Super Res Zoom 2x 5x 11.4x Features simulated and sequences shortened throughout Ad.",
+   "audio": "动感电子节拍音乐配快速变焦音效，无旁白。",
+   "role": "卖点总结",
+   "link": "音乐带入功能复盘",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.9,
+   "end": 31.5,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "浅蓝色纯色背景，画面中央呈现黑色无衬线英文品牌标语。",
+   "text": "The only phone engineered by Google",
+   "audio": "动感电子节拍音乐持续，无旁白。",
+   "role": "品牌主张",
+   "link": "音乐节奏硬切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 31.5,
+   "end": 35.0,
+   "scale": "特写",
+   "camera": "图形动画",
+   "visual": "浅蓝色背景上，浅蓝色Pixel 8竖直居中微转展示后置镜头条，两侧显黑色大字。",
+   "text": "Google Pixel 8",
+   "audio": "动感电子节拍音乐配轻快转场音效，无旁白。",
+   "role": "产品定版",
+   "link": "同色背景硬切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 35.0,
+   "end": 36.1,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯白背景中央展示彩色Google字母G标志，下方为渠道购买文字与Flipkart图标。",
+   "text": "G Available online on Flipkart",
+   "audio": "动感电子节拍收尾，无旁白。",
+   "role": "品牌署名与引导",
+   "link": "音乐收尾硬切",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 11.6,
+   "part": "设局起疑",
+   "what": "隐身房东带租客看海景房，女子进屋不见海面，当场质疑。"
+  },
+  {
+   "start": 11.6,
+   "end": 23.4,
+   "part": "功能演示",
+   "what": "手机凭空浮现，三段变焦与人物反应正反打，最终拉近拍出远方大海。"
+  },
+  {
+   "start": 23.4,
+   "end": 28.1,
+   "part": "反转高潮",
+   "what": "女子触碰手机后隐身房东现身，玩「Sea/See」双关引众人欢呼。"
+  },
+  {
+   "start": 28.1,
+   "end": 30.9,
+   "part": "卖点强化",
+   "what": "快速连续变焦复盘，叠加「Super Res Zoom」字卡点明卖点。"
+  },
+  {
+   "start": 30.9,
+   "end": 36.1,
+   "part": "品牌收尾",
+   "what": "依次呈现品牌标语、Pixel 8 定版与渠道购买引导。"
+  }
+ ],
+ "rhythm": "前半段中速铺垫悬念，14秒起以「变焦画面+人物反应」1-2秒交替正反打层层提速，23.4秒海景揭晓配合鼓点爆发，28秒快节奏复盘后干脆切入三连字卡收尾。",
+ "audio_overall": {
+  "voice": "印地语与英语混合对白，男声幽默神秘，女声自然疑惑，无常规旁白。",
+  "music": "前半段悬疑感电影配乐，23.4秒海景揭晓转轻快动感电子节拍。",
+  "sfx": "甩镜风声、关门重音、手机浮现音、变焦音效与人物现身音效。"
+ },
+ "learn_points": [
+  {
+   "start": 11.6,
+   "end": 23.4,
+   "tag": "幽默与创意",
+   "what": "借用隐身人IP让手机凭空悬浮，把枯燥的变焦参数变成「找海景」的悬疑小剧场。",
+   "how": "不要直接念参数，给长焦找一个生活痛点场景，用「隐身手持」制造奇观，配合台词一步步引导观众看屏幕。"
+  },
+  {
+   "start": 15.9,
+   "end": 23.4,
+   "tag": "节奏与剪辑",
+   "what": "三次变焦画面与女子近景反应交替正反打，倍率从1.6x到15x递进，悬念拉满。",
+   "how": "将界面全屏变焦拆成3段，每段1.5-2.8秒，中间穿插0.8秒人物微表情近景，最后一段拉长停顿再切爆发。"
+  },
+  {
+   "start": 28.1,
+   "end": 30.9,
+   "tag": "界面动效",
+   "what": "剧情高潮后用2.8秒一镜到底快速变焦复盘，叠加搜索框字卡直接锁死功能名。",
+   "how": "喜剧反转后切回界面全屏，用高速变焦配鼓点在3秒内重演核心卖点，居中放半透明胶囊字卡标出功能名。"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "多人喜剧表演、精准口型对白与隐身特效，纯AI生成难保角色和演技一致。"
+ },
+ "form": "混合",
+ "form_why": "实拍剧情占65%，手机取景界面占20%，三维产品与字卡占15%。",
+ "learn": [
+  "幽默与创意",
+  "节奏与剪辑",
+  "界面动效"
+ ],
+ "note": "借经典隐身人IP把长焦变焦做成找海景喜剧，用三段变焦与人物反应正反打层层推高悬念，适合学功能场景化叙事与卖点节奏拆解。",
+ "search_text": "手机广告 长焦变焦 喜剧反转 隐身特效 正反打节奏 变焦UI动效 双关语 电影感配乐 结尾三连字卡 场景化卖点演示",
+ "cut_check": {
+  "neon_cuts": 20,
+  "snapped": 20,
+  "machine_cuts": 23,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "2026-12-15 截帧拼图核对（Sonnet 子代理，1 次），描述没改，checked 仍是未核对：结尾两镜错位——第 19 镜拼图上还是海面大桥加 Super Res Zoom（第 18 镜的延续），标语字卡在第 20 镜，手机机身展示在更后面。第 1–18 镜、第 21 镜对得上。"
+}

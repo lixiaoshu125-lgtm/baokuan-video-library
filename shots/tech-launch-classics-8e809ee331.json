@@ -1,0 +1,404 @@
+{
+ "id": "tech-launch-classics-8e809ee331",
+ "video_duration": 48.2,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-15",
+ "secs": 128,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底色，居中白色无衬线英文逐字打出，画面简洁",
+   "text": "The future of personal AI.",
+   "audio": "低沉电子鼓点渐起，带轻微人声拟声铺垫",
+   "role": "悬念开场",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 2.0,
+   "end": 4.4,
+   "scale": "特写",
+   "camera": "拉、环绕",
+   "visual": "黑底上哑光黑手环大特写拉远旋转立起，两侧浮现亮黄字",
+   "text": "Meet Bee",
+   "audio": "鼓点增强，末尾响起高能卷舌人声拉升情绪",
+   "role": "产品出场",
+   "link": "黑底色彩延续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.4,
+   "end": 4.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "切入亮黄底巨型黑字与手环的瞬时过渡帧（不确定）",
+   "text": "Bee",
+   "audio": "重鼓点爆破音瞬间落下",
+   "role": "节奏重拍",
+   "link": "主体同位置衔接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.5,
+   "end": 7.4,
+   "scale": "特写",
+   "camera": "图形动画",
+   "visual": "亮黄底巨型黑字前手环旋转，随后切入黄白条纹女佩戴实拍卡片",
+   "text": "Bee The",
+   "audio": "动感嘻哈鼓点全面展开，穿插轻快人声欢呼",
+   "role": "品牌亮相与场景带入",
+   "link": "亮黄底与主体延续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.4,
+   "end": 12.0,
+   "scale": "特写",
+   "camera": "推、环绕",
+   "visual": "黑底手环旋转，推近正面与双麦孔，依次弹出黄线续航与降噪标注",
+   "text": "That learns and grows with you 7 days of battery life Advanced Noise Filtering",
+   "audio": "电子嘻哈鼓点持续推进，伴随节拍人声喊叫",
+   "role": "硬件卖点展示",
+   "link": "黑黄撞色硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.0,
+   "end": 14.2,
+   "scale": "中景",
+   "camera": "图形动画",
+   "visual": "亮黄底滑出白衣女与手持黄球佩戴手环实拍卡片，随后变黑色地球图标",
+   "text": "",
+   "audio": "轻快鼓点配合人声口号卡点",
+   "role": "生活场景与全球化铺垫",
+   "link": "黄黑撞色硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.2,
+   "end": 15.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底色居中亮黄地球图标缩小，下方浮现亮黄多语言卖点文字",
+   "text": "50+ Languages",
+   "audio": "明快节拍持续，节奏紧凑",
+   "role": "多语言卖点点题",
+   "link": "地球图标同位置反色",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.3,
+   "end": 16.6,
+   "scale": "特写",
+   "camera": "环绕",
+   "visual": "黑底3D黑色手环居中旋转，背后铺满巨型亮黄多国问候大字切换",
+   "text": "hello Hallo",
+   "audio": "鼓点加速，伴随清脆人声切片",
+   "role": "多语言具象展示",
+   "link": "因果承接多语言",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 16.6,
+   "end": 16.7,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑底手环与背后亮黄多语言问候大字瞬时快切（不确定）",
+   "text": "",
+   "audio": "密集鼓点卡点快切",
+   "role": "多语言快闪强化",
+   "link": "同主体同位置快切",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.7,
+   "end": 16.8,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑底手环与背后亮黄多语言问候大字瞬时快切（不确定）",
+   "text": "",
+   "audio": "密集鼓点卡点快切",
+   "role": "多语言快闪强化",
+   "link": "同主体同位置快切",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.8,
+   "end": 17.1,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑底手环竖直居中，背后铺满巨型亮黄问候语大字闪烁",
+   "text": "Ahoj",
+   "audio": "密集鼓点卡点快切",
+   "role": "多语言快闪强化",
+   "link": "同主体同位置快切",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.1,
+   "end": 17.4,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑底手环与背后亮黄多语言问候大字高频快切（不确定）",
+   "text": "",
+   "audio": "密集鼓点与人声切片卡点",
+   "role": "多语言快闪强化",
+   "link": "同主体同位置快切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.4,
+   "end": 17.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "黑底手环与亮黄问候大字末尾瞬时快切过渡（不确定）",
+   "text": "",
+   "audio": "鼓点收束过渡下一乐句",
+   "role": "节奏转折",
+   "link": "同主体同位置快切",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.5,
+   "end": 18.6,
+   "scale": "特写",
+   "camera": "环绕",
+   "visual": "纯亮黄底色上，拆离表带的纯黑椭圆主机核心悬空旋转",
+   "text": "",
+   "audio": "强劲电子鼓点配合人声喊叫",
+   "role": "模块化形态亮相",
+   "link": "产品核心形态匹配",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 18.6,
+   "end": 22.4,
+   "scale": "特写",
+   "camera": "环绕、拉",
+   "visual": "黑底黑色主机扣入亮黄表带，右侧亮黄标注模块化设计，随后主机独转",
+   "text": "Modular Design",
+   "audio": "鼓点短暂放缓后响起卷舌人声蓄力",
+   "role": "模块化卖点展示",
+   "link": "同主机核心衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.4,
+   "end": 23.8,
+   "scale": "特写",
+   "camera": "环绕",
+   "visual": "亮黄底色上黑色手环居中旋转，左右依次弹出黑色文案大字",
+   "text": "Designed for you",
+   "audio": "重拍落点，轻快电子嘻哈主旋律重启",
+   "role": "承上启下引出软件",
+   "link": "黄黑撞色与蓄力释放",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.8,
+   "end": 26.0,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "白底应用界面上滑，依次展示亮黄概要卡片与淡紫要点卡片",
+   "text": "Overview Summaries Insights Key Takeaways",
+   "audio": "轻快节奏配乐持续，搭配切分人声切片",
+   "role": "软件摘要与洞察演示",
+   "link": "功能因果衔接",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.0,
+   "end": 28.0,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "白底淡紫光晕界面，左侧提醒标题，右侧四张待办卡片含亮黄生成按钮",
+   "text": "Reminders Create a workout routine for your Planet Fitness membership Generate routine",
+   "audio": "轻快嘻哈鼓点稳定推进，人声切片律动",
+   "role": "智能提醒功能演示",
+   "link": "同白底界面延续",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 28.0,
+   "end": 30.5,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "白底居中记忆标题，下方手机地图标有亮黄定位点并上滑出旅行日记",
+   "text": "Memories Tuesday, Oct 24 A dynamic day filled with travel reflections,",
+   "audio": "节奏配乐配合欢快人声喊叫持续推进",
+   "role": "记忆地图功能演示",
+   "link": "同白底界面延续",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 30.5,
+   "end": 35.0,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "白底聊天界面发出健身提问，检索24条记忆后流式生成个性化训练计划",
+   "text": "Talk to Bee I just got a gym membership and I don't know where to start. About anything Searched 24 memories Monday and Wednesday - Lower Body Focus",
+   "audio": "电子节拍与人声切片密集律动",
+   "role": "AI对话核心回报",
+   "link": "同白底界面延续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 35.0,
+   "end": 37.1,
+   "scale": "界面局部",
+   "camera": "拉、环绕",
+   "visual": "黑底上白色聊天界面收进手机边框内，立体微倾拉远展示输入框",
+   "text": "Monday and Wednesday - Lower Body Focus Type a message...",
+   "audio": "动感鼓点与人声切片持续",
+   "role": "软件收束回归硬件",
+   "link": "同一聊天界面拉远",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 37.1,
+   "end": 38.8,
+   "scale": "特写",
+   "camera": "环绕",
+   "visual": "纯黑底色3D黑色手环居中旋转，两侧浮现亮黄文字收束主题",
+   "text": "truly personal",
+   "audio": "节奏紧凑推进，人声切片烘托高潮",
+   "role": "价值升华",
+   "link": "黑底色彩延续",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.8,
+   "end": 43.5,
+   "scale": "特写",
+   "camera": "移、环绕",
+   "visual": "黑底手环移至左侧慢转，右侧依次定格亮黄标志、版本名与亲民售价",
+   "text": "bee Pioneer Edition $49.99",
+   "audio": "主旋律人声切片高能循环，稳住定价停顿",
+   "role": "产品定格与定价公布",
+   "link": "同产品左移衔接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 43.5,
+   "end": 48.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯亮黄底色居中黑色蜜蜂图标与品牌名，底部逐字打出官网订购网址",
+   "text": "bee order now - bee.computer",
+   "audio": "高能人声切片鼓点持续至末尾干脆收尾",
+   "role": "品牌署名与行动号召",
+   "link": "黑黄品牌色呼应硬切",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.5,
+   "part": "开头钩子",
+   "what": "黑底打字悬念引出3D手环，借鼓点重拍切亮黄品牌大字"
+  },
+  {
+   "start": 4.5,
+   "end": 22.4,
+   "part": "硬件卖点",
+   "what": "黑黄撞色交替展示续航、降噪、50+语言快闪与模块化设计"
+  },
+  {
+   "start": 22.4,
+   "end": 36.8,
+   "part": "软件演示",
+   "what": "切入纯白界面，依次演示摘要、提醒、记忆地图与AI对话"
+  },
+  {
+   "start": 36.8,
+   "end": 43.5,
+   "part": "定价亮相",
+   "what": "回归黑底手环收束主题，定格公布先锋版49.99美元售价"
+  },
+  {
+   "start": 43.5,
+   "end": 48.2,
+   "part": "品牌收尾",
+   "what": "亮黄底定格黑色标志，逐字打出订购网址完成行动号召"
+  }
+ ],
+ "rhythm": "全片紧贴电子嘻哈鼓点剪辑，两处卷舌音效蓄力后以黑黄撞色卡重拍；16.6至17.5秒高频快切拉升密度，中段白底UI放慢阅读，末尾留足定价与网址停顿。",
+ "audio_overall": {
+  "voice": "无旁白与口播，仅有配乐中的人声切片与喊叫",
+  "music": "轻快动感的电子嘻哈节奏配乐，鼓点重且律动强",
+  "sfx": "配乐自带卷舌音效与人声喊叫卡点，无明显独立音效"
+ },
+ "learn_points": [
+  {
+   "start": 14.2,
+   "end": 17.5,
+   "tag": "节奏与剪辑",
+   "what": "先给50+语言字卡点题，再用多国问候大字高频快切具象化卖点",
+   "how": "产品居中保持同位置旋转，背景巨字按鼓点每0.1至0.3秒硬切一词，配合高频人声切片强化视觉冲击"
+  },
+  {
+   "start": 24.0,
+   "end": 36.8,
+   "tag": "界面动效",
+   "what": "用纯白干净界面承接黑黄硬件段，通过真实健身案例闭环展示AI记忆力",
+   "how": "先去手机边框全屏上滑展示摘要、提醒、地图与对话卡片，最后拉远套回手机外壳，兼顾信息清晰与真实感"
+  },
+  {
+   "start": 0.0,
+   "end": 7.4,
+   "tag": "画面与运镜",
+   "what": "用高饱和亮黄与纯黑高反差撞色建立强烈品牌识别，穿插生活实拍不显冰冷",
+   "how": "黑底3D特写配亮黄细线标注参数，卡重拍硬切亮黄底巨字与圆角生活卡片，冷硬硬件与温暖日常交替出现"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "实拍很少，主要是3D产品渲染、2D动效与UI录屏，但严丝合缝卡点耗时"
+ },
+ "form": "混合",
+ "form_why": "三维渲染约50%、界面动效约30%、图形字卡与实拍约20%",
+ "learn": [
+  "节奏与剪辑",
+  "界面动效",
+  "画面与运镜"
+ ],
+ "note": "适合AI硬件发布片参考：用黑黄撞色与鼓点快切撑起无旁白节奏，并借去边框白底UI把记忆对话讲透。",
+ "search_text": "无旁白硬件发布片 黑黄撞色 3D产品特写 细线参数标注 多语言高频快切 去边框UI动效 鼓点卡点 末尾定价字卡",
+ "cut_check": {
+  "neon_cuts": 23,
+  "snapped": 11,
+  "machine_cuts": 27,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "2026-12-15 截帧拼图核对（Sonnet 子代理，1 次），描述没改，checked 仍是未核对：第 11 镜画面大字是「你好」，表里写成 Ahoj（Ahoj 在第 13 镜末尾才出现）；第 13 镜（0.1 秒）里有切点。其余对得上。"
+}

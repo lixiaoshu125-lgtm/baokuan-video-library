@@ -1,0 +1,496 @@
+{
+ "id": "tech-launch-classics-525a5e429e",
+ "video_duration": 59.6,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-14",
+ "secs": 126,
+ "checked": "未核对",
+ "problems": [
+  "第22镜 end<=start",
+  "第24镜 end<=start"
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.0,
+   "scale": "特写",
+   "camera": "缓推仰拍",
+   "visual": "黑底暗光下橙色机身背板渐亮后仰，金属三摄模组居中，背后升起橙色大字",
+   "text": "iPhone 17 PRO",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "产品出场",
+   "link": "开头",
+   "transition": "硬切"
+  },
+  {
+   "start": 3.0,
+   "end": 4.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景正中依次闪现橙色粗体英文大字ALL与PRO",
+   "text": "ALL PRO",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "定调口号",
+   "link": "色彩延续",
+   "transition": "叠化"
+  },
+  {
+   "start": 4.5,
+   "end": 7.9,
+   "scale": "近景",
+   "camera": "环绕拉远",
+   "visual": "黑底银灰锻造铝一体中框旋转展开至完整背框，白色文字居中渐隐",
+   "text": "Forged aluminum unibody",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "卖点展示",
+   "link": "叠化承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.9,
+   "end": 10.9,
+   "scale": "特写",
+   "camera": "微拉",
+   "visual": "机身侧边横置，屏幕上方浮现蓝色晶格结构后转为流光反光，白字与底注切换",
+   "text": "Ceramic Shield 2 / 3x better scratch resistance / Compared with previous-generation iPhone.",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "卖点展示",
+   "link": "同产品不同面",
+   "transition": "硬切"
+  },
+  {
+   "start": 10.9,
+   "end": 11.7,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "灰暗色调下后置三摄模组正对镜头，细密沙尘颗粒扑面撞击机身表面",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "耐用验证",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 11.7,
+   "end": 12.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "深蓝色机身三摄模组特写，水滴与光痕高速斜掠镜头表面后清晰呈现",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "耐用验证",
+   "link": "同位置同构图",
+   "transition": "叠化"
+  },
+  {
+   "start": 12.5,
+   "end": 14.6,
+   "scale": "特写",
+   "camera": "缓推",
+   "visual": "暗灰背景居中银色方形金属芯片，高光扫过表面A19 PRO立体字样",
+   "text": "A19 PRO",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "核心配置",
+   "link": "硬转叠化",
+   "transition": "硬切"
+  },
+  {
+   "start": 14.6,
+   "end": 16.4,
+   "scale": "大特写",
+   "camera": "推进",
+   "visual": "白雾翻涌带出灰字，随即雾气散开显露机身内部银色网纹均热板结构",
+   "text": "Vapor-cooled performance",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "散热原理",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 16.4,
+   "end": 18.1,
+   "scale": "特写",
+   "camera": "拉远",
+   "visual": "内部均热板封装变暗后转为整机蓝橙热成像透视图，展示热量均匀扩散",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "散热效果",
+   "link": "同部件延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 18.1,
+   "end": 19.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "黑底居中横屏手机实机运行3D动作游戏，角色释放蓝色闪电特效，底栏附小字",
+   "text": "The Hidden Ones coming to iOS, release date subject to change, see developer website for current release information.",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "性能实测",
+   "link": "因果承接",
+   "transition": "叠化"
+  },
+  {
+   "start": 19.8,
+   "end": 22.7,
+   "scale": "中景",
+   "camera": "拉远",
+   "visual": "黑底白字渐显，随后电池轮廓升起并拉远展示机身内部精密排布与大块电池",
+   "text": "Breakthrough battery life",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "续航卖点",
+   "link": "黑场过渡",
+   "transition": "叠化"
+  },
+  {
+   "start": 22.7,
+   "end": 24.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底居中白字与绿色闪电图标说明20分钟快充至50%，底部附充电器说明小字",
+   "text": "Charge up to 50% in 20 minutes / Up to 50% charge in 20 minutes with 40W adapter or higher (available separately) paired with USB-C charging cable.",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "快充参数",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 24.7,
+   "end": 26.6,
+   "scale": "大特写",
+   "camera": "微移",
+   "visual": "暗底三维拆解视角下三颗精密摄像头模组与金属支架逐件合拢，螺丝旋入定位",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "影像引入",
+   "link": "硬转",
+   "transition": "硬切"
+  },
+  {
+   "start": 26.6,
+   "end": 27.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景居中出现灰白渐变英文标题，说明后置全系4800万像素融合镜头",
+   "text": "All 48MP Fusion rear cameras",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "影像参数",
+   "link": "因果承接",
+   "transition": "叠化"
+  },
+  {
+   "start": 27.7,
+   "end": 29.8,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "深蓝色机身背板横置，轮廓光自暗渐亮勾勒出三颗后置镜头与镜片反光",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "产品展示",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 29.8,
+   "end": 31.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景居中白灰文字提示8倍光学品质变焦",
+   "text": "8x optical-quality zoom",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦预告",
+   "link": "同模块延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 31.2,
+   "end": 32.2,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "晴日高山碧绿湖水中女子立于画面中央，背景雪山松林，底栏黑胶囊标13 MM",
+   "text": "13 MM",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦演示",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 32.2,
+   "end": 32.5,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "同一湖中女子画面拉近至膝上中景，光线微暗，底部胶囊标签切换为28 MM",
+   "text": "28 MM",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦演示",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 32.5,
+   "end": 32.8,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "湖中女子继续逐级变焦拉近的快切画面，具体焦段字样未入抽帧（不确定）",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦提速",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 32.8,
+   "end": 33.1,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "湖中女子继续变焦拉近至近景的快切画面，具体焦段字样未入抽帧（不确定）",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦提速",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 33.1,
+   "end": 33.4,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "女子面部与银色花朵耳饰清晰特写，背景绿林虚化，底部胶囊标100 MM",
+   "text": "100 MM",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦演示",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 33.4,
+   "end": 33.4,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "极短单帧变焦跳切过渡画面，未落入抽帧（不确定）",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦提速",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 33.4,
+   "end": 33.7,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "向女子面部极特写推进的短切画面，未落入抽帧（不确定）",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦提速",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 33.7,
+   "end": 33.7,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "极短单帧变焦跳切过渡画面，未落入抽帧（不确定）",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦提速",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 33.7,
+   "end": 35.3,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "女子五官与编发耳饰大特写，背景高度虚化，底部胶囊标200 MM并短暂停留",
+   "text": "200 MM",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "变焦回报",
+   "link": "同人同位置",
+   "transition": "硬切"
+  },
+  {
+   "start": 35.3,
+   "end": 36.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底居中白灰英文标题预告Center Stage前置摄像头",
+   "text": "Center Stage front camera",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "功能预告",
+   "link": "硬转",
+   "transition": "叠化"
+  },
+  {
+   "start": 36.5,
+   "end": 39.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "黑底居中竖屏相机界面，海边合影从2人增至5人触发黄框识别并自动横屏旋转",
+   "text": "for smarter group selfies / ROTATE",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "功能演示",
+   "link": "因果承接",
+   "transition": "叠化"
+  },
+  {
+   "start": 39.8,
+   "end": 41.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底居中白灰英文标题预告前后双景录像功能",
+   "text": "Dual Capture video",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "功能预告",
+   "link": "黑场过渡",
+   "transition": "硬切"
+  },
+  {
+   "start": 41.6,
+   "end": 43.9,
+   "scale": "大远景",
+   "camera": "手持晃动",
+   "visual": "晴空群山大远景实拍，左下角画中画显示微笑登山者自拍，居中白字点题",
+   "text": "Record yourself and the scene",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "功能演示",
+   "link": "因果承接",
+   "transition": "硬切"
+  },
+  {
+   "start": 43.9,
+   "end": 45.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底四周环绕彩色渐变光晕，正中彩色渐变文字提示支持Apple Intelligence",
+   "text": "Built for Apple Intelligence",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "智能卖点",
+   "link": "硬转",
+   "transition": "硬切"
+  },
+  {
+   "start": 45.1,
+   "end": 50.1,
+   "scale": "全景",
+   "camera": "拉远",
+   "visual": "橙色三摄特写回正拉远，暗影中浮现银、橙、深蓝三色机身并排全貌渐亮定格",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "全色亮相",
+   "link": "首尾呼应",
+   "transition": "硬切"
+  },
+  {
+   "start": 50.1,
+   "end": 52.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景正中橙色渐变字体先出iPhone 17 Pro，随即切换为iPhone 17 Pro Max",
+   "text": "iPhone 17 Pro / iPhone 17 Pro Max",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "型号落版",
+   "link": "色彩延续",
+   "transition": "叠化"
+  },
+  {
+   "start": 52.6,
+   "end": 55.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景正中亮起橙色金属渐变苹果Logo",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "品牌署名",
+   "link": "同色延续",
+   "transition": "叠化"
+  },
+  {
+   "start": 55.0,
+   "end": 59.6,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑尾帧画面，无文字与图形元素",
+   "text": "",
+   "audio": "不确定（未读取到音频轨）",
+   "role": "停顿收尾",
+   "link": "黑场淡出",
+   "transition": "无"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.5,
+   "part": "开头亮相",
+   "what": "橙色机身特写带出片名，接大字卡「ALL PRO」定调"
+  },
+  {
+   "start": 4.5,
+   "end": 12.5,
+   "part": "机身与防护",
+   "what": "展示锻造铝一体机身、二代超瓷晶面板与防尘抗刮能力"
+  },
+  {
+   "start": 12.5,
+   "end": 24.7,
+   "part": "性能与续航",
+   "what": "依次呈现A19 Pro芯片、均热板散热、游戏实机与快充"
+  },
+  {
+   "start": 24.7,
+   "end": 43.9,
+   "part": "影像系统演示",
+   "what": "拆解三摄模组，实拍演示8倍变焦、居中自拍与前后双录"
+  },
+  {
+   "start": 43.9,
+   "end": 59.6,
+   "part": "智能与收尾",
+   "what": "点出Apple Intelligence，三色同框后落版型号与Logo"
+  }
+ ],
+ "rhythm": "黑底字卡与产品特写交替推进，前中段以1.5至3秒中速切换；31至35秒变焦演示用0.3秒级快切提速，结尾放缓留黑（音乐配合不确定）。",
+ "audio_overall": {
+  "voice": "不确定（未读取到音频轨）",
+  "music": "不确定（未读取到音频轨）",
+  "sfx": "不确定（未读取到音频轨）"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 4.5,
+   "tag": "开头钩子",
+   "what": "暗场轮廓光渐亮露机背，镜头仰推带出橙色大字，紧接两拍大字卡立住产品定位",
+   "how": "暗底打逆光特写产品标志部位，缓推同时在机身背后升起同色系大字，切黑底2字大字卡强化记忆"
+  },
+  {
+   "start": 29.8,
+   "end": 35.3,
+   "tag": "节奏与剪辑",
+   "what": "先出卖点字卡，再用同主体多焦段0.3秒级快切拉近，直观体现8倍光学品质变焦",
+   "how": "固定湖山人像机位，按13至200MM递增焦段快切，底部放焦段胶囊标签，最后特写停顿1.6秒"
+  },
+  {
+   "start": 36.5,
+   "end": 39.8,
+   "tag": "界面动效",
+   "what": "居中展示相机取景框，随人数增加自动触发人脸框与横屏旋转，左右短文案同步解释",
+   "how": "黑底居中放手机界面，左右各配2至3词极简英文，用黄框与ROTATE标签可视化自动构图过程"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "需精密三维结构拆解与金属质感渲染，外加实拍多焦段人像和界面动效合成"
+ },
+ "form": "混合",
+ "form_why": "三维渲染约半，黑底字卡约三成，实拍与界面演示约两成",
+ "learn": [
+  "节奏与剪辑",
+  "文案与结构",
+  "画面与运镜"
+ ],
+ "note": "适合学「黑底短字卡+产品特写+实拍验证」的硬件发布片结构，尤其值得参考8倍变焦的多焦段快切与相机界面可视化演示。",
+ "search_text": "黑底大字卡 产品三维拆解 散热热成像 8倍变焦多焦段快切 相机界面动效 双录画中画 三色同框收尾"
+}

@@ -1,0 +1,209 @@
+{
+ "id": "mcpads-1293527296190541",
+ "video_duration": 22.6,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-14",
+ "secs": 100,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.0,
+   "scale": "全景",
+   "camera": "推",
+   "visual": "暖色调现代客厅与开放式厨房，镜头越过米色沙发向中岛平滑推进，落地窗外可见后院灯串",
+   "text": "Photos in. Walkthrough out.",
+   "audio": "不确定（无法听到音频）",
+   "role": "先给甜头",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 3.0,
+   "end": 4.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "暗化的现代厨房中岛背景上，画面中央叠加白色品牌联名字卡",
+   "text": "runway with ChatGPT Astra",
+   "audio": "不确定（无法听到音频）",
+   "role": "产品出场",
+   "link": "同一样东西同一位置",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 4.5,
+   "end": 6.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "暖光空房间内，穿米色西装的女性房产经纪人举手机拍房源照，下方悬浮黑色日程标签",
+   "text": "Listing - Open house Sunday",
+   "audio": "不确定（无法听到音频）",
+   "role": "交代人物",
+   "link": "硬转",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 6.5,
+   "end": 8.5,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "过肩特写，女性手持手机展示多张室内照片网格，画面叠有选图提示标签与白色大字",
+   "text": "12 photos selected Twelve phone photos.",
+   "audio": "不确定（无法听到音频）",
+   "role": "操作步骤",
+   "link": "同一个人",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 8.5,
+   "end": 13.0,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "女性坐于柠檬树旁低头操作，画面叠加暗色对话框输入指令并展示规划清单与生成进度",
+   "text": "ChatGPT Astra Make a walkthrough video from these photos, then post the listing to MLS, Zillow, Redfin and Realtor.com runway Astra · planning Walkthrough + 4 listings Sort the photos room by room Runway: build the walkthrough Post to MLS Zillow, Redfin, Realtor.com Send you the links Walkthrough 7 / 7 rooms",
+   "audio": "不确定（无法听到音频）",
+   "role": "操作步骤",
+   "link": "同一个人",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.0,
+   "end": 15.5,
+   "scale": "全景",
+   "camera": "推",
+   "visual": "镜头穿过敞开折叠门平滑推进至灯串后院，右侧悬浮原图对照卡片，下方有白色大字",
+   "text": "From photo 9 · backyard Photos in. Walkthrough out.",
+   "audio": "不确定（无法听到音频）",
+   "role": "回报",
+   "link": "因果",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.5,
+   "end": 17.3,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "昏暗暖光室内，一对男女微笑共看手机，右上角实时计数，左下角叠出多条房源上线通知",
+   "text": "3 / 4 4 / 4 listing sites live MLS · 4418 Alder Way Listing live · walk-through attached Zillow · 4418 Alder Way Listing live · walk-through attached Redfin · 4418 Alder Way Listing live · walk-through attached",
+   "audio": "不确定（无法听到音频）",
+   "role": "旁人反应",
+   "link": "因果",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.3,
+   "end": 20.0,
+   "scale": "中景",
+   "camera": "跟",
+   "visual": "背影中景，男女买家熟门熟路走进明亮厨房，右侧米色西装经纪人微笑注视，居中配白字",
+   "text": "They already knew the way.",
+   "audio": "不确定（无法听到音频）",
+   "role": "情绪高潮",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 20.0,
+   "end": 22.6,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑底色尾版字卡，画面居中排布白色行动号召文案、OpenAI图标与Runway标志",
+   "text": "Connect Runway to ChatGPT Astra today runway",
+   "audio": "不确定（无法听到音频）",
+   "role": "品牌署名",
+   "link": "硬转",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.2,
+   "part": "开头钩子",
+   "what": "先呈漫游成片配短句，再切联名品牌亮相"
+  },
+  {
+   "start": 4.2,
+   "end": 8.5,
+   "part": "场景引入",
+   "what": "经纪人现场随手拍12张房源照片，交代极简素材来源"
+  },
+  {
+   "start": 8.5,
+   "end": 12.6,
+   "part": "功能演示",
+   "what": "叠层UI演示一句指令触发漫游生成与多平台发布规划"
+  },
+  {
+   "start": 12.6,
+   "end": 20.0,
+   "part": "效果回报",
+   "what": "对照原图展示漫游成片、多平台上线及买家实地看房闭环"
+  },
+  {
+   "start": 20.0,
+   "end": 22.6,
+   "part": "行动号召",
+   "what": "黑底白字尾版号召立即连接Runway与ChatGPT Astra"
+  }
+ ],
+ "rhythm": "整体紧凑流畅，22.6秒共9镜，平均每镜约2.5秒。中段高频甩镜串联拍图、生成、看房全流程，仅在UI演示段放缓至4.1秒供读信息，音频节奏不确定。",
+ "audio_overall": {
+  "voice": "不确定（无法听到音频）",
+  "music": "不确定（无法听到音频）",
+  "sfx": "不确定（无法听到音频）"
+ },
+ "learn_points": [
+  {
+   "start": 8.5,
+   "end": 12.6,
+   "tag": "界面动效",
+   "what": "实拍中景上直接悬浮半透明对话与清单卡片，不切全屏录屏就讲清Agent工作流",
+   "how": "人物中景留出画面中下空间，叠半透明暗底UI卡片，按输入指令、勾选清单、进度条推进三步依次动效切换"
+  },
+  {
+   "start": 12.6,
+   "end": 15.2,
+   "tag": "AI制作手法",
+   "what": "漫游视频推进时右侧叠加原静态照片画中画并标明来源，一眼证实照片变视频的生成能力",
+   "how": "前推全景漫游画面右侧叠放带白边原图小卡与来源标签，让静态构图与动态穿过门框的画面同框对照"
+  },
+  {
+   "start": 15.2,
+   "end": 20.0,
+   "tag": "文案与结构",
+   "what": "用买家手机刷房到实地看房「早已认路」的情节闭环，把技术功能落到真实业务价值",
+   "how": "近景拍买家刷手机叠多平台上线计数，甩镜接买家熟门熟路进屋中景，居中配简短白字点破转化效果"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "实拍人物与漫游镜头可用AI视频模型生成，但需后期精修半透明UI叠层与甩镜转场"
+ },
+ "form": "混合",
+ "form_why": "实拍与AI漫游影像约占七成，叠加半透明UI动效与字卡约三成",
+ "learn": [
+  "界面动效",
+  "AI制作手法",
+  "文案与结构"
+ ],
+ "note": "适合产品发布片学习实拍叠半透明UI讲清Agent流程、用原图画中画对照验证AI视频效果，并用买家看房闭环收束业务价值。",
+ "search_text": "实拍叠半透明UI Agent任务清单动效 原图画中画对照 AI照片转漫游视频 甩镜快切 房产场景闭环 产品联名发布",
+ "cut_check": {
+  "neon_cuts": 8,
+  "snapped": 7,
+  "machine_cuts": 10,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ },
+ "check_note": "2026-12-14 截帧拼图核对（Sonnet 子代理，1 次）：没有大错。checked 没改，等人看过再标已核对。"
+}
