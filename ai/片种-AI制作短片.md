@@ -1,4 +1,4 @@
-# 片种：AI制作短片（精选 38 条，2026-12-15 生成）
+# 片种：AI制作短片（精选 39 条，2026-12-17 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -36,6 +36,7 @@
 - `ai-platform-showcase-1c2d6861e7`｜HOME | GEN:48 Fourth Edition Grand Prix Winner｜Runway Gen:48｜176秒｜2025-05-11｜6526播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Runway Gen:48第四届大奖作品，3分钟情感短片，片尾完成度被称赞；可学限时赛的AI叙事设计。｜https://www.youtube.com/watch?v=ad_QPI9oYg4
 - `ai-films-50ffe6b0a7`｜In Another Breath | Award-Winning AI Short Film (First Prize｜Frame Workers｜180秒｜2026-04-10｜1815播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Curious Refuge 2026首奖AI短片，3分钟情感叙事，可学AI短片的情绪铺陈。｜https://www.youtube.com/watch?v=kj-I8MPlTFw
 - `ai-platform-showcase-fc05e9ee04`｜BEATRICE | AI Short Film | Runway Gen:48 Grand Prix Winner｜Runway Gen:48｜115秒｜2024-09-20｜1488播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Runway Gen:48 大奖作品 BEATRICE，两分钟讲完整故事；限时赛事叙事节奏参考，数据小。｜https://www.youtube.com/watch?v=8JOcCFmnXu4
+- `ref-films-qingmanyidian`｜请慢一点｜个人创作者（博主，名字没记）｜45秒｜?｜无热度数据｜AI制作短片｜AI生成影像｜学：画面与运镜、故事与情感、声音与配乐｜看过整条：一段提示词让可灵 4.5 出 45 秒二维手绘叙事片，学物体牵镜头换景别、倒数当节拍器、骤停只留呼吸声。｜https://my.feishu.cn/wiki/AkCDwQQWaimr1rkp3ivcRSIpnLb
 - `search-ai-ads-MI7Tq6sRxE4`｜2024 Chevy Goliath - AI TV ad｜Turbodong2000｜71秒｜2023-09-26｜135万播放｜AI制作短片｜AI生成影像｜学：幽默与创意、AI制作手法｜自称AI制作的雪佛兰概念广告，135万播放4.3万赞(赞率3%)；可看AI概念广告的创意，没人核过｜https://www.youtube.com/watch?v=MI7Tq6sRxE4
 - `opus55lab-2122000027543617844`｜Portal 2 素材 Blender 渲染同人短片｜vogel｜39秒｜2026-11-15｜35万播放｜AI制作短片｜三维渲染｜学：AI制作手法｜Fable用Portal 2素材在Blender渲染的39秒同人短片，34.9万播放赞率0.42%，作者称只完成一半。｜https://x.com/ryanvogel/status/2122000027543617844
 - `launchlab-2115973917529838081`｜Sonilo：Back for another scare.｜Sonilo｜102秒｜2026-10-30｜18万播放｜AI制作短片｜混合｜学：故事与情感、AI制作手法｜Sonilo 102秒AI系列短片第二集，17.8万播放；可参考用AI短片做产品传播的方式。｜https://x.com/Sonilo_music/status/2115973917529838081

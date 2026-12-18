@@ -130,6 +130,13 @@
    "url": "https://www.xinpianchang.com/recommend/editor",
    "what": "编辑精选里的 AI 广告、AI 宣传片，加互联网 / 数码广告、科技 / 企业宣传片、竖屏广告各人气前 20。",
    "how": "用户过滑块验证后在内置浏览器里读列表页；见 raw/xinpianchang-editor/NOTE.md"
+  },
+  {
+   "key": "ref-films",
+   "name": "团队拆过的参考片",
+   "url": "",
+   "what": "团队做片 / 调研时自己找来、看过整条、拆过的参考片；每条写明出处和「验证过 / 没试过」。",
+   "how": "手工收；见 raw/ref-films/NOTE.md"
   }
  ],
  "blocked": [
