@@ -52,7 +52,8 @@ def segments(d):
     return out
 
 
-def _words(q):
+def _words(q, dropped=None):
+    """拆词。单个字不参与（镜头描述是一整段话，单字在里面到处乱中），放进 dropped 里，返回时明说。"""
     ws = [w for w in re.split(r"[\s,，、;；/+＋。]+", (q or "").lower()) if w]
     # 连在一起的中文长句（如「开头3秒产品特写加大字卡」）按常见连接字再拆一次
     out = []
@@ -63,11 +64,36 @@ def _words(q):
         for x in re.split(r"[\s加和与及配带跟]|再|然后|的", w):
             if len(x) >= 2:
                 out.append(x)
+            elif x and dropped is not None:
+                dropped.append(x)
     return out
 
 
 def _bigrams(w):
     return {w[i:i + 2] for i in range(len(w) - 1)} or {w}
+
+
+NEG = ("不需要", "无需", "没有", "不要", "不加", "不用", "不带", "禁止", "去掉", "无", "没", "别", "零")
+
+
+def _in(w, t):
+    """整词出现，且至少一处前面不是否定词（「无旁白」不算旁白）。"""
+    i = t.find(w)
+    while i >= 0:
+        if not any(t[max(0, i - len(n)):i] == n for n in NEG):
+            return True
+        i = t.find(w, i + 1)
+    return False
+
+
+def _fuzzy(w, t):
+    """近似中：四个字以上的词，拆成两字片段有六成以上在（「产品特写」→ 产品、特写都在）。
+    三个字的词不算近似（以前「慢动作」只要有「动作」、「数字人」只要有「数字」就算中，乱中，2026-12-22 改）。"""
+    if len(w) < 4:
+        return 0.0
+    bg = _bigrams(w)
+    hit = sum(1 for b in bg if b in t) / len(bg)
+    return hit if hit >= 0.6 else 0.0
 
 
 def _score(words, txt):
@@ -76,13 +102,31 @@ def _score(words, txt):
     t = txt.lower()
     tot = 0.0
     for w in words:
-        if w in t:
+        if _in(w, t):
             tot += 1
         else:
-            bg = _bigrams(w)
-            hit = sum(1 for b in bg if b in t) / len(bg)
-            tot += 0.7 * hit if hit >= 0.5 else 0
+            tot += 0.7 * _fuzzy(w, t)
     return tot / len(words)
+
+
+def _got(words, txt):
+    """这一段中了哪几个词（整词出现，或两字片段过半）。"""
+    t = txt.lower()
+    out = []
+    for w in words:
+        if _in(w, t) or _fuzzy(w, t):
+            out.append(w)
+    return out
+
+
+def _vals(db, fn):
+    from collections import Counter
+    c = Counter()
+    for d in db.values():
+        for v in fn(d):
+            if v:
+                c[str(v)] += 1
+    return [f"{k}（{n}）" for k, n in c.most_common(40)]
 
 
 def _t(x):
@@ -109,10 +153,30 @@ def search_shots(query="", tag="", scale="", part="", near="", kind="", product=
     db = load()
     if not db:
         return {"共找到": 0, "说明": "还没有镜头级描述（shots/ 是空的）。"}
-    words = _words(query)
+    dropped = []
+    words = _words(query, dropped)
     qn = query or ""
     want_head = near == "开头" or any(w in qn for w in HEAD_WORDS)
     want_tail = near == "结尾" or any(w in qn for w in TAIL_WORDS)
+    # 筛选词填错：列出能填的（2026-12-22）
+    checks = {"tag": (tag, lambda d: [lp.get("tag") for lp in d.get("learn_points") or []], "eq"),
+              "scale": (scale, lambda d: [x.get("scale") for x in d.get("shots") or []], "in"),
+              "part": (part, lambda d: [x.get("part") for x in d.get("structure") or []], "in"),
+              "kind": (kind, lambda d: [d["_item"].get("kind")], "eq"),
+              "product": (product, lambda d: [d["_item"].get("product")], "eq")}
+    for name, (v, fn, mode) in checks.items():
+        if v and not any((v == str(x)) if mode == "eq" else (v in str(x or "")) for d in db.values() for x in fn(d)):
+            return {"共找到片段": 0, "列出": [], "筛选词不认": f"{name}={v}：有镜头描述的 {len(db)} 条片里一条都对不上（可能是词填错了）。",
+                    f"{name} 能填": _vals(db, fn)}
+    filt = {k: v for k, v in dict(tag=tag, scale=scale, part=part, near=near, kind=kind, product=product).items() if v}
+    if not words and not filt and not want_head and not want_tail:
+        out = {"共找到片段": 0, "列出": [], "有镜头描述的片": len(db)}
+        if dropped:
+            out["没参与搜索的词"] = f"「{'」「'.join(dropped)}」是单个字，镜头描述是整段话，单字到处乱中，没参与搜索。换成两个字以上的词，如「光线」「光效」「猫咪」。"
+            out["说明"] = "能搜的词一个都没有，所以不返回结果（不拿全部片段凑）。"
+        else:
+            out["说明"] = "没填搜索词也没填筛选条件，不返回结果（不拿全部片段凑）。"
+        return out
     hits = []
     for sid, d in db.items():
         it = d["_item"]
@@ -130,15 +194,21 @@ def search_shots(query="", tag="", scale="", part="", near="", kind="", product=
                 continue
             if part and not (sg["类型"] == "段落" and part in (sg["src"].get("part") or "")):
                 continue
-            sc = _score(words, sg["txt"]) if words else 0.5
-            if words and sc < 0.34:
+            got = _got(words, sg["txt"]) if words else []
+            if words and not got:   # 2026-12-22 改：中了至少一个词就算（以前 0.34 门槛把三个词中一个的卡成 0），每条标「中了」
                 continue
+            sc = _score(words, sg["txt"]) if words else 0.5
             st, en = float(sg["start"] or 0), float(sg["end"] or 0)
+            if not words and want_head and st > 3.0:   # 只说了「开头」「结尾」没别的词：只留那个位置的片段，不拿全部凑
+                continue
+            if not words and want_tail and not (dur and en >= dur - 4):
+                continue
             if want_head:
                 sc += 0.35 if st <= 3.0 else -0.2
             if want_tail:
                 sc += 0.35 if dur and en >= dur - 4 else -0.2
-            hits.append((sc * sg["w"] + bonus_whole, sid, sg))
+            sg = {**sg, "got": got}
+            hits.append((len(got) * 10 + sc * sg["w"] + bonus_whole, sid, sg))
     hits.sort(key=lambda x: -x[0])
     seen, rows = {}, []
     for sc, sid, sg in hits:
@@ -148,7 +218,7 @@ def search_shots(query="", tag="", scale="", part="", near="", kind="", product=
         d, it, src = db[sid], db[sid]["_item"], sg["src"]
         row = {"卡号": sid, "片名": it.get("title"), "品牌": it.get("brand"), "片种": it.get("kind"),
                "片段": f"{_t(sg['start'])}–{_t(sg['end'])} 秒", "类型": sg["类型"] + (f" 第{sg['no']}镜" if sg.get("no") else ""),
-               "匹配分": round(sc, 2)}
+               **({"匹配分": round(sc % 10, 2)} if words else {}), **({"中了": sg["got"]} if words and len(sg["got"]) < len(words) else {})}
         if sg["类型"] == "镜头":
             row.update({"景别": src.get("scale"), "运镜": src.get("camera"), "画面": src.get("visual"),
                         "画面上的字": src.get("text"), "声音": src.get("audio")})
@@ -161,9 +231,22 @@ def search_shots(query="", tag="", scale="", part="", near="", kind="", product=
         rows.append({k: v for k, v in row.items() if v not in (None, "", [])})
         if len(rows) >= max(1, min(int(limit or 10), 30)):
             break
-    out = {"有镜头描述的片": len(db), "共找到片段": len(hits), "列出": rows}
+    full = sum(1 for h in hits if len(h[2]["got"]) == len(words)) if words else len(hits)
+    out = {"有镜头描述的片": len(db), "共找到片段": len(hits),
+           "总数说明": (f"共 {len(hits)} 段，这里给 {len(rows)} 段（每条片最多 {per_video} 段）" if len(hits) > len(rows) else f"共 {len(hits)} 段，全部列出") if hits else "0 段"}
+    if dropped:
+        out["没参与搜索的词"] = f"「{'」「'.join(dropped)}」是单个字，镜头描述是整段话，单字到处乱中，没参与搜索。"
+    if words:
+        miss = [w for w in words if not any(w in h[2]["got"] for h in hits)]
+        if miss:
+            out["没中的词"] = f"「{'」「'.join(miss)}」在有镜头描述的 {len(db)} 条片里一条都没中。"
+        if hits and full == 0 and len(words) > 1:
+            out["注意"] = "没有一段同时中全部词，下面是只中了一部分的，每条看「中了」。"
+    if not words:
+        out["说明"] = "除了开头 / 结尾这类位置词没有别的搜索词，下面是按筛选条件和位置（开头＝前 3 秒，结尾＝最后 4 秒）列出的，没有匹配分。"
+    out["列出"] = rows
     if not rows:
-        out["说明"] = "没有匹配的片段：换个说法（景别、字卡、运镜、音乐这类词），或用 search_videos 按整条找。"
+        out["说明"] = f"没有匹配的片段（只有 {len(db)} 条片拆过镜头，没拆过的片里可能有）：换个说法（景别、字卡、运镜、音乐这类词），或用 search_videos 按整条找。"
     out["下一步"] = "把「原片（跳到这一秒）」或看板链接给用户看那一段，让用户拍板；描述是 Neon 看片写的，「核对」为未核对的可能有小错。"
     return out
 

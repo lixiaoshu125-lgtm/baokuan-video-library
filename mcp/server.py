@@ -17,8 +17,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BOARD = "http://127.0.0.1:8772/site/index.html"
-ONLINE = "https://lixiaoshu125-lgtm.github.io/baokuan-video-library/"  # 在线看板，同事也能开
+ONLINE = "https://lixiaoshu125-lgtm.github.io/baokuan-video-library/"  # 在线看板（不用开本机服务），#卡号 直接跳到那张卡
 KINDS = ["产品发布片", "功能演示", "品牌片", "电视广告", "信息流广告", "口播广告", "AI制作短片", "MV与创意短片", "科普解说", "动效片", "游戏交互", "教程", "其他"]
 INDUSTRIES = ["AI与软件", "消费电子", "汽车出行", "美妆个护", "食品饮料", "服饰运动", "游戏娱乐", "金融", "电商零售",
               "文旅地产", "公益政府", "医疗健康", "教育", "家居家电", "其他"]
@@ -30,6 +29,18 @@ _sspec = importlib.util.spec_from_file_location("shots", ROOT / "mcp" / "shots.p
 shots = importlib.util.module_from_spec(_sspec)
 _sspec.loader.exec_module(shots)
 _ix = {}
+_souspec = importlib.util.spec_from_file_location("sou", ROOT / "tools" / "sou.py")   # 搜索词怎么配、搜不到怎么说（七个库共用的做法，2026-12-22）
+sou = importlib.util.module_from_spec(_souspec)
+_souspec.loader.exec_module(sou)
+_online_ids = None
+
+
+def board(id):
+    """在线看板链接；备选池的条目不在网站上。"""
+    global _online_ids
+    if _online_ids is None:
+        _online_ids = {s["id"] for s in catalog()}
+    return f"{ONLINE}#{id}" if id in _online_ids else "备选池的条目不在网站上，看「原片」链接"
 
 
 def catalog():
@@ -59,7 +70,11 @@ def brief(s):
         "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
         "标签": s.get("tags"), "奖项": s.get("awards"),
         "看点": ("（机器标签）" if s.get("why_auto") and "机器" not in (s.get("why_cn") or "") else "") + (s.get("why_cn") or ""),
-        "原片": s.get("url"), "来源": s.get("source_name"), "看板": f"{ONLINE}#{s['id']}"}.items() if v not in (None, "", [])}
+        "原片": s.get("url"), "来源": s.get("source_name"), "看板": board(s["id"])}.items() if v not in (None, "", [])}
+
+
+def short(s):  # 单个字只在这里找：片名、中文说明、品牌、标签
+    return " ".join([str(s.get("title") or ""), str(s.get("title_cn") or ""), str(s.get("brand") or ""), *map(str, s.get("tags") or [])]).lower()
 
 
 def hay(s):
@@ -70,6 +85,23 @@ def hay(s):
 def search_videos(query="", product="", learn="", form="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
                   min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
     items = catalog() if tier == "精选" else pool() if tier == "备选" else catalog() + pool()   # 默认只在精选里找
+    allx = catalog() + pool()
+    F = [("product", product, "product"), ("learn", learn, "learn"), ("form", form, "form"), ("kind", kind, "kind"),
+         ("industry", industry, "industry"), ("ai_made", ai_made if ai_made != "AI" else "", "ai_made"), ("region", region, "region")]
+    for name, v, key_ in F:   # 筛选词填错：列出能填的（不再静悄悄返回 0）
+        if name == "industry" and v and any(v in (s.get("sub_industry") or "") for s in allx):
+            continue
+        bad = sou.check_filter(name, v, allx, lambda s, k=key_: s.get(k), "eq")
+        if bad:
+            return {"共找到": 0, "列出": [], **bad}
+    if source and not any(s.get("source") == source or source in (s.get("source_name") or "") for s in allx):
+        return {"共找到": 0, "列出": [], **sou.check_filter("source", source, allx, lambda s: s.get("source"), "eq")}
+    words = sou.words(query)
+    filt = {k: v for k, v in dict(product=product, learn=learn, form=form, kind=kind, industry=industry, ai_made=ai_made, region=region, source=source,
+                                   min_views=min_views, max_duration=max_duration, min_duration=min_duration, since=since,
+                                   picked_only=picked_only, award_only=award_only).items() if v}
+    if not words and not filt:
+        return sou.nothing(words, len(items))
     if product:
         items = [s for s in items if s.get("product") == product]
     if learn:
@@ -101,24 +133,36 @@ def search_videos(query="", product="", learn="", form="", tier="精选", kind="
         items = [s for s in items if s.get("picked")]
     if award_only:
         items = [s for s in items if s.get("awards")]
-    words = [w for w in re.split(r"[\s,，、;；/]+", (query or "").lower()) if w]
     note = ""
-    if words:
-        scored = [(sum(1 for w in words if w in h), s) for s, h in ((s, hay(s)) for s in items)]
-        full = [s for n, s in scored if n == len(words)]
-        if full:
-            items = full
-        else:  # 没有全部命中的：退回命中最多的，并说明
-            best = max((n for n, _ in scored), default=0)
-            items = [s for n, s in scored if n == best and n > 0]
-            note = f"没有同时含全部关键词的，下面是命中 {best}/{len(words)} 个词的。" if items else "关键词没有命中任何条目，换词或去掉关键词只用筛选。"
+    info, got, wh = {}, {}, {}
+    fdesc = "、".join(f"{k}={v}" for k, v in filt.items())
+    if not items:
+        info["没找到"] = f"筛选条件（{fdesc}）叠在一起，在{tier}里一条都没有。"
+    elif words:
+        scope = len(items)
+        rows, per = sou.rank(items, words, hay, short)
+        rows, all_hit = sou.pick(rows, words)
+        items = [s for s, _ in rows]
+        got = {s["id"]: g for s, g in rows}
+        wh = {s["id"]: sou.snip(hay(s), g, [short(s), " ".join(str(s.get(k) or "") for k in ("note", "why_cn", "product", "learn", "form", "kind"))]) for s, g in rows}
+        info.update(sou.notes(words, per, all_hit, len(rows), scope, f"{tier}里筛选（{fdesc}）留下的" if fdesc else f"{tier}"))
+        if not rows:
+            info["没找到"] = "没有命中：库里没有这类参考片，不要拿不相干的片子顶。"
+    else:
+        info["说明"] = f"没填搜索词，下面是筛选条件（{fdesc}）留下的全部，按默认排序（人挑过的在前再按热度），不是匹配排序。"
     key = {"views": lambda s: -(s.get("hot_score") or 0),
            "new": lambda s: "".join(chr(255 - ord(c)) for c in str(s.get("published") or "")),
            "likes": lambda s: -((s.get("stats") or {}).get("likes") or 0),
            "default": lambda s: (-(s.get("keep") or 0), 0 if s.get("picked") else 1, -(s.get("hot_score") or 0))}.get(sort) or (lambda s: 0)
-    items = sorted(items, key=key)
+    if got:   # 中的词多的在前；一样多时片名 / 标签里中的在前，再是「凭什么值得学」，最后按排序（默认人挑过的、热度）
+        items = [s for s, _ in sou.order([(s, got[s["id"]]) for s in items],
+                                         lambda s: [short(s), " ".join(str(s.get(k) or "") for k in ("note", "why_cn", "product", "learn", "form", "kind"))], key)]
+    else:
+        items = sorted(items, key=key)
     limit = max(1, min(int(limit or 15), 50))
-    out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
+    show = items[:limit]
+    out = {"共找到": len(items), "总数说明": sou.total_line(len(items), len(show)) if items else "0 条", **info,
+           "列出": [{**brief(s), **({"中了": got[s["id"]]} if info.get("注意") else {}), **({"在哪中的": wh[s["id"]]} if wh.get(s["id"]) else {})} for s in show]}
     if tier == "精选" and len(items) < 3:
         note += f" 精选里只有 {len(items)} 条符合，本机仓库里可以加 tier=全部 到备选池（pool/备选池.json，不在网站上）里再找，备选没经过评审或评分不高，自己把关。"
     if note:
@@ -135,7 +179,7 @@ def get_video(id):
         cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id.lower() in (x.get("title") or "").lower()]
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
     out = {k: v for k, v in s.items() if k not in ("media", "hot_score")}
-    out["看板"] = f"{BOARD}#{s['id']}"
+    out["看板"] = board(s["id"])
     sh = shots.get_shots(s["id"])
     if sh:
         out["看过片的镜头描述"] = sh
@@ -166,7 +210,7 @@ def list_facets():
             "按来源（source 参数填括号里的短名）": [f"{n}（{k}）：{v}" for (k, n), v in
                                        Counter((s.get("source"), s.get("source_name")) for s in c).most_common()],
             "常见标签": Counter(t for s in c for t in s.get("tags") or []).most_common(60),
-            "看板": BOARD + "（先在仓库里跑 python -I -X utf8 tools/serve.py）"}
+            "看板": ONLINE}
 
 
 def _index(tier):
@@ -251,7 +295,7 @@ TOOLS = [
     {"name": "search_videos",
      "description": "在爆款视频库里搜参考片：产品发布片、功能演示、品牌片、电视广告、信息流广告、口播广告、AI 制作的宣传片和短片。每条有原片链接、品牌、行业、时长、发布时间、播放点赞（注明采集日期）、风格手法标签和一句话看点。做片前用它挑 3–5 条同类参考片给用户看，再去看原片拆结构。",
      "inputSchema": {"type": "object", "properties": {
-         "query": {"type": "string", "description": "关键词，中英文都行，空格分开要同时命中：品牌、片名、标签、赛道，如『Runway 口播』『三维渲染 耳机』『视频生成 快剪』"},
+         "query": {"type": "string", "description": "关键词，中英文都行，空格分开要同时命中：品牌、片名、标签、赛道，如『Runway 口播』『三维渲染 耳机』『视频生成 快剪』。单个字只在片名、品牌、标签里找；没有全中的会给部分命中的并标「中了」；什么都不填不返回结果"},
          "product": {"type": "string", "description": "给什么产品做的：视频与图像生成工具 / Agent与办公效率 / 开发者工具与编程 / 大模型与AI助手 / 语音与音乐AI / 其他软件与互联网服务 / 硬件与机器人 / 手机电脑等消费电子 / 汽车 / 食品饮料 / 服饰运动 / 美妆个护 / 游戏娱乐 / 金融与电商零售 / 公益文旅及其他品牌 / 非产品（个人作品或短片）"},
          "learn": {"type": "string", "description": "想学哪一点：开头钩子 / 节奏与剪辑 / 界面动效 / 文案与结构 / 画面与运镜 / 声音与配乐 / 故事与情感 / 幽默与创意 / AI制作手法 / 结尾引导"},
          "form": {"type": "string", "description": "画面形式：界面录屏与动效 / 真人口播 / 实拍 / 三维渲染 / 图形动画 / AI生成影像 / 混合"},
@@ -274,7 +318,7 @@ TOOLS = [
      "description": "按卡号取一条参考片的全部信息：链接、数据、标签、看点、发布文案节选；MCP 广告还有逐条拆解（开头 3 秒、卖点、录屏和成片出现时间、结尾）。",
      "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "string", "description": "卡号，如 mcpads-2547591879060004"}}}},
     {"name": "search_shots",
-     "description": "按片段找参考：在看过片的镜头级描述里搜（Neon 看原片写的：逐镜头起止秒、景别、运镜、画面、字卡、声音，和每条最值得学的几处）。用户说『想要开头 3 秒产品特写加大字卡』『结尾 logo 落版配音效』『鼓点卡点快切』这种具体某一段的样子时用它，返回带秒数的片段和能跳到那一秒的原片链接。只覆盖已经拆过镜头的精选（条数见返回的「有镜头描述的片」）；按整条找用 search_videos。",
+     "description": "按片段找参考：在看过片的镜头级描述里搜（Neon 看原片写的：逐镜头起止秒、景别、运镜、画面、字卡、声音，和每条最值得学的几处）。用户说『想要开头 3 秒产品特写加大字卡』『结尾 logo 落版配音效』『鼓点卡点快切』这种具体某一段的样子时用它，返回带秒数的片段和能跳到那一秒的原片链接。只覆盖已经拆过镜头的精选（条数见返回的「有镜头描述的片」）；按整条找用 search_videos。单个字不参与（镜头描述是整段话，单字乱中），返回里会写明；多个词中一部分也给并标「中了」；「无旁白」这种否定写法不算命中；筛选词填错会列出能填的。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "这一段长什么样，中文短语，空格分开更准，如『开头 产品特写 大字卡』『界面录屏 光标点击 放大』『结尾 logo 音效』。含『开头』『结尾』会优先前 3 秒 / 最后几秒"},
          "tag": {"type": "string", "description": "只看某类值得学的片段：开头钩子 / 节奏与剪辑 / 界面动效 / 文案与结构 / 画面与运镜 / 声音与配乐 / 故事与情感 / 幽默与创意 / AI制作手法 / 结尾引导"},
