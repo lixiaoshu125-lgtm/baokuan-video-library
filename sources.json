@@ -171,6 +171,24 @@
    "url": "https://www.youtube.com/",
    "date": "2026-12-27",
    "why": "yt-dlp 取频道列表正常，下单条视频报 Sign in to confirm you’re not a bot。没用任何人的登录。所以 12-15 那 4 条镜头描述没法对着原片改，YouTube 上的国内品牌官方片也没法交 Neon 看。"
+  },
+  {
+   "name": "广告门站内视频（file.adquan.com）",
+   "url": "https://file.adquan.com/",
+   "date": "2026-12-27",
+   "why": "带文章页来源、如实 UA 去取页内播放器的片源：https 连不上（约 24 秒超时），http 返回 302，响应头 X-Tengine-Error: denied by region block（按地区拦，这台电脑的出口不在它放行的地区）。没绕、没换主机名、没走代理。71 条里 46 条的成片在这个主机上，都没看成。"
+  },
+  {
+   "name": "广告门站内视频（oss.adquan.com）",
+   "url": "https://oss.adquan.com/",
+   "date": "2026-12-27",
+   "why": "同样的取法先成功下了 9 个文件（约 330 MB，间隔 1.5 秒以上），之后这个主机的 80 和 443 端口都连不上，隔 40 多分钟再试一次还是连不上。停了，没再试。还差 2 个文件：康师傅 × 王一博那条，小鹏 GX 文章里的第二段。"
+  },
+  {
+   "name": "B站视频流下载",
+   "url": "https://www.bilibili.com/video/<BV号>",
+   "date": "2026-12-27",
+   "why": "yt-dlp 不登录、不带 cookie：取视频信息和格式列表正常，下视频数据报 HTTP 403 Forbidden（有的先报 567）。试了 7 个 BV 都这样，停了没绕。精选里 14 条 B站片和金瞳奖里 2 条嵌 B站播放器的都没看成。"
   }
  ]
 }

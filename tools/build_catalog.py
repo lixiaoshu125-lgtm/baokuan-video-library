@@ -114,6 +114,8 @@ def main():
     ov = json.loads(ovp.read_text(encoding="utf-8")) if ovp.exists() else {}
     cup = ROOT / "tools" / "curation.json"   # 精选评审：模型逐条读资料打的分和两组标签，见 curate/说明.md
     cur = json.loads(cup.read_text(encoding="utf-8")) if cup.exists() else {}
+    wap = ROOT / "tools" / "watched.json"   # 看过成片的条目：看点、标签、时长、谁看的哪天看的
+    wat = json.loads(wap.read_text(encoding="utf-8")) if wap.exists() else {}
     used = set()
     for it in order:
         base = it.get("ext_id") or hashlib.md5(canon(it["url"]).encode()).hexdigest()[:10]
@@ -149,6 +151,14 @@ def main():
                 it["shots_n"] = len(sh["shots"])
             if (sh.get("remake") or {}).get("level"):
                 it["remake_ai"] = sh["remake"]
+        w = wat.get(i)   # 看过成片后重写的看点和标签（tools/watched.json，2026-12-27 加）；form / learn / note 改在 curate/out_*.json 原条目里
+        if w:
+            for k in ("why_cn", "tags", "ai_made", "duration_s", "watched", "cover_from"):
+                if w.get(k) is not None:
+                    it[k] = w[k]
+            it.pop("why_auto", None)
+            it["form_by"] = "看过片"
+            it.pop("kind_by", None)
         it["heat"], it["hot_score"] = heat_of(it)
         if not it.get("awards"):
             it.pop("awards", None)

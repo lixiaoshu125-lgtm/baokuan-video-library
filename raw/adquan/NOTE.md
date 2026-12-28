@@ -9,3 +9,11 @@
 
 ## 2026-12-28
 进精选的 10 条重新打开文章页核了一遍（没被拦），页里都有站内视频；32 条的片源地址都写进了 `film`（12-27 读到的）。
+
+## 2026-12-27 夜：真去看片（本机钟；上面「12-28」那段写在这之前）
+- 进精选的 10 条，成片能下到的只有 4 条（都在 oss.adquan.com）：美团世界杯（2 段都下到）、小鹏 GX（2 段里的第 1 段）、科大讯飞办公本、东风奕派。下在库外 `C:\Users\langh\jiqiren-media\guonei_kanpian\raw\`，没进仓库。
+- 看不成的 6 条：5 条成片在 file.adquan.com，按地区拦（http 返回 `X-Tengine-Error: denied by region block`，https 连不上）；康师傅 × 王一博那条在 oss.adquan.com，轮到它时这个主机已经连不上。都没绕，照旧标【没看片】。细节在 `sources.json` 的 blocked。
+- 前 3 条交 Neon 看整条（压到 360p、12 帧、每条 24 MB 以内，一条一个任务），在它说的秒数上截帧，交 Sonnet 子代理对照。东风奕派那条 Neon 超时（900 秒），照 neon 技能不重试，改由 Sonnet 子代理看每 5 秒一帧的抽帧，没听声音。
+- 写回：看点、标签、是否 AI、时长写在 `tools/watched.json`（`build_catalog.py` 按卡号盖上去，并去掉 `why_auto`）；画面形式、值得学哪点、评语改在 `curate/out_22.json` 原条目里。`_scripts/build.py` 里的旧看点没动。
+- 东风奕派退回备选池（评审里 `hold: true`）：抽帧看下来是常见的春节亲情片，原来 3 分是靠汽车类补位进的。
+- 封面：看过的 3 条从成片里截一帧（宽 360，和别的封面一样放 `site/thumbs/`），哪一秒截的写在条目的 `cover_from`。
