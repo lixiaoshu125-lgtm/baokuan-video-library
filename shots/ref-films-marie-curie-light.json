@@ -1,0 +1,416 @@
+{
+ "id": "ref-films-marie-curie-light",
+ "video_duration": 60.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 123,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "scale": "大远景",
+   "camera": "固定",
+   "visual": "暮色笼罩城市低矮建筑群，天际泛紫红晚霞，画面压暗呈冷灰色调",
+   "text": "",
+   "audio": "轻柔独奏钢琴声响起，微弱城市环境音",
+   "role": "交代夜幕降临",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.6,
+   "end": 3.8,
+   "scale": "中景",
+   "camera": "推",
+   "visual": "8号深棕木门开启，一团暖黄强光球浮在门前，女子退后迎接",
+   "text": "",
+   "audio": "钢琴旋律延续，轻柔开门声与低语",
+   "role": "引入神秘光球",
+   "link": "由外景切入室内",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 3.8,
+   "end": 5.3,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "8号木门旁女子站右侧，面带安心微笑望向左侧暖黄光球",
+   "text": "",
+   "audio": "钢琴声轻柔流淌，微弱人声低语",
+   "role": "交代家属安心",
+   "link": "同一人物同一门廊",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.3,
+   "end": 7.3,
+   "scale": "特写",
+   "camera": "移",
+   "visual": "相框内年轻女子身穿白婚纱的旧照，暖色光晕斜掠画面",
+   "text": "Marie Curie is a registered charity in England and Wales (207994) and Scotland (SC038731).",
+   "audio": "钢琴旋律伴随隐约轻柔女声低语",
+   "role": "交代病患过往",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.3,
+   "end": 10.2,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "昏暗卧室病床上年轻女病患静卧，家属轻挥手离去，光球停在左侧",
+   "text": "Marie Curie is a registered charity in England and Wales (207994) and Scotland (SC038731).",
+   "audio": "钢琴声延续，家属轻声安抚低语",
+   "role": "呈现深夜看护",
+   "link": "由婚纱照切至本人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.2,
+   "end": 12.3,
+   "scale": "远景",
+   "camera": "推",
+   "visual": "漆黑夜色中居民楼一扇阳台窗亮着暖黄微光，其余画面全黑",
+   "text": "",
+   "audio": "钢琴声持续，远处车流微弱环境音",
+   "role": "转场串起下一家",
+   "link": "暗夜灯光呼应",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.3,
+   "end": 16.6,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "暗调卧室内光头老翁靠床吸氧，身旁老妇抬头望向右侧渐近亮光",
+   "text": "",
+   "audio": "低缓钢琴声中夹杂微弱呼吸环境音",
+   "role": "展现另一户等待",
+   "link": "由亮灯窗切入室内",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.6,
+   "end": 18.6,
+   "scale": "特写",
+   "camera": "跟",
+   "visual": "昏暗室内一只玳瑁猫静坐抬头，目光跟随暖光向右移动",
+   "text": "",
+   "audio": "钢琴声延续，轻声台词：晚安明早见",
+   "role": "旁观视角柔化情绪",
+   "link": "光线扫过衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.6,
+   "end": 21.3,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "门框构图下病患卧床垫高双脚，照护者立于门口，强光球浮现门间",
+   "text": "",
+   "audio": "轻柔钢琴伴随低声道别",
+   "role": "群像展现夜间交接",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 21.3,
+   "end": 23.7,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "黑夜砖房剪影中二楼一扇窗透出暖光，左侧树影婆娑",
+   "text": "",
+   "audio": "钢琴声延续，远处传来几声狗吠",
+   "role": "渲染深夜寂静",
+   "link": "亮灯窗户呼应",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.7,
+   "end": 26.6,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "挂满照片的昏暗走廊里，老人扶助行架缓步向前，身后暖光球带蓝晕",
+   "text": "",
+   "audio": "缓步声伴微弱男声台词：只是害怕",
+   "role": "刻画病患孤独恐惧",
+   "link": "由外景切入室内",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.6,
+   "end": 28.9,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "深蓝夜空挂着圆月，暗黑树冠剪影居中，右侧楼房微亮",
+   "text": "",
+   "audio": "钢琴声淡出，尖锐水壶烧开啸叫声渐强",
+   "role": "停顿与声音转折",
+   "link": "夜色外景转场",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 28.9,
+   "end": 30.7,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "厨房灶台不锈钢水壶冒着白气，旁摆条纹马克杯，右侧透出暖光",
+   "text": "",
+   "audio": "水壶啸叫声延续后渐弱，环境安静",
+   "role": "生活细节传递暖意",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.7,
+   "end": 32.8,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "卧床年轻女病患侧脸微扬带笑，左侧暖黄光球柔和照亮脸庞",
+   "text": "",
+   "audio": "轻柔钢琴重起，女声低语：她是最美的孩子",
+   "role": "病患倾诉获得慰藉",
+   "link": "暖光色调衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 32.8,
+   "end": 34.6,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "病患苍白的手轻放于碎花被面上，上方暖光球散发柔和光晕",
+   "text": "",
+   "audio": "钢琴旋律温柔起伏，低语声渐弱",
+   "role": "细节放大温柔陪伴",
+   "link": "同一人物动作衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 34.6,
+   "end": 35.9,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "漆黑室内右侧百叶窗透出暖黄光条，光影静谧",
+   "text": "",
+   "audio": "轻柔钢琴声延续",
+   "role": "视觉过渡",
+   "link": "暖光意象延续",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 35.9,
+   "end": 38.3,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "佩戴鼻氧管的光头老翁侧脸望向右侧光球，神情平静安详",
+   "text": "",
+   "audio": "钢琴配乐下老翁低声台词：我想好好道别",
+   "role": "情绪推向深沉高潮",
+   "link": "由窗光切至室内",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.3,
+   "end": 39.9,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "昏暗卧室门框视角下老人静卧床上，暖光球悬浮床畔守护",
+   "text": "",
+   "audio": "钢琴声轻柔回落",
+   "role": "收束深夜群像",
+   "link": "同一暖光守护意象",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 39.9,
+   "end": 41.9,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "树叶前景后的夜色公寓楼亮着一扇窗，车灯掠过，画面渐黑",
+   "text": "",
+   "audio": "汽车驶过呼啸声，钢琴声完全淡出",
+   "role": "长夜结束转场",
+   "link": "由室内切回夜色窗",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 41.9,
+   "end": 44.2,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "清晨日光下8号屋女子背影望向门前强光球，画面渐亮",
+   "text": "Texts cost £5 plus standard network rate. Marie Curie receives 100% of donation.",
+   "audio": "清脆鸟鸣响起，女声台词：嗯我睡了一会儿",
+   "role": "天亮迎来反转铺垫",
+   "link": "黑场渐显衔接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 44.2,
+   "end": 46.1,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "晨光照亮女子面庞，她眼含释然笑意轻声致谢",
+   "text": "Texts cost £5 plus standard network rate. Marie Curie receives 100% of donation.",
+   "audio": "温暖钢琴重起伴鸟鸣，台词：谢谢你",
+   "role": "家属真情流露",
+   "link": "正反打视线衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 46.1,
+   "end": 49.3,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "过肩视角揭晓光球真身是穿浅蓝制服的玛丽居里护士，含笑告别转身",
+   "text": "Texts cost £5 plus standard network rate. Marie Curie receives 100% of donation.",
+   "audio": "钢琴与鸟鸣中，护士温和台词：照顾好自己再见",
+   "role": "揭晓谜底点明主体",
+   "link": "正反打视线衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 49.3,
+   "end": 51.3,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "女子站在晨光门廊目送并欣慰微笑，画面渐黑",
+   "text": "Texts cost £5 plus standard network rate. Marie Curie receives 100% of donation.",
+   "audio": "轻柔钢琴与清脆鸟鸣交织",
+   "role": "情绪余韵收尾",
+   "link": "正反打视线衔接",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 51.3,
+   "end": 55.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底居中白字随柔光逐行浮现再渐隐",
+   "text": "Marie Curie Nurses work through the night to bring light in the darkest hours",
+   "audio": "钢琴收束，清脆清晨鸟鸣延续",
+   "role": "文案点题升华",
+   "link": "黑场渐显衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 55.3,
+   "end": 60.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底右侧展示黄水仙品牌标志，左侧标语，底部附短信捐款指引",
+   "text": "Care and support through terminal illness Marie Curie Text NURSE to 70020 to give £5",
+   "audio": "钢琴淡出，只留轻柔清晨鸟鸣渐弱",
+   "role": "品牌署名与行动号召",
+   "link": "黑场渐显衔接",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.3,
+   "part": "夜幕引光",
+   "what": "暮色降临，神秘暖光球进入民宅，建立「光即陪伴」的视觉悬念"
+  },
+  {
+   "start": 5.3,
+   "end": 26.5,
+   "part": "长夜群像",
+   "what": "用夜色亮灯窗户串起多户重症家庭，光球默默守护病患与家属"
+  },
+  {
+   "start": 26.5,
+   "end": 41.9,
+   "part": "深夜慰藉",
+   "what": "水壶啸叫打破寂静，暖光照亮病患微笑与告别心声，情绪升温"
+  },
+  {
+   "start": 41.9,
+   "end": 51.3,
+   "part": "晨光揭晓",
+   "what": "天亮后光球显形为夜班护士，家属含泪道谢，首尾呼应揭开谜底"
+  },
+  {
+   "start": 51.3,
+   "end": 60.1,
+   "part": "品牌收尾",
+   "what": "黑底字卡点题「至暗时刻的光」，展示品牌标志与短信捐款号召"
+  }
+ ],
+ "rhythm": "整体舒缓克制，单镜多在2至4秒。前40秒以室内暗景与亮灯外景交替推进；26.5秒用水壶啸叫抽空音乐制造停顿；41.9秒黑场转晨光，借正反打完成反转。",
+ "audio_overall": {
+  "voice": "无旁白，仅英语男女轻声对白与深夜低语",
+  "music": "极简独奏钢琴，低缓克制、温暖哀而不伤",
+  "sfx": "远狗吠、水壶啸叫、车流声及结尾清晨鸟鸣"
+ },
+ "learn_points": [
+  {
+   "start": 1.6,
+   "end": 5.3,
+   "tag": "画面与运镜",
+   "what": "用一团暖黄发光球体隐喻夜班护士，在极暗环境中制造强视觉悬念与温暖反差",
+   "how": "将主角实体藏于后期光晕中，压暗实拍环境光并给人物面部打暖侧光，保留悬念到结尾再揭晓"
+  },
+  {
+   "start": 26.5,
+   "end": 30.7,
+   "tag": "声音与配乐",
+   "what": "中段抽掉钢琴改用尖锐水壶啸叫转场，打破单调节奏并自然切入生活细节",
+   "how": "在情绪铺垫中段用远景夜空配合环境音效先声夺人，静音2秒再切厨房近景并重起主旋律"
+  },
+  {
+   "start": 41.9,
+   "end": 49.3,
+   "tag": "故事与情感",
+   "what": "黑场切入晨光鸟鸣，用三组正反打让光球显形为真人护士，完成克制而有力的情感释放",
+   "how": "前后呼应同一人物与门廊场景，先给背影与光球，再切正面道谢近景，最后过肩中景揭示主体"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "暗光实拍质感、多组真实人物微表情演绎及光球与人脸的精准互动光影很难纯AI稳定生成"
+ },
+ "form": "实拍",
+ "form_why": "全片为暗调电影感实拍群像，辅以光球光效合成与结尾黑底字卡",
+ "learn": [
+  "故事与情感",
+  "画面与运镜",
+  "声音与配乐"
+ ],
+ "note": "用暖光球隐喻夜班护士贯穿长夜群像，靠水壶音效转折和结尾晨光正反打揭晓真身，适合学视觉隐喻与克制催泪叙事。",
+ "search_text": "视觉隐喻 光球特效 暗调电影感 多家庭群像 亮灯窗户转场 水壶音效停顿 晨光反转 公益广告 钢琴配乐 结尾字卡",
+ "cut_check": {
+  "neon_cuts": 24,
+  "snapped": 20,
+  "machine_cuts": 20,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

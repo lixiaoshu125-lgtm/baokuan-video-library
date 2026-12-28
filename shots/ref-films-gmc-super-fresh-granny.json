@@ -1,0 +1,422 @@
+{
+ "id": "ref-films-gmc-super-fresh-granny",
+ "video_duration": 85.2,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 152,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.6,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "暖色调书房内，西装男子在书架前取书，前景黄色扶手椅上方依次弹出品牌与栏目字卡",
+   "text": "CERTIFIED PRE-OWNED / GMC / PRESENTS / CERTIFIED STORY TIME",
+   "audio": "轻快放克贝斯与鼓点配乐响起，配书页翻动音效",
+   "role": "片头定调",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 4.6,
+   "end": 7.3,
+   "scale": "中景",
+   "camera": "缓推",
+   "visual": "西装领结男子翘腿坐黄色扶手椅捧厚书，对镜头微笑讲故事，背景书架暖光柔和",
+   "text": "",
+   "audio": "台词：「Imagine this...」引出公路故事，配乐轻快放克",
+   "role": "交代讲述者",
+   "link": "同一个人同一位置",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.3,
+   "end": 10.5,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "透过前挡风玻璃拍年轻黑人男生握方向盘独自开白车，穿蓝绿外套行驶在日光山路",
+   "text": "",
+   "audio": "旁白：讲述首次独自开新车公路旅行去看酷奶奶，放克配乐持续",
+   "role": "交代主角与行程",
+   "link": "旁白内容引出",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.5,
+   "end": 12.9,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "复古美发沙龙内，戴烘发罩与粉墨镜的时尚奶奶放下杂志，对镜头自信微笑",
+   "text": "SOPHISTICATE",
+   "audio": "旁白：介绍超酷奶奶，提及她连年获亚军，轻快放克配乐持续",
+   "role": "交代奶奶形象",
+   "link": "旁白提及人物",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.9,
+   "end": 18.5,
+   "scale": "中景",
+   "camera": "固定后左急摇",
+   "visual": "先拍摆满亚军奖杯红丝带的柜子并叠字，急摇至客厅奶奶手托绿蛋糕自信说话",
+   "text": "Runner-up",
+   "audio": "旁白：连拿六年社区烘焙赛亚军；台词：奶奶放话今年绝不输给Betsy",
+   "role": "建立故事目标",
+   "link": "同一个人与因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.5,
+   "end": 23.3,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "日光山路上从车头正面拍白色车行驶，男生在驾驶座听播客，表情由专注变自信微笑",
+   "text": "",
+   "audio": "旁白：说你听励志播客打发时间，觉得自己很棒；男生跟着念叨自己很厉害",
+   "role": "铺垫惬意氛围",
+   "link": "回到主角行程",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.3,
+   "end": 25.9,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "透过前挡风玻璃拍男生开车，说书人突然出现在后座探头搭话，打破第四面墙",
+   "text": "",
+   "audio": "台词：说书人接话「You were all alone.」随后切回旁白衔接",
+   "role": "幽默打破次元",
+   "link": "同一个人同一车内",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 25.9,
+   "end": 27.5,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "画面左右分屏拼接白天与黑夜山路，白色掀背车从左侧白天一路驶入右侧星空黑夜",
+   "text": "",
+   "audio": "旁白：就在你即将发挥全部潜能时，配乐节奏紧绷铺垫转折",
+   "role": "创意表现时间流逝",
+   "link": "同一辆车行驶方向",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.5,
+   "end": 30.4,
+   "scale": "中景",
+   "camera": "手持晃动",
+   "visual": "黑夜车内正面拍男生得意开车，突然车身剧烈颠簸晃动，他惊慌睁大眼失色",
+   "text": "",
+   "audio": "突然一声爆胎巨响与车身颠簸声，旁白：「You get a flat tire.」",
+   "role": "难处出现",
+   "link": "黑夜行车因果衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.4,
+   "end": 32.1,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "夜色公路边白车打双闪，前后摆红色三角牌，男生焦急站在车旁举手机打电话",
+   "text": "",
+   "audio": "旁白：你开始担心没人帮奶奶操持家务，配乐转入悬疑忧虑感",
+   "role": "难处延续",
+   "link": "爆胎后的因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 32.1,
+   "end": 37.3,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "粉色院中奶奶修剪动物灌木，身后屋内花衬衫老头骑健身车，奶奶回头嫌弃",
+   "text": "",
+   "audio": "旁白：祈祷别让那个口头禅奇怪的邻居帮忙，配乐俏皮",
+   "role": "难处升级与喜剧脑补",
+   "link": "旁白担忧引出",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 37.3,
+   "end": 40.3,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "白发老头穿热带花衬衫戴墨镜，胸前戴大金链吊坠，微笑指着镜头耍帅说话",
+   "text": "TanDan",
+   "audio": "台词：「Tan Dan, the ladies' man, at your service.」",
+   "role": "强化喜剧危机感",
+   "link": "同一个人景别推近",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 40.3,
+   "end": 42.8,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "切回书房黄色扶手椅，说书人捧着厚书竖起手指提醒，表情神秘地讲出转机",
+   "text": "",
+   "audio": "台词：说书人提醒你想起出发前爸爸告诫过的话，配乐轻快",
+   "role": "引出回忆转机",
+   "link": "回到讲述者",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 42.8,
+   "end": 44.6,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "白天家门口车道白车前，穿针织背心的爸爸手搭男生肩膀，神情严肃地叮嘱",
+   "text": "",
+   "audio": "台词：爸爸严肃告诫千万别用奶奶家的某种东西洗手",
+   "role": "回忆铺垫笑点",
+   "link": "台词引出回忆",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 44.6,
+   "end": 48.8,
+   "scale": "特写",
+   "camera": "固定后右急摇",
+   "visual": "粉色洗手台蓝盘彩色贝壳装饰香皂，急摇至坐在粉色卫生间里翘腿的说书人摇头纠正",
+   "text": "",
+   "audio": "爸爸说完装饰香皂禁忌，说书人打断纠正说记住的应是另一件事",
+   "role": "喜剧反差与纠偏",
+   "link": "台词提及物品",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 48.8,
+   "end": 52.9,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "户外车道背景虚化，爸爸正对镜头眼神恳切地叮嘱，念出三大品牌认证二手车卖点",
+   "text": "",
+   "audio": "台词：爸爸说出每辆雪佛兰、别克和GMC认证二手车均含道路救援，配乐上扬",
+   "role": "产品卖点出场",
+   "link": "回到回忆场景",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 52.9,
+   "end": 55.9,
+   "scale": "近景",
+   "camera": "固定后左急摇",
+   "visual": "男生点头倾听，中央弹出蓝框书本道路救援字卡，左急摇露出旁边的说书人对镜头补充",
+   "text": "CERTIFIED PRE-OWNED / ROADSIDE ASSISTANCE / During your powertrain limited warranty period, 6 years or 100,000 miles from new vehicle delivery, whichever comes first. Roadside assistance provided by Allstate. See dealer for details.",
+   "audio": "书本弹出音效，说书人台词强调这是普通二手车没有的真实福利",
+   "role": "强化核心权益",
+   "link": "对话正反打",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 55.9,
+   "end": 57.5,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "车道白车旁，爸爸、说书人、男生三人同框对视站立，画面中央保留道路救援字卡",
+   "text": "CERTIFIED PRE-OWNED / ROADSIDE ASSISTANCE / During your powertrain limited warranty period, 6 years or 100,000 miles from new vehicle delivery, whichever comes first. Roadside assistance provided by Allstate. See dealer for details.",
+   "audio": "说书人说完权益收尾，轻快放克配乐推向解决阶段",
+   "role": "卖点定格收束",
+   "link": "同一场景拉回三人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 57.5,
+   "end": 61.0,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "夜色白车旁，男生举着手机仰望夜空，满脸兴奋地准备拍照发动态",
+   "text": "",
+   "audio": "旁白引出，男生台词兴奋喊「Hey look! The Big Dipper!」",
+   "role": "轻松等待反差",
+   "link": "回到夜晚抛锚现场",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 61.0,
+   "end": 62.9,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "男生背面仰拍深蓝星空，手中手机屏幕正对着夜空按下快门闪光",
+   "text": "",
+   "audio": "手机快门音效，旁白吐槽那根本不是北斗七星",
+   "role": "补足喜剧细节",
+   "link": "视线与动作接续",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 62.9,
+   "end": 64.2,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "夜路白车双闪亮起，男生在车尾拍星空，穿反光背心的救援人员已跪在前轮换胎",
+   "text": "",
+   "audio": "旁白：「Roadside assistance arrived.」配乐轻快推进",
+   "role": "救援快速到达",
+   "link": "同一现场拉远交代",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 64.2,
+   "end": 65.4,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "穿荧光黄反光背心的救援人员跪在白车右前轮旁，熟练用工具拧紧轮胎螺丝",
+   "text": "",
+   "audio": "旁白：他们帮你重新上路，伴随轻快放克鼓点",
+   "role": "展示救援服务",
+   "link": "同一人物景别推近",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 65.4,
+   "end": 66.6,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "夜晚车内正面拍男生重新握紧方向盘开车，神情轻松自信微笑",
+   "text": "",
+   "audio": "旁白：让你重回正轨，音乐节奏欢快上扬",
+   "role": "问题解决重返行程",
+   "link": "换好胎的因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 66.6,
+   "end": 68.9,
+   "scale": "中景",
+   "camera": "固定后左甩",
+   "visual": "金色帷幕与烘焙赛横幅前，奶奶与男生共举第一名金色大奖杯，奶奶开心挥手欢呼",
+   "text": "NEIGHBORHOOD BAKE O（部分被遮挡） / 1st PLACE",
+   "audio": "旁白：赶上看奶奶抱走冠军奖杯，配欢呼鼓掌与欢快配乐",
+   "role": "情绪高潮与大团圆",
+   "link": "赶到目的地的回报",
+   "transition": "甩镜",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 68.9,
+   "end": 85.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "书房黄色扶手椅上说书人捧书收尾，依次弹出栏目与品牌字卡，问完问题静盯镜头留白",
+   "text": "CERTIFIED STORY TIME / REAL BENEFITS. REAL HAPPILY EVER AFTERS. / CERTIFIED PRE-OWNED / GMC",
+   "audio": "台词总结认证二手车福利，配乐停后问是否听下个故事，留白伴鸟鸣",
+   "role": "品牌署名与幽默留白",
+   "link": "回到开头讲述者",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 7.3,
+   "part": "片头引入",
+   "what": "说书人在书房开场，以故事会形式拉开序幕"
+  },
+  {
+   "start": 7.3,
+   "end": 27.5,
+   "part": "人物与旅程",
+   "what": "交代男生自驾看酷奶奶、奶奶烘焙目标与昼夜赶路"
+  },
+  {
+   "start": 27.5,
+   "end": 40.3,
+   "part": "突发危机",
+   "what": "夜路爆胎抛锚，男生脑补奇怪邻居趁虚而入帮奶奶"
+  },
+  {
+   "start": 40.3,
+   "end": 57.5,
+   "part": "回忆出卖点",
+   "what": "先用香皂笑点反差，再借爸爸叮嘱亮出道路救援权益"
+  },
+  {
+   "start": 57.5,
+   "end": 68.9,
+   "part": "救援与团圆",
+   "what": "男生拍星空时救援极速换胎，顺利赶上奶奶夺冠"
+  },
+  {
+   "start": 68.9,
+   "end": 85.2,
+   "part": "品牌收尾",
+   "what": "说书人回归书房总结三品牌，留白追问收尾"
+  }
+ ],
+ "rhythm": "整体中速轻快，以放克鼓点串联故事；前段中景叙事从容，27秒爆胎处切入晃动与快剪制造紧张，45秒后借多次急摇加速喜剧反差，64秒救援快切后在结尾留白7秒。",
+ "audio_overall": {
+  "voice": "英语，黑人男说书人旁白兼口播，穿插男生、奶奶、爸爸与邻居台词",
+  "music": "轻快复古放克风格，贝斯与鼓点贯穿，危机处略收紧、结尾戛然而止",
+  "sfx": "翻书声、爆胎颠簸声、手机快门声、欢呼掌声及片尾安静鸟鸣"
+ },
+ "learn_points": [
+  {
+   "start": 23.3,
+   "end": 27.5,
+   "tag": "幽默与创意",
+   "what": "说书人空降后座打破第四面墙，紧接昼夜分屏一镜完成时间跳跃",
+   "how": "中景让旁白者直接闯入主角车内接话，再切远景固定机位左右拼接日夜场景，让车横穿分界线省去冗余过渡"
+  },
+  {
+   "start": 42.8,
+   "end": 55.9,
+   "tag": "文案与结构",
+   "what": "卖点前先用「别用装饰香皂」假转折抖包袱，再顺滑切入道路救援",
+   "how": "先切特写抖生活笑点，用急摇让说书人出面纠正，再接爸爸近景口播核心权益并同步弹出书本动效字卡"
+  },
+  {
+   "start": 57.5,
+   "end": 66.6,
+   "tag": "节奏与剪辑",
+   "what": "用「还没拍完星空已换好胎」的平行反差，9秒快切演完救援效率",
+   "how": "先给男生举手机近景与背面星空中景各2秒，切全景同框露出救援人员，再以1.2秒快切拧螺丝与上路"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "多角色实拍微表情、同空间急摇调度、说书人穿插互动与精准喜剧对口型难度大"
+ },
+ "form": "实拍",
+ "form_why": "全片真人实拍多场景演绎，仅片头尾与卖点处叠加少量书本图形字卡",
+ "learn": [
+  "幽默与创意",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "以书房说书人穿插闯入故事线、急摇抖包袱与昼夜同框转场，把枯燥的二手车道路救援卖点包装成轻喜剧，适合学叙事广告结构。",
+ "search_text": "说书人打破第四面墙 昼夜分屏转场 急摇抖包袱 假转折引出卖点 书本动效字卡 喜剧叙事广告 道路救援演示 结尾沉默留白",
+ "cut_check": {
+  "neon_cuts": 24,
+  "snapped": 24,
+  "machine_cuts": 33,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

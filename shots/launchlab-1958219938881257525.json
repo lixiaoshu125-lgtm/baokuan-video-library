@@ -1,0 +1,163 @@
+{
+ "id": "launchlab-1958219938881257525",
+ "video_duration": 31.5,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 93,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 10.7,
+   "scale": "界面局部",
+   "camera": "缓慢拉远",
+   "visual": "黑底浮现台词，拉远显露深色双人对话界面，暖光晕环绕，文字随语音逐字亮起。",
+   "text": "Mark [whispering] Hey. Have you heard the big news? / Marissa Hey! Wait... [whispering] Why are we whispering? / Mark [laughing] I'm just trying to add some drama, ok, because the",
+   "audio": "台词：男女双人英语对话，穿插低语与轻笑，预告v3 API上线；极简电子脉冲鼓点。",
+   "role": "先给甜头与能力演示",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 10.7,
+   "end": 13.1,
+   "scale": "界面局部",
+   "camera": "固定与图形动画",
+   "visual": "黑底左侧逐词浮现标语，右侧深色代码窗展示ElevenLabs的API调用代码。",
+   "text": "The most expressive Text to Speech / import { ElevenLabsClient, play } from 「@elevenlabs/elevenlabs-js」; / const audio = await elevenlabs.textToDialogue.convert({",
+   "audio": "台词：男声接续「is now available」；低沉电子合成器节拍平稳推进。",
+   "role": "产品亮相与代码揭示",
+   "link": "声音带过去，对话无缝切入代码",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 13.1,
+   "end": 15.1,
+   "scale": "界面局部",
+   "camera": "微移与景深变化",
+   "visual": "代码微距带浅景深，聚焦amazed台词与voiceId行，文字随语音亮起暖光。",
+   "text": "text: 「[amazed] Imagine all the possibilities!」, voiceId: 「L0yTtpRXzdyzQlzALhgD」,",
+   "audio": "台词：女声惊喜感叹未来无限可能；低沉电子脉冲节奏平稳推进。",
+   "role": "代码情绪标签演示",
+   "link": "同一样东西，推近局部代码行",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.1,
+   "end": 20.4,
+   "scale": "界面局部",
+   "camera": "向右横移跟踪",
+   "visual": "代码微距向右横移，浅景深聚焦新一段台词，字符随语音逐字亮起暖光后淡入黑屏。",
+   "text": "text: 「Exactly! Ladies and gentlemen, it's time to start building.」, voiceId: 「1SM7GgM6IMuvQlz2BwM3」,",
+   "audio": "台词：男声激昂回应并号召开始构建；电子合成器鼓点持续推进。",
+   "role": "代码演示与行动号召",
+   "link": "同一样东西，下移接续下一句代码",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 20.4,
+   "end": 24.9,
+   "scale": "图形字卡",
+   "camera": "光影扫过动画",
+   "visual": "纯黑背景中央，紫白与粉红渐变光效沿边缘扫过，点亮巨幅V3立体质感字标后渐隐。",
+   "text": "V3",
+   "audio": "旁白：沉稳英式男声宣布v3 API与文档上线；电子乐伴轻柔光效音。",
+   "role": "版本标识强化",
+   "link": "声音带过去，黑屏过渡亮出版本",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 24.9,
+   "end": 31.5,
+   "scale": "图形字卡",
+   "camera": "图形展开动画",
+   "visual": "纯黑背景中央亮起白色双竖线图标，横向展开为ElevenLabs品牌字标及下方网址。",
+   "text": "IIElevenLabs / elevenlabs.io/v3",
+   "audio": "旁白：英式男声引导立即体验ElevenLabs；极简电子低音节拍收尾。",
+   "role": "品牌署名与落地页引导",
+   "link": "黑屏过渡，延续光效进入品牌标",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 10.7,
+   "part": "对话钩子演示",
+   "what": "以低语与轻笑的双人语音对话展示情绪标签，引出v3上线。"
+  },
+  {
+   "start": 10.7,
+   "end": 20.4,
+   "part": "核心卖点与代码",
+   "what": "亮出核心标语并切入API代码微距，声画同步展示多角色调用。"
+  },
+  {
+   "start": 20.4,
+   "end": 24.9,
+   "part": "版本标识亮相",
+   "what": "光效扫过呈现巨幅V3字标，旁白宣布API与文档正式上线。"
+  },
+  {
+   "start": 24.9,
+   "end": 31.5,
+   "part": "品牌收尾引导",
+   "what": "双竖线展开为ElevenLabs字标与网址，引导开发者试用。"
+  }
+ ],
+ "rhythm": "前10秒一镜缓拉建立沉浸感，10.7秒切入卖点与代码后加快切镜（约2至5秒一镜），尾段放缓用光效字标与留白收束；全程以极简电子脉冲鼓点托底，台词逐字卡点。",
+ "audio_overall": {
+  "voice": "英语男女双人拟真对话（含低语轻笑惊喜）加沉稳英式男声旁白。",
+  "music": "极简深沉的电子合成器低音脉冲，克制现代，全程稳定推进。",
+  "sfx": "无明显独立音效，仅在字标光效处有极轻微的合成器过渡感。"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 10.7,
+   "tag": "开头钩子",
+   "what": "用「为什么我们在说悄悄话」的自嘲对话直接演示情绪标签，把卖点藏进剧情。",
+   "how": "黑屏先出带[whispering]标签的单句低语，2.5秒后再缓拉显露深色UI，逐字高亮同步人声。"
+  },
+  {
+   "start": 10.7,
+   "end": 20.4,
+   "tag": "界面动效",
+   "what": "把枯燥的API代码拍成电影微距，文字随语音逐词点亮，让开发者直观懂调用方式。",
+   "how": "先左右分屏给标语+全貌代码，再硬切进浅景深代码微距并向右横移跟踪，配合暖色微光高亮当前朗读词。"
+  },
+  {
+   "start": 20.4,
+   "end": 31.5,
+   "tag": "声音与配乐",
+   "what": "前半段用活人感对话吸睛，后半段切沉稳英式旁白做权威背书，情绪反差高级。",
+   "how": "全程铺同一条克制的极简电子低音脉冲，在20.4秒黑屏转场处将对话人声切换为沉稳旁白配光效大字标。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "纯黑底UI动效、代码微距景深与字标光效，用AE配AI语音即可低成本复刻。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "主体为深色对话界面与代码微距动效，末尾接光效字标与品牌标。",
+ "learn": [
+  "开头钩子",
+  "界面动效",
+  "声音与配乐"
+ ],
+ "note": "用低语轻笑的元对话把语音情绪标签演出来，再借浅景深代码微距与逐字高亮讲清API用法，适合AI开发工具发布片参考。",
+ "search_text": "黑底深色UI 情绪标签语音演示 元对话开头 逐字高亮 代码微距浅景深 API发布片 霓虹渐变V3字标 极简电子脉冲 品牌图标展开",
+ "cut_check": {
+  "neon_cuts": 5,
+  "snapped": 0,
+  "machine_cuts": 0,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

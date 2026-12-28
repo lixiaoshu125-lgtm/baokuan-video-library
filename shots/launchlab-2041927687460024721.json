@@ -1,0 +1,247 @@
+{
+ "id": "launchlab-2041927687460024721",
+ "video_duration": 59.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 145,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.8,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "淡紫波纹桌面上贴黄蓝便签，右侧深色终端快速滚动命令，左下弹出白色状态面板。",
+   "text": "FIX AUTHFLOW by next week / Don't forget to eat dinner / Agent Fleet Overview / run python run_agent.py --session test-001 and figure out why everything is dying",
+   "audio": "无旁白；低沉电子脉冲渐起，伴随终端滚动与窗口弹出的轻脆提示音。",
+   "role": "交代困境",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 2.8,
+   "end": 5.0,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "中央弹出深色代码编辑器与粉色便签，右上角接连堆叠三条运维告警通知，桌面混乱。",
+   "text": "Retry storm took down staging at 3am again retro needed / Sentry / AWS CloudWatch / PagerDuty",
+   "audio": "无旁白；连续急促的告警通知提示音叠加，营造系统崩溃的紧张感。",
+   "role": "难处升级",
+   "link": "同一桌面继续叠窗",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.0,
+   "end": 11.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "杂乱窗口退向四周边缘，淡紫背景中央依次浮现两句反问黑字，随后点出黄色便签打字。",
+   "text": "How can you build and deploy agents at scale... / ...when you spend months on infra? / Loop is breaking before it even starts",
+   "audio": "无旁白；轻快贝斯与鼓点切入，后段伴随鼠标点击声与清脆键盘打字声。",
+   "role": "提出痛点",
+   "link": "窗口向四周退让",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 11.7,
+   "end": 14.0,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "四周窗口猛然合拢回桌面，右侧终端醒目显示网络中断与内存溢出报错，随后整屏上滑。",
+   "text": "Loop is breaking before it even starts / 2. Network outage / 3. OOM kill",
+   "audio": "无旁白；窗口合拢重击音效后鼓点加速，伴随上滑过渡音效引出下镜。",
+   "role": "强化痛点",
+   "link": "四周窗口合拢回位",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 14.0,
+   "end": 16.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "淡紫波纹背景中央浮现产品发布标题，下方升起白色控制台窗口展示多智能体任务时间轴。",
+   "text": "Introducing Claude Managed Agents / Build investment thesis for BuyCo",
+   "audio": "无旁白；轻快funk电子节拍全面展开，伴随界面升起的柔和音效。",
+   "role": "产品出场",
+   "link": "整屏上滑带出标题",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 16.8,
+   "end": 22.8,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "白色新建智能体界面左侧提问、右侧列模板，镜头推近左下输入框，逐字输入指令并发送。",
+   "text": "New agent / What do you want to build? / Build an agent that evaluates acquisition targets. It should research companies, pull financials, run competitive benchmarks, and draft an investment memo.",
+   "audio": "无旁白；明快鼓点持续，伴随密集清脆的键盘打字声与发送按键声。",
+   "role": "操作步骤",
+   "link": "界面切换至新建页",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.8,
+   "end": 29.8,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "控制台生成API与YAML配置，右侧滑入深色终端，快速敲出Python调用代码。",
+   "text": "Agents / Merges & Acks / 1 Create agent / POST /v1/agents / client.agents.sessions.create / client.sessions.events.send",
+   "audio": "无旁白；配乐加入铜管与合成器层次更饱满，伴随代码流出的轻微音效。",
+   "role": "操作步骤",
+   "link": "提交指令后生成结果",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.8,
+   "end": 33.2,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "淡紫背景中央升起白色卡片，列出8项底层托管能力，圆圈依次旋转并逐项打上蓝勾。",
+   "text": "Handled by Claude / Sandboxing / Error recovery / Auth / Memory / Event state mgmt / File persistence / Checkpointing / Retry policies",
+   "audio": "无旁白；配乐节拍明快，每勾选一项伴随清脆「叮」声提示音。",
+   "role": "核心卖点",
+   "link": "界面上滑切出清单卡",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 33.2,
+   "end": 49.7,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "会话追踪界面升起铺满全屏，鼠标点开文件分析与系统提示词侧栏查看，随后拉远。",
+   "text": "Deal tracker / Build investment thesis for BuyCo / Data Analysis Task / merges-and-acks / System prompt / MCPs and tools",
+   "audio": "无旁白；funk鼓点与贝斯稳定推进，穿插几次清脆的鼠标点击与滑屏音效。",
+   "role": "功能演示",
+   "link": "清单卡上滑切回工作台",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 49.7,
+   "end": 52.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "左右两个产品窗口向两侧滑开，淡紫波纹背景中央逐词浮现黑色衬线总结标语。",
+   "text": "Fast track your way to production-grade agents",
+   "audio": "无旁白；配乐铜管与鼓点推向尾声高潮后利落收束。",
+   "role": "情绪高潮",
+   "link": "两窗口向左右滑开",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 52.0,
+   "end": 55.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米白纯色背景上，黑色衬线字分两行先后浮现产品名称与上线平台信息，极简留白。",
+   "text": "Claude Managed Agents, now available on the Claude Platform",
+   "audio": "无旁白；配乐转为舒缓尾奏并渐弱留白，末尾带轻快切换音效。",
+   "role": "上线告知",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 55.8,
+   "end": 59.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米白纯色背景中央，橘红色星芒图标绽放旋转并左移，右侧浮现黑色品牌标识。",
+   "text": "Claude",
+   "audio": "无旁白；星芒绽放清脆音效响起，随后配乐柔和淡出归于安静。",
+   "role": "品牌署名",
+   "link": "同色背景切出标识",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.0,
+   "part": "痛点铺垫",
+   "what": "终端报错、代码与告警弹窗层层叠加，制造运维混乱感"
+  },
+  {
+   "start": 5.0,
+   "end": 14.0,
+   "part": "提出痛点",
+   "what": "窗口向四周退让亮出反问字卡，再合拢定格报错强化痛点"
+  },
+  {
+   "start": 14.0,
+   "end": 33.2,
+   "part": "产品亮相与构建",
+   "what": "正式推出产品，演示自然语言建智能体、代码集成与托管清单"
+  },
+  {
+   "start": 33.2,
+   "end": 49.7,
+   "part": "运行监控演示",
+   "what": "展示 BuyCo 会话追踪界面，点开文件分析与系统提示词详情"
+  },
+  {
+   "start": 49.7,
+   "end": 59.1,
+   "part": "总结与品牌收尾",
+   "what": "窗口再次退让呼应开头，亮出总结标语、上线信息与品牌标识"
+  }
+ ],
+ "rhythm": "前5秒弹窗快叠制造焦躁，5秒后骤停放慢抛问题；14秒产品出场后随funk鼓点稳步推进，每6至10秒切功能模块，勾选与打字紧贴节拍，结尾留白收束。",
+ "audio_overall": {
+  "voice": "无旁白与人声口播，全程靠屏幕文字与界面动效叙事",
+  "music": "5秒起入轻快funk电子鼓点与贝斯，中段加铜管，结尾舒缓",
+  "sfx": "告警提示音、键盘打字、鼠标点击、清单勾选叮声与标识绽放音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 11.7,
+   "tag": "开头钩子",
+   "what": "用不断堆叠的报错终端与告警弹窗演活痛点，再让窗口骤然向四周退让亮出反问句。",
+   "how": "前5秒桌面快叠报错与告警音，第5秒硬切将窗口推至四边留白，中央逐词出衬线反问字卡并切入鼓点。"
+  },
+  {
+   "start": 29.8,
+   "end": 33.2,
+   "tag": "界面动效",
+   "what": "用一张居中白卡把8项枯燥的底层运维能力做成逐项勾选动效，3秒内讲清托管价值。",
+   "how": "复杂架构别讲概念，做成简洁清单卡片居中展示，让选项按节拍依次旋转变蓝勾，每勾一项配清脆「叮」声。"
+  },
+  {
+   "start": 49.7,
+   "end": 52.0,
+   "tag": "文案与结构",
+   "what": "结尾让两个产品窗口向左右滑开露出总结标语，和开头第5秒的窗口退让形成首尾呼应。",
+   "how": "开头用「混乱窗口退让+反问」抛问题，结尾复用同一构图换成「整洁产品窗口退让+结论句」，强化前后反差。"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "无需实拍，但含大量清晰英文代码与细腻界面交互动效，需前端录屏或AE精做。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程为桌面窗口、终端、网页控制台界面动效与纯字卡组合。",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "全片无旁白，靠窗口堆叠与退让的视觉构图完成痛点到解法的首尾呼应，适合学习SaaS产品发布片的纯界面叙事与音效卡点。",
+ "search_text": "纯界面录屏 无旁白 弹窗堆叠痛点 窗口退让字卡 首尾呼应 衬线大字卡 清单勾选动效 键盘打字音效 funk鼓点卡点 SaaS产品发布片",
+ "cut_check": {
+  "neon_cuts": 11,
+  "snapped": 6,
+  "machine_cuts": 14,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

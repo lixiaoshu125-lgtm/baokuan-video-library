@@ -1,0 +1,533 @@
+{
+ "id": "launchlab-2081869923572240414",
+ "video_duration": 74.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 169,
+ "checked": "未核对",
+ "problems": [
+  "第8镜 end<=start",
+  "第14镜 end<=start",
+  "第23镜 end<=start"
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰底上红米色像素块跳动展开，转为满屏滚动的0和1二进制数字矩阵",
+   "text": "",
+   "audio": "电子舞曲鼓点与律动进场，伴随机械数码扫描音效",
+   "role": "开场铺垫",
+   "link": "开头",
+   "transition": "变形"
+  },
+  {
+   "start": 1.7,
+   "end": 2.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰底微弱ASCII字符网格背景，画面中央显现暖黄色标题字卡",
+   "text": "The #1",
+   "audio": "旁白：The number one，配轻快电子节拍",
+   "role": "核心定位",
+   "link": "像素变形衔接",
+   "transition": "变形"
+  },
+  {
+   "start": 2.9,
+   "end": 3.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "字卡炸散为满屏快速跳动的深底暖黄色数字与数学运算符号矩阵",
+   "text": "",
+   "audio": "电子节拍持续，伴随高频数据翻滚音效",
+   "role": "视觉过渡",
+   "link": "字符炸散衔接",
+   "transition": "变形"
+  },
+  {
+   "start": 3.6,
+   "end": 5.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰网格底，周围闪现代码小字，中央逐字打出黄白双色主标题",
+   "text": ">AI finance agent",
+   "audio": "旁白：AI finance agent，配电子鼓点与打字音效",
+   "role": "产品定调",
+   "link": "符号收敛成字卡",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.2,
+   "end": 5.4,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "先闪负片反色再转实拍复古交易所人群举手喊价，叠加坐标追踪框",
+   "text": "",
+   "audio": "电子鼓点加速，短促切镜音效",
+   "role": "视觉快切冲击",
+   "link": "硬转",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.4,
+   "end": 5.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "复古录像带质感超市货架过道，顾客推购物车穿梭，色调偏暖黄",
+   "text": "",
+   "audio": "高频电子节拍与切镜声",
+   "role": "视觉快切冲击",
+   "link": "节奏快切",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.5,
+   "end": 5.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "复古交易所大厅人群密集挥手呐喊，画面叠加白色虚线追踪轨道",
+   "text": "",
+   "audio": "电子节拍持续，短促切镜音效",
+   "role": "视觉快切冲击",
+   "link": "同类场景快切",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.7,
+   "end": 5.7,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "亮白反色高亮的红粉青色K线走势图屏幕，叠加黑白数据追踪方框",
+   "text": "",
+   "audio": "电子节拍与闪切音效",
+   "role": "视觉快切冲击",
+   "link": "节奏快切",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.7,
+   "end": 5.9,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "深蓝底色红绿K线行情屏幕特写，叠加追踪虚线与居中白字",
+   "text": "is",
+   "audio": "电子节拍持续，旁白开始起音",
+   "role": "视觉快切冲击",
+   "link": "同一K线屏转正色",
+   "transition": "硬切"
+  },
+  {
+   "start": 5.9,
+   "end": 6.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底上蓝白数字字符组成的圆形轮廓与追踪虚线，中央白字加黄块",
+   "text": "is",
+   "audio": "旁白：is evolving，电子节拍推进",
+   "role": "视觉快切冲击",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.0,
+   "end": 6.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "特朗普在演讲台前发言画面，叠加虚线追踪框与居中白色文字",
+   "text": "is evolving",
+   "audio": "旁白：is evolving，配电子鼓点",
+   "role": "视觉快切冲击",
+   "link": "同位置字幕延续",
+   "transition": "闪白"
+  },
+  {
+   "start": 6.1,
+   "end": 6.4,
+   "scale": "特写",
+   "camera": "固定",
+   "visual": "先过曝闪白再切黑底青色发光莲花，叠加密集白色数据方框与文字",
+   "text": "is evolving",
+   "audio": "旁白尾音延续，电子节拍卡点",
+   "role": "视觉快切冲击",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.4,
+   "end": 6.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "三格拼贴画面：左右为黑白监控俯拍行人，中间保留青色莲花与文字",
+   "text": "is evolving",
+   "audio": "高频电子鼓点与切镜音效",
+   "role": "视觉快切冲击",
+   "link": "中间莲花叠接",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.5,
+   "end": 6.5,
+   "scale": "远景",
+   "camera": "固定",
+   "visual": "黑白监控视角俯拍广场行人，人物带红色识别框，右上角标REC",
+   "text": "REC",
+   "audio": "电子节拍卡点音效",
+   "role": "视觉快切冲击",
+   "link": "左右监控画面展开",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.5,
+   "end": 6.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底上白色像素故障块与球形轮廓闪烁，中央叠加白色文字",
+   "text": "is evolving",
+   "audio": "电子节拍配故障电流音效",
+   "role": "视觉快切冲击",
+   "link": "硬转",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.8,
+   "end": 6.9,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "日元纸币微距特写，清晰可见樱花纹与深蓝大字1000 YEN",
+   "text": "1000 YEN is evolving",
+   "audio": "电子节拍短促卡点",
+   "role": "视觉快切冲击",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 6.9,
+   "end": 7.0,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "纸币雕版网纹1000面额微距特写，随后闪过亮白动态模糊帧",
+   "text": "1000 is evolving",
+   "audio": "电子鼓点推进与闪白音效",
+   "role": "视觉快切冲击",
+   "link": "同张纸币细节切",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.0,
+   "end": 7.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "黑白色调强动态模糊人影掠过画面，中央保留白色文字（不确定）",
+   "text": "is evolving",
+   "audio": "电子鼓点与呼啸过渡音效",
+   "role": "视觉快切冲击",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.1,
+   "end": 7.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "暗调黑白虚焦移动人影剪影，高对比光影，中央白字居中",
+   "text": "is evolving",
+   "audio": "电子节拍持续推进",
+   "role": "视觉快切冲击",
+   "link": "动作模糊延续",
+   "transition": "闪白"
+  },
+  {
+   "start": 7.2,
+   "end": 7.3,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "黑白强过曝模糊光影闪切帧（不确定）",
+   "text": "",
+   "audio": "电子节拍卡点音效",
+   "role": "视觉快切冲击",
+   "link": "闪白过渡",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.3,
+   "end": 7.4,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "日元纸币背面富士山与湖面倒影雕版画微距，中央叠白字",
+   "text": "is evolving",
+   "audio": "电子节拍短促切镜",
+   "role": "视觉快切冲击",
+   "link": "同系列纸币呼应",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.4,
+   "end": 7.5,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑屏仅在画面正中显示白色文字",
+   "text": "is evolving",
+   "audio": "鼓点短暂停顿空拍",
+   "role": "视觉停顿",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.5,
+   "end": 7.5,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "暖橙色调人眼微距半睁，叠加白色坐标点与追踪框",
+   "text": "is evolving",
+   "audio": "电子合成器起势音效",
+   "role": "视觉聚焦",
+   "link": "同位置字幕延续",
+   "transition": "硬切"
+  },
+  {
+   "start": 7.5,
+   "end": 8.5,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "暖色人眼大特写先睁大后眨眼闭上，叠加蓝绿半透明色块与追踪线",
+   "text": "is evolving",
+   "audio": "电子舞曲重拍推进，伴随轻微机械追踪音效",
+   "role": "视觉高潮定格",
+   "link": "同一眼睛延续",
+   "transition": "闪白"
+  },
+  {
+   "start": 8.5,
+   "end": 8.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅灰白闪切帧，正中出现带蓝块的小方框与细斜线",
+   "text": "",
+   "audio": "电子鼓点切拍音效",
+   "role": "转场过渡",
+   "link": "蓝色块形状衔接",
+   "transition": "硬切"
+  },
+  {
+   "start": 8.6,
+   "end": 10.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰底上节点方框逐一连线展开，拼出完整句子后缩为居中圆角小框",
+   "text": "A new class of stock screening is born",
+   "audio": "旁白：A new class of stock screening is born，电子舞曲带人声切片",
+   "role": "引出新物种",
+   "link": "方框同位转深底",
+   "transition": "变形"
+  },
+  {
+   "start": 10.9,
+   "end": 18.8,
+   "scale": "界面局部",
+   "camera": "缩放拉远",
+   "visual": "Sidekick对话输入裁员提问并输出公司表格，随后拉远至全屏终端看INTU K线",
+   "text": "Ask in plain english / Companies that announced actual layoffs explicitly linked to AI / Sidekick searches thousands of earnings calls",
+   "audio": "旁白：Ask in plain English. Sidekick searches thousands of earnings calls，伴打字点击声与舞曲",
+   "role": "产品亮相与首演",
+   "link": "方框变形为输入框",
+   "transition": "硬切"
+  },
+  {
+   "start": 18.8,
+   "end": 20.2,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "深色TrendSpider全屏终端，左侧点击Cloudflare后主区切换为NET的K线走势图",
+   "text": "TrendSpider / Sidekick searches thousands of earnings calls",
+   "audio": "电子舞曲轻快推进，伴随鼠标点击与图表切换声",
+   "role": "图表联动演示",
+   "link": "同一界面切股票",
+   "transition": "硬切"
+  },
+  {
+   "start": 20.2,
+   "end": 29.2,
+   "scale": "界面局部",
+   "camera": "界面推拉",
+   "visual": "切至S股票后推近对话指令建自选股列表，再移至右侧搜索打开AI Adoption Layoffs",
+   "text": "And answers with management's own words / Then it builds your watchlist",
+   "audio": "旁白：and answers with management's own words，随后纯电子舞曲配打字与点击音效",
+   "role": "建自选股演示",
+   "link": "同一界面切股票",
+   "transition": "硬切"
+  },
+  {
+   "start": 29.2,
+   "end": 30.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "全屏终端右栏已载入17只自选股，主图表区闪过米黄加载后展示NET K线",
+   "text": "TrendSpider / AI Adoption Layoffs",
+   "audio": "动感电子舞曲持续，配清脆点击音效",
+   "role": "列表看盘演示",
+   "link": "同一界面拉远切换",
+   "transition": "硬切"
+  },
+  {
+   "start": 30.7,
+   "end": 31.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "全屏终端主图表区闪米黄后切换显示INTU（Intuit）日K线与成交量",
+   "text": "TrendSpider",
+   "audio": "动感电子舞曲持续，配点击切换音效",
+   "role": "列表看盘演示",
+   "link": "同一界面切股票",
+   "transition": "硬切"
+  },
+  {
+   "start": 31.8,
+   "end": 55.3,
+   "scale": "界面局部",
+   "camera": "界面推拉",
+   "visual": "切COIN后推近对话发起Deep Research对比17股营收利润率，拉远快览多只K线",
+   "text": "Go deeper on any name / Revenue & Margins Comparison / What actually stands out / From thesis... / ...to charts...",
+   "audio": "无旁白，电子舞曲鼓点逐渐推向高潮，配人声切片Let's go与连续点击打字音效",
+   "role": "深度研究演示",
+   "link": "同一界面切股票",
+   "transition": "硬切"
+  },
+  {
+   "start": 55.3,
+   "end": 65.1,
+   "scale": "界面局部",
+   "camera": "界面推拉",
+   "visual": "切新对话输入相对强弱超90预警指令，拉远弹出Create multi-factor alert窗口自动配置",
+   "text": "What would you like to do today, TrendSpider? / Create multi-factor alert on S / ...to alerts. Automatically.",
+   "audio": "无旁白，电子舞曲高能节拍配人声切片，伴随键盘输入、弹窗与完成提示音效",
+   "role": "自动预警演示",
+   "link": "同一产品切新任务",
+   "transition": "硬切"
+  },
+  {
+   "start": 65.1,
+   "end": 66.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰细线框背景，中央逐字亮出暖黄色主标题并带光标闪烁",
+   "text": "Semantic Earnings Search_",
+   "audio": "旁白：Semantic earnings search，配电子舞曲节拍与打字音效",
+   "role": "核心功能命名",
+   "link": "硬转",
+   "transition": "硬切"
+  },
+  {
+   "start": 66.9,
+   "end": 68.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "同深灰细线框背景，中央文字切为黄白双色副标题加光标，随后色块扫过",
+   "text": "Now in Sidekick_",
+   "audio": "旁白：Now in Sidekick，电子舞曲持续",
+   "role": "落脚产品入口",
+   "link": "同背景字卡切换",
+   "transition": "变形"
+  },
+  {
+   "start": 68.5,
+   "end": 72.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深灰线框背景，节点图标旋转展开出白色TrendSpider品牌标识，底部显免费额度",
+   "text": "TrendSpider® / 25 free messages/month",
+   "audio": "电子舞曲高潮收束，伴随标识展开轻音效",
+   "role": "品牌署名与引导",
+   "link": "色块变形为图标",
+   "transition": "硬切"
+  },
+  {
+   "start": 72.3,
+   "end": 74.7,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "画面切至纯黑屏直至视频结束",
+   "text": "",
+   "audio": "电子舞曲人声切片与鼓点渐弱收尾",
+   "role": "黑屏收尾",
+   "link": "硬转",
+   "transition": "无"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "part": "开头钩子",
+   "what": "代码矩阵变形接极简字卡，直接定调头号AI金融智能体"
+  },
+  {
+   "start": 5.2,
+   "end": 10.9,
+   "part": "视觉快切",
+   "what": "20余个超短镜头高速混剪配节点连线字卡，宣告选股新物种诞生"
+  },
+  {
+   "start": 10.9,
+   "end": 31.8,
+   "part": "核心演示",
+   "what": "展示自然语言搜财报电话会、看管理层原话并一键生成自选股列表"
+  },
+  {
+   "start": 31.8,
+   "end": 65.1,
+   "part": "进阶演示",
+   "what": "演示批量深度研究对比营收利润率，并自动创建多因子行情预警"
+  },
+  {
+   "start": 65.1,
+   "end": 74.7,
+   "part": "品牌收尾",
+   "what": "点出Semantic Earnings Search功能名、品牌Logo与免费额度"
+  }
+ ],
+ "rhythm": "前10秒极快，5.2–8.6秒以0.06–0.27秒超高速蒙太奇卡满电子鼓点；进入软件演示后放缓为推拉长镜头，用K线快切与无旁白纯舞曲维持紧凑节奏，尾段字卡干脆收尾。",
+ "audio_overall": {
+  "voice": "英文男声沉稳旁白，仅出现在首尾与前段，中段纯音乐无口播",
+  "music": "动感Tech House电子舞曲，带人声切片，贯穿全片控节奏",
+  "sfx": "数码扫描、键盘打字、鼠标点击、弹窗提示与切镜短音效"
+ },
+ "learn_points": [
+  {
+   "start": 5.2,
+   "end": 8.6,
+   "tag": "节奏与剪辑",
+   "what": "3.4秒内高速快切20余个金融与视觉素材，统一追踪框与居中白字把零碎画面绑成一体",
+   "how": "选交易所、K线、纸币、人眼等强符号素材，每镜0.07–0.25秒踩鼓点硬切，全程固定居中白字和虚线追踪框稳住视觉锚点"
+  },
+  {
+   "start": 10.9,
+   "end": 31.8,
+   "tag": "界面动效",
+   "what": "深色复杂终端录屏不枯燥，靠流畅缩放推拉在输入框、表格、K线和自选栏间精准导视",
+   "how": "录屏后在剪辑软件做平滑关键帧推拉：打字和读表时推到局部，验证联动时拉回全屏，画面右侧或底部叠加极简短句提炼步骤"
+  },
+  {
+   "start": 31.8,
+   "end": 65.1,
+   "tag": "文案与结构",
+   "what": "用「AI裁员」这一真实投资主题串起提问、建池、深研、预警完整闭环，末尾三连短句收束",
+   "how": "放弃零散罗列功能，设计一个真实投研案例一镜到底演示全流程，最后用「From thesis... to charts... to alerts.」三段式短字幕做价值升华"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "核心是真实软件录屏加AE二维推拉动效与素材快切，不依赖复杂AI生成视频，难在剪辑卡点与界面包装"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "主体约七成为深色金融终端录屏推拉动效，首尾配代码字卡与3秒实拍快切",
+ "learn": [
+  "节奏与剪辑",
+  "界面动效",
+  "文案与结构"
+ ],
+ "note": "用3秒高速实拍快切做开场冲击，再用单案例串起复杂金融终端的推拉录屏闭环，适合SaaS和AI工具发布片学录屏包装与叙事串联。",
+ "search_text": "SaaS发布片 金融AI终端 界面录屏推拉动效 3秒超快切蒙太奇 坐标追踪框 代码矩阵字卡 单案例完整工作流 电子舞曲卡点"
+}

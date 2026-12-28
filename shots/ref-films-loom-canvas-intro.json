@@ -1,0 +1,267 @@
+{
+ "id": "ref-films-loom-canvas-intro",
+ "video_duration": 79.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 113,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 9.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "深灰桌面居中圆框内男主口播，浅蓝墙底，9.5秒抬手打响指。",
+   "text": "",
+   "audio": "台词：夸Loom视觉表达并引出新功能，说「变成这样」时伴清脆打响指声，无配乐。",
+   "role": "先给甜头",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 9.7,
+   "end": 18.6,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "深紫几何拼贴画布铺满屏幕，彩色立体块环绕居中圆框男主，底部有编辑图标。",
+   "text": "",
+   "audio": "台词：介绍Canvas是即将上线Loom桌面端的自定义录制背景，适用于各类视频。",
+   "role": "产品出场",
+   "link": "同一个人同一位置/响指触发",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 18.6,
+   "end": 21.3,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "红白名牌风画布，居中圆框移至卡片左侧，右侧显示自我介绍文案。",
+   "text": "Hello Hey! I'm George 👋",
+   "audio": "台词：举例说明可用Canvas录制自我介绍类视频，无配乐。",
+   "role": "场景示例",
+   "link": "同一个人/切换背景示例",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 21.3,
+   "end": 23.5,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "粉白网格底报纸风画布，男主圆框在左，右侧列三条季度进展要点。",
+   "text": "Breaking Q4 News We shipped 3 new features Hired 2 teammates Hit 4/5 OKRs",
+   "audio": "台词：补充可用于向团队同步工作进展，无配乐。",
+   "role": "场景示例",
+   "link": "同一个人/同类示例续接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.5,
+   "end": 26.2,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "切回空白深灰macOS桌面，无口播圆框，鼠标移向顶部菜单栏点击Loom图标。",
+   "text": "",
+   "audio": "旁白：说明使用Canvas录制需先前往Loom桌面端应用，无配乐。",
+   "role": "操作步骤",
+   "link": "硬转/切回空桌面开始教学",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.2,
+   "end": 29.5,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "桌面右侧弹出Loom设置面板，左下角加载出圆框男主，鼠标点击新建画布按钮。",
+   "text": "loom Create a recording canvas Recording Settings Start recording",
+   "audio": "台词：指引点击设置上方的创建画布按钮，伴鼠标点击声，无配乐。",
+   "role": "操作步骤",
+   "link": "点击图标弹出面板",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 29.5,
+   "end": 37.1,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "白底画布编辑器打开，左下圆框常驻，点击Background弹出配色与背景图面板。",
+   "text": "Click to add text Background Color Background Image Background Text layout Templates Start recording",
+   "audio": "台词：说明打开画布后可在底部选择不同背景色，伴鼠标点击声。",
+   "role": "操作步骤",
+   "link": "点击按钮进入画布",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 37.1,
+   "end": 38.1,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "点击色块后全屏画布变纯蓝紫色，背景面板保持打开，鼠标移向彩墨背景图。",
+   "text": "Background Color Background Image",
+   "audio": "台词：承接上句说到「不同背景色或……」，伴鼠标点击声。",
+   "role": "操作步骤",
+   "link": "点击色块切换背景",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.1,
+   "end": 58.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "换为四周彩墨白底画布，依次演示选文字布局、输入并排版大字、打开模板弹窗。",
+   "text": "Text layout Click to add text Hello world! Templates",
+   "audio": "台词：演示选布局、打字、调字号加粗下划线，再引出模板，伴打字与点击声。",
+   "role": "操作步骤",
+   "link": "点击背景图切换",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 58.8,
+   "end": 60.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "画布切为绿色复古电脑窗口模板，左下Video框套住圆框男主，模板弹窗保持打开。",
+   "text": "Message Video Click to add text Templates",
+   "audio": "台词：介绍有趣的复古风模板，伴鼠标点击声，无配乐。",
+   "role": "功能演示",
+   "link": "点击模板切换画面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 60.7,
+   "end": 61.6,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "画布切为米色花纹证书风模板，中央复古衬线大字，下方模板弹窗点击下一项。",
+   "text": "Click to add text Templates",
+   "audio": "台词：提到证书模板，伴鼠标点击声，无配乐。",
+   "role": "功能演示",
+   "link": "点击模板切换画面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 61.6,
+   "end": 63.1,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "画布切为粉白网格报纸模板，顶部蓝色粗体占位标题，模板弹窗保持打开。",
+   "text": "Click to add text Templates",
+   "audio": "台词：说明可把自己放进报纸版面，伴鼠标点击声。",
+   "role": "功能演示",
+   "link": "点击模板切换画面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 63.1,
+   "end": 64.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "画布切为红白Hello名牌模板，底部模板弹窗内鼠标点击第六个几何模板。",
+   "text": "Hello Templates",
+   "audio": "台词：提到名牌模板，随后引出最喜欢的一款模板，伴点击声。",
+   "role": "功能演示",
+   "link": "点击模板切换画面",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 64.8,
+   "end": 79.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "切回深紫几何拼贴模板，圆框放大移至画面正中，关闭模板弹窗后男主正面口播道别。",
+   "text": "Templates Background Text layout Start recording",
+   "audio": "台词：推荐无特定素材时用这款背景，总结Canvas并邀约试用反馈后道别。",
+   "role": "结尾收束",
+   "link": "点击模板并呼应开头",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 9.7,
+   "part": "开头钩子",
+   "what": "素色灰底口播引出新功能，以打响指作为视觉变身前奏。"
+  },
+  {
+   "start": 9.7,
+   "end": 23.5,
+   "part": "产品亮相",
+   "what": "响指切出Canvas几何背景，连切名牌与报纸两款实用示例。"
+  },
+  {
+   "start": 23.5,
+   "end": 64.8,
+   "part": "功能演示",
+   "what": "完整录屏演示打开入口、换背景、排版打字与一键切换多套模板。"
+  },
+  {
+   "start": 64.8,
+   "end": 79.7,
+   "part": "结尾收束",
+   "what": "切回几何模板并放大头像居中呼应开头，邀请试用并道别。"
+  }
+ ],
+ "rhythm": "开头铺垫后借打响指硬切提速，中段2秒级快切示例，操作演示放慢，模板预览再提速，结尾放缓收束；全程无配乐，靠口播节奏与点击声推动。",
+ "audio_overall": {
+  "voice": "全程英文男声真人口播（George），语气自然亲切，语速平稳",
+  "music": "无背景音乐",
+  "sfx": "打响指声、鼠标点击声、键盘敲击声，均为真实操作环境音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 18.6,
+   "tag": "开头钩子",
+   "what": "先用单调灰底口播建立平淡预期，再借打响指瞬间切出多彩几何背景，反差直观。",
+   "how": "保留人物头像同位置同大小，前9秒纯色背景口播，说「像这样变成这样」时打响指，卡响指声硬切成品背景。"
+  },
+  {
+   "start": 18.6,
+   "end": 23.5,
+   "tag": "节奏与剪辑",
+   "what": "2–3秒快切两款带具体文案的成品模板，在进教程前先让观众秒懂使用场景。",
+   "how": "每个场景示例只留2–3秒，界面全屏配真实案例短句（如自我介绍、Q4汇报），一句一画面直接硬切。"
+  },
+  {
+   "start": 58.8,
+   "end": 79.7,
+   "tag": "文案与结构",
+   "what": "连切六套模板后落回开头的几何背景并放大头像居中，首尾呼应自然收尾。",
+   "how": "演示末尾每1–2秒快点预览多套模板，最后选中开头同款背景并关闭弹窗、居中头像，顺势口播邀约试用。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "全程为桌面录屏加圆框真人口播，无复杂特效与实拍转场，用录屏和常规剪辑即可复刻。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全片为桌面端界面录屏，内嵌软件自带圆框口播，展示背景与操作。",
+ "learn": [
+  "开头钩子",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "适合产品功能发布片参考：用打响指前后反差开场，先快切成品示例再进完整录屏教学，最后切回开头同款背景首尾呼应。",
+ "search_text": "打响指变身 前后对比 产品功能发布 桌面录屏 圆框口播 快切模板预览 首尾呼应 无配乐口播",
+ "cut_check": {
+  "neon_cuts": 13,
+  "snapped": 13,
+  "machine_cuts": 15,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

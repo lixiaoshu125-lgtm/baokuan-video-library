@@ -1,0 +1,240 @@
+{
+ "id": "launchlab-2054067819634159622",
+ "video_duration": 74.3,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 165,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 0.5,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "红黑巨型机甲GD01迈出厂房大门定格，右侧西装男子站立对照，冷色调实拍。",
+   "text": "Unitree GD01 Lands",
+   "audio": "强节奏硬摇滚电吉他与鼓点开场。",
+   "role": "先给甜头与开场定名",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 0.5,
+   "end": 3.1,
+   "scale": "中景",
+   "camera": "低角度仰拍上摇",
+   "visual": "厂房内近距离仰拍机甲红色金属腿部与驾驶舱框架迈步，背景停着红色卡车。",
+   "text": "Record video in real-time, no acceleration.",
+   "audio": "硬摇滚电吉他节奏推进，伴随沉重金属脚步声。",
+   "role": "强调实拍质感与压迫感",
+   "link": "同一机甲切近景细节",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 3.1,
+   "end": 7.3,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "机甲从厂房大门稳步走出朝镜头迈进，右侧西装男子原地注视，凸显巨型体量。",
+   "text": "",
+   "audio": "硬摇滚鼓点与机甲沉重踏地声同步推进。",
+   "role": "产品完整亮相",
+   "link": "回到门外全景动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.3,
+   "end": 10.7,
+   "scale": "全景",
+   "camera": "缓慢后拉",
+   "visual": "白天街景，黑衣男子伸手轻触机甲手臂，右侧并排两台小型人形机器人对比体型。",
+   "text": "",
+   "audio": "硬摇滚吉他与鼓点持续推进，节奏明快。",
+   "role": "尺寸参照强化体量感",
+   "link": "同一机甲转场至街景",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 10.7,
+   "end": 26.4,
+   "scale": "中景",
+   "camera": "手持跟拍微仰",
+   "visual": "白天街景，黑衣操作员走到机甲旁，抓住防滚架攀爬进入驾驶舱并坐稳收腿。",
+   "text": "Weight: Approx. 500kg including operator.",
+   "audio": "硬摇滚持续演奏，伴随攀爬金属框架的轻微碰撞声。",
+   "role": "演示真人登机操作",
+   "link": "同一人与机甲动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.4,
+   "end": 33.9,
+   "scale": "近景",
+   "camera": "仰拍缓慢后拉",
+   "visual": "先近景仰拍驾驶舱内系安全带的操作员，镜头缓缓后拉露出机甲载人站立全景。",
+   "text": "",
+   "audio": "硬摇滚节奏稳步铺垫，蓄势进入行进演示。",
+   "role": "确认载人状态并蓄势",
+   "link": "同一人坐进舱内动作承接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 33.9,
+   "end": 43.5,
+   "scale": "全景",
+   "camera": "低角度后退跟拍",
+   "visual": "白天街景，载人机甲迈开双腿沿街道稳步前行并从画面右侧走出，冷灰建筑背景。",
+   "text": "",
+   "audio": "沉重机械脚步声与硬摇滚鼓点卡点推进。",
+   "role": "核心功能演示：载人行走",
+   "link": "同一场景动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 43.5,
+   "end": 48.3,
+   "scale": "全景",
+   "camera": "低角度固定",
+   "visual": "昏暗室内厂房，机甲站在砖墙旁挥右臂猛击，将整面砖墙砸塌，扬起大片灰尘。",
+   "text": "Extreme testing. Do not attempt. Stay safe.",
+   "audio": "重拳击墙与砖块轰然倒塌的巨响压过摇滚乐。",
+   "role": "力量极限测试高潮",
+   "link": "同一机甲硬切室内测试",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 48.3,
+   "end": 64.7,
+   "scale": "全景",
+   "camera": "低角度侧面跟拍",
+   "visual": "夜晚街景，机甲由双足俯身变形为四足形态，沿路稳步小跑经过白色和橙色轿车。",
+   "text": "",
+   "audio": "硬摇滚电吉他提速飙奏，叠加四足密集踏地声。",
+   "role": "核心卖点演示：变形四足",
+   "link": "同一机甲硬切夜景街头",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 64.7,
+   "end": 72.1,
+   "scale": "全景",
+   "camera": "低角度缓慢后拉",
+   "visual": "夜晚街景白车旁，黑衣操作员走近四足机甲，踩腿攀上机身扶框面向镜头站立定格。",
+   "text": "",
+   "audio": "高音电吉他独奏推向情绪高潮。",
+   "role": "人机合一情绪高潮",
+   "link": "同一夜景与机甲切换角度",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 72.1,
+   "end": 74.3,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "黑底居中展示银白色UNITREE标志与多行英文安全声明，渐显后定格。",
+   "text": "UNITREE We have always placed great emphasis on product safety and information security. We welcome everyone's suggestions, and we will continue to make improvements. *We kindly request that all users refrain from making any dangerous modifications or using the robot in a hazardous manner. * Extreme testing. No imitation! * Features vary by models and versions *Please visit Unitree Robotics Website for more related terms and policies, and comply with local laws and regulations. *Currently, the humanoid robot field is in the early stages of exploration worldwide. Individual users are advised to thoroughly understand the limitations of humanoid robots before making a purchase.",
+   "audio": "电吉他收尾长音余韵渐弱。",
+   "role": "品牌署名与安全免责",
+   "link": "声音带过去硬切黑底",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 7.3,
+   "part": "开场亮相",
+   "what": "定格字卡切近景再回全景，机甲走出厂房强调实拍无加速。"
+  },
+  {
+   "start": 7.3,
+   "end": 10.7,
+   "part": "体量对比",
+   "what": "真人与两台小型机器人同框，直观交代巨型机甲尺寸。"
+  },
+  {
+   "start": 10.7,
+   "end": 43.5,
+   "part": "载人行走演示",
+   "what": "真人攀爬登机、系安全带到街头稳步载人行走，标注500kg。"
+  },
+  {
+   "start": 43.5,
+   "end": 48.3,
+   "part": "力量测试",
+   "what": "室内挥臂一拳砸塌砖墙，制造破坏力视觉冲击。"
+  },
+  {
+   "start": 48.3,
+   "end": 72.1,
+   "part": "变形与高潮",
+   "what": "夜景双足变四足街头疾走，最后操作员登顶定格收势。"
+  },
+  {
+   "start": 72.1,
+   "end": 74.3,
+   "part": "品牌收尾",
+   "what": "黑底展示UNITREE标志及安全与购买提示免责声明。"
+  }
+ ],
+ "rhythm": "前3秒定格加近景快切建立气势，中段登机、行走与变形用10–16秒长镜头证实现场实拍，穿插4.8秒砸墙短镜制造爆发，摇滚鼓点与机械脚步声全程咬合。",
+ "audio_overall": {
+  "voice": "无旁白、无口播，全程靠画面与字幕信息推进。",
+  "music": "高燃硬摇滚，电吉他与重鼓点贯穿，尾段高音吉他独奏推向高潮。",
+  "sfx": "沉重金属脚步声、攀爬微响及砸塌砖墙巨响，增强真实重量感。"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 10.7,
+   "tag": "画面与运镜",
+   "what": "低机位仰拍配多参照物同框，10秒内建立巨型机甲压迫感与真实体量。",
+   "how": "封面定格切低角度仰拍腿部并标「实拍无加速」，再拍真人与小机器人同框后拉全景，用参照物放大尺度。"
+  },
+  {
+   "start": 10.7,
+   "end": 43.5,
+   "tag": "节奏与剪辑",
+   "what": "一镜到底记录攀爬登机与街头载人行走，长镜头克制不快切，直接打消造假质疑。",
+   "how": "硬核演示保留10–16秒长镜头，只配「约500kg」小角标与真实脚步声，比炫技快切更有说服力。"
+  },
+  {
+   "start": 43.5,
+   "end": 72.1,
+   "tag": "文案与结构",
+   "what": "从砸墙力量测试切夜景双足变四足，最后人站机身定格，卖点层层递进至高潮。",
+   "how": "用5秒砸墙短镜制造冲击，紧接16秒夜景完整变形长镜头与登顶英雄姿势，配合吉他独奏收在最高点。"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "涉及真人登机、载人步行、砸墙与双足变四足连贯机械结构，AI极难保持物理一致性。"
+ },
+ "form": "实拍",
+ "form_why": "全程实景拍摄机甲与操作员演示，仅加少量英文角标与黑底片尾。",
+ "learn": [
+  "画面与运镜",
+  "节奏与剪辑",
+  "文案与结构"
+ ],
+ "note": "全程无旁白，用低机位仰拍、真人同框参照和10秒以上实拍长镜头建立可信度，适合硬科技产品学习零废话的硬核演示结构。",
+ "search_text": "硬科技产品发布 无旁白实拍 低角度仰拍 参照物对比体量 长镜头防质疑 实拍无加速角标 力量测试短镜 变形演示 摇滚卡点 机械脚步声",
+ "cut_check": {
+  "neon_cuts": 10,
+  "snapped": 10,
+  "machine_cuts": 11,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

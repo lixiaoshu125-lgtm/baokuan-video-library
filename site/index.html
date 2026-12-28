@@ -367,6 +367,7 @@ function openCard(id){
     <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}（分类可信度${esc(s.kind_conf)}）</span><span class="tag">${esc(s.industry)}${s.sub_industry?" · "+esc(s.sub_industry):""}</span><span class="tag">AI 制作：${esc(s.ai_made)}</span><span class="tag">${esc(s.region)}</span><span class="tag hot">${esc(s.heat)}</span></div>
     ${s.note?`<h4>${s.tier==="精选"?"凭什么值得学":"评审意见（没进精选）"}${s.form_by==="看过片"?"（看过片改准的）":"（模型读资料写的，没看片）"}</h4><p>${esc(s.note)}</p><div class="tags"><span class="tag">产品：${esc(s.product)}</span><span class="tag">画面：${esc(s.form)}</span>${(s.learn||[]).map(u=>`<span class="tag">学：${esc(u)}</span>`).join("")}</div>`:""}
     <h4>看点${s.why_auto?"（机器标签，没人写过评语）":""}</h4><p>${esc(s.why_cn)}</p>
+    ${s.seen?`<p style="color:var(--t3)">看过片没有：${esc(s.seen)}</p>`:""}
     ${s.shots_n?`<div id="shotbox"><h4>镜头表（看过片的）</h4><p style="color:var(--t3)">载入中…</p></div>`:""}
     ${(s.awards||[]).length?`<h4>奖项 / 上榜</h4><p>${esc(s.awards.join("；"))}</p>`:""}
     ${(s.tags||[]).length?`<h4>风格和手法</h4><div class="tags">${s.tags.map(u=>`<span class="tag">${esc(u)}</span>`).join("")}</div>`:""}

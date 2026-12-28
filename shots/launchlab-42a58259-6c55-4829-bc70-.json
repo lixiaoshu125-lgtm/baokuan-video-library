@@ -1,0 +1,376 @@
+{
+ "id": "launchlab-42a58259-6c55-4829-bc70-",
+ "video_duration": 51.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 136,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "亮白窗前黑西装男子合上笔记本面向镜头，胸前浮现半透明Claude对话框自动输入",
+   "text": "How can Claude help you today? I want to open a Meow account for my AI agent. Can you walk me through their onboarding? Here are their docs: meow.com/skills.md Claude I asked Claude to open a real business bank account with Meow.",
+   "audio": "台词：让Claude用Meow开真实商业银行账户；伴敲键盘音效与轻快电子乐起势",
+   "role": "先给甜头",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 3.7,
+   "end": 7.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白底黑橙大字逐词浮现，随后切出橙红色手绘风BANK建筑屋顶从中间裂开",
+   "text": "AI agents have been unable to participate in the banking system BANK",
+   "audio": "旁白：AI智能体一直无法参与银行体系；伴轻快电子乐与轻微破裂音效",
+   "role": "难处出现",
+   "link": "声音带过去",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.1,
+   "end": 8.7,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "白底居中大字，四周弹出并动态滚动余额、利息等多张银行账户数据卡片",
+   "text": "They can't open a bank account Yield Acct ••••9475 $919,729.16",
+   "audio": "旁白：它们无法开设银行账户；电子鼓点持续推进，伴界面弹出轻响",
+   "role": "难处升级",
+   "link": "同类卡片延续",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.7,
+   "end": 10.0,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "白底居中大字，四周弹出深色银行卡、消费限额滑块与AWS/Uber扣款记录卡片",
+   "text": "They can't issue cards Team Limit $1,500",
+   "audio": "旁白：它们无法发卡；紧凑电子节拍配合卡片缩放切换",
+   "role": "难处升级",
+   "link": "同类卡片延续",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 10.0,
+   "end": 11.3,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "白底居中大字，四周弹出账单、定时转账与国际汇款状态UI卡片",
+   "text": "They can't wire money Invoice #425JN International Payout",
+   "audio": "旁白：它们无法电汇；电子乐节奏收紧，随后音乐短停蓄力",
+   "role": "难处升级",
+   "link": "同类卡片延续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.3,
+   "end": 13.1,
+   "scale": "中景",
+   "camera": "微推",
+   "visual": "回到亮白办公室正面机位，黑西装男子双手压桌再摊开，语气坚定直视镜头",
+   "text": "Today, that's changed.",
+   "audio": "台词：今天这一切改变了；伴低频转折音效与节奏起势",
+   "role": "停顿转折",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.1,
+   "end": 17.1,
+   "scale": "图形字卡",
+   "camera": "横向摇移",
+   "visual": "白底大字自右向左横向滚动，橙红底框高亮AI agents，定格于Meow猫头标志",
+   "text": "Introducing banking for AI agents by meow",
+   "audio": "旁白：推出Meow的AI智能体银行服务；明快电子主旋律正式进入",
+   "role": "产品出场",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 17.1,
+   "end": 19.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "男子正面口播并竖起食指强调，画面右侧依次弹出三枚半透明橙红色AI品牌图标",
+   "text": "The first ever platform that allows AI agents",
+   "audio": "台词：首个允许AI智能体的平台；伴三声轻快图标弹出音效与电子鼓点",
+   "role": "产品定位",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 19.1,
+   "end": 21.2,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "切至左侧45度角机位，男子转头看向镜头，左侧叠加白橙双色动态文字",
+   "text": "to open business bank accounts",
+   "audio": "台词：开设商业银行账户；欢快电子节拍持续",
+   "role": "产品定位",
+   "link": "同一个人换角度",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 21.2,
+   "end": 25.5,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "白底Claude界面渐显，深灰输入框自动键入开户指令，橙色光标点击发送按钮",
+   "text": "Good evening, Michael How can Claude help you today? I want to open a Meow account for my AI agent. Can you walk me through their onboarding? Here are their docs: meow.com/skills.md Claude",
+   "audio": "旁白：只需让你常用的智能体用Meow开户；伴连续打字声、点击声与电子乐",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 25.5,
+   "end": 31.1,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "男子偏左近景口播，右侧半透明叠加AI连接Meow并成功发行1000美元虚拟卡的流程",
+   "text": "Issue a virtual card with a $1,000 spend limit. Connecting to Meow to issue a virtual card > Connected to Meow Setting up the card Success! I've issued a new virtual card with a $1,000 spend limit. *Sequence shortened for demonstration purposes.",
+   "audio": "台词：智能体可发卡、管账、收付款；伴界面步骤提示音与轻快电子鼓点",
+   "role": "功能演示",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 31.1,
+   "end": 32.7,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "切回左侧45度角机位，男子双手向前比划并转向镜头，左侧浮现白橙大字",
+   "text": "all agentically and more all agentically.",
+   "audio": "台词：且全部由智能体自主完成；欢快电子乐持续推进",
+   "role": "功能总结",
+   "link": "同一个人换角度",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 32.7,
+   "end": 34.9,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "切回正面中景，男子双手掌心向外下压强调，神情笃定直视镜头",
+   "text": "Autonomous finance has arrived,",
+   "audio": "台词：自主金融时代已到来；电子鼓点稳定铺垫",
+   "role": "情绪高潮",
+   "link": "同一个人换角度",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 34.9,
+   "end": 37.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底大字，橙红数字从1急促跳至48，随后切出黑色大字居中放大过渡",
+   "text": "in the next 48 hours we're covering Terms and conditions apply: www.meow.com/legal/giveaway-terms",
+   "audio": "旁白：未来48小时内我们将赞助；伴数字跳动音效与动感电子乐",
+   "role": "福利预告",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 37.1,
+   "end": 37.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "满屏橙红底叠加多层向外扩张的白色圆角矩形框，居中白字突出一年时长",
+   "text": "a year Terms and conditions apply: www.meow.com/legal/giveaway-terms",
+   "audio": "旁白：一年；鼓点重音卡点，节奏利落",
+   "role": "福利强调",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 37.9,
+   "end": 38.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "切回纯白底，黑橙大字逐词显现强调奖品名称，右下角保留活动条款小字",
+   "text": "of Claude Max Terms and conditions apply: www.meow.com/legal/giveaway-terms",
+   "audio": "旁白：Claude Max会员给五位用户；电子乐节奏延续",
+   "role": "福利揭晓",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 38.9,
+   "end": 41.1,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "正面中景，男子举起左手张开五指示意名额，随后落手面向镜头说明条件",
+   "text": "for five people who onboard agentically with Meow.",
+   "audio": "台词：给五位通过智能体完成Meow开户的用户；欢快电子乐持续",
+   "role": "福利条件",
+   "link": "同一个人",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 41.1,
+   "end": 42.2,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "纯白底右侧滑入黑色圆角Google搜索栏，逐字键入官网MCP入口网址",
+   "text": "meow.com/mcp Get started today",
+   "audio": "旁白：今天就立即开始；伴清晰敲键音效与电子鼓点",
+   "role": "行动号召",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 42.2,
+   "end": 44.6,
+   "scale": "界面全屏",
+   "camera": "界面缩放",
+   "visual": "深色浏览器展示Meow MCP页面，配橘猫插画与四款模型按钮，光标点击Claude",
+   "text": "meow.com/mcp Set up Meow with your AI agent. Claude ChatGPT Gemini Grok by asking any LLM",
+   "audio": "旁白：只需向任意大语言模型提问；伴鼠标点击声与电子乐",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 44.6,
+   "end": 48.0,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "再次出现白底Claude对话页，输入框快速键入Meow开户提示词后点击发送",
+   "text": "Good evening, Michael How can Claude help you today? I want to open a Meow account for my AI agent. Can you walk me through their onboarding? Here are their docs: meow.com/skills.md Claude 「Open a bank account with Meow.com.」",
+   "audio": "旁白：用Meow.com开设银行账户；伴打字与发送音效，电子乐渐入尾声",
+   "role": "行动号召",
+   "link": "动作接着做",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 48.0,
+   "end": 51.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白底居中翻转展开橙红猫头图标与黑色meow字标，下方逐字浮现标语及合规小字",
+   "text": "meow Modern banking for AI agents Meow Technologies is a financial technology company, not a bank. The banking services described in this message are provided by Grasshopper Bank, N.A.; Member FDIC.",
+   "audio": "无旁白，轻快电子乐尾奏渐弱收束",
+   "role": "品牌署名",
+   "link": "因果",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 3.7,
+   "part": "开头钩子",
+   "what": "创始人合上电脑并叠出Claude对话框，直接抛出AI开户主题"
+  },
+  {
+   "start": 3.7,
+   "end": 11.3,
+   "part": "痛点铺垫",
+   "what": "用裂开银行屋顶与三组金融卡片，点出AI无法开户发卡电汇"
+  },
+  {
+   "start": 11.3,
+   "end": 21.2,
+   "part": "产品亮相",
+   "what": "口播转折引出Meow品牌，结合AI图标与侧机位交代核心定位"
+  },
+  {
+   "start": 21.2,
+   "end": 34.9,
+   "part": "功能演示",
+   "what": "演示对话开户与口播同屏发虚拟卡流程，收束到自主金融到来"
+  },
+  {
+   "start": 34.9,
+   "end": 41.1,
+   "part": "限时福利",
+   "what": "高反差快切字卡叠加口播手势，宣布48小时赠Claude Max活动"
+  },
+  {
+   "start": 41.1,
+   "end": 47.9,
+   "part": "行动号召",
+   "what": "展示搜索进入官网MCP页并点击Claude发送开户指令的完整路径"
+  },
+  {
+   "start": 47.9,
+   "end": 51.7,
+   "part": "品牌收尾",
+   "what": "白底翻转呈现Meow标识、品牌口号及合作银行合规声明"
+  }
+ ],
+ "rhythm": "整体紧凑明快，真人口播与白底字卡/界面高频交替。痛点三连与48小时福利字卡处提速至1秒左右快切，11.3秒转折前短暂蓄力，剪辑精准贴合电子鼓点与口播句读。",
+ "audio_overall": {
+  "voice": "英文男声真人口播兼画外旁白，语速明快自然",
+  "music": "轻快现代电子节拍配乐，起承转合明显",
+  "sfx": "键盘打字声、鼠标点击声、图标弹出与转场提示音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 3.7,
+   "tag": "开头钩子",
+   "what": "合上电脑同步叠出AI对话框，3.7秒内直接抛出核心悬念。",
+   "how": "中景口播开场加入合盖动作，胸前叠加半透明输入框打字动效与敲键音，一句话直给结果。"
+  },
+  {
+   "start": 7.1,
+   "end": 11.3,
+   "tag": "界面动效",
+   "what": "痛点三连每1.3秒整屏缩放切换，动态数据卡片具象化银行缺口。",
+   "how": "白底居中大字配关键词橙红高亮，四周排布滚动数字UI卡片，卡着电子鼓点做缩放叠化。"
+  },
+  {
+   "start": 25.5,
+   "end": 31.1,
+   "tag": "画面与运镜",
+   "what": "口播近景右半屏叠加半透明Agent执行流，人声与产品演示同屏融合。",
+   "how": "人物构图微偏左留出右半屏，按口播节奏逐条浮现连接与发卡步骤，配轻微提示音增强可信度。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "只需单人棚拍双机位口播，配合纯白底文字动效与简洁录屏动画即可复刻。"
+ },
+ "form": "混合",
+ "form_why": "真人口播约占一半，其余为白底图形字卡与界面动效交替穿插。",
+ "learn": [
+  "开头钩子",
+  "界面动效",
+  "节奏与剪辑"
+ ],
+ "note": "用真人口播与白底大字卡、界面动效高频交替，在口播画面叠加Agent执行流，适合做AI工具和B2B产品发布片参考。",
+ "search_text": "创始人真人口播 白底大字卡 界面动效 同屏叠加执行流 痛点三连快切 橙红高亮配色 电子鼓点卡点 AI产品发布片",
+ "cut_check": {
+  "neon_cuts": 20,
+  "snapped": 17,
+  "machine_cuts": 22,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

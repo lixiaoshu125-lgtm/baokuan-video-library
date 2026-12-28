@@ -1,0 +1,286 @@
+{
+ "id": "opus55lab-2103494418477260830",
+ "video_duration": 48.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 135,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.3,
+   "scale": "远景",
+   "camera": "推镜俯冲",
+   "visual": "浏览器内三维数据中心机房，暗色调配黄红线缆，镜头俯冲进黑色机柜过道。",
+   "text": "Claude Opus 5.5 (xhigh) | Blackwell Silicon to Scale | BLACKWELL",
+   "audio": "无",
+   "role": "宏大开场建立尺度",
+   "link": "开头",
+   "transition": "匹配剪辑",
+   "cut": "开头"
+  },
+  {
+   "start": 1.3,
+   "end": 3.3,
+   "scale": "中景",
+   "camera": "推镜微俯",
+   "visual": "黑色服务器托盘从机柜滑出并掀盖，内部四张显卡中一张向上升起旋转。",
+   "text": "CONCEPTUAL DEPLOYMENT",
+   "audio": "无",
+   "role": "硬件拆解引出显卡",
+   "link": "镜头连续推进至机柜内部",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 3.3,
+   "end": 5.7,
+   "scale": "近景",
+   "camera": "环绕并推镜",
+   "visual": "双风扇黑色显卡悬停展示，随后外壳与散热器向上分离爆炸拆解，露出芯片。",
+   "text": "RTX PRO 6000 BLACKWELL | INSIDE THE CARD",
+   "audio": "无",
+   "role": "产品亮相与爆炸拆解",
+   "link": "同一张显卡连续环绕展开",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 5.7,
+   "end": 7.3,
+   "scale": "特写",
+   "camera": "环绕俯拍",
+   "visual": "推进至显卡核心硅片全貌，银灰与金绿模块规则排布，暗调冷金属质感。",
+   "text": "92.2 BILLION TRANSISTORS | GB202 - FULL-CHIP SCHEMATIC",
+   "audio": "无",
+   "role": "展示芯片全貌与体量",
+   "link": "镜头直推入拆解出的芯片",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 7.3,
+   "end": 8.5,
+   "scale": "特写",
+   "camera": "低空推进",
+   "visual": "镜头贴近芯片中轴银灰色L2缓存阵列低空滑行，随后拉高切向侧边逻辑区。",
+   "text": "L2 CACHE - 128 MB",
+   "audio": "无",
+   "role": "局部架构飞掠演示",
+   "link": "沿芯片中轴连续俯冲飞掠",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.5,
+   "end": 11.5,
+   "scale": "特写",
+   "camera": "持续推镜",
+   "visual": "深入金绿色三维逻辑块，依次聚焦单个流多处理器与处理单元方块阵列。",
+   "text": "LOGICAL BLOCK LAYOUT | ONE STREAMING MULTIPROCESSOR | ONE PROCESSING BLOCK",
+   "audio": "无",
+   "role": "逐级深入运算单元",
+   "link": "同芯片区域连续放大推进",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.5,
+   "end": 14.3,
+   "scale": "大特写",
+   "camera": "推镜微移",
+   "visual": "三维块叠化为紫绿橙光学硅片微距图，黄框标出处理块并弹出组件黑底标签。",
+   "text": "THE SAME SM, AS SILICON | INSIDE THE PROCESSING BLOCK",
+   "audio": "无",
+   "role": "抽象架构转真实硅片",
+   "link": "同位置三维叠化为硅片图",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 14.3,
+   "end": 16.4,
+   "scale": "大特写",
+   "camera": "持续推镜",
+   "visual": "紫色硅片微距上白框锁定寄存器文件区域，放大并浮现字线译码等标注。",
+   "text": "REGISTER FILE - 16,384 × 32-BIT",
+   "audio": "无",
+   "role": "锁定存储子模块",
+   "link": "同一硅片区域继续放大",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.4,
+   "end": 20.8,
+   "scale": "大特写",
+   "camera": "推镜微调",
+   "visual": "叠化进入灰阶电镜视角，六晶体管存储单元立体呈现，荧光黄绿光束模拟读写。",
+   "text": "INTO THE ELECTRON MICROSCOPE | MEMORY CELLS | ONE MEMORY CELL: SIX TRANSISTORS | READING THE BIT",
+   "audio": "无",
+   "role": "微观演示数据读写",
+   "link": "硅片叠化进入电镜微观层",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 20.8,
+   "end": 24.4,
+   "scale": "大特写",
+   "camera": "先拉后推",
+   "visual": "退回紫橙光学硅片并横移，白框标出单个CUDA核心及乘法器阵列等部件。",
+   "text": "ONE CUDA CORE | INSIDE ONE CUDA CORE",
+   "audio": "无",
+   "role": "切换解析计算核心",
+   "link": "叠化退回硅片层再平移",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 24.4,
+   "end": 29.3,
+   "scale": "大特写",
+   "camera": "持续推镜",
+   "visual": "再次叠化入灰阶电镜，从576块乘法器阵列逐级推进至全加器与异或逻辑门。",
+   "text": "INTO THE ELECTRON MICROSCOPE | THE MULTIPLIER: 576 IDENTICAL TILES | ROWS OF LOGIC CELLS, THEN GATES AND FINS | THE TILE WE ZOOM INTO | ONE FULL-ADDER TILE | ONE LOGIC CELL (XOR)",
+   "audio": "无",
+   "role": "逐层拆解逻辑电路",
+   "link": "乘法器区叠化入电镜阵列",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.3,
+   "end": 31.8,
+   "scale": "大特写",
+   "camera": "降镜平推",
+   "visual": "压低视角平视单个晶体管剖面，推进至栅极、鳍片与沟道结构并弹出标注。",
+   "text": "ONE TRANSISTOR, CUT IN HALF | GATE, FIN, CHANNEL",
+   "audio": "无",
+   "role": "剖面解析晶体管构造",
+   "link": "逻辑门内连续推进至剖面",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 31.8,
+   "end": 36.6,
+   "scale": "大特写",
+   "camera": "持续推镜",
+   "visual": "沟道内浮现灰阶硅晶格与上方栅极叠层原子模型，浅绿电子粒子流过晶格。",
+   "text": "SILICON ATOMS | CRYSTAL AND GATE STACK",
+   "audio": "无",
+   "role": "进入原子级导通演示",
+   "link": "同剖面沟道过渡至原子层",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 36.6,
+   "end": 39.7,
+   "scale": "大特写",
+   "camera": "慢推定格",
+   "visual": "深入整齐的灰阶硅原子晶格内部，中央单个原子与四个共价键发荧光黄绿光。",
+   "text": "ATOMS 0.235 NM APART | 6.3 BILLION TIMES CLOSER",
+   "audio": "无",
+   "role": "抵达极限尺度高潮",
+   "link": "原子晶格内继续推进聚焦",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 39.7,
+   "end": 48.7,
+   "scale": "远景",
+   "camera": "持续高速拉镜",
+   "visual": "无字幕连续高速反向拉远，依次穿过晶体管、硅片、显卡合盖归位，回到机房全景。",
+   "text": "",
+   "audio": "无",
+   "role": "极速回拉闭环收尾",
+   "link": "从原子层反向原路高速拉回",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.4,
+   "part": "宏观入场拆解",
+   "what": "从机房推进至服务器托盘，抽出并爆炸拆解显卡。"
+  },
+  {
+   "start": 5.4,
+   "end": 11.5,
+   "part": "芯片架构总览",
+   "what": "展示GB202全芯片与缓存，逐级深入多处理器单元。"
+  },
+  {
+   "start": 11.5,
+   "end": 24.4,
+   "part": "硅片微距解析",
+   "what": "转入光学硅片与电镜视角，演示存储单元读写及CUDA核心。"
+  },
+  {
+   "start": 24.4,
+   "end": 39.8,
+   "part": "原子极限纵深",
+   "what": "从乘法器阵列与晶体管剖面深入至硅原子，达63亿倍缩放。"
+  },
+  {
+   "start": 39.8,
+   "end": 48.7,
+   "part": "高速拉回闭环",
+   "what": "取消文字标注，用9秒连续高速反向拉镜回到开场机房全景。"
+  }
+ ],
+ "rhythm": "全片无硬切一镜到底：前40秒阶梯式匀速推进，每到关键层级略停顿并弹出双语标题与标注；最后9秒撤掉文字高速反向拉回机房起点，形成慢看细节、快收全局的节奏。",
+ "audio_overall": {
+  "voice": "无旁白与口播",
+  "music": "无背景音乐",
+  "sfx": "无明显音效"
+ },
+ "learn_points": [
+  {
+   "start": 11.5,
+   "end": 20.8,
+   "tag": "画面与运镜",
+   "what": "用叠化将三维抽象模块无缝过渡到光学硅片与电镜微观层，跨越数量级不生硬。",
+   "how": "同构图对齐两层材质，缩放至临界比例时叠化切换，并用荧光色高亮工作中的存储单元与信号通路。"
+  },
+  {
+   "start": 39.8,
+   "end": 48.7,
+   "tag": "节奏与剪辑",
+   "what": "抵达原子极限后撤去所有字幕，9秒高速原路拉回机房全景，强化空间纵深感。",
+   "how": "正向推进保持每层级2-4秒停顿讲解，结尾去掉文字干扰，用加速倒放运镜一口气回拉首尾呼应。"
+  },
+  {
+   "start": 0.0,
+   "end": 39.8,
+   "tag": "界面动效",
+   "what": "右侧实时比例尺配合左下角双语标题与黑底浮标，让硬核技术穿梭清晰易读。",
+   "how": "固定右侧对数刻度尺随镜头同步跳动，关键部件用细线框选加黑底白字标签，避免遮挡画面主体。"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "跨10个数量级无缝三维穿梭与实时标尺，需三维编程或精细建模，视频模型难直出。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程为浏览器录屏，展示网页端三维芯片穿梭动效与标注。",
+ "learn": [
+  "画面与运镜",
+  "界面动效",
+  "节奏与剪辑"
+ ],
+ "note": "浏览器一镜到底呈现机房到硅原子63亿倍三维穿梭，靠实时比例尺、叠化跨尺度过渡与结尾9秒高速拉回讲透芯片结构。",
+ "search_text": "一镜到底 芯片3D穿梭 跨尺度缩放 爆炸拆解 实时比例尺 网页三维录屏 叠化转场 高速拉回 首尾呼应 硬件科普",
+ "cut_check": {
+  "neon_cuts": 14,
+  "snapped": 2,
+  "machine_cuts": 5,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

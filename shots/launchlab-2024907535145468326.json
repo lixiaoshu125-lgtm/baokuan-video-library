@@ -1,0 +1,286 @@
+{
+ "id": "launchlab-2024907535145468326",
+ "video_duration": 50.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 119,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色纯色背景，居中黑色衬线英文标题逐词淡入后逐词淡出。",
+   "text": "Claude Code Security / now available in research preview",
+   "audio": "轻快电子节拍与暖调电钢琴前奏响起，无旁白。",
+   "role": "开场官宣",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 3.1,
+   "end": 6.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色背景上黑色手绘线条勾勒笔记本展开，屏幕画出锁孔后擦除。",
+   "text": "",
+   "audio": "轻快纯音乐节拍延续，伴随细微律动感，无旁白。",
+   "role": "引出安全主题",
+   "link": "同米色背景衔接",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.1,
+   "end": 8.3,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "Claude Code界面全屏展开，推近左侧栏，光标点击Security Scan。",
+   "text": "Claude Code Research preview / New session / Security Scan / Sessions / Audit input sanitization in the upload",
+   "audio": "电钢琴与轻快鼓点稳定推进，伴随轻微点击音。",
+   "role": "产品出场",
+   "link": "白屏变形接界面",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.3,
+   "end": 12.0,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "白色扫描页现代码放大镜图标，推近点击Start a scan后出现加载圈。",
+   "text": "Scan your code for security issues / Claude analyzes your GitHub repositories for vulnerabilities, misconfigurations, and potential security issues. / Start a scan / Starting... / Scan in progress",
+   "audio": "点击后鼓点与贝斯完整切入，律动感增强。",
+   "role": "操作步骤",
+   "link": "点击后因果切换",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 12.0,
+   "end": 15.3,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "米色背景上浮现白色仓库状态卡片并标记完成，下方展开含4条分级漏洞的列表卡片。",
+   "text": "acme-corp/hookrelay / Completed / 4 findings / Shell command injection via webhook payload / JWT authentication bypass via 「none」 algorithm / Path traversal in export file download endpoint / Server-Side Request Forgery in destination URL validation",
+   "audio": "轻快Chill-hop纯音乐保持稳定节拍，卡片展开契合鼓点。",
+   "role": "展示扫描结果",
+   "link": "扫描完成因果接",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.3,
+   "end": 18.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色纯色背景，居中黑色衬线英文短句逐词淡入停留后再逐词淡出。",
+   "text": "Find complex vulnerabilities",
+   "audio": "轻快纯音乐平稳延续，无旁白。",
+   "role": "章节小标题",
+   "link": "同米色背景衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 18.9,
+   "end": 21.0,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "米色背景居中弹出单条严重漏洞白卡，手形光标上移点击卡片。",
+   "text": "Critical / Shell command injection via webhook payload / app/services/notifiers/script_runner.py:21 · Command injection",
+   "audio": "纯音乐节拍轻快推进，光标点击伴随轻微音效。",
+   "role": "选中具体漏洞",
+   "link": "紧承字卡主题",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 21.0,
+   "end": 25.3,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "漏洞详情白卡向下滚动展示代码与数据流，推近右下角，光标点击Suggest fix。",
+   "text": "Shell command injection via webhook payload / Details / Data flow / Location / Impact / Dismiss / Suggest fix",
+   "audio": "纯音乐鼓点连贯推进，点击按钮处有轻微音效。",
+   "role": "查看漏洞并触发修复",
+   "link": "点击卡片因果展开",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 25.3,
+   "end": 27.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色纯色背景，居中黑色衬线英文短句逐词淡入停留后再逐词淡出。",
+   "text": "Review suggested fixes",
+   "audio": "轻快电子纯音乐持续律动，形成短暂视觉缓冲。",
+   "role": "章节小标题",
+   "link": "同米色背景衔接",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.9,
+   "end": 30.9,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "浅白背景居中出现云朵图标与扫描标签，横向展开为完整修复任务标题栏。",
+   "text": "[Security Scan] Fix command_injection: app/services/notifiers/script_runner.py",
+   "audio": "纯音乐节拍稳步推进，伴随轻柔展开节奏。",
+   "role": "建立修复任务",
+   "link": "紧承字卡主题",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.9,
+   "end": 34.1,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "浅白背景依次快切三条AI分析、编写修复与推送分支状态，配橙色旋转星标。",
+   "text": "Analyzed vulnerable script_runner.py > Finagling... / Now I'll implement the fix Thinking... / Push security fix to remote branch > Noodling...",
+   "audio": "鼓点与状态每1秒切换高度同步，节奏明快。",
+   "role": "展示AI执行进度",
+   "link": "同白底延续任务",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 34.1,
+   "end": 41.1,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "修复报告页滚动展示代码与提交，推近画红线强调补丁就绪，右移点击Create PR。",
+   "text": "[Security Scan] Fix command_injection: app/services/notifiers/script_runner.py / The Fix / Why This Fix Works / Changes Committed / A patch is ready for your review. / Diffs +4 -4 / Create PR",
+   "audio": "轻快纯音乐持续伴奏，红线划出与点击PR贴合节拍。",
+   "role": "展示修复并提PR",
+   "link": "任务完成因果呈现",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 41.1,
+   "end": 43.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色纯色背景，居中黑色衬线英文口号逐词淡入停留后再淡出。",
+   "text": "Find the problem. Ship the fix.",
+   "audio": "电钢琴旋律进入尾声段，轻快鼓点渐趋舒缓。",
+   "role": "核心口号总结",
+   "link": "操作闭环后总结",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 43.5,
+   "end": 46.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色纯色背景，居中黑色衬线英文提示研究预览版现已可用，逐词淡入淡出。",
+   "text": "Now available as a research preview",
+   "audio": "暖调电子纯音乐继续舒缓推进，无旁白。",
+   "role": "行动提示",
+   "link": "同米色字卡衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 46.3,
+   "end": 50.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米色背景居中绽放橙色星标并左移，右侧展开黑色衬线Claude Code品牌标识。",
+   "text": "Claude Code",
+   "audio": "轻快纯音乐以和弦收束并自然淡出，无旁白。",
+   "role": "品牌署名",
+   "link": "同米色背景收尾",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 6.1,
+   "part": "开头引入",
+   "what": "米色字卡宣布研究预览版上线，手绘笔记本锁孔动画引出安全主题。"
+  },
+  {
+   "start": 6.1,
+   "end": 15.3,
+   "part": "启动扫描",
+   "what": "进入Claude Code侧栏启动安全扫描，展示4条分级漏洞列表。"
+  },
+  {
+   "start": 15.3,
+   "end": 25.3,
+   "part": "漏洞定位",
+   "what": "字卡点题后点开严重命令注入漏洞，浏览详情与数据流并点击修复。"
+  },
+  {
+   "start": 25.3,
+   "end": 41.1,
+   "part": "自动修复",
+   "what": "展示AI三步思考修复进度、安全代码方案及一键创建PR闭环。"
+  },
+  {
+   "start": 41.1,
+   "end": 50.1,
+   "part": "收尾署名",
+   "what": "核心口号与预览版提示字卡接连浮现，橙色星标与品牌名收尾。"
+  }
+ ],
+ "rhythm": "整体节奏轻快流畅，平均3至4秒一镜。界面操作与米色字卡交替形成呼吸停顿，AI思考三步以1秒快切提速，鼓点律动与点击、转场紧密咬合。",
+ "audio_overall": {
+  "voice": "无旁白和人声，全片靠英文界面与字卡传递信息",
+  "music": "轻快律动的电子/Chill-hop纯音乐，暖调电钢琴配鼓点",
+  "sfx": "轻微点击与转场音效融入节拍，克制不抢戏"
+ },
+ "learn_points": [
+  {
+   "start": 3.1,
+   "end": 6.1,
+   "tag": "界面动效",
+   "what": "手绘笔记本展开画锁孔再无缝变为真实界面，用简洁图形完成概念到产品的过渡。",
+   "how": "用3秒简笔逐帧动画画出核心隐喻，保留屏幕白框做变形转场直接切入产品全屏UI。"
+  },
+  {
+   "start": 15.3,
+   "end": 27.9,
+   "tag": "文案与结构",
+   "what": "用「发现漏洞—审查修复」两张简洁字卡切分演示章节，无旁白也能一眼看懂流程。",
+   "how": "每段操作前插3秒纯色衬线字卡，逐词淡入一句动词短语，再紧接对应局部UI点击。"
+  },
+  {
+   "start": 30.9,
+   "end": 41.1,
+   "tag": "节奏与剪辑",
+   "what": "把耗时修复压缩成3个1秒AI状态跳切，再用红线手绘下划线与点击PR完成闭环。",
+   "how": "将等待过程剪成1秒一条的动态状态字卡，结果页推近核心结论加手绘强调线并点操作键。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "纯字卡、简笔手绘与高保真UI动效，用AE或剪辑软件即可复刻，无需实拍。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "以高保真产品界面动效演示为主，穿插简洁文字卡与手绘转场。",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "无旁白，靠简洁字卡章节切分、高保真UI推拉缩放与手绘下划线讲清扫描到提PR全流程，适合AI工具与SaaS发布片参考。",
+ "search_text": "无旁白产品发布片 米色简洁字卡 手绘笔记本变形转场 高保真UI局部缩放 AI思考状态快切 手绘红线强调 代码安全工具演示 轻快纯音乐卡点",
+ "cut_check": {
+  "neon_cuts": 14,
+  "snapped": 5,
+  "machine_cuts": 6,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

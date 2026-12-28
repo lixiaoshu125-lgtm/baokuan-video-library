@@ -1,0 +1,312 @@
+{
+ "id": "launchlab-2047376561205325845",
+ "video_duration": 55.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 120,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白背景中央黑色无衬线体逐字打出产品名，画面留白充足，干净克制",
+   "text": "Introducing GPT-5.5",
+   "audio": "轻快摇滚鼓点与拍手节拍响起，伴随清脆键盘打字声",
+   "role": "产品亮相",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 1.7,
+   "end": 4.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白背景中央黑色大字逐字打出核心定位句，延续极简高对比版式",
+   "text": "A new class of intelligence",
+   "audio": "鼓点与节奏吉他持续推进，夹杂清脆打字音效",
+   "role": "定调引出",
+   "link": "同风格字卡续接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.1,
+   "end": 9.1,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "浅色桌面软件主界面亮相，随后平滑推近至输入框，键入调用浏览器解魔方指令",
+   "text": "What are you working on in Documents? / Use Browser to solve the cube",
+   "audio": "鼓点节奏渐紧，伴随清脆打字声与末尾发送点击音效",
+   "role": "发起任务一",
+   "link": "白底色调顺接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 9.1,
+   "end": 13.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "左右分屏界面，左侧刷出执行日志，右侧浏览器内三维魔方被光标连续拧动直至还原",
+   "text": "Open cube in browser / Turn right face third time / Turn top face third time / BUILD",
+   "audio": "电吉他主旋律与强鼓点瞬间切入，情绪高涨，偶有操作轻响",
+   "role": "展示浏览器操作",
+   "link": "因果承接指令",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 13.7,
+   "end": 15.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白背景中央黑色无衬线大字逐字打出，转入跨应用协作能力章节",
+   "text": "That takes action across your apps",
+   "audio": "高能摇滚电吉他与鼓点持续，叠加清脆打字声",
+   "role": "章节转场",
+   "link": "音乐连贯硬转",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.9,
+   "end": 19.1,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "白底居中呈现悬浮输入框特写，快速键入跨应用排查缺陷并提PR回复Slack指令",
+   "text": "Read #alpha-bug-reports, fix the latest bug, create a PR, and reply in Slack once it's merged.",
+   "audio": "摇滚配乐持续推进，伴随密集清脆的打字声",
+   "role": "发起任务二",
+   "link": "承接字卡主题",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 19.1,
+   "end": 30.3,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "放大窗口局部，依次调用三款应用，滚屏展示改代码与自动触发回复",
+   "text": "AcmeCo / Using Gmail / Searched channels 「alpha-bug-reports」 / Using Slack / Read messages / Using Github / Opened pull request / 2 files changed +69 -24 / Sent via automation",
+   "audio": "摇滚节奏紧密推进，配合步骤出现与滚屏伴有轻快提示音效",
+   "role": "演示跨应用执行",
+   "link": "因果承接指令",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 30.3,
+   "end": 32.4,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "白底中央弹出深色Slack讨论卡片，先见原缺陷反馈，随后自动弹出修复完成回复",
+   "text": "Thread alpha-bug-reports / Jason Liu / Merged the static check fix: PR #2. / Sent using @ChatGPT",
+   "audio": "高能摇滚鼓点持续，卡片弹出与新消息出现伴有提示音",
+   "role": "呈现协作结果",
+   "link": "弹窗叠化带入",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 32.4,
+   "end": 34.7,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "深色回复内容大特写，上方文字渐隐聚焦@ChatGPT署名，随后弹出击掌点赞表情",
+   "text": "Jason Liu Just now / Merged the static check fix: PR #2. / Sent using @ChatGPT",
+   "audio": "摇滚音乐保持高能，点赞表情弹出时伴有清脆反馈音效",
+   "role": "强化产品署名",
+   "link": "同画面放大硬切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 34.7,
+   "end": 36.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深色界面骤切纯白背景，居中黑色大字逐字打出，强调持续完成复杂任务",
+   "text": "And keeps going until the task is done",
+   "audio": "电吉他与鼓点持续推进，伴随清脆键盘打字声",
+   "role": "章节转场",
+   "link": "黑白反差硬切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 36.7,
+   "end": 38.9,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "白底居中展示悬浮输入框特写，键入将Q3财务预测转为演示文稿的指令",
+   "text": "Turn this Q3 financial forecast into a presentation",
+   "audio": "摇滚节奏不停，伴随清脆连贯的打字音效",
+   "role": "发起任务三",
+   "link": "承接字卡主题",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 38.9,
+   "end": 41.7,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "放大财务文件夹列表，三份季度表格依次列出并逐行高亮选中Q3文件",
+   "text": "Q3-Financials / All files / acmeco_q1_financials_qbr.xlsx / acmeco_q2_financials_qbr.xlsx / acmeco_q3_financials_qbr.xlsx",
+   "audio": "摇滚鼓点紧凑推进，文件逐行高亮伴有轻脆切换音效",
+   "role": "定位数据文件",
+   "link": "因果承接指令",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 41.7,
+   "end": 48.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "分屏先示财务表与生成任务，点Open后右侧切为深蓝PPT预览并点展开",
+   "text": "Create QBR PowerPoint / AcmeCo Q3 FY2025 Financials & QBR Pack / acmeco_q3_fy2025_exec_deck.pptx / Executive Summary",
+   "audio": "摇滚配乐高能推进，鼠标点击Open及预览切换伴有清脆点击音",
+   "role": "演示文档生成",
+   "link": "由文件展开全屏",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 48.8,
+   "end": 50.2,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "PPT在软件内全窗展开，左侧为多页缩略图，右侧大屏展示深蓝底财务摘要关键数据",
+   "text": "Create QBR PowerPoint / Executive Summary / $15.2M / $2.5M / $63.4M / $18.4M",
+   "audio": "电吉他与鼓点推向尾声高潮",
+   "role": "成片高光展示",
+   "link": "动作触发展开",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 50.2,
+   "end": 51.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "画面切回纯白背景，居中黑色大字逐字打出总结标语，收束全片功能演示",
+   "text": "A new way to get computer work done",
+   "audio": "摇滚尾奏紧凑推进，伴随清脆打字音效",
+   "role": "价值总结",
+   "link": "深浅色调硬切",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 51.7,
+   "end": 53.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白背景中央黑色大字逐字打出产品名，与片头形成首尾呼应",
+   "text": "GPT-5.5",
+   "audio": "摇滚尾奏鼓点收紧，伴随清脆打字声",
+   "role": "产品署名",
+   "link": "同风格字卡续接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 53.5,
+   "end": 55.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯白背景中央黑色OpenAI标志旋转绽放并定格，留白极简",
+   "text": "",
+   "audio": "电吉他与鼓点齐奏重拍干脆收尾",
+   "role": "品牌署名",
+   "link": "白底居中顺接",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.1,
+   "part": "产品亮相",
+   "what": "白底黑字打字机字卡点出GPT-5.5与新一代智能定位"
+  },
+  {
+   "start": 4.1,
+   "end": 13.7,
+   "part": "浏览器演示",
+   "what": "演示调用内置浏览器自动操作并还原三维魔方"
+  },
+  {
+   "start": 13.7,
+   "end": 34.7,
+   "part": "跨应用协作",
+   "what": "演示联动Gmail、Slack与GitHub修缺陷并自动回复"
+  },
+  {
+   "start": 34.7,
+   "end": 50.2,
+   "part": "办公文档生成",
+   "what": "演示读取Q3财务表格并生成高管汇报PPT全屏预览"
+  },
+  {
+   "start": 50.2,
+   "end": 55.1,
+   "part": "品牌收尾",
+   "what": "核心标语、GPT-5.5字卡与OpenAI标志依次收束"
+  }
+ ],
+ "rhythm": "整体节奏明快紧凑，以「字卡—输入框—演示」三段循环推进；前9秒鼓点铺垫，9秒魔方出场电吉他切入提速，后段切点与点击、弹窗严密卡拍，结尾利落收束。",
+ "audio_overall": {
+  "voice": "无旁白和人声口播，纯靠画面字卡与界面文字传达信息",
+  "music": "明快高能的摇滚电吉他与鼓点纯音乐，前段铺垫9秒后全面爆发",
+  "sfx": "清脆键盘打字声、鼠标点击声、界面弹出与消息反馈提示音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 13.7,
+   "tag": "声音与配乐",
+   "what": "前9秒仅用鼓点与打字声铺垫，9秒切入魔方操作瞬间电吉他炸响，制造强烈反差。",
+   "how": "开头用白底字卡加输入框配纯鼓点蓄势，在第一个核心演示切入的整拍点放入主乐器，同步触发界面动态。"
+  },
+  {
+   "start": 13.7,
+   "end": 34.7,
+   "tag": "界面动效",
+   "what": "跨应用流程用局部特写配合高速滚动省略等待，再以深色弹窗与点赞特写完成闭环。",
+   "how": "录屏时放大窗口左上角聚焦关键日志，快速滚动带过过程，结果页切换深色卡片并硬切大特写配提示音。"
+  },
+  {
+   "start": 0.0,
+   "end": 50.2,
+   "tag": "文案与结构",
+   "what": "全片用「一句话字卡+输入指令+成果展示」三段式循环，无旁白也能秒懂三大能力。",
+   "how": "每个功能前放2秒白底黑字短句点题，紧接2-3秒输入框打字特写，再用5-10秒界面成果页收尾。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "全片为纯字卡与界面录屏动效，无实拍或复杂三维，用AE或剪映配合录屏即可复刻。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全片由白底打字机字卡与软件界面录屏、缩放滚动动效构成",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "声音与配乐"
+ ],
+ "note": "无旁白纯界面产品发布片范本，适合学习用「短句字卡+指令输入+局部放大演示」三段循环配合摇滚鼓点卡拍讲清多任务能力。",
+ "search_text": "白底黑字打字机字卡 无旁白产品发布片 界面局部放大 摇滚鼓点卡点 输入框指令演示 深色弹窗特写 三段式功能循环 跨应用工作流演示",
+ "cut_check": {
+  "neon_cuts": 16,
+  "snapped": 6,
+  "machine_cuts": 7,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

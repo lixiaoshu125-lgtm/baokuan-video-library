@@ -1,0 +1,202 @@
+{
+ "id": "ref-films-linear-orbit-new-linear",
+ "video_duration": 53.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 109,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 5.3,
+   "scale": "界面局部",
+   "camera": "缓慢推",
+   "visual": "纯黑暗调倾斜微距界面，左侧导航栏 Linear 图标及主页、收件箱等图标依次亮起。",
+   "text": "",
+   "audio": "合成器单音脉冲起拍，轻快电子节拍与氛围铺底渐起，无旁白。",
+   "role": "产品出场",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 5.3,
+   "end": 8.7,
+   "scale": "界面局部",
+   "camera": "缓慢平移",
+   "visual": "暗调倾斜界面展示 Linear Review 列表，弹出代码浮窗标红报错行。",
+   "text": "Linear Review / Promo codes drop off when the rider changes the destination / FareQuoteService.ts",
+   "audio": "合成器脉冲旋律展开，电子鼓点与低音稳定推进，无旁白。",
+   "role": "功能演示",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 8.7,
+   "end": 16.3,
+   "scale": "界面局部",
+   "camera": "缓慢右移",
+   "visual": "暗调倾斜浅景深展示 Themes 议题汇总，镜头右移呈现右侧客户反馈引用卡片切换。",
+   "text": "Themes / Too many buttons around the map / 35 customers",
+   "audio": "轻快电子旋律持续推进，合成器分解和弦层层叠加，无旁白。",
+   "role": "功能演示",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.3,
+   "end": 22.5,
+   "scale": "界面局部",
+   "camera": "缓慢右移",
+   "visual": "暗调倾斜三栏界面，依次展现 Workbench 列表、AI 修复过程与 PR 详情页。",
+   "text": "Workbench / Fix stale pickup ETA / Pickup ETA stays stale after reconnect",
+   "audio": "电子配乐进入中段，和声织体更饱满，节拍平稳驱动，无旁白。",
+   "role": "功能演示",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.5,
+   "end": 30.1,
+   "scale": "界面局部",
+   "camera": "缓慢推",
+   "visual": "暗调倾斜界面展开 Autopilot 菜单，逐项勾选检查并开启自动合并开关。",
+   "text": "Client preview / Autopilot / Merge when ready",
+   "audio": "合成器旋律上扬，电子节奏紧凑推进，贴合菜单勾选动作，无旁白。",
+   "role": "操作步骤",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 30.1,
+   "end": 36.2,
+   "scale": "界面局部",
+   "camera": "缓慢推",
+   "visual": "暗调倾斜界面点开 Build 菜单，展示云端 Linear Code 与本地设备选项。",
+   "text": "Build / rider/rider-app / Cloud / Linear Code / Local / Conor's MacBook Pro",
+   "audio": "电子配乐能量攀升，节奏层加厚，营造临近高潮的推进感，无旁白。",
+   "role": "操作步骤",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 36.2,
+   "end": 45.0,
+   "scale": "界面局部",
+   "camera": "缓慢推",
+   "visual": "暗调倾斜界面展示需求文档与代码，maya 与 edgar 彩色光标同步实时输入。",
+   "text": "Product requirements / Work in progress / What happens / Driver accepts / maya / edgar",
+   "audio": "配乐卡重音落拍进入明亮高潮段，44 秒后渐收，无旁白。",
+   "role": "情绪高潮",
+   "link": "同暗调倾斜视角",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 45.0,
+   "end": 50.1,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑背景居中静态展示白色 Linear 图形标志与品牌名称，克制简洁。",
+   "text": "Linear",
+   "audio": "电子配乐转为舒缓尾声，合成器长音与余韵渐弱，无旁白。",
+   "role": "品牌署名",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 50.1,
+   "end": 53.7,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑画面无视觉元素，留白承接配乐尾声渐弱结束。",
+   "text": "",
+   "audio": "合成器余韵缓慢淡出至静音，无旁白。",
+   "role": "停顿",
+   "link": "声音带过去",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.3,
+   "part": "产品亮相",
+   "what": "暗黑倾斜微距视角下，Linear 侧边栏图标依次亮起引出新界面。"
+  },
+  {
+   "start": 5.3,
+   "end": 22.5,
+   "part": "核心功能演示",
+   "what": "依次展示代码审查、用户反馈聚合与三栏工作台 AI 修复流程。"
+  },
+  {
+   "start": 22.5,
+   "end": 45.0,
+   "part": "自动化与协作",
+   "what": "演示自动合并配置、云端构建选择及多人实时文档协作。"
+  },
+  {
+   "start": 45.0,
+   "end": 53.7,
+   "part": "品牌收尾",
+   "what": "纯黑背景定格白色 Linear 标志，随后黑屏留白配乐淡出。"
+  }
+ ],
+ "rhythm": "整体中速平稳，每镜约 4 至 9 秒，全片以硬切衔接 6 组功能界面；随电子合成器层层叠加推进，36.2 秒卡重音切入高潮段，45.0 秒切品牌定版并留白淡出。",
+ "audio_overall": {
+  "voice": "无旁白无口播，纯器乐配乐",
+  "music": "科技感电子合成器配乐，脉冲节奏渐进推向明亮高潮后渐弱",
+  "sfx": "无明显独立拟音，依靠合成器颗粒感节拍贴合界面动作"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 5.3,
+   "tag": "界面动效",
+   "what": "纯黑空间内仅用侧边栏图标依次亮起开场，不加文案便建立克制科技感。",
+   "how": "取界面局部大倾斜角加浅景深，仅点亮品牌标志与导航图标，随合成器单音脉冲逐个浮现并缓慢推镜。"
+  },
+  {
+   "start": 5.3,
+   "end": 45.0,
+   "tag": "画面与运镜",
+   "what": "全片统一暗调斜角浅景深微距运镜，把枯燥的软件录屏拍出电影级质感。",
+   "how": "在三维空间倾斜摆放高分界面，用虚拟大光圈虚化边缘，每镜配缓慢平移或推镜聚焦单一交互动作。"
+  },
+  {
+   "start": 36.2,
+   "end": 45.0,
+   "tag": "声音与配乐",
+   "what": "配乐重音精准卡在切入多人协作文档的瞬间，无旁白也推起情绪高潮。",
+   "how": "先用脉冲合成器铺底 30 秒，在最具活力的多人实时打字镜头落重拍提亮旋律，随后硬切静态定版收尾。"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "无需实拍，但需高清界面素材、三维空间倾斜渲染与精细交互动效制作。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全片均为暗调三维倾斜视角的软件界面交互动效与结尾品牌字卡。",
+ "learn": [
+  "界面动效",
+  "画面与运镜",
+  "声音与配乐"
+ ],
+ "note": "适合学无旁白产品宣传片的界面拍法，用统一暗调倾斜浅景深微距加克制交互动效，配合渐进电子配乐展现多模块功能。",
+ "search_text": "暗黑界面展示 倾斜微距浅景深 无旁白产品发布 交互动效 合成器电子配乐 硬切 简洁科技风 品牌定版",
+ "cut_check": {
+  "neon_cuts": 8,
+  "snapped": 3,
+  "machine_cuts": 3,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "id": "launchlab-1990807343555313783",
+ "video_duration": 59.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 128,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 5.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底逐字打出英文并划下划线，文字下沉后弹出5个浏览器图标，光标悬停Chrome",
+   "text": "Your browser already works",
+   "audio": "旁白：你的浏览器本就够用，无需换新浏览器体验AI；打字与点击音效，轻快鼓点起",
+   "role": "破题引出需求",
+   "link": "开头",
+   "transition": "甩镜",
+   "cut": "开头"
+  },
+  {
+   "start": 5.8,
+   "end": 8.5,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "白底3D圆形Manus徽章旋转，浏览器工具栏淡入，徽章缩小发光嵌入插件栏",
+   "text": "",
+   "audio": "旁白：介绍Manus Browser Operator；叮咚提示音，放克节奏进场",
+   "role": "产品出场",
+   "link": "浏览器图标上滑带出",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.5,
+   "end": 12.2,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "Manus网页全屏展开连接器菜单，推近开启My Browser开关并在输入框打字",
+   "text": "What can I do for you? / My Browser",
+   "audio": "旁白：这是一款将任意浏览器变成AI浏览器的插件；开关点击与打字声，轻快配乐",
+   "role": "交代产品形态",
+   "link": "从插件栏拉远到整页",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 12.2,
+   "end": 15.2,
+   "scale": "图形字卡",
+   "camera": "移",
+   "visual": "纯白底放大黑字横向追踪打字过程，随后拉远展示完整两行英文指令",
+   "text": "Use My Browser to visit my LinkedIn and search my 1st degree connections.",
+   "audio": "密集键盘打字音效，轻快放克电子配乐持续推进，无旁白",
+   "role": "抛出任务一指令",
+   "link": "承接输入框打字放大",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.2,
+   "end": 22.3,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "Manus对话页拉远，点击Authorize授权展开分屏，自动读领英并建文档",
+   "text": "manus / Authorize / Manus's Computer / # Job Requirements Summary",
+   "audio": "旁白：让Manus直接在你浏览器里工作，按需授权访问；鼠标点击音，配乐轻快",
+   "role": "操作步骤",
+   "link": "指令文字落入对话框",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.3,
+   "end": 27.3,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "浏览器切至领英全屏，蓝色光晕边框下自动浏览岗位页与一度人脉搜索结果并滚动筛选",
+   "text": "AI Product Manager / Product Manager - Monetization & Growth",
+   "audio": "旁白：你已登录的网站Manus均可直接访问；轻快放克吉他与鼓点配乐",
+   "role": "核心能力演示",
+   "link": "点击顶部标签页切换",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 27.3,
+   "end": 30.5,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "切回Manus分屏，推近右侧文档展示匹配候选人列表后再拉远",
+   "text": "candidate_matches.md / STRONG MATCH / EXCELLENT MATCH",
+   "audio": "轻快放克节奏配乐间奏，无旁白",
+   "role": "展示任务回报",
+   "link": "点击标签页切回任务",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.5,
+   "end": 33.5,
+   "scale": "图形字卡",
+   "camera": "移",
+   "visual": "纯白底大号黑字横向追踪打字，拉远显露第二条分析Ahrefs站点结构的英文指令",
+   "text": "Use My Browser to visit Ahrefs to analyze the Site Structure.",
+   "audio": "密集键盘打字音效，轻快放克配乐持续，尾端旁白切入",
+   "role": "抛出任务二指令",
+   "link": "硬转",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 33.5,
+   "end": 37.1,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "Manus对话页点击授权，拉远展开分屏加载Ahrefs后点顶部标签",
+   "text": "manus / Authorize / Manus's Computer",
+   "audio": "旁白：让AI工具保持状态，让你专注要紧事；鼠标点击音，轻快配乐",
+   "role": "操作步骤",
+   "link": "指令文字落入对话框",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 37.1,
+   "end": 43.3,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "Ahrefs蓝光边框全屏，推近输入manus.im，依次加载概览与站点结构表",
+   "text": "Site Explorer / Overview: manus.im/ / Site structure",
+   "audio": "旁白：告别登录延迟与验证码困扰，你掌控全局，Manus注入智能；配乐推进",
+   "role": "核心能力演示",
+   "link": "点击顶部标签页切换",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 43.3,
+   "end": 43.8,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "深青色浏览器新建空白标签页，地址栏自动跳转manus.im/app并等待加载",
+   "text": "manus.im/app",
+   "audio": "旁白：体验……（语句跨镜延续），轻快放克配乐持续",
+   "role": "页面跳转过渡",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 43.8,
+   "end": 45.2,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "白底加载出Manus首页，光标移至顶部标签栏点击右侧Manus任务标签",
+   "text": "What can I do for you?",
+   "audio": "旁白：……AI浏览器而无需……（跨镜），鼠标点击音，轻快配乐",
+   "role": "操作步骤",
+   "link": "同一标签页加载完成",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 45.2,
+   "end": 47.9,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "Manus分屏右侧生成站点结构分析报告，3D圆形徽章从右滚入将窗口向左推出",
+   "text": "manus_ahrefs_analysis.md / # Site Structure Analysis",
+   "audio": "旁白：……改变任何习惯；轻快放克配乐持续",
+   "role": "展示任务回报",
+   "link": "点击标签页切回任务",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 47.9,
+   "end": 52.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "白底3D圆形徽章先向左滚出第一句口号，再向右滚回将文字翻转为第二句口号",
+   "text": "Manus extends your reach / Your browser extends manus's reach",
+   "audio": "旁白：Manus延伸你的能力，你的浏览器延伸Manus的能力；滑动音与配乐",
+   "role": "价值升华",
+   "link": "徽章滚入带出字卡",
+   "transition": "甩镜",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 52.5,
+   "end": 56.2,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "白底左侧多层浏览器窗口依次错落滑入，右侧英文卖点词同步逐条向上切换",
+   "text": "Your logins / Your setups / Your habits",
+   "audio": "旁白：你的登录态、你的配置、你的习惯；轻滑切换音效，配乐节奏紧凑",
+   "role": "卖点总结",
+   "link": "口号上移虚化接窗口",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 56.2,
+   "end": 59.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅灰点阵白底，中央Manus响指手势图标弹开后左移，右侧浮现衬线体manus标识",
+   "text": "manus",
+   "audio": "旁白：连接Manus，开启更智能的浏览；清脆响指音效，配乐利落收尾",
+   "role": "品牌署名",
+   "link": "声音带过去",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.8,
+   "part": "开头钩子",
+   "what": "用打字字卡和5大浏览器图标点明无需换浏览器"
+  },
+  {
+   "start": 5.8,
+   "end": 12.2,
+   "part": "产品亮相",
+   "what": "3D徽章嵌入插件栏，演示开启My Browser开关"
+  },
+  {
+   "start": 12.2,
+   "end": 30.5,
+   "part": "场景演示一",
+   "what": "通过领英查一度人脉招聘，演示登录态复用与分屏产出"
+  },
+  {
+   "start": 30.5,
+   "end": 47.9,
+   "part": "场景演示二",
+   "what": "用Ahrefs分析站点结构，演示免登录验证码与报告生成"
+  },
+  {
+   "start": 47.9,
+   "end": 59.7,
+   "part": "价值收尾",
+   "what": "滚轮口号与三联窗口总结卖点，响指图标定格品牌落版"
+  }
+ ],
+ "rhythm": "整体中快节奏，开头字卡与插件嵌入紧凑利落，中段用「大字打字—授权分屏—实操演示—产出」循环推进，43秒处快速切标签提速，结尾口号与三联卡踩鼓点收束。",
+ "audio_overall": {
+  "voice": "英文女声全程旁白，语速平稳清晰、亲和专业",
+  "music": "轻快现代放克电子配乐，贝斯与鼓点贯穿全片",
+  "sfx": "清脆打字声、鼠标点击、叮咚提示音、滑动音与结尾响指"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 8.5,
+   "tag": "界面动效",
+   "what": "用一根横线串联文字变图标，再把3D徽章嵌入插件栏，直观交代产品形态",
+   "how": "纯白底大字打字后下沉消隐，同位置弹出竞品或载体图标，再用3D标识缩小发光落位到真实工具栏。"
+  },
+  {
+   "start": 12.2,
+   "end": 30.5,
+   "tag": "文案与结构",
+   "what": "全屏大字指令切开两个演示，配合蓝光边框区分AI接管状态，信息层次清晰",
+   "how": "每个用例前加3秒白底大字打字卡交代Prompt，录屏时用蓝色边缘光晕和局部推近突出自动操作与结果文档。"
+  },
+  {
+   "start": 47.9,
+   "end": 56.2,
+   "tag": "节奏与剪辑",
+   "what": "用滚轮徽章翻转对称金句，接三联窗口快切总结卖点，收尾记忆点强",
+   "how": "让品牌圆标横向滚动擦除并翻转主宾语口号，紧接左侧窗口层叠滑入、右侧三词卡点切换，最后接品牌响指落版。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "主体为浏览器录屏加AE/动效字卡与局部推拉，无需实拍或复杂AI视频生成"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程以浏览器与网页录屏为主，穿插白底打字字卡和徽章动效",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "适合参考插件类AI产品发布片：用全屏大字指令分段、蓝光边框提示AI接管、3D徽章滚动翻转口号，把复杂录屏讲得清晰轻快。",
+ "search_text": "浏览器插件发布片 白底大字打字卡 3D徽章嵌入工具栏 蓝光边框AI接管 分屏录屏推近 徽章滚动翻转口号 三联窗口卖点总结 响指品牌落版",
+ "cut_check": {
+  "neon_cuts": 15,
+  "snapped": 5,
+  "machine_cuts": 6,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

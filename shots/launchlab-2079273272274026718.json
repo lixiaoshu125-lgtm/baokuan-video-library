@@ -1,0 +1,241 @@
+{
+ "id": "launchlab-2079273272274026718",
+ "video_duration": 25.9,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 94,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景，白色无衬线大字逐字打出后从左至右逐字淡出，极简高对比色调。",
+   "text": "Rebuilt from the ground up",
+   "audio": "无旁白，低沉电子氛围铺垫音渐起。",
+   "role": "定调开篇",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 1.8,
+   "end": 5.0,
+   "scale": "界面局部",
+   "camera": "缓慢推",
+   "visual": "暗黑微光中手机左下角桌面图标，X图标外圈蓝色进度条跑满后点亮发光，伴漂浮光点。",
+   "text": "Updating",
+   "audio": "无旁白，弦乐与电子音持续上扬蓄势，4.9秒切入清脆鼓点。",
+   "role": "产品更新引子",
+   "link": "黑屏淡入衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 5.0,
+   "end": 7.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底微粒背景，空心轮廓字转实心白字「Faster」，外围虚线圆环与横线收缩旋转。",
+   "text": "Faster",
+   "audio": "无旁白，轻快律动的电子House鼓点与贝斯线正式响起。",
+   "role": "核心卖点一",
+   "link": "强鼓点切入衔接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.8,
+   "end": 9.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底微粒背景，居中白字「Better」，细线圆环向左右分裂展开成三环交叠后淡出。",
+   "text": "Better",
+   "audio": "无旁白，轻快电子节拍持续推进并卡准文字切换。",
+   "role": "核心卖点二",
+   "link": "同位置字卡接续",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 9.1,
+   "end": 10.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "黑底微粒背景，居中白字「Stronger」扫光点亮，末尾深色手机顶部边框从下方升起。",
+   "text": "Stronger",
+   "audio": "无旁白，轻快电子节拍持续律动。",
+   "role": "核心卖点三",
+   "link": "同位置字卡接续",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 10.0,
+   "end": 14.6,
+   "scale": "界面全屏",
+   "camera": "推、界面滚动",
+   "visual": "暗黑模式安卓手机居中升起并推近，X信息流顺滑滚动展示Nikita官宣贴与冲浪视频贴。",
+   "text": "For you / Following / Stocks / We have fully rebuilt X for Android from the ground up. Faster, better, stronger. / Barrel season never ends",
+   "audio": "无旁白，电子律动配乐配合页面流畅滚动推进。",
+   "role": "产品亮相与浏览",
+   "link": "手机从底部升起衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 14.6,
+   "end": 15.8,
+   "scale": "界面局部",
+   "camera": "界面滚动",
+   "visual": "手机信息流停在Tesla股票行情卡片，绿色折线图动态展开，随后点击顶部右侧加号图标。",
+   "text": "For you / Following / FSD take the wheel / Tesla Inc / $381.23",
+   "audio": "无旁白，轻快电子节拍持续。",
+   "role": "行情卡片演示",
+   "link": "同一界面继续上滑",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.8,
+   "end": 18.9,
+   "scale": "界面全屏",
+   "camera": "界面滚动、推",
+   "visual": "底部滑出Timelines页，点选三个话题后卡片脱离列表悬浮飞升至上方Pinned区。",
+   "text": "Timelines / Serach / Pinned / Topics / Soccer / Stocks & Economy / Politics",
+   "audio": "无旁白，电子鼓点卡准卡片点选与飞升节奏。",
+   "role": "频道置顶演示",
+   "link": "点击加号触发弹窗",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 18.9,
+   "end": 21.1,
+   "scale": "界面局部",
+   "camera": "固定、界面下滑",
+   "visual": "退回主页信息流，顶部标签栏新增Stocks与Soccer，展示两则帖子后手机向下滑出画面。",
+   "text": "For you / Following / Stocks / Soccer / I love to make things move",
+   "audio": "无旁白，轻快电子节拍稳定延续。",
+   "role": "操作结果回报",
+   "link": "关闭弹窗返回主页",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 21.1,
+   "end": 22.4,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景，手机顶框滑出底端，居中白字「Built for Android.」浮现后逐字淡出。",
+   "text": "Built for Android.",
+   "audio": "无旁白，电子节拍保持律动准备收尾。",
+   "role": "品牌定位总结",
+   "link": "手机滑出接出字卡",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.4,
+   "end": 24.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景，白色X标志旋转亮相，绿色安卓机器人并排跳出并歪头挥手踢腿后立正定格。",
+   "text": "X",
+   "audio": "无旁白，电子鼓点配合机器人俏皮动作律动。",
+   "role": "双品牌联合署名",
+   "link": "黑屏淡入衔接",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 24.8,
+   "end": 25.9,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑背景，居中白色无衬线字「Now live」简洁定格至片尾。",
+   "text": "Now live",
+   "audio": "无旁白，电子节拍落拍收尾淡出。",
+   "role": "上线行动号召",
+   "link": "品牌署名后接上线提示",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.0,
+   "part": "悬念开场",
+   "what": "黑底字卡点题底层重构，微光中展示X图标更新完成蓄势。"
+  },
+  {
+   "start": 5.0,
+   "end": 10.0,
+   "part": "卖点字卡",
+   "what": "随鼓点快切三组核心关键词字卡，配合几何线条动效强化印象。"
+  },
+  {
+   "start": 10.0,
+   "end": 21.1,
+   "part": "功能演示",
+   "what": "暗黑手机界面演示信息流滑动、股票卡片及频道悬浮置顶交互。"
+  },
+  {
+   "start": 21.1,
+   "end": 25.9,
+   "part": "品牌收尾",
+   "what": "点明专为安卓打造，X与安卓机器人互动后定格上线提示。"
+  }
+ ],
+ "rhythm": "先抑后扬的典型发布片节奏：前5秒低沉铺垫慢推蓄势，5秒整鼓点切入后瞬间提速，字卡与手机交互动效严丝合缝卡在轻快电子节拍上，末尾两秒收束定格。",
+ "audio_overall": {
+  "voice": "无旁白和人声口播",
+  "music": "前5秒低沉铺垫蓄势，5秒起转轻快律动电子House节拍",
+  "sfx": "无明显独立拟音，节奏感主要靠电子打击乐与画面卡点配合"
+ },
+ "learn_points": [
+  {
+   "start": 1.8,
+   "end": 7.8,
+   "tag": "节奏与剪辑",
+   "what": "前5秒图标加载蓄势，进度条满格瞬间接鼓点爆出关键词字卡，情绪拉升自然。",
+   "how": "先用3秒图标加载特写配渐强铺垫音，在图标点亮瞬间切黑底大字卡并卡准强鼓点，顺势切换轻快配乐。"
+  },
+  {
+   "start": 15.8,
+   "end": 18.9,
+   "tag": "界面动效",
+   "what": "频道置顶时三张列表卡片脱离列表悬浮飞升，直观传达丝滑跟手的原生交互感。",
+   "how": "重绘暗黑UI时，给选中卡片加高亮与缩放，做成悬浮脱离列表依次飞入顶部置顶区的动效，动作严格卡节拍。"
+  },
+  {
+   "start": 22.4,
+   "end": 24.8,
+   "tag": "幽默与创意",
+   "what": "极简科技风末尾加入安卓机器人歪头踢腿互动，瞬间拉近亲和力并强化记忆。",
+   "how": "极简黑底科技片结尾留2秒品牌角色彩蛋，用矢量动画做挥手踢腿小动作，和静态Logo形成反差记忆。"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "黑底图形字卡与UI重绘动效需AE精细调曲线和排版，纯AI视频难精准控字与交互。"
+ },
+ "form": "混合",
+ "form_why": "图形字卡动画约占60%，暗黑手机界面动效演示约占40%",
+ "learn": [
+  "界面动效",
+  "节奏与剪辑",
+  "幽默与创意"
+ ],
+ "note": "适合学软件重构发布片的先抑后扬节奏、暗黑UI悬浮交互动效，以及结尾用品牌角色小动画打破科技片高冷感的收尾手法。",
+ "search_text": "黑底白字字卡 图标加载蓄势 鼓点卡点快切 暗黑手机UI动效 卡片悬浮飞升交互 品牌Logo彩蛋动画 软件发布片",
+ "cut_check": {
+  "neon_cuts": 11,
+  "snapped": 0,
+  "machine_cuts": 0,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

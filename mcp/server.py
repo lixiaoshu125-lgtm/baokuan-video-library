@@ -62,32 +62,106 @@ def pool():
     return _pool
 
 
+def has_jy():
+    return any(s.get("jiang") for s in catalog()[:50])
+
+
 def brief(s):
     st = s.get("stats") or {}
     return {k: v for k, v in {
-        "id": s["id"], "范围": s.get("tier"), "凭什么值得学": s.get("note"), "产品": s.get("product"), "值得学": s.get("learn"), "画面形式": s.get("form"), "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"), "分类可信度": s.get("kind_conf"),
+        "id": s["id"], "范围": s.get("tier"), "凭什么值得学": s.get("note"), "产品": s.get("product"), "值得学": s.get("learn"), "画面形式": s.get("form"), "讲什么": s.get("jiang"), "长什么样": s.get("yang"), "片名": s.get("title"), "中文说明": s.get("title_cn"), "品牌": s.get("brand"), "片种": s.get("kind"), "分类可信度": s.get("kind_conf"),
         "行业": s.get("industry"), "AI制作": s.get("ai_made"), "时长秒": s.get("duration_s"), "发布": s.get("published"),
         "热度": s.get("heat"), "播放": st.get("views"), "点赞": st.get("likes"), "数据采集日": st.get("collected_at"),
         "标签": s.get("tags"), "奖项": s.get("awards"),
         "看点": ("（机器标签）" if s.get("why_auto") and "机器" not in (s.get("why_cn") or "") else "") + (s.get("why_cn") or ""),
-        "原片": s.get("url"), "来源": s.get("source_name"), "看板": board(s["id"])}.items() if v not in (None, "", [])}
+        "原片": s.get("url"), "来源": s.get("source_name"), "看板": board(s["id"]),
+        "看过片没有": seen(s)}.items() if v not in (None, "", [])}
+
+
+def seen(s):
+    """搜出来的那一行末尾：这条片有没有人或模型真看过（2026-12-28 加）。全库绝大多数是模型读资料写的，没看片。"""
+    if s.get("seen"):
+        return s["seen"]
+    if s.get("watched"):
+        return "看过：" + str(s["watched"])
+    d = shots.load().get(s["id"])
+    if d:
+        ck = str(d.get("checked") or "未核对")
+        if ck.startswith(shots.BAD):
+            return "没看准：拆过镜头但描述有错、待重拆，等于没看"
+        return f"看过：{'Neon' if 'neon' in str(d.get('by') or '').lower() else '逐帧'}拆过镜头（{ck.split("（")[0][:14]}），可按片段搜"
+    if "【没看片】" in (s.get("why_cn") or ""):
+        return "没看片：成片这台电脑拿不到，看点照文字资料写的"
+    if s.get("breakdown"):
+        return "没看片：看点来自广告拆解站的文字拆解"
+    return "没看片：看点和分类是模型读资料写的，用之前先看原片"
 
 
 def short(s):  # 单个字只在这里找：片名、中文说明、品牌、标签
     return " ".join([str(s.get("title") or ""), str(s.get("title_cn") or ""), str(s.get("brand") or ""), *map(str, s.get("tags") or [])]).lower()
 
 
-def hay(s):
+# 中文说法 → 卡上可能写的别的说法（很多卡的片名和文案是英文的）。2026-12-28 第 8 轮考试里考生搜 0 条的词补的。
+# 英文按整词对（不然 trip 会中 stripe）；中文按包含对。卡上有右边任何一个，就当它也写了左边那个词。
+ALIAS = {
+    "老人": ["老年", "爷爷", "奶奶", "外婆", "姥姥", "外公", "银发", "elderly", "grandma", "grandpa", "grandmother", "grandfather", "granny", "seniors", "old man", "old woman", "retiree"],
+    "旅行": ["旅游", "旅拍", "文旅", "出游", "travel", "trip", "tourism", "vacation", "journey"],
+    "小店": ["门店", "餐馆", "小餐厅", "理发店", "健身房", "咖啡店", "便利店", "本地商家", "small business", "local business", "restaurant", "barber", "gym", "diner"],
+    "投影仪": ["投影机", "projector", "home cinema", "家庭影院"],
+    "口袋": ["便携", "随身", "pocket", "handheld", "portable", "wearable"],
+    "植物": ["花盆", "绿植", "盆栽", "plant", "plants"],
+    "家居": ["居家", "家居小物", "ikea", "宜家"],
+    "小窗": ["画中画", "头像框", "圆框", "picture-in-picture", "pip", "facecam"],
+    "分屏": ["上下分屏", "左右分屏", "split screen", "split-screen"],
+    "一道光": ["光束", "光带", "追光", "light beam", "beam of light"],
+    "翻转": ["转体", "旋转", "翻面", "rotate", "spin", "flip"],
+    "轮椅": ["代步车", "代步", "wheelchair", "mobility scooter"],
+    "工厂": ["产线", "车间", "制造", "factory", "manufacturing", "assembly line"],
+    "打字": ["逐字输入", "输入框", "typing", "prompt box"],
+    "匹配剪辑": ["match cut", "形状匹配", "相似形转场"],
+    "变老": ["长大", "年龄变化", "aging", "growing up", "lifetime"],
+    "按钮": ["按键", "实体按钮", "button"],
+    "搞笑": ["幽默", "好笑", "段子", "funny", "humor", "comedy"],
+    "零食": ["薯片", "饼干", "糖果", "snack", "chips", "candy"],
+}
+_alias_cache = {}
+
+
+def _hay0(s):
     return " ".join(str(s.get(k) or "") for k in ("id", "title", "title_cn", "brand", "maker", "kind", "industry", "sub_industry",
                                                    "tags", "awards", "why_cn", "text", "source_name", "channel")).lower()
 
 
-def search_videos(query="", product="", learn="", form="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
+def alias_of(s):
+    """这张卡的文字里出现了哪些别的说法 → 补上对应的中文词，写成「〔也算：老人←grandma〕」，搜到时看得出是凭哪个词中的。"""
+    if s["id"] not in _alias_cache:
+        t = _hay0(s) + " " + str(s.get("note") or "").lower()
+        add = []
+        for cn, others in ALIAS.items():
+            if cn in t:
+                continue
+            for o in others:
+                if (re.search(r"(?<![a-z])" + re.escape(o) + r"(?![a-z])", t) if o.isascii() else o in t):
+                    add.append(f"{cn}←{o}")
+                    break
+        _alias_cache[s["id"]] = (" 〔也算：" + "、".join(add) + "〕") if add else ""
+    return _alias_cache[s["id"]]
+
+
+def hay(s):
+    # 2026-12-28：评语（note）和看过片后写的「别人会搜的短语」（shots 的 search_text）也算进全文
+    d = shots.load().get(s["id"]) or {}
+    st = "" if str(d.get("checked") or "").startswith(shots.BAD) else str(d.get("search_text") or "")
+    return _hay0(s) + " " + str(s.get("note") or "").lower() + " " + st.lower() + alias_of(s)
+
+
+def search_videos(query="", product="", learn="", form="", jiang="", yang="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
                   min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
     items = catalog() if tier == "精选" else pool() if tier == "备选" else catalog() + pool()   # 默认只在精选里找
     allx = catalog() + pool()
     F = [("product", product, "product"), ("learn", learn, "learn"), ("form", form, "form"), ("kind", kind, "kind"),
-         ("industry", industry, "industry"), ("ai_made", ai_made if ai_made != "AI" else "", "ai_made"), ("region", region, "region")]
+         ("industry", industry, "industry"), ("ai_made", ai_made if ai_made != "AI" else "", "ai_made"), ("region", region, "region")] + \
+        ([("jiang", jiang, "jiang"), ("yang", yang, "yang")] if has_jy() else [])
     for name, v, key_ in F:   # 筛选词填错：列出能填的（不再静悄悄返回 0）
         if name == "industry" and v and any(v in (s.get("sub_industry") or "") for s in allx):
             continue
@@ -97,7 +171,7 @@ def search_videos(query="", product="", learn="", form="", tier="精选", kind="
     if source and not any(s.get("source") == source or source in (s.get("source_name") or "") for s in allx):
         return {"共找到": 0, "列出": [], **sou.check_filter("source", source, allx, lambda s: s.get("source"), "eq")}
     words = sou.words(query)
-    filt = {k: v for k, v in dict(product=product, learn=learn, form=form, kind=kind, industry=industry, ai_made=ai_made, region=region, source=source,
+    filt = {k: v for k, v in dict(product=product, learn=learn, form=form, jiang=jiang, yang=yang, kind=kind, industry=industry, ai_made=ai_made, region=region, source=source,
                                    min_views=min_views, max_duration=max_duration, min_duration=min_duration, since=since,
                                    picked_only=picked_only, award_only=award_only).items() if v}
     if not words and not filt:
@@ -108,6 +182,10 @@ def search_videos(query="", product="", learn="", form="", tier="精选", kind="
         items = [s for s in items if learn in (s.get("learn") or [])]
     if form:
         items = [s for s in items if s.get("form") == form]
+    if jiang:
+        items = [s for s in items if s.get("jiang") == jiang]
+    if yang:
+        items = [s for s in items if s.get("yang") == yang]
     if kind and not include_low_conf:  # 按片种筛时默认不要「低」可信度的（标题关键词猜的）
         items = [s for s in items if s.get("kind_conf") != "低"]
     if kind:
@@ -201,6 +279,8 @@ def list_facets():
             "精选·值得学哪一点（learn）": Counter(l for s in sel for l in s.get("learn") or []).most_common(),
             "精选·画面形式（form）": Counter(s.get("form") for s in sel).most_common(),
             "精选·片种（kind）": Counter(s.get("kind") for s in sel).most_common(),
+            **({"精选·这条片主要在讲什么（jiang）": Counter(s.get("jiang") for s in sel).most_common(),
+                "精选·画面主要长什么样（yang）": Counter(s.get("yang") for s in sel).most_common()} if has_jy() else {}),
             "总数": len(c), "人挑过的": sum(1 for s in c if s.get("picked")),
             "按片种": Counter(s.get("kind") for s in c).most_common(),
             "按行业": Counter(s.get("industry") for s in c).most_common(),
@@ -232,7 +312,7 @@ def pick_wall(direction="产品发布片", n=12, exclude=None, tier="精选"):
     for i, s in enumerate(wall, 1):
         b = brief(s)
         row = {"编号": i, "id": s["id"], "片名": s.get("title"), "品牌": s.get("brand"), "差在哪": ix.facets_of(s),
-               "凭什么值得学": s.get("note"), "原片": s.get("url"), "看板": b["看板"]}
+               "凭什么值得学": s.get("note"), "原片": s.get("url"), "看板": b["看板"], "看过片没有": b["看过片没有"]}
         tb = picks.boost(s["id"])[1]
         if tb:
             row["团队记录"] = tb
@@ -260,7 +340,7 @@ def similar_videos(id, limit=9, tier="精选"):
     seed = ix.by_id[id]
     return {"这条": {"id": id, "片名": seed.get("title"), "差在哪": ix.facets_of(seed), "看板": f"{ONLINE}#{id}"},
             "像这条的": [{"编号": i, "id": o["id"], "相似分": sc, "为什么像": why, "片名": o.get("title"), "品牌": o.get("brand"),
-                       "凭什么值得学": o.get("note"), "原片": o.get("url"), "看板": f"{ONLINE}#{o['id']}"}
+                       "凭什么值得学": o.get("note"), "原片": o.get("url"), "看板": f"{ONLINE}#{o['id']}", "看过片没有": seen(o)}
                       for i, (sc, o, why) in enumerate(rows, 1)],
             "看板上一起看": f"{ONLINE}#like:{id}",
             "镜头描述": f"库里有镜头级描述的 {ix.n_shots} 条，" + ("两条都有时已算进相似分。" if ix.n_shots else "现在还没有，只按字段算。"),
@@ -409,6 +489,9 @@ def cli(argv):
     s.add_argument("query", nargs="?", default="")
     for a in ("product", "learn", "form"):
         s.add_argument("--" + a, default="")
+    if has_jy():
+        s.add_argument("--jiang", default="", help="这条片主要在讲什么，取值看 facets")
+        s.add_argument("--yang", default="", help="画面主要长什么样，取值看 facets")
     s.add_argument("--tier", default="精选")
     for a in ("kind", "industry", "ai_made", "region", "source", "since", "sort"):
         s.add_argument("--" + a, default="")

@@ -26,7 +26,7 @@ def line(s):
     stt = s.get("stats") or {}
     heat = f"{n(stt['views'])}播放" if stt.get("views") else s["heat"]
     return (f"- `{s['id']}`｜{s['title'][:60]}｜{s.get('brand','')}｜{round(s['duration_s']) if s.get('duration_s') else '?'}秒｜"
-            f"{s.get('published') or '?'}｜{heat}｜{s['kind']}｜{s['form']}｜学：{'、'.join(s['learn'])}｜{s['note']}｜{s['url']}")
+            f"{s.get('published') or '?'}｜{heat}｜{s['kind']}｜{s['form']}｜学：{'、'.join(s['learn'])}｜{s['note']}｜{s['url']}｜{(s.get('seen') or '没看片').split('：')[0]}")
 
 
 def row(s):
@@ -37,14 +37,14 @@ def row(s):
         "ind": s["industry"], "sub": s.get("sub_industry"), "ai": s["ai_made"], "d": s.get("duration_s"), "date": s.get("published"),
         "v": stt.get("views"), "l": stt.get("likes"), "heat": s["heat"], "pick": bool(s.get("picked")),
         "tags": s.get("tags"), "why": (s.get("why_cn") or "")[:160], "auto": bool(s.get("why_auto")),
-        "src": s["source"], "url": s["url"]}.items() if v not in (None, [], "")}, ensure_ascii=False, separators=(",", ":")) + "\n"
+        "src": s["source"], "url": s["url"], "seen": (s.get("seen") or "").split("，")[0]}.items() if v not in (None, [], "")}, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 (AI / "全部.jsonl").unlink(missing_ok=True)   # 备选池不上网站了，见 pool/备选池.json
 with (AI / "精选.jsonl").open("w", encoding="utf-8") as f:
     f.writelines(row(s) for s in sel)
 
-HEAD = ("每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。"
+HEAD = ("每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接｜看过片没有（「没看片」的看点是模型读资料写的）。评分高的在前。"
         "「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。\n\n")
 files = []
 

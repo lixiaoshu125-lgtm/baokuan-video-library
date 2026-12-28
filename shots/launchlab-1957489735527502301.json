@@ -1,0 +1,221 @@
+{
+ "id": "launchlab-1957489735527502301",
+ "video_duration": 39.4,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 145,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.9,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景，两道白光竖线亮起并扩散出波纹线条，随后展开为发光白色品牌名",
+   "text": "||ElevenMusic",
+   "audio": "旁白：最高品质的AI音乐如今仅需一次API调用；合成器渐强接快节奏DnB",
+   "role": "产品出场",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 3.9,
+   "end": 6.7,
+   "scale": "界面局部",
+   "camera": "界面动画",
+   "visual": "黑底居中浮现圆角深色代码卡片，乱码字符逐行解码为调用音乐API的代码",
+   "text": "import { ElevenLabsClient, play } from 「@elevenlabs/elevenlabs-js」; const elevenlabs = new ElevenLabsClient({ apiKey: process.env.ELEVENLABS_API_KEY, }); const track = await elevenlabs.music.compose({ modelId: 「music_v1」, prompt: 「High-intensity d&b roller with soft reese bass and fast percs」, musicLengthMs: 60000, }); await play(track); prompt:",
+   "audio": "旁白续完开场句并衔接过渡词；高能DnB电子鼓点与贝斯持续推进，伴微弱解码声",
+   "role": "操作步骤",
+   "link": "同位置代码框淡入",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 6.7,
+   "end": 12.1,
+   "scale": "界面全屏",
+   "camera": "卡片横滑+界面动画",
+   "visual": "黑底横向卡片轮播，居中竖卡播霓虹街头赛车游戏画面，两侧虚化，底部现提示词",
+   "text": "prompt: 「American Hip Hop, male rapper, hints of G-Funk and Boom Bap」",
+   "audio": "旁白：无论你在打造程序化游戏配乐；随后切为美式嘻哈，台词：男声说唱片段",
+   "role": "场景演示",
+   "link": "代码框缩窄变形为竖卡",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 12.1,
+   "end": 17.5,
+   "scale": "界面全屏",
+   "camera": "卡片横滑+界面动画",
+   "visual": "卡片左滑居中，竖卡展示晨雾山谷冥想应用界面，云雾缓动，底部提示词解码更新",
+   "text": "Balance prompt: 「Calm ambient pads, peaceful drones, ethereal soundscape」",
+   "audio": "旁白：或个性化冥想应用；切轻柔空灵氛围音，台词：女声轻语深呼吸",
+   "role": "场景演示",
+   "link": "卡片横滑接同卡位",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.5,
+   "end": 22.9,
+   "scale": "界面全屏",
+   "camera": "卡片横滑+界面动画",
+   "visual": "卡片左滑居中，红调时尚竖卡中短发红墨镜模特缓转头，底部提示词解码更新",
+   "text": "KIMBE prompt: 「Lofi beats, chill, deep bass melody, rimshots, soft keys」",
+   "audio": "旁白：或线上营销活动背景音轨；配乐切为舒缓Lo-fi节拍、深沉贝斯与柔和琴声",
+   "role": "场景演示",
+   "link": "卡片横滑接同卡位",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 22.9,
+   "end": 25.4,
+   "scale": "界面局部",
+   "camera": "波形滚动",
+   "visual": "纯黑底横向白色音频波形随播放高亮，上方标时间刻度，下方标曲式段落",
+   "text": "0:48 1:00 1:12 1:24 1:36 1:48 2:00 Bridge Verse Interlude",
+   "audio": "旁白：录音棚级音质、可定制，且均建基于合作；柔和Lo-fi配乐持续铺底",
+   "role": "功能卖点",
+   "link": "声音带过去，界面淡入",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 25.4,
+   "end": 29.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底居中白字动态字卡，末尾关键词带粉青色散光晕依次切换三个合作方",
+   "text": "Partnership with labels / publishers / artists",
+   "audio": "旁白：与唱片厂牌、版权发行商及艺人合作；柔和Lo-fi电子乐平稳延续",
+   "role": "信任背书",
+   "link": "波形淡出接居中字卡",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.6,
+   "end": 32.1,
+   "scale": "界面局部",
+   "camera": "界面动画",
+   "visual": "深色圆角代码卡片再次浮现，乱码字符快速解码还原同一段音乐API调用代码",
+   "text": "import { ElevenLabsClient, play } from 「@elevenlabs/elevenlabs-js」; const elevenlabs = new ElevenLabsClient({ apiKey: process.env.ELEVENLABS_API_KEY, }); const track = await elevenlabs.music.compose({ modelId: 「music_v1」, prompt: 「High-intensity d&b roller with soft reese bass and fast percs」, musicLengthMs: 60000, }); await play(track);",
+   "audio": "旁白：重新定义创意领域的AI；舒缓Lo-fi配乐继续推进",
+   "role": "呼应产品",
+   "link": "同位置代码框再次淡入",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 32.1,
+   "end": 34.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑底居中发光白色产品名淡入，随后两侧出现竖线向中挤压收拢为双竖线图标",
+   "text": "||ElevenMusic",
+   "audio": "旁白：今天就开始构建；温暖Lo-fi和弦延续",
+   "role": "品牌署名",
+   "link": "代码框淡出接居中字卡",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 34.5,
+   "end": 39.4,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "双竖线向右展开成纯白母品牌名，底部光标逐字打出网址后静帧收尾",
+   "text": "||ElevenLabs elevenlabs.io/music",
+   "audio": "旁白收尾后仅剩柔和Lo-fi音乐渐弱，伴随底部网址出现的轻微打字音效",
+   "role": "品牌署名",
+   "link": "双竖线图标直接展开",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 3.9,
+   "part": "产品亮相",
+   "what": "黑底波纹与双竖线动效引出ElevenMusic名称，宣布高品质AI音乐"
+  },
+  {
+   "start": 3.9,
+   "end": 6.7,
+   "part": "代码引入",
+   "what": "展示几行API调用代码，点明只需一次接口调用即可生成音乐"
+  },
+  {
+   "start": 6.7,
+   "end": 22.9,
+   "part": "场景演示",
+   "what": "卡片横滑依次演示游戏说唱、冥想氛围、广告Lo-fi三类提示词配乐"
+  },
+  {
+   "start": 22.9,
+   "end": 32.1,
+   "part": "能力与背书",
+   "what": "波形分段展示可定制性，强调与厂牌、发行商及艺人合作并回扣代码"
+  },
+  {
+   "start": 32.1,
+   "end": 39.4,
+   "part": "品牌收尾",
+   "what": "ElevenMusic收拢变形为ElevenLabs标识，打出官网网址号召开发"
+  }
+ ],
+ "rhythm": "全片无硬切，以软过渡与卡片横滑推进。前6.7秒借快节奏DnB鼓点亮明产品与代码；中段约每5.4秒切一场景并同步切换曲风；后段转柔和Lo-fi铺垫背书并收束。",
+ "audio_overall": {
+  "voice": "全程英式男声英文旁白，中段穿插男声说唱与女声冥想引导",
+  "music": "随场景无缝切换DnB、美式嘻哈、冥想氛围与Lo-fi电子",
+  "sfx": "开场合成器上升音、字符解码微声与结尾打字音效，整体克制"
+ },
+ "learn_points": [
+  {
+   "start": 3.9,
+   "end": 6.7,
+   "tag": "界面动效",
+   "what": "用乱码解码动效呈现真实API代码，随即变形为演示卡片，自然打通接入与效果",
+   "how": "黑底居中放深色代码卡片，字符逐行随机跳变解码；停留2秒后将外框直接缩窄变形为首个应用卡片，省去硬切"
+  },
+  {
+   "start": 6.7,
+   "end": 22.9,
+   "tag": "声音与配乐",
+   "what": "三张场景卡片与底部提示词同步切换，配乐实时变成对应曲风，直接用听觉证明生成能力",
+   "how": "卡片横滑居中、两侧虚化，底部解码prompt原文；每5.4秒换场景与曲风，旁白后留2秒纯音乐试听"
+  },
+  {
+   "start": 32.1,
+   "end": 39.4,
+   "tag": "结尾引导",
+   "what": "产品名收拢为双竖线再展开成母品牌名，接打字机网址，强化品牌关联与行动入口",
+   "how": "纯黑底居中放发光产品名，用双竖线向中挤压变形切回品牌标识，下方光标逐字打出短网址并留白2.5秒"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "主体为AE动效与代码字卡，三段竖版演示画面可用AI视频生成，难点在音乐与动效卡点"
+ },
+ "form": "混合",
+ "form_why": "图形与界面动效约占六成，卡片内嵌AI生成影像约占四成",
+ "learn": [
+  "声音与配乐",
+  "界面动效",
+  "文案与结构"
+ ],
+ "note": "适合API与音频工具发布片参考，用代码变形接卡片横滑，结合提示词解码与曲风实时切换，清晰展示生成效果。",
+ "search_text": "黑底简约 Logo变形 代码解码动效 卡片横滑 提示词字幕 曲风实时切换 音频波形 动态字卡 API产品发布 结尾打字网址",
+ "cut_check": {
+  "neon_cuts": 9,
+  "snapped": 0,
+  "machine_cuts": 0,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

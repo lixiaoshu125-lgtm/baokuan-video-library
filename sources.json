@@ -189,6 +189,30 @@
    "url": "https://www.bilibili.com/video/<BV号>",
    "date": "2026-12-27",
    "why": "yt-dlp 不登录、不带 cookie：取视频信息和格式列表正常，下视频数据报 HTTP 403 Forbidden（有的先报 567）。试了 7 个 BV 都这样，停了没绕。精选里 14 条 B站片和金瞳奖里 2 条嵌 B站播放器的都没看成。"
+  },
+  {
+   "name": "Vimeo 视频下载",
+   "url": "https://vimeo.com/",
+   "date": "2026-12-28",
+   "why": "yt-dlp 要求登录（试 4 条）；player.vimeo.com 地址返回 401。停了没绕。"
+  },
+  {
+   "name": "Dailymotion / TikTok 视频下载",
+   "url": "https://www.dailymotion.com/",
+   "date": "2026-12-28",
+   "why": "Dailymotion：yt-dlp 要浏览器指纹伪装，本机没装，没绕。TikTok：取网页返回异常（试 1 条）。"
+  },
+  {
+   "name": "LBB、AdForum、Ads of the World",
+   "url": "https://lbbonline.com/",
+   "date": "2026-12-28",
+   "why": "LBB 403 人机验证页；AdForum 403；Ads of the World 能读文字、页内没有视频地址。SHOOTonline 报道页和页内 mp4 正常。"
+  },
+  {
+   "name": "国内片源 12-28 重试",
+   "url": "https://file.adquan.com/",
+   "date": "2026-12-28",
+   "why": "file.adquan.com http 和 https 都连不上；B站视频数据仍 403；oss.adquan.com 上康师傅那条现在跳到错误页（404）。63 条【没看片】的一条没看成。"
   }
  ]
 }

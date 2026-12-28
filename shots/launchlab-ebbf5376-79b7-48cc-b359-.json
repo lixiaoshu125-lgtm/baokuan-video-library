@@ -1,0 +1,195 @@
+{
+ "id": "launchlab-ebbf5376-79b7-48cc-b359-",
+ "video_duration": 28.1,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 87,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.3,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "深绿点阵黑底命令行逐字打出安装指令，无多余元素，暗绿科技色调",
+   "text": "> install link using https://link.com/skill.md",
+   "audio": "轻快电子舞曲配乐渐入，带人声切片旋律，无旁白",
+   "role": "先给甜头",
+   "link": "开头",
+   "transition": "硬切",
+   "cut": "开头"
+  },
+  {
+   "start": 2.3,
+   "end": 5.8,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "深绿终端框内逐行输出安装完成、发起连接、授权链接与口令，等待批准",
+   "text": "I'll help you set up your link account to use for a wallet / install link-cli / Done / Starting connection... / Calling link auth-start. / Visit https://link.com/device?code=apple-grape-orange and follow the instructions to connect your Link account. When prompted, verify or enter the following passphrase: apple-grape-orange / Waiting for approval",
+   "audio": "电子配乐与人声切片持续推进，节奏蓄力，无旁白",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 5.8,
+   "end": 8.7,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "纯白全屏页顶置玻璃质感代码图标，三条功能说明依次滑入，底置黑按钮",
+   "text": "</> / Connect an agent / Make agentic purchases: Pay using your saved payment details. / Keep your payment details private: We'll generate a virtual card number for each purchase. / Approve every spend request: Review and approve with biometric authentication. / Continue",
+   "audio": "重拍鼓点在切白屏时落入，电子舞曲节奏提速，无旁白",
+   "role": "产品出场",
+   "link": "因果",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 8.7,
+   "end": 15.2,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "深绿点阵对话页，用户发改签需求，AI弹出绿框账单明细，用户回Yes",
+   "text": "Adjust my road trip itinerary to stay in New Orleans another night. / Found availability in your same room for another night and found a last-minute discount. / Summary of changes / Extra night +$210 / Last minute discount -$30 / Total charge $180 / Would you like to confirm? / Yes",
+   "audio": "电子舞曲稳定推进，轻快节拍搭配人声切片，无旁白",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.2,
+   "end": 17.9,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "深绿点阵底居中手机锁屏，底部弹出亮绿Link图标通知条提示审批180美元",
+   "text": "Thu Apr 2 / 11:58 / Approve spend request / now / Triplo · $180",
+   "audio": "电子配乐持续律动，旋律轻快流畅，无旁白",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.9,
+   "end": 23.3,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "白底手机审批页显代理、商户与Visa卡，随后弹深绿生物识别框验证打勾",
+   "text": "</> / openclaw-jane wants to spend $180 / Triplo / triplo.com / Inspect / Queen room / New Orleans / $180.00 / VISA / Visa Credit / •••• 1234 / Decline / Approve",
+   "audio": "电子舞曲保持稳定律动，节奏明快，无旁白",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.3,
+   "end": 26.0,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "白底手机交易回执页，依次浮现商户、金额、已批准状态、付款卡及代理名",
+   "text": "Triplo / Mar 3, 2026, 1:34 PM / $180 / Status Approved / Payment Visa Credit 1234 / </> Agent openclaw-jane",
+   "audio": "电子舞曲律动延续，情绪轻快收束，无旁白",
+   "role": "回报",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 26.0,
+   "end": 28.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深绿点阵底居中亮绿圆形箭头图标横向展开成link绿色胶囊标志并定格",
+   "text": "link",
+   "audio": "电子配乐尾音自然收束渐弱，无旁白",
+   "role": "品牌署名",
+   "link": "硬转",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.8,
+   "part": "命令行接入",
+   "what": "一行指令安装link-cli并生成设备授权口令，极简入场"
+  },
+  {
+   "start": 5.8,
+   "end": 8.7,
+   "part": "产品亮相",
+   "what": "切白屏展示代理支付、虚拟卡隐私与生物识别审批三大卖点"
+  },
+  {
+   "start": 8.7,
+   "end": 15.2,
+   "part": "场景演示",
+   "what": "对话中让AI代理改签酒店并确认含折扣的180美元账单"
+  },
+  {
+   "start": 15.2,
+   "end": 26.0,
+   "part": "审批闭环",
+   "what": "手机收推送、核对明细、生物识别通过并生成交易回执"
+  },
+  {
+   "start": 26.0,
+   "end": 28.1,
+   "part": "品牌收尾",
+   "what": "亮绿箭头图标展开为link胶囊标志，定格强化品牌记忆"
+  }
+ ],
+ "rhythm": "整体中速稳健、结构工整，前6秒深绿终端铺垫，5.8秒重拍切白屏提亮提速，中后段在深绿对话与白底手机审批间流畅叠化，26秒硬切落版。",
+ "audio_overall": {
+  "voice": "无旁白、无口播",
+  "music": "全程轻快电子舞曲配乐，带人声切片旋律，5.8秒鼓点落入",
+  "sfx": "无明显独立音效，主要靠电子鼓点与界面动画节奏贴合"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 8.7,
+   "tag": "节奏与剪辑",
+   "what": "前5.8秒暗绿终端铺垫后，卡音乐重拍硬切纯白功能页，视觉反差强",
+   "how": "用深色命令行演示低门槛接入，在配乐鼓点落入瞬间硬切高对比纯白页，分三条短句依次滑入核心卖点"
+  },
+  {
+   "start": 8.7,
+   "end": 26.0,
+   "tag": "文案与结构",
+   "what": "零旁白仅靠真实改签账单与手机审批流，17秒讲清代理支付闭环",
+   "how": "选具体消费场景，把对话账单、锁屏推送、生物识别打勾与交易回执串成连贯界面动效，用UI文字替代口播"
+  },
+  {
+   "start": 15.2,
+   "end": 26.0,
+   "tag": "界面动效",
+   "what": "手机框内从锁屏通知到生物识别验证再到回执，叠化与弹窗过渡丝滑",
+   "how": "保持手机外框居中位置固定，用0.2秒叠化切换页面，关键确认步骤叠加半透明暗色弹窗与绿色对勾动效"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "全片为扁平UI动效与图形字卡，用Figma加AE或剪辑即可复刻，无需实拍"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程以命令行、对话页、手机审批等软件界面动效演示产品流程",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "零旁白靠暗绿终端切白屏反差抓眼，再用改签对话与手机生物识别审批动效讲清代理支付闭环，适合学无口播产品演示。",
+ "search_text": "零旁白产品演示 命令行开场 深色切白屏反差 卡点硬切 对话账单UI 手机锁屏推送 生物识别弹窗 界面动效 品牌logo展开",
+ "cut_check": {
+  "neon_cuts": 7,
+  "snapped": 5,
+  "machine_cuts": 5,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

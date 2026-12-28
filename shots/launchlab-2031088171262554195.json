@@ -1,0 +1,221 @@
+{
+ "id": "launchlab-2031088171262554195",
+ "video_duration": 44.7,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 100,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.6,
+   "scale": "界面全屏",
+   "camera": "界面推近",
+   "visual": "浅灰点阵底上展示设置页，右下角走出像素小人，镜头推近点击Setup按钮",
+   "text": "Admin settings / Code Review Preview / Setup",
+   "audio": "轻快爵士鼓点起拍，伴随清脆鼠标点击音效，无旁白",
+   "role": "开启功能入口",
+   "link": "开头",
+   "transition": "甩镜",
+   "cut": "开头"
+  },
+  {
+   "start": 4.6,
+   "end": 7.8,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米白点阵背景居中跳出红色像素小人，转身亮出红感叹号，下方浮现黑色大字",
+   "text": "Introducing Code Review",
+   "audio": "鼓点与沙锤节奏加重，伴随轻快提示音效，无旁白",
+   "role": "产品正式亮相",
+   "link": "同像素角色衔接",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.8,
+   "end": 11.8,
+   "scale": "界面全屏",
+   "camera": "先推后拉",
+   "visual": "Claude Code窗口弹出，输入框逐字键入需求，推近后拉回并点击发送箭头",
+   "text": "acme/saas-app / Filter out sessions that start with 「API Error」 from the /resume command results. / Opus 4.6",
+   "audio": "轻快爵士配乐持续，叠加密集清脆键盘打字声与鼠标点击声",
+   "role": "下达开发任务",
+   "link": "像素小人落回窗口",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.8,
+   "end": 16.0,
+   "scale": "界面局部",
+   "camera": "界面滚动并推近",
+   "visual": "界面快速滚动输出读写代码与待办清单，全部完成后推近并点击Create PR",
+   "text": "Starting Claude Code / Crunching / All tasks complete. / Create PR",
+   "audio": "爵士节奏稳定推进，伴随任务滚动微音与点击Create PR的清脆音效",
+   "role": "自动编码并提PR",
+   "link": "操作动作接着做",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.0,
+   "end": 23.9,
+   "scale": "界面全屏",
+   "camera": "推近后界面滚动",
+   "visual": "GitHub PR页上滑进入，推近Claude机器人审查评论，展开推理展示高危漏洞",
+   "text": "Fix: filter out API Error sessions from /resume command #6654 / Claude bot / Extended reasoning... / What the bug is / Concrete proof: the snapshot / Impact and fix",
+   "audio": "节奏轻快延续，穿插气泡弹出音、表情提示音与鼠标点击展开声",
+   "role": "自动发现高危漏洞",
+   "link": "因果衔接提PR后",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 23.9,
+   "end": 29.3,
+   "scale": "界面局部",
+   "camera": "界面滚动后推近",
+   "visual": "切回Claude Code收到GitHub事件，自动修复漏洞并推近展示完成提示",
+   "text": "GitHub event received / Elucidating / Doing hard yakka / All tasks complete. Ownership is now guarded and tokens have been removed from response shape.",
+   "audio": "律动配乐保持稳定，叠加事件通知音与任务完成的细微提示音",
+   "role": "自动回流修复代码",
+   "link": "因果回应审查意见",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.3,
+   "end": 33.7,
+   "scale": "界面局部",
+   "camera": "界面推近",
+   "visual": "切回GitHub页面底部弹出已验证新提交，推近显示机器人已将对话标为已解决",
+   "text": "claude[bot] marked this conversation as resolved / fix: add session ownership check to prevent unauthorized token access / Verified",
+   "audio": "爵士鼓点轻快行进，伴随新提交弹出的轻脆确认音效",
+   "role": "验证修复闭环回报",
+   "link": "回到同一PR页面",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 33.7,
+   "end": 36.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米白点阵背景上像素小人戴上黄安全帽挥扳手拧螺丝，下方浮现黑色大字",
+   "text": "Debug and destress",
+   "audio": "轻快爵士配乐持续，伴随小人换装与工具操作俏皮音效",
+   "role": "提炼核心价值口号",
+   "link": "声音节奏带过去",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 36.5,
+   "end": 39.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "同背景像素小人收起扳手摘下安全帽，下方文字切换为产品发布标题",
+   "text": "Introducing Code Review",
+   "audio": "配乐进入尾声加速收束，伴随字卡切换轻音",
+   "role": "重申新功能名称",
+   "link": "同一角色同一位置",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 39.2,
+   "end": 44.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯米白底色上橙红星芒图标旋转弹出，右侧逐字展开黑色品牌名后静态定格",
+   "text": "Claude Code",
+   "audio": "40秒处以干脆鼓点与镲声利落收尾，随后渐弱归于无声",
+   "role": "品牌署名收尾",
+   "link": "品牌视觉延续",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.6,
+   "part": "功能开启",
+   "what": "在管理设置页找到Code Review入口并点击Setup开启"
+  },
+  {
+   "start": 4.6,
+   "end": 7.8,
+   "part": "产品亮相",
+   "what": "像素吉祥物登场，推出Introducing Code Review标题"
+  },
+  {
+   "start": 7.8,
+   "end": 15.9,
+   "part": "开发提PR",
+   "what": "在Claude Code输入需求，自动改完代码并点击创建PR"
+  },
+  {
+   "start": 15.9,
+   "end": 33.7,
+   "part": "审查与修复",
+   "what": "GitHub自动发现高危漏洞，回流修复并自动标记已解决"
+  },
+  {
+   "start": 33.7,
+   "end": 44.7,
+   "part": "口号与收尾",
+   "what": "像素小人修bug引出核心口号，定格Claude Code标识"
+  }
+ ],
+ "rhythm": "整体节奏明快紧凑，无旁白拖沓。前8秒快速开启并亮标题，中段用推拉缩放与滑入转场加快操作演示节奏，每步点击和弹窗紧贴爵士鼓点，40秒处鼓点利落收束留白定版。",
+ "audio_overall": {
+  "voice": "无旁白、无口播人声",
+  "music": "全程轻快爵士放克风打击乐，律动感强，40秒处利落收尾",
+  "sfx": "密集清脆的键盘打字声、鼠标点击声及消息弹出提示音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 4.6,
+   "tag": "界面动效",
+   "what": "用像素吉祥物探头引导视线，再从设置全屏丝滑推近到Setup按钮点击",
+   "how": "先给2秒界面全屏建立语境，角落加小角色引视线，再推近至目标按钮配点击音效甩镜切入标题"
+  },
+  {
+   "start": 15.9,
+   "end": 33.7,
+   "tag": "文案与结构",
+   "what": "把提PR、查出漏洞、自动修复到标记已解决串成完整闭环，无旁白也能看懂",
+   "how": "用真实的「发现问题—定位影响—自动修复—验证解决」双窗口往返演示，用局部推近替代口播解释核心价值"
+  },
+  {
+   "start": 33.7,
+   "end": 39.2,
+   "tag": "声音与配乐",
+   "what": "全片零旁白，靠爵士鼓点搭配打字、点击、弹窗拟音驱动视觉焦点切换",
+   "how": "选律动感强的轻快打击乐打底，给每次点击、打字、弹窗和角色动作配清脆UI音效，在品牌定版处卡鼓点收尾"
+  }
+ ],
+ "remake": {
+  "level": "高",
+  "why": "大量高清晰度代码与UI文字需精准可读且推拉流畅，AI视频模型极易文字崩坏"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "主体为高精UI界面推拉滚动与交互动效，穿插极简像素字卡",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "声音与配乐"
+ ],
+ "note": "适合B端开发工具参考：全片零旁白，靠UI推拉动效、清脆拟音与双窗口往返演示，把自动审查到修复的闭环讲得直观利落。",
+ "search_text": "零旁白产品发布 界面推拉动效 像素吉祥物 UI拟音卡点 爵士鼓点配乐 双窗口闭环演示 GitHub代码审查 极简字卡收尾",
+ "cut_check": {
+  "neon_cuts": 9,
+  "snapped": 1,
+  "machine_cuts": 2,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

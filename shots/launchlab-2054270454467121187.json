@@ -1,0 +1,377 @@
+{
+ "id": "launchlab-2054270454467121187",
+ "video_duration": 63.6,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 136,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "黑底居中白色无衬线英文逐字渐显，随后渐隐过渡为蓝色光点",
+   "text": "Intelligence is the new spec",
+   "audio": "机械键盘敲击与低沉鼓点渐起，无旁白",
+   "role": "开头立意",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 2.2,
+   "end": 4.8,
+   "scale": "大特写",
+   "camera": "推",
+   "visual": "暗色机身表面细长彩光灯条自左向右点亮，镜头急速推进至青绿强光铺满全屏",
+   "text": "",
+   "audio": "电子合成音效上扬，英文男声说唱配乐切入",
+   "role": "产品亮相",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.8,
+   "end": 4.9,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "青绿色光晕快速褪去，隐约显出深色桌面光标与右侧照片窗口的极短过渡帧",
+   "text": "",
+   "audio": "说唱鼓点衔接，伴随轻微切换音效",
+   "role": "转场过渡",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.9,
+   "end": 14.1,
+   "scale": "界面局部",
+   "camera": "移",
+   "visual": "深色空间中晃动光标唤出Gemini，跨相册与购物网页选人像和三件复古单品并发送指令",
+   "text": "Shake your cursor / Select anything to ask Gemini / Tokyo Cassette / NEW ARRIVALS / Show me an outfit from these vintage items",
+   "audio": "英文说唱持续推进，穿插光标晃动与点击提示音",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "甩镜",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 14.1,
+   "end": 19.6,
+   "scale": "界面局部",
+   "camera": "移",
+   "visual": "镜头甩回人像窗口，左侧浮现英文标语，女子连续切换展示三套AI生成的复古穿搭",
+   "text": "See your vision",
+   "audio": "说唱节奏保持轻快，每次换装配合清脆提示音",
+   "role": "回报",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 19.6,
+   "end": 29.6,
+   "scale": "界面全屏",
+   "camera": "推拉",
+   "visual": "画面退回桌面，右上弹出多邻国提醒，点击底栏打开手机应用完成日语练习并通关",
+   "text": "Duolingo / Keep your 20 day streak alive! / Open your phone apps / On your laptop / Translate the words / Lesson complete!",
+   "audio": "说唱提速，伴随通知音、答题音效与通关提示音",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.6,
+   "end": 31.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景居中浮现白色英文标语，发光白色光标围绕文字轻快滑行",
+   "text": "Dream up widgets",
+   "audio": "说唱配乐延续，伴随轻微光标滑动音效",
+   "role": "功能引入",
+   "link": "声音带过去",
+   "transition": "变形",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 31.0,
+   "end": 36.8,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "黑底弹出发光圆角输入框键入东京购物行程指令，光团旋转变形生成旅行小组件卡片",
+   "text": "Create a custom widget / Organize my Tokyo vintage shopping trip / Tokyo Vintage Shopping Trip • 78°F",
+   "audio": "说唱律动延续，配合打字声与光效旋转嗡鸣",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 36.8,
+   "end": 40.7,
+   "scale": "界面全屏",
+   "camera": "推",
+   "visual": "桌面背景浮现，小组件展开倒计时与航班酒店日程，倒计时归零后点击头图放大",
+   "text": "Watch them work / Tokyo Vintage Shopping Trip • 78°F / 06 Days To Go / 00 Days To Go",
+   "audio": "说唱节奏紧凑，伴随卡片展开与点击音效",
+   "role": "回报",
+   "link": "同一样东西同一位置",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 40.7,
+   "end": 41.7,
+   "scale": "全景",
+   "camera": "固定",
+   "visual": "小组件头图放大化作东京街头复古服装店实景，男女在店外挑衣，前景行人快速穿梭虚化",
+   "text": "",
+   "audio": "说唱鼓点持续，叠加短暂街头穿梭氛围音",
+   "role": "情绪高潮",
+   "link": "形状相似",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 41.7,
+   "end": 45.3,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "深色聊天界面弹出好友问候消息，系统自动弹出分享日本旅行照片的AI建议按钮并点击",
+   "text": "Welcome home! / How was Tokyo? / Share photos from the Japan trip",
+   "audio": "说唱配乐延续，伴随消息弹出与点击提示音",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 45.3,
+   "end": 48.9,
+   "scale": "界面全屏",
+   "camera": "推拉",
+   "visual": "打开Google相册展示日本行程照片，拉入黑底网格后光标点选猫咪与街拍三张照并叠合",
+   "text": "Google Photos / Search your photos / Yesterday Japan",
+   "audio": "配乐转为纯鼓点器乐段，配合连点选图音效",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 48.9,
+   "end": 50.9,
+   "scale": "界面局部",
+   "camera": "固定",
+   "visual": "叠合的三张旅行照落入聊天窗口发出，气泡右下角弹出红色爱心回应，画面随即虚化",
+   "text": "Welcome home! / How was Tokyo?",
+   "audio": "说唱人声重新切入，伴随发送与点赞音效",
+   "role": "回报",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 50.9,
+   "end": 52.4,
+   "scale": "大特写",
+   "camera": "拉",
+   "visual": "青绿强光急速拉远，露出深色机身表面细长的蓝绿黄红渐变灯条，与片头首尾呼应",
+   "text": "",
+   "audio": "强光拉远伴随扫音，说唱副歌鼓点有力",
+   "role": "产品出场",
+   "link": "形状相似",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 52.4,
+   "end": 53.7,
+   "scale": "大特写",
+   "camera": "移",
+   "visual": "笔记本键盘左下角特写，深蓝灰金属机身刻有Googlebook标识，机身缓缓平移展示细节",
+   "text": "ctrl / fn / Googlebook",
+   "audio": "说唱副歌鼓点清晰，无旁白",
+   "role": "产品展示",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 53.7,
+   "end": 54.3,
+   "scale": "大特写",
+   "camera": "固定",
+   "visual": "键盘右上角特写，电源键亮起蓝色指纹光效，机身右侧露出USB-C接口，暗调冷光质感",
+   "text": "F12 / F13",
+   "audio": "踩鼓点切换，伴随轻微科技光效音",
+   "role": "产品展示",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 54.3,
+   "end": 55.0,
+   "scale": "特写",
+   "camera": "移",
+   "visual": "键盘左侧与转轴特写，屏幕多彩流光在深色键帽与金属转轴表面滑过，突出工艺质感",
+   "text": "",
+   "audio": "鼓点密集推进，节奏紧凑",
+   "role": "产品展示",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 55.0,
+   "end": 55.5,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "纯黑背景下的笔记本侧面剪影，展示纤薄机身与HDMI、USB-C及耳机接口，光影扫过边缘",
+   "text": "",
+   "audio": "鼓点卡点切换，无旁白",
+   "role": "产品展示",
+   "link": "声音带过去",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 55.5,
+   "end": 56.3,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "纯黑背景下笔记本正面亮相，屏幕亮起彩色光带壁纸，顶盖随后缓缓向下合拢",
+   "text": "",
+   "audio": "鼓点与人声呼应，节奏微收",
+   "role": "产品展示",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 56.3,
+   "end": 58.3,
+   "scale": "中景",
+   "camera": "固定",
+   "visual": "笔记本顶盖完全合拢于纯黑背景中，上方居中浮现白色英文标语，随后文字渐隐",
+   "text": "A smarter way to laptop",
+   "audio": "说唱收尾乐句，伴随轻微合盖音效",
+   "role": "品牌收尾",
+   "link": "动作接着做",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 58.3,
+   "end": 60.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "纯黑背景中彩色点阵光晕绽放，扫过浮现产品主标志与副标题，展现品牌科技感",
+   "text": "Googlebook / Designed for Gemini Intelligence",
+   "audio": "配乐进入器乐尾奏，伴随光晕绽放音效",
+   "role": "品牌署名",
+   "link": "声音带过去",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 60.7,
+   "end": 63.6,
+   "scale": "图形字卡",
+   "camera": "固定",
+   "visual": "纯黑背景居中展示白色官网域名，画面简洁停留引导观众了解产品",
+   "text": "googlebook.com",
+   "audio": "器乐尾奏干脆收束归于安静",
+   "role": "行动号召",
+   "link": "声音带过去",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.9,
+   "part": "开头亮相",
+   "what": "黑底标语引出机身彩光灯条，推近强光转场切入系统界面"
+  },
+  {
+   "start": 4.9,
+   "end": 29.6,
+   "part": "核心功能演示",
+   "what": "演示晃动光标跨应用AI穿搭，以及电脑直接运行手机应用"
+  },
+  {
+   "start": 29.6,
+   "end": 41.7,
+   "part": "场景化进阶",
+   "what": "一句话生成东京旅行小组件，倒计时归零后无缝切入街头实景"
+  },
+  {
+   "start": 41.7,
+   "end": 50.9,
+   "part": "生态闭环演示",
+   "what": "聊天触发AI建议，一键从相册筛选东京旅行照并发送获赞"
+  },
+  {
+   "start": 50.9,
+   "end": 63.6,
+   "part": "硬件亮相收尾",
+   "what": "彩光灯条呼应片头，快切展示机身细节后合盖并出品牌网址"
+  }
+ ],
+ "rhythm": "整体明快紧凑，全程踩英文说唱鼓点推进；前段界面演示连贯流畅，中段用1秒实景制造惊喜，50.9秒后以不足1秒的硬件细节快切推高张力，合盖后放慢留白收尾。",
+ "audio_overall": {
+  "voice": "无旁白与口播，全程由英文男声说唱歌曲歌词烘托节奏",
+  "music": "节奏明快的英文男声嘻哈说唱配乐，鼓点律动感强",
+  "sfx": "键盘敲击、光效嗡鸣、光标点击、提示音与切换扫音"
+ },
+ "learn_points": [
+  {
+   "start": 4.9,
+   "end": 19.6,
+   "tag": "界面动效",
+   "what": "用暗底3D悬浮窗口与发光光标，直观串联跨应用选图、提需求与AI换装结果",
+   "how": "录屏不要平铺整屏，将关键应用做成带景深的悬浮卡片，配合光标光效与大字卡提示动作，结果段连切3套穿搭放大爽感"
+  },
+  {
+   "start": 36.8,
+   "end": 41.7,
+   "tag": "画面与运镜",
+   "what": "将小组件倒计时归零后的头图框直接放大变形，无缝转入1秒东京复古店实景",
+   "how": "在UI卡片里预埋带圆角遮罩的实景缩略图，倒计时归零瞬间放大遮罩铺满全屏接1秒延时实拍，打破纯录屏单调感"
+  },
+  {
+   "start": 50.9,
+   "end": 58.3,
+   "tag": "节奏与剪辑",
+   "what": "片尾用同款彩光灯条反向拉出呼应片头，随后踩鼓点快切6个硬件细节并合盖收尾",
+   "how": "把片头推进光效做成反向拉出作为硬件转场，紧接0.6至1.2秒的接口、键帽、侧面特写快切，最后用合盖动作定格出标语"
+  }
+ ],
+ "remake": {
+  "level": "中",
+  "why": "核心为2.5D界面动效与硬件三维渲染，实景仅1秒，需专业AE与C4D精修"
+ },
+ "form": "混合",
+ "form_why": "界面动效约七成，穿插两成硬件三维渲染、一成字卡及1秒实拍",
+ "learn": [
+  "界面动效",
+  "画面与运镜",
+  "节奏与剪辑"
+ ],
+ "note": "用东京旅行主线串联多项AI交互，并以小组件头图转实景及首尾灯条呼应做闭环，适合学习系统与硬件融合的发布片编排。",
+ "search_text": "3D悬浮界面动效 发光光标交互 旅行故事线串联 缩略图放大转实景 首尾灯条呼应 硬件细节快切 英文说唱踩点 无旁白产品发布片",
+ "cut_check": {
+  "neon_cuts": 21,
+  "snapped": 10,
+  "machine_cuts": 29,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

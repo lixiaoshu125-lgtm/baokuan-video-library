@@ -1,0 +1,221 @@
+{
+ "id": "launchlab-2026720870631354429",
+ "video_duration": 25.2,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 102,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "浅灰绿曲线纹理底上，米白圆角卡片居中微弹，呈主题字卡",
+   "text": "Scheduled tasks",
+   "audio": "轻快放克贝斯与清脆鼓点切入，铺垫节奏",
+   "role": "主题点题",
+   "link": "开头",
+   "transition": "变形",
+   "cut": "开头"
+  },
+  {
+   "start": 1.1,
+   "end": 3.9,
+   "scale": "界面局部",
+   "camera": "推与界面滚动",
+   "visual": "字卡展开成待办清单，光标移动同时画面推进下滚，突出繁杂周常任务",
+   "text": "Monday - Send the weekly team standup summary / Tuesday - Update sales lead sheet / Wednesday - compile all new, shipped features into a draft release log / Thursday - Draft + send newsletter / Friday - Ping contractors for time sheets / Summarize Cowork updates in Slack for new shipped features",
+   "audio": "放克贝斯与轻鼓点持续推进，伴随轻微界面展开音效",
+   "role": "难处出现",
+   "link": "同一样东西同一位置",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 3.9,
+   "end": 5.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米白纯色背景，黑色衬线字逐词渐显居中，光标停在右下角",
+   "text": "When your tasks pile up...",
+   "audio": "3.9秒完整打击乐与放克律动切入，节奏骤然提速",
+   "role": "难处升级",
+   "link": "因果",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 5.2,
+   "end": 8.2,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "米白底浮现输入框，逐字键入定时任务指令并选中文件夹，光标点击提交",
+   "text": "When your tasks pile up... / How can I help you today? / Work in a folder / Weekly-tasks / Summarize all the Cowork updates across relevant Slack channels daily and compile all new, shipped features into a draft release log / Let's go",
+   "audio": "欢快放克鼓点与贝斯持续，夹杂细微界面点击感",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 8.2,
+   "end": 9.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米白底上英文短句逐字浮现，下方橙红星芒图标脉动旋转",
+   "text": "Giving you back some time.",
+   "audio": "轻快放克打击乐与电钢和弦律动持续",
+   "role": "传达价值",
+   "link": "因果",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 9.3,
+   "end": 10.9,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "任务确认弹窗展开显示每日7点计划，光标移入点击黑色确认按钮",
+   "text": "Giving you back some time. / Schedule task / Summarize all the Cowork updates across relevant Slack channels daily and compile all new, shipped features into a draft release log. / Schedule these every morning at 7:00AM · Daily / Show details / Schedule / Cancel",
+   "audio": "放克律动与轻快合成器声效衔接，节奏紧凑",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "变形",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 10.9,
+   "end": 13.8,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "弹窗缩成卡片并弹出6张定时任务卡，随后向四周散开露出居中大字",
+   "text": "Standup summary / Sales leads / Compile new features / Send newsletters / Contractor timesheets / Summarize Cowork updates / Claude sorts them for you",
+   "audio": "音乐保持明快放克律动，卡片弹出伴随轻巧节奏感",
+   "role": "功能演示",
+   "link": "动作接着做",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 13.8,
+   "end": 16.5,
+   "scale": "界面全屏",
+   "camera": "界面滚动",
+   "visual": "米白界面渐显已排程任务列表，时钟图标依次转为加载圆环并向上滚动",
+   "text": "Scheduled / Weekly team standup summary / Update sales lead sheet / Compile all new, shipped features into a log / Draft + send newsletter / Ping contractors for time sheets / Summarize unread Slack threads",
+   "audio": "放克鼓点与贝斯平稳推进，营造后台自动运行感",
+   "role": "功能演示",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 16.5,
+   "end": 20.1,
+   "scale": "界面局部",
+   "camera": "推与界面滚动",
+   "visual": "待审阅清单逐条显现全部完成状态，画面推近并下滚聚焦最新完成项",
+   "text": "Ready to review / Standup summary / Sales leads / Compile all new, shipped features into a log / Draft and send newsletter / Ping contractors for time sheets / Summarize Cowork updates in Slack for new shipped features / Completed / Review",
+   "audio": "欢快放克配乐推向尾声，20.1秒收束于清脆尾音",
+   "role": "回报",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 20.1,
+   "end": 25.2,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "米白纯色底居中橙红星芒旋转展开，引出黑色品牌字标后定格落版",
+   "text": "Claude",
+   "audio": "清脆收尾和弦与余韵渐弱至静音",
+   "role": "品牌署名",
+   "link": "硬转",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "part": "痛点引入",
+   "what": "以功能字卡展开繁杂周常待办清单，引出任务堆积痛点"
+  },
+  {
+   "start": 5.2,
+   "end": 10.9,
+   "part": "操作演示",
+   "what": "输入自然语言定时指令，确认每日7点自动执行计划"
+  },
+  {
+   "start": 10.9,
+   "end": 16.5,
+   "part": "自动排程",
+   "what": "多张任务卡片归类展开，排程列表依次转入后台运行"
+  },
+  {
+   "start": 16.5,
+   "end": 20.1,
+   "part": "结果回报",
+   "what": "展示全部已完成的待审阅清单，直观呈现省心成果"
+  },
+  {
+   "start": 20.1,
+   "end": 25.2,
+   "part": "品牌收尾",
+   "what": "橙红星芒动效引出Claude字标，留白定格落版"
+  }
+ ],
+ "rhythm": "前3.9秒轻贝斯铺垫并慢推清单，3.9秒鼓点全开明显提速，中段借界面变形与滚动无缝衔接约1–3秒一拍，20.1秒和弦收尾后留白5秒定格。",
+ "audio_overall": {
+  "voice": "无旁白、无口播",
+  "music": "轻快律动放克器乐，以贝斯、打击乐和电钢为主",
+  "sfx": "轻微界面点击、展开与结尾和弦提示音"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "tag": "文案与结构",
+   "what": "无旁白仅靠「字卡—待办清单—痛点句」递进，5秒内交代清定时任务场景",
+   "how": "先用小圆角字卡展开成真实周常待办，再推近聚焦繁琐项并接一句大字卡点题，配合3.9秒鼓点切入提速"
+  },
+  {
+   "start": 9.3,
+   "end": 13.8,
+   "tag": "界面动效",
+   "what": "确认弹窗直接缩放变形为网格卡片，再向四周散开让出居中大字，零硬切",
+   "how": "保留同一米白底板，让点击确认后的弹窗缩成单张卡片并弹出其余5张，随后卡片外扩配合居中衬线字渐显"
+  },
+  {
+   "start": 13.8,
+   "end": 20.1,
+   "tag": "节奏与剪辑",
+   "what": "用时钟变加载环再切完成待审阅清单，6秒内演完「排程—执行—交付」闭环",
+   "how": "同一米白界面内先做列表上滚与图标转圈，再平滑切入完成态清单并局部推近聚焦最新一项，节奏紧贴鼓点"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "纯二维界面动效与字体排版，无实拍或复杂三维，用动效软件即可复刻"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程以精简重构的产品UI界面动效搭配纯色衬线字卡演示功能",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "全程无旁白，靠高留白界面变形动效与短句字卡串起「痛点—指令—自动完成」闭环，适合做轻量功能发布片参考。",
+ "search_text": "无旁白功能发布片 米白留白UI 弹窗变形卡片 待办清单痛点 衬线大字卡 放克鼓点卡点 排程加载转完成",
+ "cut_check": {
+  "neon_cuts": 9,
+  "snapped": 0,
+  "machine_cuts": 0,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

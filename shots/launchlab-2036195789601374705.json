@@ -1,0 +1,364 @@
+{
+ "id": "launchlab-2036195789601374705",
+ "video_duration": 73.5,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 156,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.1,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯底，中央烧瓶图标展开为标签，下方浮现两行黑色衬线主标题。",
+   "text": "RESEARCH PREVIEW / Reach your desktop from your pocket",
+   "audio": "无旁白，律动嘻哈放克配乐起拍，含鼓点与无词人声切片。",
+   "role": "主题定调",
+   "link": "开头",
+   "transition": "变形",
+   "cut": "开头"
+  },
+  {
+   "start": 2.1,
+   "end": 4.3,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "手机端配对页居中浮现，点按黑按钮后手机与电脑线框间出现红色连线动效。",
+   "text": "Reach your desktop from your pocket / Get desktop app link / Pair with your desktop",
+   "audio": "无旁白，轻快鼓点配乐持续，伴轻微界面点击感。",
+   "role": "产品出场",
+   "link": "同一样东西同一位置",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 4.3,
+   "end": 7.0,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯底居中两行黑色衬线字，引出人不在电脑旁却需处理PPT的场景。",
+   "text": "Like when the deck is on your laptop, but you aren't",
+   "audio": "无旁白，节奏配乐持续推进，含人声切片。",
+   "role": "难处出现",
+   "link": "因果",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.0,
+   "end": 9.1,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "暖米色底居中弹出橙红色对话气泡特写，展示用户发给Claude的远程指令。",
+   "text": "I'm running late to an appointment. Can you export my pitch deck as a PDF and attach it to my 2 PM invite?",
+   "audio": "无旁白，鼓点配乐稳定律动。",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 9.1,
+   "end": 12.1,
+   "scale": "界面局部",
+   "camera": "拉",
+   "visual": "气泡拉远展开Dispatch手机页，Claude回复调取文件并现红线动效。",
+   "text": "Dispatch / Online / Sure thing — pulling up the deck now.",
+   "audio": "无旁白，轻快节拍持续。",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 12.1,
+   "end": 17.2,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "左手机右Mac分屏并由红卷线相连，电脑打开PPT点击菜单弹出PDF导出窗。",
+   "text": "Northgate Digital Strategy / Export As: Northgate_Pitch_v3 / PDF / Export",
+   "audio": "无旁白，鼓点与人声切片配乐稳步推进。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 17.2,
+   "end": 22.3,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "右侧硬切Finder选中PDF，再切日历打开会议窗将文件拖入附件。",
+   "text": "Northgate_Pitch_v3.pdf / Calendar / Northgate presentation",
+   "audio": "无旁白，鼓点与低音律动加强。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 22.3,
+   "end": 25.9,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "电脑淡出，Dispatch手机页移回中央，逐字回复PDF已高清导出并附至会议。",
+   "text": "Dispatch / Attached the PDF to your 2 PM with the client. Grabbed the version you edited at 9:47 this morning, exported at full quality. You're good to go.",
+   "audio": "无旁白，配乐鼓点过门收束本段。",
+   "role": "回报",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 25.9,
+   "end": 28.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯底居中黑色衬线字，引出在火车上检查开发构建的第二个场景。",
+   "text": "Or when it's time to check the build, but you're on the train",
+   "audio": "无旁白，律动鼓点衔接新段落。",
+   "role": "难处出现",
+   "link": "声音带过去",
+   "transition": "遮挡转场",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 28.5,
+   "end": 30.1,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "暖米色底居中弹出橙红气泡特写，指令启动开发服并截取Library页面发回。",
+   "text": "Start the dev server, screenshot the library page, and send it to me before the demo at 3PM. Please!",
+   "audio": "无旁白，节奏鼓点稳定推进。",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 30.1,
+   "end": 33.3,
+   "scale": "界面局部",
+   "camera": "拉",
+   "visual": "气泡拉远展现Dispatch手机页，Claude回复启动代码任务并现红波浪动效。",
+   "text": "Dispatch / On it — starting a code task to run the dev server and grab that screenshot.",
+   "audio": "无旁白，含人声切片的嘻哈配乐持续。",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 33.3,
+   "end": 39.0,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "左手机右Mac分屏红线相连，电脑启Claude Code终端跑命令并开深色网页。",
+   "text": "Claude Code v2.0.76 / Cueform / Library",
+   "audio": "无旁白，鼓点与贝斯持续律动。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 39.0,
+   "end": 43.1,
+   "scale": "界面全屏",
+   "camera": "移",
+   "visual": "左侧手机放大、右侧电脑缩小，手机实时播报已找到页面与卡片布局并准备截图。",
+   "text": "Dispatch / App's running — found the library page. / 22 preset cards in a 4-column grid under 「Cueform/Library」. Now getting the screenshot!",
+   "audio": "无旁白，轻快鼓点配乐持续。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 43.1,
+   "end": 47.5,
+   "scale": "界面局部",
+   "camera": "推",
+   "visual": "电脑淡出，手机居中收到深色Library截图，并逐字输出排版检查结果。",
+   "text": "Dispatch / Library / Rendering looks clean with new brand. Header in a 4-column grid. Each one has a thumbnail, title, description, primitive name, and duration.",
+   "audio": "无旁白，鼓点节奏微收准备转段。",
+   "role": "回报",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 47.5,
+   "end": 49.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯底居中两行黑色衬线字，引出要批处理150张照片却有晚餐计划的场景。",
+   "text": "Or when there are 150 photos to process, but you have dinner plans",
+   "audio": "无旁白，重拍衔接进入第三场景。",
+   "role": "难处升级",
+   "link": "声音带过去",
+   "transition": "遮挡转场",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 49.5,
+   "end": 51.3,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "暖米色底居中弹出橙红气泡特写，要求批处理桌面商店照片为1200px加水印。",
+   "text": "Can you batch process all the shop photos on my desktop? Size them as 1200px PNGs and add the white logo bottom-right. Ran out of time to do it myself 😬",
+   "audio": "无旁白，鼓点配乐推进。",
+   "role": "操作步骤",
+   "link": "因果",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 51.3,
+   "end": 53.7,
+   "scale": "界面局部",
+   "camera": "拉",
+   "visual": "气泡拉远展开Dispatch手机页，Claude回复找到照片开始批处理并现红线。",
+   "text": "Dispatch / Found them — starting the batch now. I'll ping you when it's done.",
+   "audio": "无旁白，配乐稳定推进。",
+   "role": "操作步骤",
+   "link": "同一样东西同一位置",
+   "transition": "匹配剪辑",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 53.7,
+   "end": 65.1,
+   "scale": "界面全屏",
+   "camera": "拉",
+   "visual": "左手机右台式机分屏，PixelForge导入百余张图裁方加水印后高速连闪批处理。",
+   "text": "PixelForge / Export with Watermark / JM",
+   "audio": "无旁白，61秒起鼓点与搓盘式切分加速，卡照片连闪。",
+   "role": "情绪高潮",
+   "link": "动作接着做",
+   "transition": "硬切",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 65.1,
+   "end": 67.1,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "右侧硬切弹出JM Ceramics保存窗，高亮选中Exports文件夹点击保存。",
+   "text": "JM Ceramics / Exports / Original / Save",
+   "audio": "无旁白，配乐恢复稳健节拍。",
+   "role": "操作步骤",
+   "link": "动作接着做",
+   "transition": "匹配剪辑",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 67.1,
+   "end": 69.5,
+   "scale": "界面全屏",
+   "camera": "移",
+   "visual": "左侧手机放大，右侧切回浅紫桌面显新文件夹，手机回复153张图已加水印保存。",
+   "text": "Dispatch / Done! 153 photos added to a new folder on your desktop sized at 1200x1200 and Dragon watermark added!",
+   "audio": "无旁白，鼓点进入尾声收束。",
+   "role": "回报",
+   "link": "因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 69.5,
+   "end": 73.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "暖米色纯底中央红点绽放成放射星芒图标，左移展开黑色衬线Claude品牌字定格。",
+   "text": "Claude",
+   "audio": "无旁白，配乐收尾重拍后自然淡出。",
+   "role": "品牌署名",
+   "link": "硬转",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.3,
+   "part": "产品亮相",
+   "what": "字卡点题口袋控桌面，手机配对页与红线动效建立跨端连接概念。"
+  },
+  {
+   "start": 4.3,
+   "end": 25.9,
+   "part": "办公场景演示",
+   "what": "演示外出时用手机指令导出PPT为PDF并附加至日历会议邀请。"
+  },
+  {
+   "start": 25.9,
+   "end": 47.3,
+   "part": "开发场景演示",
+   "what": "演示乘车时远程启开发服，截图Library页并回传检查结果。"
+  },
+  {
+   "start": 47.3,
+   "end": 69.5,
+   "part": "批处理高潮",
+   "what": "演示晚餐前批量裁图加水印153张，高频快闪强化效率回报。"
+  },
+  {
+   "start": 69.5,
+   "end": 73.5,
+   "part": "品牌收尾",
+   "what": "暖米底红点绽放为星芒图标，展开Claude字标利落收尾。"
+  }
+ ],
+ "rhythm": "全片无旁白，靠嘻哈鼓点驱动三段对称演示；每段按「字卡—气泡—双端分屏—手机回报」推进，61–65秒照片连闪提速造高潮，尾标利落收束。",
+ "audio_overall": {
+  "voice": "无旁白与人声口播，仅配乐中含节奏化无词人声切片。",
+  "music": "轻快律动的嘻哈放克风器乐，鼓点清晰、低音饱满。",
+  "sfx": "随节奏融入轻微界面交互与搓盘式过门音效，未喧宾夺主。"
+ },
+ "learn_points": [
+  {
+   "start": 4.3,
+   "end": 25.9,
+   "tag": "文案与结构",
+   "what": "用「场景字卡—气泡指令—分屏执行—结果回报」四步闭环，无旁白也清晰易懂。",
+   "how": "先2秒纯底字卡抛痛点，再弹气泡特写给指令，接左右分屏演示执行，最后手机居中弹出完成反馈。"
+  },
+  {
+   "start": 12.1,
+   "end": 17.2,
+   "tag": "界面动效",
+   "what": "手机电脑左右分屏，用动态红色卷曲线把「远程操控」可视化，抽象功能一眼看懂。",
+   "how": "左侧缩小放手机、右侧放大放电脑，中间加品牌色流动曲线，借缩放横移平滑切换视觉主次。"
+  },
+  {
+   "start": 53.7,
+   "end": 65.1,
+   "tag": "节奏与剪辑",
+   "what": "批处理百余张照片先慢后快，61秒起高速连闪卡鼓点提速，直观放大批量效率感。",
+   "how": "先慢速演示1张图的裁剪加水印步骤，再随鼓点提速高频连闪多张成品，最后硬切保存弹窗收束。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "纯UI动效与录屏加衬线字卡，无实拍或复杂三维，用Figma与AE即可复刻。"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全片由手机与电脑界面录屏动效及纯底排版字卡组成，无实拍。",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "节奏与剪辑"
+ ],
+ "note": "零旁白产品功能演示范本，适合学如何用「字卡+气泡+双端分屏红线」讲清跨端操作，并借批处理快闪卡点拉高节奏。",
+ "search_text": "无旁白产品演示 跨端双屏联动 暖米底衬线字卡 聊天气泡特写 拉镜展开手机界面 红色连线动效 批处理快闪卡点 嘻哈鼓点",
+ "cut_check": {
+  "neon_cuts": 20,
+  "snapped": 11,
+  "machine_cuts": 14,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

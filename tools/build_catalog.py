@@ -159,6 +159,19 @@ def main():
             it.pop("why_auto", None)
             it["form_by"] = "看过片"
             it.pop("kind_by", None)
+        # 看过片没有（2026-12-28 加）：搜出来的那一行末尾、看板详情、ai/ 清单都写这一句。全库绝大多数是模型读资料写的
+        if it.get("watched"):
+            it["seen"] = "看过：" + str(it["watched"])
+        elif shp.exists():
+            ck = str(json.loads(shp.read_text(encoding="utf-8")).get("checked") or "未核对")
+            it["seen"] = ("没看准：拆过镜头但描述有错、待重拆，等于没看" if ck.startswith("镜头描述有错")
+                          else f"看过：Neon 看整条拆过镜头（{ck.split('（')[0][:14]}），可按片段搜")
+        elif "【没看片】" in (it.get("why_cn") or ""):
+            it["seen"] = "没看片：成片这台电脑拿不到，看点照文字资料写的"
+        elif it.get("breakdown"):
+            it["seen"] = "没看片：看点来自广告拆解站的文字拆解"
+        else:
+            it["seen"] = "没看片：看点和分类是模型读资料写的，用之前先看原片"
         it["heat"], it["hot_score"] = heat_of(it)
         if not it.get("awards"):
             it.pop("awards", None)

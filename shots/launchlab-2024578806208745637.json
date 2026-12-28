@@ -1,0 +1,215 @@
+{
+ "id": "launchlab-2024578806208745637",
+ "video_duration": 35.3,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 103,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.4,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝网格背景，橙色发光方框旋转居中，白色大字显现。",
+   "text": "CREATE",
+   "audio": "无旁白，轻快松弛的Lo-Fi电子节拍与电钢琴和弦切入。",
+   "role": "开头钩子",
+   "link": "开头",
+   "transition": "叠化",
+   "cut": "开头"
+  },
+  {
+   "start": 1.4,
+   "end": 2.7,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝背景，白橙色水平速度线高速划过，白色大字居中微光。",
+   "text": "MOTION",
+   "audio": "无旁白，轻快Lo-Fi电子鼓点与温暖和弦延续。",
+   "role": "视觉吸引",
+   "link": "文案接续与字卡叠化",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 2.7,
+   "end": 3.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "蓝青渐变背景，青色几何圆框与方框旋转浮现，白色大字居中。",
+   "text": "GRAPHICS",
+   "audio": "无旁白，Lo-Fi节奏与电钢琴旋律平稳推进。",
+   "role": "强化主题",
+   "link": "文案接续与字卡叠化",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 3.5,
+   "end": 5.4,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝背景，居中深色卡片内白字在上，橙色字带光标逐字打出。",
+   "text": "With Natural Language",
+   "audio": "无旁白，轻快Lo-Fi配乐延续，鼓点律动清晰。",
+   "role": "交代核心方式",
+   "link": "文案接续与因果",
+   "transition": "叠化",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 5.4,
+   "end": 7.6,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝纯色背景，白色产品名居中由模糊变清晰，下方出现橙色渐隐横线。",
+   "text": "Replit Animation",
+   "audio": "无旁白，Lo-Fi电子配乐平稳延续。",
+   "role": "产品亮相",
+   "link": "因果引出产品名",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 7.6,
+   "end": 11.5,
+   "scale": "界面局部",
+   "camera": "图形动画",
+   "visual": "深蓝背景，居中模拟社媒帖子播放产品片，点赞转发数飙升并弹出互动通知。",
+   "text": "Alex Build @alexbuilds · 2m / Built this launch video in 30 seconds with no marketing team. The quality is insane. / Launches Today / Go viral.",
+   "audio": "无旁白，Lo-Fi电子鼓点与电钢琴旋律持续铺底。",
+   "role": "先给甜头",
+   "link": "产品效果展示",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 11.5,
+   "end": 15.1,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "深蓝网格背景，标题下方并排展示产品发布、融资、讲解三类动画预览卡片。",
+   "text": "Create any type of video. / Product Launches / Fundraise Announcements / $4,200,000 / Explainer Videos",
+   "audio": "无旁白，轻快Lo-Fi配乐延续，节奏均匀。",
+   "role": "展示适用场景",
+   "link": "界面场景扩展",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 15.1,
+   "end": 24.6,
+   "scale": "界面全屏",
+   "camera": "图形动画",
+   "visual": "深蓝背景左右分屏：左侧对话两次发指令，右侧实时生成并升级数据动效视频。",
+   "text": "What should we build today? / Make a launch video for my AI B2B SaaS / Here is your video! / Scale Your Business / No make it really POP / TOTAL REVENUE $842,000 / Just Ask. Describe your vision and watch it come to life instantly.",
+   "audio": "无旁白，Lo-Fi电子节拍与电钢琴旋律贯穿，氛围轻松。",
+   "role": "操作步骤与回报",
+   "link": "从效果转入操作演示",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 24.6,
+   "end": 29.5,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝微橙光晕背景，三行白色卖点文案依次自上而下浮现，末行带橙色下划线。",
+   "text": "Make your first video for free / Done in 3 mins / Go viral",
+   "audio": "无旁白，Lo-Fi配乐平稳延续，节奏舒缓。",
+   "role": "提炼卖点",
+   "link": "演示完总结卖点",
+   "transition": "叠化",
+   "cut": "软切或没测到"
+  },
+  {
+   "start": 29.5,
+   "end": 35.3,
+   "scale": "图形字卡",
+   "camera": "图形动画",
+   "visual": "深蓝微粒背景，白色大字显现，上方出现品牌标志，下方弹出白色网址按钮并有光扫过。",
+   "text": "replit / Start Creating / replit.com",
+   "audio": "无旁白，Lo-Fi电钢琴与鼓点延续至片尾自然收束。",
+   "role": "品牌署名与行动号召",
+   "link": "卖点收束引出行动号召",
+   "transition": "无",
+   "cut": "软切或没测到"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 7.6,
+   "part": "开头钩子与亮相",
+   "what": "快节奏图形字卡拆解自然语言做动效的能力，引出产品名。"
+  },
+  {
+   "start": 7.6,
+   "end": 15.1,
+   "part": "效果与场景展示",
+   "what": "先用社媒爆款帖子给甜头，再并排展示三类适用视频场景。"
+  },
+  {
+   "start": 15.1,
+   "end": 24.6,
+   "part": "核心功能演示",
+   "what": "左右分屏演示两轮自然语言对话，实时生成并升级动效视频。"
+  },
+  {
+   "start": 24.6,
+   "end": 35.3,
+   "part": "卖点总结与收尾",
+   "what": "三行卖点文案逐行强化转化门槛，最后落版品牌标志与网址。"
+  }
+ ],
+ "rhythm": "前3.5秒约1秒一换字卡快速抓人，随后放缓至2至4秒一屏；中段留近10秒完整演示两轮对话生成，片尾定版近6秒；全程配Lo-Fi鼓点，用叠化保持流畅。",
+ "audio_overall": {
+  "voice": "无旁白、无口播人声，全片靠英文大字卡与界面文字传达信息。",
+  "music": "全程轻快松弛的Lo-Fi电子节拍配电钢琴和弦，科技感温和。",
+  "sfx": "无明显独立音效，主要依靠背景音乐节奏带动画面过渡。"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 5.4,
+   "tag": "开头钩子",
+   "what": "把一句话拆成四张专属动效字卡，用视觉直接示范「动效」和「自然语言」概念。",
+   "how": "深色全屏字卡每词1至1.5秒叠化，MOTION配速度线、Language配打字光标，无旁白也吸睛。"
+  },
+  {
+   "start": 7.6,
+   "end": 11.5,
+   "tag": "文案与结构",
+   "what": "产品亮相后不急讲操作，先用模拟社媒爆款帖子和数据飙升给足结果甜头。",
+   "how": "居中放高对比社媒卡片，内嵌成品动画，同步让点赞转发数快速跳涨并弹出粉丝通知，底部配简短结果文案。"
+  },
+  {
+   "start": 15.1,
+   "end": 24.6,
+   "tag": "界面动效",
+   "what": "左右分屏演示两轮对话，用第二句「让它更出彩」前后对比直观呈现AI迭代能力。",
+   "how": "左聊右播分屏布局，先出基础蓝字柱状图，再发一句改稿指令，加载后切出高对比霓虹数据面板形成强烈反差。"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "全片为矢量图形字卡与模拟UI动效，无需实拍，用AE或代码动效即可高还原复刻。"
+ },
+ "form": "混合",
+ "form_why": "约一半为图形字卡动画，约一半为模拟产品与社媒界面动效。",
+ "learn": [
+  "界面动效",
+  "文案与结构",
+  "开头钩子"
+ ],
+ "note": "无旁白SaaS发布片范本，用词义可视化字卡开场，先借社媒爆款结果给甜头，再以左右分屏两轮对话对比直观展现AI改稿能力。",
+ "search_text": "无旁白产品发布片 词义动效字卡 打字机光标 模拟社媒爆款数据飙升 三栏场景卡片 左右分屏对话演示 前后效果对比 Lo-Fi电子配乐",
+ "cut_check": {
+  "neon_cuts": 9,
+  "snapped": 2,
+  "machine_cuts": 2,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}

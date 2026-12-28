@@ -1,0 +1,123 @@
+{
+ "id": "ref-films-loom-camera-bubble-tip",
+ "video_duration": 25.3,
+ "by": "gemini-4-neon-medium",
+ "date": "2026-12-28",
+ "secs": 78,
+ "checked": "未核对",
+ "problems": [],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 12.7,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "Loom录屏网页界面，中上方圆形气泡内女主播口播，悬停气泡先放大再缩回小圆",
+   "text": "loom / Bringing video messaging to work. / 2015 founded / $73m in funding / 9m users / 120k companies / Top teams choose Loom",
+   "audio": "台词：英文女声介绍悬停调整摄像头气泡大小，可从小到大来回切换；无配乐与音效",
+   "role": "开头点题与尺寸演示",
+   "link": "开头",
+   "transition": "变形",
+   "cut": "开头"
+  },
+  {
+   "start": 12.7,
+   "end": 15.6,
+   "scale": "近景",
+   "camera": "固定",
+   "visual": "圆形气泡展开铺满主屏，灰高领女主播在卧室背景前正面口播，底部露出网页白边",
+   "text": "Top teams choose Loom",
+   "audio": "台词：英文女声说可切换全屏仅录摄像头，无配乐与音效",
+   "role": "全屏口播功能演示",
+   "link": "气泡展开动画自然接续",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 15.6,
+   "end": 21.6,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "切回网页录屏，左下角圆形气泡切换为静态头像照，加载转圈后恢复实时视频",
+   "text": "loom / Bringing video messaging to work. / 2015 founded / $73m in funding / 9m users / 120k companies / Top teams choose Loom / Switch Photo",
+   "audio": "台词：英文女声补充可切换静态头像或添加相框，背景有轻微环境底噪，无配乐",
+   "role": "进阶功能切换演示",
+   "link": "动作接着做且口播连贯",
+   "transition": "硬切",
+   "cut": "硬切(机测)"
+  },
+  {
+   "start": 21.6,
+   "end": 25.3,
+   "scale": "界面全屏",
+   "camera": "固定",
+   "visual": "屏幕中央弹出相框选择窗，点选红色春节边框，左下角气泡加上花纹外框，主播微笑",
+   "text": "Add a frame / Add some flair to your recordings with themed frames! / None / Lunar New Year / Early Spring / Use this frame",
+   "audio": "无口播，仅有轻微环境底噪，无配乐与音效",
+   "role": "装饰相框演示与收尾",
+   "link": "点击图标触发弹窗接续",
+   "transition": "无",
+   "cut": "硬切(机测)"
+  }
+ ],
+ "structure": [
+  {
+   "start": 0.0,
+   "end": 4.5,
+   "part": "直给核心技巧",
+   "what": "边录屏边口播，开门见山点出可调整摄像头气泡大小"
+  },
+  {
+   "start": 4.5,
+   "end": 15.6,
+   "part": "尺寸与全屏演示",
+   "what": "边讲边实操，依次展示悬停选大小、放大缩小及全屏模式"
+  },
+  {
+   "start": 15.6,
+   "end": 25.3,
+   "part": "附加玩法收尾",
+   "what": "补充静态头像和主题相框两个彩蛋功能，套上边框微笑结束"
+  }
+ ],
+ "rhythm": "节奏平缓自然，类似一镜到底录屏演示，靠口播与点击操作推进。前15秒依次演示气泡缩放与全屏，后10秒放缓补充头像与相框玩法，结尾静默留白3秒展示成品。",
+ "audio_overall": {
+  "voice": "全程英文女声真人口播，语速适中自然，结尾约3.5秒无口播",
+  "music": "无背景音乐",
+  "sfx": "无后期音效，后半段含轻微室外环境底噪"
+ },
+ "learn_points": [
+  {
+   "start": 0.0,
+   "end": 12.8,
+   "tag": "文案与结构",
+   "what": "用产品本身录屏讲产品功能，所见即所得，无需额外包装就说清操作路径",
+   "how": "用界面全屏直接录屏，开场5秒内一句话说清功能，随后口播与鼠标悬停点击同步推进，省去多余过渡和字幕"
+  },
+  {
+   "start": 15.6,
+   "end": 25.3,
+   "tag": "界面动效",
+   "what": "讲完主功能后顺手给两个「彩蛋」玩法，用弹窗加相框的直观变化拉升趣味性",
+   "how": "在主演示后用「as a bonus」过渡，依次演示切静态图和弹窗选主题相框，选定后留3秒静默展示效果"
+  }
+ ],
+ "remake": {
+  "level": "低",
+  "why": "纯桌面录屏加真人或数字人口播，无复杂剪辑和特效，直接录屏即可轻松复刻"
+ },
+ "form": "界面录屏与动效",
+ "form_why": "全程为桌面录屏界面演示，内嵌摄像头气泡口播，无额外实拍镜头",
+ "learn": [
+  "文案与结构",
+  "界面动效"
+ ],
+ "note": "适合学极简产品小技巧短片：用自家录屏工具直接自证功能，口播与鼠标操作同步，讲完主功能再补两个轻量彩蛋，成本低且直观。",
+ "search_text": "桌面录屏 画中画口播 产品小技巧 所见即所得 同步实操 气泡缩放 全屏切换 主题相框 彩蛋收尾 无配乐干声",
+ "cut_check": {
+  "neon_cuts": 3,
+  "snapped": 3,
+  "machine_cuts": 4,
+  "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
+ }
+}
