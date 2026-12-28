@@ -12,7 +12,7 @@
 用户原话：「数量非常多……但是良莠不齐，很多都没必要」「要精选一下我们能拿来当做模仿或学习的，当然也不要精简太过头」「可以是几百条精品，但每个分类必须要有至少三条对比，而且每个分类你觉得确实留不下三条的就要再去找」「后期是要与运镜库和视频风格库和爆款拆解库和音乐音效库同时作为视频制作的基础设施来用的……不能徒有其表」。找片主要按「给什么产品做的」和「想学哪一点」；他说自己还不太懂片种，多在做的过程中探索。收藏功能他说先不做。
 
 - **范围**：只留 AI 产品的发布片和广告、用 AI 做的宣传片、传统大牌广告。游戏演示、教程、访谈和发布会片段不进库（`build_catalog.py` 里过滤，raw 里还在）。
-- **精选 1,016 条**（`tier=精选`），其余 9,402 条是备选池，12-09 起不放网站，存 `pool/备选池.json`。
+- **精选 1,091 条**（`tier=精选`，2026-12-27；其中国内 196 条），其余约 9,600 条是备选池，12-09 起不放网站，存 `pool/备选池.json`。12-27 新进的 74 条国内片都没看过片，看点开头标了【没看片】。
 - **怎么定的**：按硬信号（团队标记、策展人打分、奖项榜单、投放排名、播放加点赞率）圈 1,834 条候选 → 17 批 sonnet 子代理按 `curate/说明.md` 逐条读资料打 1–5 分、标 `product` / `form` / `learn`、写一句 `note` → `tools/apply_curation.py` 合成 `tools/curation.json`：4 分以上进精选，冷门类（汽车、硬件、美妆、服饰、游戏、语音、口播、信息流）3 分的补位。**模型只读资料，没看片。**
 - **新字段**：`tier`、`keep`（分数）、`product`（给什么产品做的，16 类）、`learn`（值得学哪一点，10 类，1–3 个）、`form`（画面形式，7 类）、`note`（凭什么值得学）。
 - **每类条数**都在 3 条以上：产品最少的是美妆个护 12、硬件与机器人 13；学什么最少的是结尾引导 13；片种最少的是科普解说 12。「产品 × 学什么」交叉后有些格子不到 3 条（比如食品饮料 × 界面动效），多数是本来就不搭的组合。
@@ -33,7 +33,7 @@
 | Vivago MCP 广告拆解站（`mcpads`） | 71 | https://vivago-mcp-scripts.vercel.app/ |
 | Opus 5.5 客户视频库（`opus55lab`） | 3242 | https://opus55-video-lab.vercel.app/ |
 | 品牌官方 YouTube 频道（`yt-official`） | 977 | https://www.youtube.com/ |
-| B站高播放广告 / 发布片（`bilibili`） | 26 | https://www.bilibili.com/ |
+| B站高播放广告 / 发布片（`bilibili`） | 63 | https://www.bilibili.com/ |
 | YouTube Ads Leaderboard（`yt-ads-leaderboard`） | 39 | https://www.thinkwithgoogle.com/ |
 | 戛纳国际创意节（`cannes-lions`） | 50 | https://www.canneslions.com/ |
 | 超级碗广告（USA Today Ad Meter）（`superbowl`） | 50 | https://admeter.usatoday.com/ |
@@ -44,6 +44,8 @@
 | AI 影像比赛与工作室作品（`ai-films`） | 59 | 多个站，见 NOTE.md |
 | 新片场（间接收的）（`xinpianchang-indirect`） | 1 | https://www.xinpianchang.com/recommend/editor |
 | 关键词搜到的 AI 广告片（YouTube + B站）（`search-ai-ads`） | 33 | 多个站，见 NOTE.md |
+| 广告门案例库（`adquan`，12-27） | 32 | https://www.adquan.com/ |
+| 国内奖项：金瞳奖（`cn-awards`，12-27） | 50 | https://www.adquan.com/prizeCcma |
 
 - 按片种：产品发布片 3542、功能演示 3415、动效片 1337、其他 986、游戏交互 577、品牌片 493、科普解说 476、AI制作短片 305、教程 249、电视广告 242、信息流广告 185、MV与创意短片 164、口播广告 33
 - 片种分类可信度：中 7487、高 3737、低 780（低＝模型只看片名也拿不准的，按片种检索默认不含）
@@ -160,7 +162,7 @@ python -I -X utf8 mcp/server.py facets
 
 ## 没收到的（被卡住）
 
-见 `sources.json` 的 `blocked` 和 `进度.md`。主要是**新片场编辑推荐页**（全站滑块验证）和 **TikTok Creative Center Top Ads**（要登录）。
+见 `sources.json` 的 `blocked` 和 `进度.md`。主要是**新片场编辑推荐页**（全站滑块验证）、**TikTok Creative Center Top Ads**（要登录）；12-27 加了数英（403）、广告门文章页（读 100 篇后出验证页）、B站搜索接口（412）、YouTube 单条视频下载（要登录）。
 
 ## 公开的事（2026-12-08 用户定）
 用户原话：「即使我之前给你的内部的网站，其实也是公开的，所以不需要太在意是否必须私有，直接公开就行。这个网站也是要给同事直接使用的。」所以仓库和在线版都是公开的。仍然不进仓库的只有内部站的原始下载文件（体积大、带同事姓名，见 `.gitignore`）；目录里的团队标记只有人数。在线版由 `tools/pack_site.py` 打包、`.github/workflows/pages.yml` 发布。

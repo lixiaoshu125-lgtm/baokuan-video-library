@@ -1,4 +1,4 @@
-# 片种：AI制作短片（精选 39 条，2026-12-18 生成）
+# 片种：AI制作短片（精选 40 条，2026-12-27 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -30,6 +30,7 @@
 - `ai-films-7b4f68e023`｜Proxy｜The Dor Brothers｜75秒｜2026-08-02｜6万播放｜AI制作短片｜AI生成影像｜学：节奏与剪辑、声音与配乐、AI制作手法｜Dor Brothers的76秒AI科幻短片，6.1万播放、点赞3439（5.6%），节奏紧凑强音效，可学AI短片节奏｜https://www.youtube.com/watch?v=2O4oaSYAQsw
 - `ai-platform-showcase-19463949d4`｜The Herd | Gen-4 | Runway｜Runway Gen-4｜108秒｜2025-04-01｜6万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、故事与情感｜Runway官方Gen-4短片，同一批角色多镜头一致性，108秒；学AI短片的一致性展示。｜https://www.youtube.com/watch?v=Z0P6qjMUl34
 - `ai-platform-showcase-2c0094c7ab`｜LET US EXPLORE | AI Short Film | Runway Gen:48 Winner "Best ｜Runway Gen:48｜85秒｜2023-10-22｜5万播放｜AI制作短片｜AI生成影像｜学：故事与情感、幽默与创意、AI制作手法｜Runway Gen:48 最佳角色奖，85 秒，4.5 万播放，可学 AI 短片的角色塑造与幽默。｜https://www.youtube.com/watch?v=7K65pYWa220
+- `adquan-168808f91d`｜顺丰AIGC新年短片：爱生活的人，生活藏不住｜顺丰速运｜?秒｜2025-01-13｜4万播放｜AI制作短片｜AI生成影像｜学：AI制作手法、故事与情感｜顺丰 2025 新年 AIGC 短片《爱生活的人，生活藏不住》，讲这一年里「藏不住」的小确幸。品牌自己发的 AI 短片，广告门 3.8 万浏览。用的什么模型文章摘要没写。 没看片。｜https://www.adquan.com/article/349284
 - `ai-films-ae769037de`｜大旱之年，祭司与旱魃的决斗盛宴｜《傩·方相》AI获奖短片｜（B站 AI 短片）｜206秒｜2026-09-01｜2万播放｜AI制作短片｜AI生成影像｜学：画面与运镜、故事与情感｜AI获奖短片，3分半、2万播放、954赞（约4.8%）；傩文化国风神话视觉可参考。｜https://www.bilibili.com/video/BV1dytg6cEyM
 - `ai-platform-showcase-13598a6845`｜LAPSE | AI Short Film Runway Gen:48 | Winner "Best Craft"｜Runway Gen:48｜107秒｜2024-02-05｜1万播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Gen:48 最佳制作奖，画面完成度高，1.4 万播放 540 赞；限时赛事成片参考。｜https://www.youtube.com/watch?v=qfC9u96wHXw
 - `ai-platform-showcase-e63af4d023`｜Feast | AI Short Film | Winner of Runway Gen:48 Fourth Editi｜Runway Gen:48｜123秒｜2025-04-28｜1万播放｜AI制作短片｜AI生成影像｜学：故事与情感、AI制作手法｜Runway Gen:48第四届获奖短片，2分钟，以食物与饥饿为意象；有奖项背书，适合学AI短片的意象叙事。｜https://www.youtube.com/watch?v=yZefgqg2OU8

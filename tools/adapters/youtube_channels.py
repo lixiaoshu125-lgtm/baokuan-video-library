@@ -1,9 +1,10 @@
 """品牌官方 YouTube 频道里播放最高的短片 → raw/yt-official/items.json
-用法：python -I -X utf8 tools/adapters/youtube_channels.py
+用法：python -I -X utf8 tools/adapters/youtube_channels.py                     （全部频道重取，会整份重写 items.json）
+      python -I -X utf8 tools/adapters/youtube_channels.py --only ElevenLabs,SlackHQ  （只取这几个频道，并进现有 items.json，别的频道不动；NOTE.md 末尾追加一段）
 用 yt-dlp 只取列表元数据（标题、播放、时长、大概日期、封面），不下载视频。频道清单在 youtube_channels.json。
 片种是按标题关键词猜的（Introducing / Meet → 产品发布片 等），看点是机器写的，why_auto=true。
 """
-import json, re, subprocess, datetime
+import json, re, subprocess, datetime, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -24,8 +25,11 @@ def kind_of(title, industry):
     return "功能演示" if industry in SOFT and re.search(r"feature|update|new in|what'?s new", t) else "品牌片"
 
 
+ONLY = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
 items, notes = [], []
 for handle, brand, industry in cfg["channels"]:
+    if ONLY and handle not in ONLY:
+        continue
     url = f"https://www.youtube.com/@{handle}/videos"
     try:
         r = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "600", "--extractor-args",
@@ -56,6 +60,15 @@ for handle, brand, industry in cfg["channels"]:
     print(handle, len(es))
 
 OUT.mkdir(parents=True, exist_ok=True)
+if ONLY:
+    old = json.loads((OUT / "items.json").read_text(encoding="utf-8"))
+    have = {x["url"] for x in old}
+    new = [x for x in items if x["url"] not in have]
+    (OUT / "items.json").write_text(json.dumps(old + new, ensure_ascii=False, indent=0), encoding="utf-8")
+    with (OUT / "NOTE.md").open("a", encoding="utf-8") as f:
+        f.write(f"\n## {TODAY} 只补这几个频道（--only）\n" + "\n".join(notes) + f"\n新增 {len(new)} 条，共 {len(old) + len(new)} 条。\n")
+    print("新增", len(new), "共", len(old) + len(new))
+    sys.exit()
 (OUT / "items.json").write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
 (OUT / "NOTE.md").write_text(
     f"# 品牌官方 YouTube 频道\n\n- 来源：各品牌官方 YouTube 频道的「视频」页（清单在 tools/adapters/youtube_channels.json）\n"

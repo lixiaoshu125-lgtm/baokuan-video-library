@@ -42,13 +42,15 @@
    "key": "adquan",
    "name": "广告门案例库",
    "url": "https://www.adquan.com/",
-   "what": "国内广告案例。"
+   "what": "国内广告案例。12-27 读了 100 篇文章页，挑 32 条（没看片）；之后被验证页拦住。",
+   "how": "python -I -X utf8 raw/adquan/_scripts/pages.py（在 _scripts 下跑）→ raw/adquan/_scripts/build.py；见 NOTE.md"
   },
   {
    "key": "cn-awards",
    "name": "国内奖项与榜单",
-   "url": "",
-   "what": "TopDigital、金瞳奖、长城奖、ONE SHOW 大中华区、B站营销榜等。"
+   "url": "https://www.adquan.com/prizeCcma",
+   "what": "金瞳奖 2023–2026 短片 / 视频类金奖以上 50 条（只有名单上的片名、品牌、奖项，没看片）。长城奖、TopDigital 没收到。",
+   "how": "raw/cn-awards/_scripts/ccma.py → build.py；见 NOTE.md"
   },
   {
    "key": "bilibili",
@@ -145,6 +147,30 @@
    "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
    "date": "2026-12-07",
    "why": "不登录只给 4 条，「View More」要登录 TikTok 商务账号。没有登录、没有绕。用户自己登录后可以再采（每条有行业、目标、点赞、CTR 档、预算档）。"
+  },
+  {
+   "name": "数英 DIGITALING",
+   "url": "https://www.digitaling.com/projects",
+   "date": "2026-12-27",
+   "why": "用如实 UA 访问首页、项目库都返回 403 Access Restricted。没绕。长城奖、TopDigital 的名单页也主要在数英上，所以这两个奖一起没收。"
+  },
+  {
+   "name": "广告门文章页",
+   "url": "https://www.adquan.com/article/<文章号>",
+   "date": "2026-12-27",
+   "why": "间隔 1.2 秒连续读到第 100 篇后，开始返回阿里云机器人验证页。没绕，停了。封面图另有防盗链。"
+  },
+  {
+   "name": "B站搜索接口",
+   "url": "https://api.bilibili.com/x/web-interface/search/type",
+   "date": "2026-12-27",
+   "why": "如实 UA、间隔 1.5 秒，第 4 次请求起返回 412。没绕。单条视频信息接口（x/web-interface/view）正常。"
+  },
+  {
+   "name": "YouTube 单条视频下载",
+   "url": "https://www.youtube.com/",
+   "date": "2026-12-27",
+   "why": "yt-dlp 取频道列表正常，下单条视频报 Sign in to confirm you’re not a bot。没用任何人的登录。所以 12-15 那 4 条镜头描述没法对着原片改，YouTube 上的国内品牌官方片也没法交 Neon 看。"
   }
  ]
 }
