@@ -4,7 +4,7 @@
  "by": "gemini-4-neon-medium",
  "date": "2026-12-28",
  "secs": 121,
- "checked": "未核对",
+ "checked": "已核对",
  "problems": [],
  "shots": [
   {
@@ -237,5 +237,6 @@
   "snapped": 7,
   "machine_cuts": 14,
   "rule": "Neon 切点 0.6 秒内有 ffmpeg scdet(5) 切点就对齐"
- }
+ },
+ "check_note": "2026-12-28 截帧核对：每镜抽头中尾三格（短于 1.5 秒的抽中间一格），Sonnet 逐格对画面和屏上文字，12 镜都对得上。镜头运动、声音、转场方式静帧看不出，没核。"
 }

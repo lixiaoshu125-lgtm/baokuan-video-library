@@ -2,9 +2,9 @@
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接｜看过片没有（「没看片」的看点是模型读资料写的）。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
-- `launchlab-1957489735527502301`｜ElevenLabs：Introducing the Eleven Music API.｜ElevenLabs｜39秒｜2025-08-18｜2447万播放｜产品发布片｜界面录屏与动效｜学：界面动效、文案与结构｜Eleven Music API发布片，2446万播放，团队9次标记：整体好×5、字幕好×2、特效、动效，学字幕与特效。｜https://x.com/ElevenLabs/status/1957489735527502301｜看过
-- `launchlab-1958219938881257525`｜ElevenLabs：We are launching the Eleven v3 (alpha) API.｜ElevenLabs｜31秒｜2025-08-20｜819万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、节奏与剪辑｜整体好×4、值得复刻×1，820万播放；31秒带人声界面Demo，语音类发布片标杆。｜https://x.com/ElevenLabs/status/1958219938881257525｜看过
-- `launchlab-1988266430731616491`｜GNOMI：Introducing @GnomiApp  Voice-Powered News AI Agent in ｜GNOMI｜74秒｜2025-11-11｜222万播放｜产品发布片｜界面录屏与动效｜学：界面动效、文案与结构｜GNOMI语音新闻智能体，团队标整体好×3、值得复刻×3、动效好，74秒，学语音产品演示。｜https://x.com/GnomiApp/status/1988266430731616491｜看过
+- `launchlab-1957489735527502301`｜ElevenLabs：Introducing the Eleven Music API.｜ElevenLabs｜39秒｜2025-08-18｜2447万播放｜产品发布片｜混合｜学：声音与配乐、界面动效、文案与结构｜适合API与音频工具发布片参考，用代码变形接卡片横滑，结合提示词解码与曲风实时切换，清晰展示生成效果。｜https://x.com/ElevenLabs/status/1957489735527502301｜看过
+- `launchlab-1958219938881257525`｜ElevenLabs：We are launching the Eleven v3 (alpha) API.｜ElevenLabs｜31秒｜2025-08-20｜819万播放｜产品发布片｜界面录屏与动效｜学：开头钩子、界面动效、声音与配乐｜用低语轻笑的元对话把语音情绪标签演出来，再借浅景深代码微距与逐字高亮讲清API用法，适合AI开发工具发布片参考。｜https://x.com/ElevenLabs/status/1958219938881257525｜看过
+- `launchlab-1988266430731616491`｜GNOMI：Introducing @GnomiApp  Voice-Powered News AI Agent in ｜GNOMI｜74秒｜2025-11-11｜222万播放｜产品发布片｜界面录屏与动效｜学：界面动效、声音与配乐、文案与结构｜适合语音类AI产品参考：用多语唤醒加拉镜丝滑入屏，中段克制留白、纯靠真实低延迟语音问答与同步字幕证明产品力。｜https://x.com/GnomiApp/status/1988266430731616491｜看过
 - `launchlab-2099547227223908568`｜ElevenLabs：Introducing voice, music, image, and video genera｜ElevenLabs｜44秒｜2026-09-14｜202万播放｜产品发布片｜混合｜学：节奏与剪辑、界面动效、文案与结构｜团队标记 6 次（整体好×4、值得复刻×2），201 万播放、2164 赞，高密度剪辑展示多模态 MCP，是同类标杆。｜https://x.com/ElevenLabs/status/2099547227223908568｜没看片
 - `launchlab-2082850828340064408`｜ElevenLabs：Introducing Character Casting in ElevenCreative A｜ElevenLabs｜28秒｜2026-07-30｜7万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、节奏与剪辑、界面动效｜整体好四人、值得复刻三人标记，28秒；学语音产品的演示节奏与字幕。｜https://x.com/ElevenLabs/status/2082850828340064408｜没看片
 - `launchlab-2057155693623361667`｜ElevenLabs：Introducing Speech Engine.｜ElevenLabs｜54秒｜2026-05-20｜5万播放｜产品发布片｜界面录屏与动效｜学：文案与结构、界面动效｜ElevenLabs Speech Engine发布片，团队标整体好×4，54秒，学语音产品如何用基础节奏讲清楚。｜https://x.com/ElevenLabs/status/2057155693623361667｜没看片
