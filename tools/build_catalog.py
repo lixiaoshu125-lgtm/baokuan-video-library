@@ -143,7 +143,10 @@ def main():
                     if sh.get(k):
                         it[k + "_guess"], it[k] = it.get(k), sh[k]
                 it["form_by"] = "看过片"
-            it["shots_n"] = len(sh.get("shots") or [])
+            if str(sh.get("checked") or "").startswith("镜头描述有错"):   # 核对出大错、待重拆的：文件留着，但不算有镜头描述
+                sh = {}
+            if sh.get("shots"):
+                it["shots_n"] = len(sh["shots"])
             if (sh.get("remake") or {}).get("level"):
                 it["remake_ai"] = sh["remake"]
         it["heat"], it["hot_score"] = heat_of(it)

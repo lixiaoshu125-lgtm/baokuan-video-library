@@ -24,6 +24,9 @@
   "awards": [
    "金瞳奖 2026 商业短片组-最佳脚本 金奖",
    "金瞳奖 2026 商业短片组-最佳商业短片 银奖"
+  ],
+  "film": [
+   "https://file.adquan.com/uploads_img/1761977422hacsn.mp4"
   ]
  },
  {
@@ -49,6 +52,9 @@
   "maker": "中好 上海",
   "awards": [
    "金瞳奖 2026 商业短片组-最佳创意 金奖"
+  ],
+  "film": [
+   "https://file.adquan.com/uploads_img/17471301045b4xz.mp4"
   ]
  },
  {
@@ -71,7 +77,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "木瓜创意"
+  "maker": "木瓜创意",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1782926752176787.mp4",
+   "https://oss.adquan.com/uploads_img/1782927102836646.mp4"
+  ]
  },
  {
   "title": "沃尔玛「入口有回声」：一条听馋了的中秋广告",
@@ -94,7 +104,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "天与空"
+  "maker": "天与空",
+  "film": [
+   "https://file.adquan.com/uploads_img/1759219760htrzq.mp4"
+  ]
  },
  {
   "title": "小鹏GX真诚破局｜快餐时代，我们为什么要做一支8分钟视频？",
@@ -116,7 +129,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "天与空"
+  "maker": "天与空",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1779444225946436.mp4",
+   "https://oss.adquan.com/uploads_img/1779444703547672.mp4"
+  ]
  },
  {
   "title": "文明 X 康师傅｜什么饮料让他宁可等待一万年？",
@@ -138,7 +155,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "文明广告"
+  "maker": "文明广告",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1778556268848811.mp4"
+  ]
  },
  {
   "title": "顺丰AIGC新年短片：爱生活的人，生活藏不住",
@@ -158,7 +178,11 @@
   "why_cn": "【没看片】顺丰 2025 新年 AIGC 短片《爱生活的人，生活藏不住》，讲这一年里「藏不住」的小确幸。品牌自己发的 AI 短片，广告门 3.8 万浏览。用的什么模型文章摘要没写。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1736763681erakw.mp4",
+   "https://file.adquan.com/uploads_img/1736764616hpbrq.mp4"
+  ]
  },
  {
   "title": "vivo拉美圣诞节TVC：欢聚时刻，请手机“让座”",
@@ -180,7 +204,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "Pre.1极昼广告"
+  "maker": "Pre.1极昼广告",
+  "film": [
+   "https://file.adquan.com/uploads_img/1766998649c3a6y.mp4"
+  ]
  },
  {
   "title": "把演唱会高光拍进社交圈，vivo V70 让“我”成为故事的主角",
@@ -201,7 +228,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "Pre.1极昼广告"
+  "maker": "Pre.1极昼广告",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1776155516835230.mp4"
+  ]
  },
  {
   "title": "洋河马年新春TVC：无代言也能出圈，以“骉”破局新春营销红海",
@@ -222,7 +252,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "十相 Full Sense"
+  "maker": "十相 Full Sense",
+  "film": [
+   "https://file.adquan.com/uploads_img/1770705081j3a2i.mp4",
+   "https://file.adquan.com/uploads_img/17707050928qa4b.mp4"
+  ]
  },
  {
   "title": "技能五和子棋合体，11.11在京东抽象演绎“技能买家具”",
@@ -243,7 +277,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "飞扬广告（北京）"
+  "maker": "飞扬广告（北京）",
+  "film": [
+   "https://file.adquan.com/uploads_img/17622505904p1w3.mp4"
+  ]
  },
  {
   "title": "京东618：把字玩「坏」，以旧换新",
@@ -265,7 +302,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "走神OGK"
+  "maker": "走神OGK",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1783068565193552.mp4",
+   "https://oss.adquan.com/uploads_img/1783068521635251.mp4"
+  ]
  },
  {
   "title": "转转x朱珠：这次名正言顺「耍大牌」了",
@@ -287,7 +328,12 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "木瓜创意"
+  "maker": "木瓜创意",
+  "film": [
+   "https://file.adquan.com/uploads_img/1755679141ohw3u.mp4",
+   "https://file.adquan.com/uploads_img/1755679367a1g8n.mp4",
+   "https://file.adquan.com/uploads_img/1755679445wqdkv.mp4"
+  ]
  },
  {
   "title": "饿了么六一TVC丨《陪你一起不装了》",
@@ -307,7 +353,10 @@
   "why_cn": "【没看片】饿了么六一短片《陪你一起不装了》，抓「我不是大人，我只是在装大人」这句话。广告门 4.5 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1751942608bqyfw.mp4"
+  ]
  },
  {
   "title": "美团买药x美林母亲节：只有你，会这样记录。",
@@ -329,7 +378,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "凡人广告"
+  "maker": "凡人广告",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1778495451452633.mp4"
+  ]
  },
  {
   "title": "阿里云品牌片：中国招牌 亮相世界",
@@ -349,7 +401,10 @@
   "why_cn": "【没看片】阿里云品牌片《中国招牌 亮相世界》，从第一个 Made in China 标签讲到中国企业出海。广告门 3 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1748922110whxs5.mp4"
+  ]
  },
  {
   "title": "当AI教练走进苗寨：联想，让梦发生",
@@ -371,7 +426,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "天与空"
+  "maker": "天与空",
+  "film": [
+   "https://file.adquan.com/uploads_img/17470226597nd2s.mp4"
+  ]
  },
  {
   "title": "AI重构办公，职场自有松弛",
@@ -392,7 +450,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "BU蓝昊"
+  "maker": "BU蓝昊",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1780028453374957.mp4"
+  ]
  },
  {
   "title": "钉钉DingTalk Real 产品tvc「你的数字之手」",
@@ -412,7 +473,10 @@
   "why_cn": "【没看片】钉钉 DingTalk Real 产品 TVC「你的数字之手」。国内 AI 办公产品的官方产品片，广告门 1.3 万浏览；文章几乎没有文字说明。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1767588818inv7t.mp4"
+  ]
  },
  {
   "title": "钉钉年终审判丨产品经理公开处刑：一万个你不知道的优化！",
@@ -432,7 +496,10 @@
   "why_cn": "【没看片】钉钉「年终审判」：让产品经理被公开处刑，借吐槽讲一年里做了哪些优化。广告门 2 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1736404386sd7ik.mp4"
+  ]
  },
  {
   "title": "百度×邱贻可：高考主题影片《人生的发球权》",
@@ -454,7 +521,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "盘马弯弓 PMWG"
+  "maker": "盘马弯弓 PMWG",
+  "film": [
+   "https://file.adquan.com/uploads_img/1751004814qyr0n.mp4"
+  ]
  },
  {
   "title": "LxU × 字节跳动｜央视春晚还没开播，我们和客户已经守在电视前了",
@@ -476,7 +546,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "LxU以乘"
+  "maker": "LxU以乘",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1777007939383150.mp4",
+   "https://oss.adquan.com/uploads_img/1777007951217711.mp4"
+  ]
  },
  {
   "title": "LxU × 伊利｜那首 BGM 响起，我们都哭了",
@@ -497,7 +571,12 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "LxU以乘"
+  "maker": "LxU以乘",
+  "film": [
+   "https://file.adquan.com/uploads_img/1763546032cpk0z.mp4",
+   "https://file.adquan.com/uploads_img/1763546415r41ex.mp4",
+   "https://file.adquan.com/uploads_img/1763546441isbe3.mp4"
+  ]
  },
  {
   "title": "经典广告复刻，谁的DNA又动了？",
@@ -517,7 +596,11 @@
   "why_cn": "【没看片】京东 3C 数码上新季：复刻经典老广告来卖新品。广告门 3.3 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1745594624sjm90.mp4",
+   "https://file.adquan.com/uploads_img/1745595299uw5fq.mp4"
+  ]
  },
  {
   "title": "杨天真 × 天猫618超级发布：《广告之后更精彩》",
@@ -537,7 +620,10 @@
   "why_cn": "【没看片】天猫 618 超级发布和杨天真合作的《广告之后更精彩》，讲每个时代的广告记忆。广告门 3.1 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1751368294w4z5p.mp4"
+  ]
  },
  {
   "title": "MAX竟然把广告拍成了复联大片？！",
@@ -559,7 +645,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "MAX"
+  "maker": "MAX",
+  "film": [
+   "https://file.adquan.com/uploads_img/1752578435lq7g2.mp4",
+   "https://file.adquan.com/uploads_img/1752578510cz7n6.mp4"
+  ]
  },
  {
   "title": "创维老电视退休大会：首批“00后”率先退休",
@@ -580,7 +670,11 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "有氧YOYA"
+  "maker": "有氧YOYA",
+  "film": [
+   "https://file.adquan.com/uploads_img/1750237675p1mzg.mp4",
+   "https://file.adquan.com/uploads_img/1750232331gobu5.mp4"
+  ]
  },
  {
   "title": "精臣“拍了贴”智能标签机品牌TVC《城市逃离计划》",
@@ -600,7 +694,10 @@
   "why_cn": "【没看片】精臣「拍了贴」智能标签机品牌 TVC《城市逃离计划》。国内小硬件的品牌片，广告门 1.7 万浏览；文章没有摘要。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1751015932ndgmz.mp4"
+  ]
  },
  {
   "title": "领克设计理念宣传片：行于对立，美在颠覆",
@@ -621,7 +718,10 @@
   "why_cn": "【没看片】领克设计理念宣传片《行于对立，美在颠覆》。广告门 1.6 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1749808331i6o7v1.mp4"
+  ]
  },
  {
   "title": "新蓝标数字 × 东风奕派｜当团圆走向日常相见",
@@ -643,7 +743,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "蓝色光标传播集团"
+  "maker": "蓝色光标传播集团",
+  "film": [
+   "https://oss.adquan.com/uploads_img/1771041736256562.mp4"
+  ]
  },
  {
   "title": "阿道夫×王一博｜为什么我们的头发，一代不如一代？",
@@ -664,7 +767,10 @@
   "why_auto": true,
   "region": "国内",
   "lang": "zh",
-  "maker": "凡人广告"
+  "maker": "凡人广告",
+  "film": [
+   "https://file.adquan.com/uploads_img/1750761726zybeu.mp4"
+  ]
  },
  {
   "title": "京东冰洗厨卫年货节：好产品自己会“演戏”",
@@ -685,6 +791,12 @@
   "why_cn": "【没看片】京东冰洗厨卫年货节：三支 TVC 都做成电影预告片的样子，让家电「演戏」。广告门 2 万浏览。",
   "why_auto": true,
   "region": "国内",
-  "lang": "zh"
+  "lang": "zh",
+  "film": [
+   "https://file.adquan.com/uploads_img/1739874674qlesy.mp4",
+   "https://file.adquan.com/uploads_img/1739874587u4kd8.mp4",
+   "https://file.adquan.com/uploads_img/1739874792y48ir.mp4",
+   "https://file.adquan.com/uploads_img/173994244683iko.mp4"
+  ]
  }
 ]

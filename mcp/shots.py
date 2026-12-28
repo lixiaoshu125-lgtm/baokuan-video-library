@@ -14,6 +14,7 @@ ONLINE = "https://lixiaoshu125-lgtm.github.io/baokuan-video-library/"
 HEAD_WORDS = ("开头", "开场", "片头", "前3秒", "前三秒", "头3秒", "第一镜", "钩子")
 TAIL_WORDS = ("结尾", "收尾", "片尾", "最后", "落版", "结束")
 _cache = None
+BAD = "镜头描述有错"   # shots 文件的 checked 以这几个字开头：核对出大错、还没重拆的。按片段搜不返回，get 时带一句提醒，原文留着
 
 
 def load():
@@ -179,6 +180,8 @@ def search_shots(query="", tag="", scale="", part="", near="", kind="", product=
         return out
     hits = []
     for sid, d in db.items():
+        if str(d.get("checked") or "").startswith(BAD):
+            continue
         it = d["_item"]
         if kind and it.get("kind") != kind:
             continue
@@ -255,7 +258,10 @@ def get_shots(id):
     d = load().get(id)
     if not d:
         return None
-    return {k: v for k, v in d.items() if not k.startswith("_")}
+    out = {k: v for k, v in d.items() if not k.startswith("_")}
+    if str(d.get("checked") or "").startswith(BAD):
+        out = {"提醒": "这份镜头描述核对出大错、还没重拆，别照着用；哪里错看 check_note", **out}
+    return out
 
 
 if __name__ == "__main__":

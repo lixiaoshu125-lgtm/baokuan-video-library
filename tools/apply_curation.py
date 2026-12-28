@@ -3,6 +3,7 @@
 规则（用户 2026-12-08 定的方向：精选几百条、别删过头、每个分类至少 3 条能对比）：
 - keep ≥ 4 进精选；
 - keep = 3 但属于冷门类的也补进精选（THIN_P 里的产品、口播广告、信息流广告、真人口播），标 promo；
+- 评审条目带 "hold": true 的不管几分都留在备选池（2026-12-28 加：有硬证据但没找到成片的，比如只有获奖名单）；
 - 其余进备选池；keep = 1（不是成片）的 build 时不进库。
 """
 import json
@@ -18,7 +19,8 @@ for f in sorted((ROOT / "curate").glob("out_*.json")):
 cur = {}
 for i, r in R.items():
     promo = r["keep"] == 3 and (r["kind"] in ("信息流广告", "口播广告") or r["product"] in THIN_P or r["form"] == "真人口播")
-    cur[i] = {"keep": r["keep"], "tier": "精选" if r["keep"] >= 4 or promo else "备选", "product": r["product"],
+    promo = promo and not r.get("hold")
+    cur[i] = {"keep": r["keep"], "tier": "精选" if (r["keep"] >= 4 or promo) and not r.get("hold") else "备选", "product": r["product"],
               "form": r["form"], "learn": r["learn"], "kind": r["kind"], "note": r["note"]}
     if promo:
         cur[i]["promo"] = True

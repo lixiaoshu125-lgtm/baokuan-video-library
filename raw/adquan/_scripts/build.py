@@ -48,6 +48,7 @@ for aid, (brand, ind, kind, ai, tags, why, awards) in S.items():
     if p['agency']: it['maker'] = p['agency']
     if awards: it['awards'] = awards
     assert p['mp4'], aid
+    it['film'] = p['mp4']   # 文章页内播放器的片源（12-27 读到的）；直接打开直链没试通，从文章页里播
     out.append(it)
 json.dump(out, open('items.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print(len(out))

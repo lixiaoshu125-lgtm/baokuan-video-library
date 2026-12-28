@@ -80,7 +80,10 @@ def _shot_text(s):
                 raw = p.read_text(encoding="utf-8", errors="ignore")
                 if ext == ".json":
                     try:
-                        walk(json.loads(raw))
+                        dj = json.loads(raw)
+                        if isinstance(dj, dict) and str(dj.get("checked") or "").startswith("镜头描述有错"):
+                            continue   # 核对出大错、待重拆的，不拿来算相似
+                        walk(dj)
                     except ValueError:
                         parts.append(raw)
                 else:

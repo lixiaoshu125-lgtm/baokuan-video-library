@@ -374,6 +374,7 @@ function openCard(id){
     ${bd?`<h4>逐条拆解（来自 MCP 广告拆解站）</h4>${bd}`:""}
     ${row("发布文案 / 广告正文（节选）", s.text)}
     <h4>链接</h4><p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></p>
+    ${(s.film||[]).length?`<p>成片（${s.film.length} 段）：${s.film.map((f,i)=>/bilibili\.com/.test(f)?`<a href="${esc(f)}" target="_blank" rel="noopener">B站 ${i+1} ↗</a>`:"").join(" ")||"嵌在上面这个文章页里，点开文章就能播"}</p>`:""}
     ${s.page_url?`<p>收录页：<a href="${esc(s.page_url)}" target="_blank" rel="noopener">${esc(s.page_url)}</a>${s.internal?"（公司内部站）":""}</p>`:""}
     <div class="ask">跟 AI 这样说：<b>参考爆款视频库里的 ${esc(s.id)}，先看原片拆结构，再给我的〔产品〕做一条〔时长〕的〔片种〕</b></div>
     <div class="lic">来源：${esc(s.source_name)}${(s.also_in||[]).length?"；也出现在："+esc(s.also_in.join("、")):""}<br>卡号：<code>${esc(s.id)}</code>　片子版权归品牌和制作方，这里只存链接和元数据。</div></div>`;
