@@ -2,9 +2,12 @@
 用法：python -I -X utf8 tools/build_catalog.py
 做的事：校验字段 → 给卡号 → 跨来源按原片链接去重（同一条片合成一张卡，保留有人写看点的那份）→ 算热度档 → 写 统计.json。
 """
-import hashlib, json, re, datetime
+import hashlib, json, re, datetime, sys
 from collections import Counter, OrderedDict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sou  # noqa: E402  总表：通用名、片种（原件在 repos\\ziyuanku-zongbiao，2026-12-31）
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw"
@@ -192,6 +195,7 @@ def main():
     cat = [{**{k: it[k] for k in first if it.get(k) is not None}, **{k: v for k, v in it.items() if k not in first and v is not None}}
            for it in order]
     # 用户 2026-12-09 定：没进精选的不放在网站里（打开慢）。备选池单独存 pool/备选池.json：留在仓库里，不进看板、不发布到网页。
+    sou.unify("爆款", cat)   # 用途（uses）换成各库统一的片种叫法
     pool = [x for x in cat if x["tier"] != "精选"]
     cat = [x for x in cat if x["tier"] == "精选"]
     (ROOT / "pool").mkdir(exist_ok=True)

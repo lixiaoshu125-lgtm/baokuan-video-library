@@ -32,6 +32,7 @@ _ix = {}
 _souspec = importlib.util.spec_from_file_location("sou", ROOT / "tools" / "sou.py")   # 搜索词怎么配、搜不到怎么说（七个库共用的做法，2026-12-22）
 sou = importlib.util.module_from_spec(_souspec)
 _souspec.loader.exec_module(sou)
+sou.LIB = "爆款"
 _online_ids = None
 
 
@@ -128,7 +129,7 @@ _alias_cache = {}
 
 
 def _hay0(s):
-    return " ".join(str(s.get(k) or "") for k in ("id", "title", "title_cn", "brand", "maker", "kind", "industry", "sub_industry",
+    return " ".join(str(s.get(k) or "") for k in ("id", "title", "title_cn", "brand", "maker", "kind", "uses", "form", "product", "industry", "sub_industry",
                                                    "tags", "awards", "why_cn", "text", "source_name", "channel")).lower()
 
 
@@ -157,6 +158,7 @@ def hay(s):
 
 def search_videos(query="", product="", learn="", form="", jiang="", yang="", tier="精选", kind="", industry="", ai_made="", region="", source="", min_views=0, max_duration=0,
                   min_duration=0, since="", picked_only=False, award_only=False, sort="default", limit=15, include_low_conf=False):
+    kind = sou.fit(kind, catalog(), lambda s: s.get("kind"))
     items = catalog() if tier == "精选" else pool() if tier == "备选" else catalog() + pool()   # 默认只在精选里找
     allx = catalog() + pool()
     F = [("product", product, "product"), ("learn", learn, "learn"), ("form", form, "form"), ("kind", kind, "kind"),
@@ -471,8 +473,11 @@ def handle(req):
             reply(id_, error={"code": -32602, "message": f"没有这个工具：{p.get('name')}"})
             return
         try:
-            res = fn(**(p.get("arguments") or {}))
-            reply(id_, {"content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False, indent=1)}]})
+            a = p.get("arguments") or {}
+            res = fn(**a)
+            if p.get("name") in ("search_videos", "search_shots"):
+                res = sou.finish(res, a.get("query", ""))
+            reply(id_, {"content": [{"type": "text", "text": sou.dump(res)}]})
         except Exception as e:
             reply(id_, {"content": [{"type": "text", "text": f"出错：{e}"}], "isError": True})
     elif m in ("resources/list", "prompts/list"):
