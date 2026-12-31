@@ -1,4 +1,4 @@
-# 给「大模型与AI助手」做的片（精选 60 条，2026-12-28 生成）
+# 给「大模型与AI助手」做的片（精选 63 条，2026-12-31 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接｜看过片没有（「没看片」的看点是模型读资料写的）。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -61,4 +61,7 @@
 - `launchlab-8080183114213410010`｜OpenAI - The Intelligence Age｜OpenAI｜149秒｜2025-02-09｜无热度数据｜品牌片｜图形动画｜学：文案与结构、界面动效、节奏与剪辑｜Builders Club为OpenAI做的品牌片，顶级制作；用界面里的点讲发明史，学概念化叙事。｜https://builders-club.com/3d-motion/openai-the-intelligence-age｜没看片
 - `launchlab-8905257618375298109`｜Hall of Questions｜Perplexity｜90秒｜2025-01-01｜无热度数据｜品牌片｜混合｜学：故事与情感、文案与结构｜Sandwich联合制作的Perplexity实拍品牌片，以问题为叙事资产，大型复杂制作，可学品牌叙事。｜https://sandwich.co/work/perplexity-questions/｜没看片
 - `launchlab-8886855500817170969`｜Apple Intelligence - Genius Film 1｜Apple Intelligence｜60秒｜2024-01-01｜无热度数据｜品牌片｜混合｜学：幽默与创意、文案与结构｜Apple Marcom用短喜剧把AI写成用户的帮手，一片只绑一个功能和一个胜利时刻；学功能叙事。｜https://www.oneclub.org/awards/theoneshow/-award/57859/genius-campaign/｜没看片
+- `ref-films-google-circle-objects`｜Circle to Search 一次认出多样东西｜Google｜38秒｜?｜无热度数据｜功能演示｜混合｜学：界面动效、文案与结构｜看过片：一张房间照片拆成一棵卡片树：先逐个描边框出来，再抠下来飞出去带名字，再各长出一排商品卡，最后拉远看全貌。｜https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GGL_SamsungUnpacked_v18_1080p.mp4｜看过
+- `ref-films-openai-canvas-writing`｜Introducing canvas：写作演示｜OpenAI｜23秒｜?｜无热度数据｜功能演示｜界面录屏与动效｜学：界面动效｜看过片：打字时镜头怎么跟：先让人看清整个输入框，快打完才推近跟到句尾，最后整屏只剩一个发送键。｜https://openai.com/index/introducing-canvas/｜看过
+- `ref-films-gemini-edit-one-by-one`｜Gemini 改图：一句话改一步｜Google｜20秒｜?｜无热度数据｜功能演示｜混合｜学：界面动效、文案与结构｜看过片：同一张空房间照片，机位不动，一句话加一样：墙变色、书架、沙发、地毯、茶几，前面改的都留着，越看越满。｜https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/ImageEditingGemini_Inline_XZuiDzE.mp4｜看过
 - `koubo-ads-7cf72d663d`｜I just raised $15M to build a cheating company｜Cluely｜43秒｜2025-06-20｜3万播放｜口播广告｜真人口播｜学：文案与结构｜创始人 43 秒竖屏融资公告，标题自带话题，可补创始人出镜短片类；播放仅 2.9 万。｜https://www.youtube.com/watch?v=yap8iSeY8vE｜没看片

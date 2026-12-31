@@ -66610,5 +66610,732 @@
 "media": {
 "poster": "thumbs/ref-films-tella-agent-launch.jpg"
 }
+},
+{
+"id": "ref-films-crunch-reaper",
+"title": "Crunch Fitness “Reaper”",
+"brand": "Crunch Fitness",
+"tier": "精选",
+"note": "看过片：健身房 16 秒搞笑广告：黑底、两台跑步机、一个包袱，第 6 秒拉到全景才看见老人旁边跑着死神，小预算也拍得出。",
+"product": "公益文旅及其他品牌",
+"learn": [
+"幽默与创意",
+"文案与结构"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "其他",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】健身房 16 秒搞笑广告：黑底、两台跑步机、一个包袱，第 6 秒拉到全景才看见老人旁边跑着死神，小预算也拍得出。值得学的几处：0–6 秒 白发老人在跑步机上边走边对镜头说话，看着像普通顾客采访；6–12 秒 切到全景，隔壁跑步机上是拿镰刀的死神，老人越走越快；12–16 秒 黑底一行字 WHATEVER MOTIVATES YOU，再出标。",
+"url": "https://www.shootonline.com/shoot_video2/the-best-work-you-may-never-see-crunch-fitness-reaper",
+"ext_id": "crunch-reaper",
+"duration_s": 16,
+"tags": [
+"实拍",
+"幽默",
+"健身房",
+"本地门店",
+"小成本"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。自家没照它做过。",
+"published_approx": "2010",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品宣传片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-mellow-pharma-spoof",
+"title": "Mellow Mushroom 仿药品广告",
+"brand": "Mellow Mushroom",
+"tier": "精选",
+"note": "看过片：披萨店照抄药品广告的腔调：恩爱夫妻、暖光、底部说明小字，笑点都在小字里，拍法便宜，餐厅小店能照搬。",
+"product": "食品饮料",
+"learn": [
+"幽默与创意",
+"文案与结构"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "食品饮料",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】披萨店照抄药品广告的腔调：恩爱夫妻、暖光、底部说明小字，笑点都在小字里，拍法便宜，餐厅小店能照搬。值得学的几处：2–24 秒 中年夫妻散步进店、喂披萨，下方压着药品广告那种说明条；26–31 秒 挂听诊器的医生凑到桌边。",
+"url": "https://www.shootonline.com/shoot_video2/best-work-you-may-never-see-boone-oakleys-pharma-ad-spoof-mellow-mushroom/",
+"ext_id": "mellow-pharma-spoof",
+"duration_s": 31,
+"tags": [
+"实拍",
+"幽默",
+"餐厅",
+"披萨店",
+"恶搞"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。旁白没听。连锁披萨店，不是单间小店。自家没照它做过。",
+"published_approx": "2016-09",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品宣传片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-airpods-bounce",
+"title": "AirPods《Bounce》",
+"brand": "Apple",
+"tier": "精选",
+"note": "看过片：戴上耳机，整座城变成蹦床：一件不合常理的事一级一级加码，普通街道靠黑白、机位和音乐做成一个整体。",
+"product": "手机电脑等消费电子",
+"learn": [
+"画面与运镜",
+"节奏与剪辑",
+"声音与配乐"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【Neon 看过整条并抽帧核过（2026-12-20 前后，本机原片）】戴上耳机，整座城变成蹦床：一件不合常理的事一级一级加码，普通街道靠黑白、机位和音乐做成一个整体。值得学的几处：0–6.2 秒 只有三个动作：拿盒子、戴上、喊一声放歌；没有音乐，功能在这里讲完；6.2–25.8 秒 走路带弹 → 原地弹起 → 跳过人头 → 背摔弹起 → 跳车顶，鼓点 11.3 秒砸进；25.8–28.7 秒 楼顶俯拍他张开手停在半空，产品名压在身上。",
+"url": "https://www.youtube.com/watch?v=e7syNpGzcrk",
+"ext_id": "airpods-bounce",
+"duration_s": 30,
+"tags": [
+"实拍",
+"黑白",
+"卡点音乐",
+"无对白",
+"耳机"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。网址是别人转传的 30 秒日本电视版。自家没照它做过。",
+"published_approx": "2019-06",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "YouTube",
+"uses": [
+"产品宣传片"
+],
+"keep": 4,
+"watched": "Neon 看过整条并抽帧核过（2026-12-20 前后，本机原片）",
+"form_by": "看过片",
+"seen": "看过：Neon 看过整条并抽帧核过（2026-12-20 前后，本机原片）",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-airpods-stroll",
+"title": "iPhone 7 + AirPods《Stroll》",
+"brand": "Apple",
+"tier": "精选",
+"note": "看过片：戴上耳机走路就不管重力：先在地上越走越像跳舞，再给一个小证据，再整个人贴墙走；高潮后音乐停 4 秒只剩街声。",
+"product": "手机电脑等消费电子",
+"learn": [
+"画面与运镜",
+"声音与配乐",
+"节奏与剪辑"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【逐帧看过整条、量过声音（2026-12-20 前后，本机原片）】戴上耳机走路就不管重力：先在地上越走越像跳舞，再给一个小证据，再整个人贴墙走；高潮后音乐停 4 秒只剩街声。值得学的几处：5.8–20.1 秒 戴上耳机，在地面上越走越像跳舞，14 秒不离地；20.1–33.6 秒 靠墙一翻，帽子停在墙上不掉；然后贴墙走、横站在车身上；50.4–55.5 秒 回到白天地面，音乐突然停，只剩街声，像刚醒过来；55.5–60.9 秒 音乐和产品名一起回来。",
+"url": "https://www.youtube.com/watch?v=WpeQMg6YUH0",
+"ext_id": "airpods-stroll",
+"duration_s": 61,
+"tags": [
+"实拍",
+"黑白",
+"卡点音乐",
+"无对白",
+"耳机"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。自家没照它做过。",
+"published_approx": "2016",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "YouTube",
+"uses": [
+"产品宣传片"
+],
+"keep": 4,
+"watched": "逐帧看过整条、量过声音（2026-12-20 前后，本机原片）",
+"form_by": "看过片",
+"seen": "看过：逐帧看过整条、量过声音（2026-12-20 前后，本机原片）",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-path-weld-quality",
+"title": "Exceptional Weld Quality",
+"brand": "Path Robotics",
+"tier": "精选",
+"note": "看过片：机械臂焊接看这条：全景看手臂怎么摆，中近景看火星和蓝烟，极近景压暗只看焊枪沿缝走，最后给焊好的缝。",
+"product": "硬件与机器人",
+"learn": [
+"画面与运镜",
+"节奏与剪辑"
+],
+"form": "实拍",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "其他",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】机械臂焊接看这条：全景看手臂怎么摆，中近景看火星和蓝烟，极近景压暗只看焊枪沿缝走，最后给焊好的缝。值得学的几处：0–6 秒 车间全景，几台机械臂在长工件两侧焊，蓝烟升起；7–15 秒 侧面近景，焊枪斜着插到缝上，蓝白弧光、橙色火花；再到暗背景里火星呈扇形炸开；16–22 秒 极近景，几乎全黑，只见焊枪沿缝慢慢走，一点青白光和橙色熔池；23–29 秒 焊好的缝特写。",
+"url": "https://www.path-robotics.com/videos/exceptional-weld-quality",
+"ext_id": "path-weld-quality",
+"duration_s": 30,
+"tags": [
+"实拍",
+"工厂",
+"机械臂",
+"焊接",
+"微距特写"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。发布时间页面没写。自家没照它做过。",
+"film": [
+"https://fast.wistia.net/embed/iframe/djb55rcr3t"
+],
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-chobani-dear-alice",
+"title": "Dear Alice（加长版）",
+"brand": "Chobani",
+"tier": "精选",
+"note": "看过片：二维手绘讲一家人：前面全是做饭、摘菜、长桌吃饭的日常，最后用冰箱上奶奶的一封信把它们串起来，亲情不直说。",
+"product": "食品饮料",
+"learn": [
+"故事与情感",
+"画面与运镜"
+],
+"form": "图形动画",
+"kind": "品牌片",
+"kind_conf": "中",
+"industry": "食品饮料",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】二维手绘讲一家人：前面全是做饭、摘菜、长桌吃饭的日常，最后用冰箱上奶奶的一封信把它们串起来，亲情不直说。值得学的几处：0–45 秒 大树下长桌吃饭、厨房、田里、远处的城市，都是日常；65–75 秒 冰箱前凑近孩子，冰箱上贴着奶奶的信。",
+"url": "https://x.com/bjornerix/status/1413934779062423555",
+"ext_id": "chobani-dear-alice",
+"duration_s": 79,
+"tags": [
+"手绘动画",
+"二维动画",
+"情感",
+"亲情",
+"田园"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。制作 The Line，导演 Bjørn-Erik Aschim。不是一镜到底，是多个镜头剪的。自家没照它做过。",
+"published_approx": "2021-07",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "X",
+"uses": [
+"品牌片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-autodesk-same-page",
+"title": "Be on the Same Page（工地传话）",
+"brand": "Autodesk Construction Cloud",
+"tier": "精选",
+"note": "看过片：把「大家说不到一块」演成传话：一人一个镜头往下传，越传越歪，最后楼上真造出一座大瀑布，再出软件名。",
+"product": "其他软件与互联网服务",
+"learn": [
+"幽默与创意",
+"故事与情感",
+"文案与结构"
+],
+"form": "实拍",
+"kind": "电视广告",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】把「大家说不到一块」演成传话：一人一个镜头往下传，越传越歪，最后楼上真造出一座大瀑布，再出软件名。值得学的几处：0–35 秒 工头喊话，工人、对讲机、办公室、电话一个接一个往下传；37–47 秒 所有人抬头，楼顶出现带棕榈树的大瀑布，打出 BE ON THE SAME PAGE。",
+"url": "https://www.shootonline.com/shoot_video2/goodby-silverstein-director-gary-freedman-miscommunicate-constructive-comedy-spot-autodesk/",
+"ext_id": "autodesk-same-page",
+"duration_s": 48,
+"tags": [
+"实拍",
+"幽默",
+"故事片",
+"团队沟通"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。场景多在工地；软件只在落版出现，没演「用上就顺了」。台词没听。代理 Goodby Silverstein，导演 Gary Freedman。自家没照它做过。",
+"published_approx": "2022-07",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品宣传片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-clear-swipe-done",
+"title": "Clear 官网演示：右滑划掉一项、收成一摞",
+"brand": "Clear",
+"tier": "精选",
+"note": "看过片：清单勾掉一项的好样子：整屏大色块，右滑、变绿打勾划线、停 0.8 秒让人看清，再掉下去变灰，下面的补上来。",
+"product": "其他软件与互联网服务",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】清单勾掉一项的好样子：整屏大色块，右滑、变绿打勾划线、停 0.8 秒让人看清，再掉下去变灰，下面的补上来。值得学的几处：11.4–13.6 秒 左边露出绿边，划线划过去；整行变绿打勾，停约 0.8 秒；往下掉、变暗灰，下面的行顶上来。",
+"url": "https://www.useclear.com/",
+"ext_id": "clear-swipe-done",
+"duration_s": 15,
+"tags": [
+"界面录屏",
+"大色块",
+"清单",
+"手机软件"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。官网录屏，不是包装过的片；发布时间没写。第二段（scene-02，3.4–8 秒）是清单一条条被吸成一摞小卡。自家没照它做过。",
+"film": [
+"https://useclear.com/videos/scene-01.mp4"
+],
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-things-meet-all-new",
+"title": "Meet the all-new Things",
+"brand": "Things（Cultured Code）",
+"tier": "精选",
+"note": "看过片：待办软件的发布片：斜着贴近拍清单，三项连着勾出节奏，全勾完立刻切字卡。",
+"product": "其他软件与互联网服务",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】待办软件的发布片：斜着贴近拍清单，三项连着勾出节奏，全勾完立刻切字卡。值得学的几处：22.5–24.5 秒 斜俯大特写三条待办，每隔约 0.4 秒勾掉一条：浅蓝底扫过、方框打勾、字变灰。",
+"url": "https://culturedcode.com/things/",
+"ext_id": "things-meet-all-new",
+"duration_s": 71,
+"tags": [
+"界面录屏",
+"字卡快剪",
+"清单",
+"斜角特写"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。首发年份没核。自家没照它做过。",
+"film": [
+"https://static.culturedcode.com/things/videos/2026-06-25-meet-things-remastered-2/meettheallnewthings.mp4"
+],
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-google-circle-objects",
+"title": "Circle to Search 一次认出多样东西",
+"brand": "Google",
+"tier": "精选",
+"note": "看过片：一张房间照片拆成一棵卡片树：先逐个描边框出来，再抠下来飞出去带名字，再各长出一排商品卡，最后拉远看全貌。",
+"product": "大模型与AI助手",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "混合",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】一张房间照片拆成一棵卡片树：先逐个描边框出来，再抠下来飞出去带名字，再各长出一排商品卡，最后拉远看全貌。值得学的几处：10.7–12.3 秒 照片斜放在黑底上，吊灯、桌、椅、碗依次被发光的圆角框框出来，约 1 秒框完；12.9–14.2 秒 抠下来的东西沿细线飞到四周，落稳后才出名字；16.7–22.5 秒 每样东西拉出一排商品卡，镜头拉远看见整棵树，再收进手机。",
+"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GGL_SamsungUnpacked_v18_1080p.mp4",
+"ext_id": "google-circle-objects",
+"duration_s": 38,
+"tags": [
+"三维渲染",
+"界面录屏",
+"识别",
+"照片",
+"卡片"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。谷歌博客页里的片，网址是片子直链。自家没照它做过。",
+"published_approx": "2026-02",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-framer-ai-home",
+"title": "Framer AI 首页演示",
+"brand": "Framer",
+"tier": "精选",
+"note": "看过片：一句话生成网页：打字时一下贴到四倍、画面跟着光标往右滑，再退回整框；然后网页先出蓝色线框、再一块块填实。",
+"product": "Agent与办公效率",
+"learn": [
+"界面动效",
+"节奏与剪辑"
+],
+"form": "界面录屏与动效",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】一句话生成网页：打字时一下贴到四倍、画面跟着光标往右滑，再退回整框；然后网页先出蓝色线框、再一块块填实。值得学的几处：0.4–2.8 秒 输入框居中打字 → 一下贴到约 4 倍，只剩一行大字，画面跟着光标往右滑约 0.6 秒 → 退回整框；3.4–8.6 秒 一边窄栏是那句话，另一边画布上导航、大标题、主图、三张卡依次长出来，先线框后填内容，每 0.3–0.8 秒一块。",
+"url": "https://www.framer.com/ai/",
+"ext_id": "framer-ai-home",
+"duration_s": 21,
+"tags": [
+"界面录屏",
+"黑底蓝光",
+"打字",
+"线框"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。话在右、成品在左；先打完话再长，不是边打边长。自家没照它做过。",
+"published_approx": "2026",
+"film": [
+"https://framerusercontent.com/assets/ejDJI6YCqjhk88qIQ858e36L04E.mp4"
+],
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-openai-canvas-writing",
+"title": "Introducing canvas：写作演示",
+"brand": "OpenAI",
+"tier": "精选",
+"note": "看过片：打字时镜头怎么跟：先让人看清整个输入框，快打完才推近跟到句尾，最后整屏只剩一个发送键。",
+"product": "大模型与AI助手",
+"learn": [
+"界面动效"
+],
+"form": "界面录屏与动效",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】打字时镜头怎么跟：先让人看清整个输入框，快打完才推近跟到句尾，最后整屏只剩一个发送键。值得学的几处：1.6–4.6 秒 白底输入框逐字打，3 秒起用约 0.7 秒推近到 3 倍并往右跟，只见句尾几个词和发送键；4.8–6 秒 切成一个超大的黑色发送键，缩一下像按下去。",
+"url": "https://openai.com/index/introducing-canvas/",
+"ext_id": "openai-canvas-writing",
+"duration_s": 23,
+"tags": [
+"界面录屏",
+"白底",
+"打字",
+"极简"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。自家没照它做过。",
+"published_approx": "2024-10",
+"film": [
+"https://videos.ctfassets.net/kftzwdyauwt9/ZlMEcMywr12mpiqmcDHb3/c9a08e4cede72f46c3c17d360878d7e5/Canvas_Writing_V1.mp4"
+],
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-gemini-edit-one-by-one",
+"title": "Gemini 改图：一句话改一步",
+"brand": "Google",
+"tier": "精选",
+"note": "看过片：同一张空房间照片，机位不动，一句话加一样：墙变色、书架、沙发、地毯、茶几，前面改的都留着，越看越满。",
+"product": "大模型与AI助手",
+"learn": [
+"界面动效",
+"文案与结构"
+],
+"form": "混合",
+"kind": "功能演示",
+"kind_conf": "中",
+"industry": "AI与软件",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】同一张空房间照片，机位不动，一句话加一样：墙变色、书架、沙发、地毯、茶几，前面改的都留着，越看越满。值得学的几处：1.7–17 秒 照片上弹出一句要求，约 1 秒后画面就地变一样，每步约 3.5 秒，五步。",
+"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/ImageEditingGemini_Inline_XZuiDzE.mp4",
+"ext_id": "gemini-edit-one-by-one",
+"duration_s": 20,
+"tags": [
+"界面录屏",
+"改图",
+"同机位",
+"分步"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。角落有水印。谷歌博客页里的片，网址是片子直链。自家没照它做过。",
+"published_approx": "2025-08",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-apple-mac-studio-2026",
+"title": "Mac Studio 产品片（2026）",
+"brand": "Apple",
+"tier": "精选",
+"note": "看过片：硬件讲规格数字的好样子：黑底，一个数字撑满整屏，一拍换一个词，讲完一组切一段芯片画面喘口气。",
+"product": "手机电脑等消费电子",
+"learn": [
+"文案与结构",
+"节奏与剪辑",
+"画面与运镜"
+],
+"form": "混合",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音】硬件讲规格数字的好样子：黑底，一个数字撑满整屏，一拍换一个词，讲完一组切一段芯片画面喘口气。值得学的几处：9–16 秒 18-CORE CPU、UP TO 40 CORE GPU、614 GB/S，窄高的银灰大字撑满画面，UP TO 小小地塞在旁边；37–43 秒 36、80、1.2 TB/S 再来一组，UP、TO、80 逐词换。",
+"url": "https://www.apple.com/105/media/us/mac-studio/2026/e5b92529-6fd3-439c-9461-9d111718310f/films/product/mac-studio-product-tpl-us-2026_16x9.m3u8",
+"ext_id": "apple-mac-studio-2026",
+"duration_s": 78,
+"tags": [
+"三维渲染",
+"字卡快剪",
+"黑底",
+"大字",
+"参数"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。数字是整块换上去的，没有滚动上涨；产品单独成镜，不和数字同框。网址是苹果官网的片子直链。自家没照它做过。",
+"published_approx": "2026",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
+},
+{
+"id": "ref-films-insta360-x5-launch",
+"title": "Insta360 X5 发布片",
+"brand": "Insta360",
+"tier": "精选",
+"note": "看过片：续航和充电两个数这样讲：机身透出发光的电池配一行大字，再插上线，让机身屏幕自己从 69% 走到 80%。",
+"product": "手机电脑等消费电子",
+"learn": [
+"文案与结构",
+"画面与运镜"
+],
+"form": "混合",
+"kind": "产品发布片",
+"kind_conf": "中",
+"industry": "消费电子",
+"ai_made": "非AI",
+"heat": "无热度数据",
+"why_cn": "【抽帧看过整条，2026-12-31；秒数看图对过，没听声音；只细看了 135–142 秒】续航和充电两个数这样讲：机身透出发光的电池配一行大字，再插上线，让机身屏幕自己从 69% 走到 80%。值得学的几处：135.7–142 秒 暗场里透出机内发蓝光的电池，大字 3 HOUR RUN TIME；再插上充电线，旁边大字 80% IN 20 MINS，机身屏上的数跟着走。",
+"url": "https://media.insta360.com/static/02fe766efa9b0d34491aea32187d0941/X5-launch-Lock-final-EN.mp4",
+"ext_id": "insta360-x5-launch",
+"duration_s": 221,
+"tags": [
+"三维渲染",
+"实拍",
+"大字",
+"参数"
+],
+"region": "海外",
+"lang": "en",
+"ref_note": "2026-12-31 照资源库缺口单补的。整条 221 秒，别的段没细看。网址是官网的片子直链。自家没照它做过。",
+"published_approx": "2025",
+"source": "ref-films",
+"source_name": "团队拆过的参考片",
+"platform": "官网 / 其他",
+"uses": [
+"产品发布片"
+],
+"keep": 4,
+"watched": "抽帧看过整条，2026-12-31；秒数看图对过，没听声音；只细看了 135–142 秒",
+"form_by": "看过片",
+"seen": "看过：抽帧看过整条，2026-12-31；秒数看图对过，没听声音；只细看了 135–142 秒",
+"hot_score": 0.0,
+"picked": true,
+"media": {
+"poster": null
+}
 }
 ]

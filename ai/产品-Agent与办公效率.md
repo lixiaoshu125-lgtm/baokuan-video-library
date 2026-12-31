@@ -1,4 +1,4 @@
-# 给「Agent与办公效率」做的片（精选 143 条，2026-12-28 生成）
+# 给「Agent与办公效率」做的片（精选 144 条，2026-12-31 生成）
 
 每行：卡号｜片名｜品牌｜时长｜发布｜热度｜片种｜画面形式｜值得学哪一点｜凭什么值得学｜原片链接｜看过片没有（「没看片」的看点是模型读资料写的）。评分高的在前。「凭什么值得学」是模型读资料（片名、文案、数据、团队标记、奖项）写的，没看片；用之前先看原片。播放量是采集时的数，可能含广告投放。
 
@@ -139,6 +139,7 @@
 - `launchlab-8316421212933009225`｜Notion - Think It. Make It.｜Notion｜30秒｜2024-01-01｜无热度数据｜品牌片｜图形动画｜学：画面与运镜、文案与结构｜BUCK为Notion 2024旗舰品牌战役做的30秒动画主题曲，与新标语和视觉同步开发，可学品牌动画片。｜https://buck.co/work/notion-think-it-make-it｜没看片
 - `launchlab-8277729693845261065`｜Sierra - Conversational AI Product Film｜Sierra｜38秒｜2024-01-01｜无热度数据｜品牌片｜混合｜学：文案与结构、声音与配乐｜Bakken & Baeck等做的片，真实短片加CG加动态demo加声音系统讲企业AI；学混合素材拼法。｜https://plan8.co/work/sierra/｜没看片
 - `ref-films-raycast-agents-launch`｜Introducing Raycast Agents｜Raycast｜124秒｜?｜无热度数据｜产品发布片｜混合｜学：节奏与剪辑、界面动效、幽默与创意｜看过片：适合学低成本创始人发布片拍法：纯白棚拍单人多景别跳切，用头顶留白叠UI、人物遮挡字卡和快节奏录屏撑起两分钟信息量。｜https://x.com/raycast/status/2133579155639849332｜看过
+- `ref-films-framer-ai-home`｜Framer AI 首页演示｜Framer｜21秒｜?｜无热度数据｜产品发布片｜界面录屏与动效｜学：界面动效、节奏与剪辑｜看过片：一句话生成网页：打字时一下贴到四倍、画面跟着光标往右滑，再退回整框；然后网页先出蓝色线框、再一块块填实。｜https://www.framer.com/ai/｜看过
 - `launchlab-2082456416262983920`｜Fryd Wiatrowski：Robbie took @NotionHQ, @asana and @Dropbox t｜Fryd Wiatrowski｜93秒｜2026-07-29｜28万播放｜口播广告｜混合｜学：故事与情感、文案与结构｜创始人叙事口播，从老创业者复出讲起，27.9万播放，团队标「整体好」，可学人物故事式开场｜https://x.com/frydwia/status/2082456416262983920｜没看片
 - `launchlab-2118010388621000770`｜shawn：Agents can now control phones.｜shawn｜61秒｜2026-11-04｜22万播放｜产品发布片｜真人口播｜学：开头钩子、文案与结构｜创始人式发布，61秒，22万播放；一句话钩子「Agents can now control phones」可学。｜https://x.com/shawn_pana/status/2118010388621000770｜没看片
 - `launchlab-1861430282022175079`｜Horacio Lopez：Our team was recently pitched by a well-known ｜Horacio Lopez｜151秒｜2024-11-26｜2万播放｜口播广告｜混合｜学：文案与结构、节奏与剪辑｜2.4万播放、每分钟5.2切的快剪口播加录屏，讲AI SDR选型痛点，可学长口播的叙事节奏｜https://x.com/HL3rd_/status/1861430282022175079｜没看片
